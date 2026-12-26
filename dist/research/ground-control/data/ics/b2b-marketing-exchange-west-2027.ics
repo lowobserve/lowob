@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:B2B Marketing Exchange (B2BMX) West 2027
 BEGIN:VEVENT
 UID:b2b-marketing-exchange-west-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270225
 SUMMARY:B2B Marketing Exchange (B2BMX) West 2027
 LOCATION:Omni La Costa Resort & Spa\, Carlsbad\, CA\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://b2b
- marketing.exchange/\nDetails: https://lowob.com/research/ground-control/ev
- ents/b2b-marketing-exchange-west-2027/
-URL:https://lowob.com/research/ground-control/events/b2b-marketing-exchang
- e-west-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://b2bm
+ arketing.exchange/\nDetails: https://lowob.com/research/ground-control/eve
+ nts/b2b-marketing-exchange-west-2027/
+URL:https://lowob.com/research/ground-control/events/b2b-marketing-exchange
+ -west-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

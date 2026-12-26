@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:Web Summit 2027
 BEGIN:VEVENT
 UID:web-summit-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271108
 DTEND;VALUE=DATE:20271112
 SUMMARY:Web Summit 2027
 LOCATION:MEO Arena\, Lisbon\, Portugal
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://webs
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://webs
  ummit.com\nDetails: https://lowob.com/research/ground-control/events/web-s
  ummit-2027/
 URL:https://lowob.com/research/ground-control/events/web-summit-2027/

@@ -4,23 +4,23 @@ Source: https://lowob.com/research/ai-notetaker-policy-template/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-12-14
-Updated: 2026-12-14
+Updated: 2026-12-23
 Function: Strategy
 
 > Summary: A 12-clause AI notetaker policy to copy: consent script, client calls, where recordings live, retention and sharing, and a four-week rollout. Word and Markdown.
 
-An AI notetaker policy for a team needs 12 short clauses: purpose, the approved tool, the consent announcement, internal meetings, client calls, where recordings live, retention, sharing, accuracy, access, requests and incidents, and an owner. The template below has all 12 with blanks to fill in, a spoken consent script, and a four-week rollout plan, and it downloads as a Word document or Markdown.
+**You can cover an AI notetaker policy for a team in 12 short clauses: purpose, the approved tool, the consent announcement, internal meetings, client calls, where recordings live, retention, sharing, accuracy, access, requests and incidents, and an owner. The template below has all 12 with blanks to fill in, plus a spoken consent script and a four-week rollout plan, and you can download it as a Word document or Markdown.**
 
-**IN SHORT:** Most of a notetaker rollout is seven decisions, and the policy is where they get written down: which one tool, on or off by default, what is said at the start of a call, what is never recorded, how long audio is kept, who can share, and who owns the policy. Client calls get their own clause because the client's rules can be stricter than the law.
+**IN SHORT:** **lowob** boils a notetaker rollout down to seven decisions, and the policy is where you write them down: which one tool, on or off by default, what's said at the start of a call, what's never recorded, how long audio is kept, who can share, and who owns the policy. Client calls get their own clause, since the client's rules can be stricter than the law.
 
 **Download:** the template as a [Word document (.docx)](https://lowob.com/assets/research/ai-notetaker-policy-template/ai-notetaker-policy-template.docx) or [Markdown (.md)](https://lowob.com/assets/research/ai-notetaker-policy-template/ai-notetaker-policy-template.md). Free to use and adapt with credit.
 
-The template is a starting point for a team's own counsel, not a finished policy, and nothing on this page is legal advice. The law itself is in [is it legal to record meetings with an AI notetaker?](https://lowob.com/research/is-it-legal-to-record-meetings-with-an-ai-notetaker/), which lists the consent rule in each US state with its statute.
+Treat the template as a starting point for your team's own counsel. It isn't a finished policy, and nothing on this page is legal advice. For the law itself, [is it legal to record meetings with an AI notetaker?](https://lowob.com/research/is-it-legal-to-record-meetings-with-an-ai-notetaker/) lists the consent rule in each US state with its statute.
 
 ## Seven decisions to make before filling it in
 
 | # | Decision | What bears on it | Clause |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 1 | Which one tool is approved | How it captures (bot, device audio or wearable) and what its pages say about training; the [security checklist](https://lowob.com/research/ai-notetaker-security-checklist/) has 20 questions | 2 |
 | 2 | On or off by default, for internal and for external meetings | Nine US states require every party's consent for the recordings a notetaker makes, per the **lowob** legal guide | 4, 5 |
 | 3 | The words of the announcement | Statutes that accept notice ask for it to be clear and on the record, per the same guide | 3 |
@@ -76,7 +76,7 @@ The following are never recorded: performance, pay and disciplinary conversation
 ### 7. Retention
 
 | Item | Kept for | Then |
-|---|---|---|
+| --- | --- | --- |
 | Audio and video | ____ days | Deleted |
 | Transcripts | ____ days | Deleted |
 | Summaries and action items | ____ months, or filed to ____________ | Deleted from the notetaker |
@@ -107,35 +107,35 @@ This policy is owned by ____________. It is reviewed every ____ months, and when
 
 ## Worked example: what the retention clause takes on a team plan
 
-Plan features and prices are from each vendor's pricing page as recorded in the **lowob** reviews, checked December 14, 2026. The team's call volume is illustrative.
+The plan features and prices come from each vendor's pricing page as recorded in the **lowob** reviews, checked December 14, 2026. The team's call volume is illustrative.
 
-A 12-person team sets audio to be deleted after 90 days. Each person hosts 5 recorded calls a week.
+Say a 12-person team sets audio to be deleted after 90 days, and each person hosts 5 recorded calls a week.
 
 - Recordings made: 12 × 5 = 60 a week, and 60 × 52 ÷ 12 = 260 a month.
 - Once the policy has run for 90 days, about 260 recordings a month pass the limit and are due for deletion.
 
-Whether the tool does that automatically depends on the plan:
+Whether the tool can do that deleting for you depends on the plan:
 
 | Vendor | Plan with workspace retention or auto-deletion | List price | 12 people a month |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Fireflies | Enterprise (custom retention) | $39 a seat, annual only | 12 × $39 = $468 |
-| Fathom | Enterprise (custom retention) | $35 a user, annual only | 12 × $35 = $420 |
+| Fathom | Enterprise (custom retention) | $35 a user, annual only (confirm it on a quote, because the page shows three unlabeled figures) | 12 × $35 = $420 |
 | Avoma | Enterprise (retention policies), minimum 10 seats | $39 a recorder seat, annual only | 12 × $39 = $468 |
 | Granola | Enterprise (org-wide auto-deletion) | From $35 a user | From 12 × $35 = $420 |
 
-On the team plans below those, clause 7 is a monthly job for a named person: about 260 deletions, or a bulk delete by date where the tool allows one. Either route satisfies the clause. Leaving the brackets in clause 7 unfilled is the version that fails, because then nobody is doing it.
+On the team plans below those, clause 7 is a monthly job for a named person, who does about 260 deletions or a bulk delete by date where the tool allows one. There's a catch with a monthly run, though. A recording that reaches 90 days just after one run waits about a month for the next, so some will be close to 120 days old when they go. Either write 120 days into clause 7, or run the deletion every week, at about 60 recordings a time, and write 97. Whichever you pick, use the same number in the clause 3 script, because that's what you're telling people on the call. And don't leave the brackets in clause 7 unfilled, because then nobody's doing it.
 
 ## A four-week rollout
 
 | Week | What happens | Who |
-|---|---|---|
+| --- | --- | --- |
 | 1 | Make the seven decisions. Answer the [security checklist](https://lowob.com/research/ai-notetaker-security-checklist/) for the chosen tool. Counsel reads the draft policy | Policy owner, counsel |
 | 2 | Configure the workspace: training setting, auto-join off for external meetings, workspace-wide notice, sharing defaults, retention. Three people pilot it on internal meetings only | Admin |
 | 3 | Issue the policy with written notice to all staff. A 30-minute session: the announcement script, what is never recorded, how to stop and delete | Policy owner |
 | 4 | Switch on for everyone. External calls only by hosts who have done the session | Admin |
 | Day 30 after launch | Open 10 recordings at random. Count how many have the announcement in the first minute. Fix what the count shows | Policy owner |
 
-In **lowob**'s view the day-30 check is the one that matters: it shows whether the policy on paper is the practice on calls.
+In **lowob**'s view the day-30 check is the one that matters, since it shows whether the policy on paper is what's happening on calls.
 
 ## What the tools can do for clause 3
 
@@ -145,21 +145,35 @@ From the **lowob** comparison of vendor help centers, checked December 14, 2026:
 - **Fathom:** a bot banner, a consent email to external attendees before scheduled calls and a chat notice; Team admins can enforce them org-wide.
 - **Avoma:** reminder emails, a calendar-invite disclaimer, a voice announcement and a chat notice, with four org-wide consent levels.
 
-None of these reaches a person who dialed in by phone and never sees the screen, which is why the template keeps the spoken announcement.
+None of these reaches someone who dialed in by phone and never sees the screen, which is why the template keeps the spoken announcement.
 
 ## Common questions
 
 ### What does an AI notetaker policy need to cover?
-Five things at minimum: how consent is asked for and recorded, where recordings and transcripts live, how long each is kept, who can share them, and what changes on client calls. The template adds an approved tool, meetings that are never recorded, accuracy, access, requests and a named owner.
+
+Five things are essential: how consent is asked for and recorded, where recordings and transcripts live, how long each is kept, who can share them, and what changes on client calls. The template's 12 clauses cover those five and add an approved tool, meetings that are never recorded, accuracy, access, requests and a named owner.
 
 ### Is a bot in the participant list enough notice?
-The **lowob** guide to recording law concludes it is not: people join by phone, arrive late or never open the attendee list, and the statutes that accept notice ask for it to be clear and on the record. The template uses a spoken announcement captured on the recording.
+
+The **lowob** guide to recording law concludes it isn't. People join by phone, arrive late or never open the attendee list, and the statutes that accept notice ask for it to be clear and on the record. That's why the template uses a spoken announcement captured on the recording.
 
 ### How long are meeting recordings kept under the template?
-The template leaves the periods blank, for the team and its counsel to set, and separates audio, transcripts and summaries so each can have its own period. Automatic deletion is a top-plan feature on the four notetakers in the worked example, so on a team plan the clause is carried out by hand.
+
+The template leaves the periods blank for you and your counsel to set, and it separates audio, transcripts and summaries so each can have its own. Automatic deletion is a top-plan feature on the four notetakers in the worked example, so on a team plan someone carries the clause out by hand.
 
 ### Can the template be used without a lawyer?
-It is written as a starting point for a team's own counsel. Recording law differs by state and country, employee monitoring rules differ again, and client contracts can be stricter than both.
+
+It's written as a starting point for your team's own counsel. Recording law differs by state and country, employee monitoring rules differ again, and client contracts can be stricter than both.
+
+## Next move
+
+Make the seven decisions in one meeting, fill in the blanks, and send the draft to counsel with the legal guide attached.
+
+Choosing the tool, setting the workspace defaults and connecting the notes to the CRM is **lowob** SYNAPSE work. **lowob** SYNAPSE audit: starting from $1,000, set by scope on a free one-hour consultation.
+
+[Book **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
+Starts with a free one-hour consultation.
 
 ## Sources
 
@@ -170,10 +184,10 @@ It is written as a starting point for a team's own counsel. Recording law differ
 
 Reviews are editorial. Prices are checked on the vendor's own page and dated. The template, the script and the rollout plan are **lowob**'s wording.
 
-## Next move
+## How to cite this
 
-Make the seven decisions in one meeting, fill in the blanks, and send the draft to counsel with the legal guide attached. The first version takes an afternoon.
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-Choosing the tool, setting the workspace defaults and connecting the notes to the CRM is **lowob** SYNAPSE work. **lowob** SYNAPSE audit: starting from $1,000, set by scope on a free one-hour consultation.
+**Cite as:** **lowob** RESEARCH (2026). AI notetaker policy template for teams: consent to retention. **lowob**. Published December 14, 2026, updated December 23, 2026. [https://lowob.com/research/ai-notetaker-policy-template/](https://lowob.com/research/ai-notetaker-policy-template/)
 
-**[Book lowob SYNAPSE →](https://lowob.com/synapse/)** Starts with a free one-hour consultation.
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.

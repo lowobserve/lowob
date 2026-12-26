@@ -19,12 +19,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:proof-of-talk-paris-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270604
 SUMMARY:Proof of Talk Paris 2027
 LOCATION:Musée des Arts Décoratifs\, Louvre Palace\, Paris\, France
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://proo
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://proo
  foftalk.io/paris/\nDetails: https://lowob.com/research/ground-control/even
  ts/proof-of-talk-paris-2027/
 URL:https://lowob.com/research/ground-control/events/proof-of-talk-paris-20
@@ -34,12 +34,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vivatech-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270620
 SUMMARY:VivaTech 2027
 LOCATION:Paris Expo Porte de Versailles\, Paris\, France
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://viva
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://viva
  tech.com\nDetails: https://lowob.com/research/ground-control/events/vivate
  ch-2027/
 URL:https://lowob.com/research/ground-control/events/vivatech-2027/
@@ -48,27 +48,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fintech-meetup-europe-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270705
 DTEND;VALUE=DATE:20270708
 SUMMARY:Fintech Meetup Europe 2027
-LOCATION:Paris\, France
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://fin
- techmeetup.com/overview\nDetails: https://lowob.com/research/ground-contro
- l/events/fintech-meetup-europe-2027/
-URL:https://lowob.com/research/ground-control/events/fintech-meetup-europe
- -2027/
+LOCATION:Palais des Congrès\, Paris\, France
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://euro
+ pe.fintechmeetup.com/\nDetails: https://lowob.com/research/ground-control/
+ events/fintech-meetup-europe-2027/
+URL:https://lowob.com/research/ground-control/events/fintech-meetup-europe-
+ 2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:raise-summit-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270709
 SUMMARY:RAISE Summit 2027
 LOCATION:Palais des Congrès de Paris\, Paris\, France
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://rais
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://rais
  esummit.com\nDetails: https://lowob.com/research/ground-control/events/rai
  se-summit-2027/
 URL:https://lowob.com/research/ground-control/events/raise-summit-2027/
@@ -77,42 +77,43 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:signal-week-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270708
 SUMMARY:Signal Week 2027 (formerly Paris Blockchain Week)
 LOCATION:Palais des Congrès de Paris\, Paris\, France
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://sig
- nalweek.com\nDetails: https://lowob.com/research/ground-control/events/sig
- nal-week-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://sign
+ alweek.com\nDetails: https://lowob.com/research/ground-control/events/sign
+ al-week-2027/
 URL:https://lowob.com/research/ground-control/events/signal-week-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:humanx-paris-2027@lowob.com
-DTSTAMP:20261216T000000Z
-DTSTART;VALUE=DATE:20270706
-DTEND;VALUE=DATE:20270709
-SUMMARY:HumanX Paris 2027
-LOCATION:Palais des Congrès & Château de Versailles\, Paris\, France
-DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
- humanx.co/
-URL:https://www.humanx.co/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ipem-global-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270907
 DTEND;VALUE=DATE:20270910
 SUMMARY:IPEM Global 2027
 LOCATION:Palais des Congres\, Paris\, France
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  ipem-market.com/\nDetails: https://lowob.com/research/ground-control/event
  s/ipem-global-2027/
 URL:https://lowob.com/research/ground-control/events/ipem-global-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tech-for-retail-2027@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271124
+SUMMARY:Tech for Retail 2027
+LOCATION:Paris Expo Porte de Versailles\, Paris\, France
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ techforretail.com/en\nDetails: https://lowob.com/research/ground-control/e
+ vents/tech-for-retail-2027/
+URL:https://lowob.com/research/ground-control/events/tech-for-retail-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

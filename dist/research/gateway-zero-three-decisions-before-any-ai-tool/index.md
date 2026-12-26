@@ -3,45 +3,39 @@
 Source: https://lowob.com/research/gateway-zero-three-decisions-before-any-ai-tool/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-06-22
-Updated: 2026-12-08
+Published: 2026-11-16
+Updated: 2026-12-23
 Function: Strategy
 
-> Summary: Most stalled AI builds were bought before three questions were answered: who owns it, which suite it lives in, and which CRM people will actually keep current.
+> Summary: Decide three things before you buy an AI tool: who owns the build, whether it runs on Google or Microsoft, and which CRM people will keep current.
 
-*[The Build Order](https://lowob.com/research/#the-build-order) · Gateway 0*
-
-<section id="answer">
-
-Before buying any AI tool, answer three questions. Who owns the build, with protected time each week? Which suite is the company's system of record, Google Workspace or Microsoft 365? And which CRM will people actually keep current? Regulated firms add a fourth: who decides what data the system may see. Most stalled builds **lowob** encounters skipped at least one of these, and each is cheaper to answer up front than to unwind later.
-
-</section>
+Before you buy any AI tool, answer three questions. Who owns the build, with protected time each week? Which suite is the company's system of record, Google Workspace or Microsoft 365? And which CRM will people actually keep current? Regulated firms add a fourth, which is who decides what data the system may see. Each one is cheaper to answer up front than to unwind later.
 
 Gateway 0 is three decisions. Nothing gets bought until all three are answered.
 
-The commonest pattern in a stalled AI build is not a bad tool. It is a good tool bought before anyone decided who would make it work. Licenses arrive, a launch email goes out, and usage settles at a small fraction of seats within weeks.
+An AI build can stall even when the tool is good, because it got bought before anyone decided who would make it work. Licenses arrive, a launch email goes out, and a few weeks later only a small fraction of seats are in use.
 
-The pattern is visible at the largest scale. Fewer than 4.5% of Microsoft 365's commercial customers pay for Copilot, and only 20% to 30% of those who pay use it in a given week, according to figures reported by Windows Latest in July 2026. Seats are a purchase. Use is a project, and projects need an owner.
+You can see the same pattern at the largest scale. Microsoft reported more than 30 million paid Copilot seats in July 2026, about 7% of its roughly 450 million commercial seats. An industry report quoted by [Windows Latest](https://www.windowslatest.com/2026/07/07/microsoft-365-copilot-adoption-is-under-4-5-after-3-years-only-1-use-it-weekly-yet-prices-went-up/) the same month found that only 20% to 30% of the people who pay for it open it in a given week. Buying the seats is the purchase, but getting them used is a project, and a project needs an owner.
 
-That is why the build order starts with a gateway rather than a tool. Gateway 0 is three decisions. Until all three are made, nothing gets bought.
+That's why the build order starts with a gateway instead of a tool. Gateway 0 is three decisions, and nothing gets bought until all three are made.
 
 ## Decision 1: who owns the build
 
-One named person, with protected hours every week. Not "the partners", not "IT", and not a steering group that meets monthly.
+You want one named person with protected hours every week, which rules out "the partners", "IT" and a steering group that meets monthly.
 
 The owner's first month has four jobs:
 
 1. Confirm the other two decisions below.
-2. Choose the one commercial workflow the build will serve first, using the test in Part 2.
+2. Choose the one commercial workflow the build will serve first. Go for one where the decisions are frequent, similar, quickly graded and later defended ([Where judgment arrives first](https://lowob.com/research/where-judgment-arrives-first/) explains why), and [relationship intelligence](https://lowob.com/research/company-brain/16-relationship-intelligence/) is a good place to start.
 3. Set the single measure that will show it worked, with a review date.
 4. Decide who approves anything the system drafts before it reaches a client.
 
-The owner does not need to be technical. They need to understand the commercial line, have authority to change how people record their work, and have time. In mid-size firms, in practice, four ring-fenced hours a week is usually enough for the first quarter; less than two rarely is. That is a smaller commitment than a steering group assumes and a larger one than most firms actually make.
+The owner doesn't need to be technical. They need to understand the commercial line, have the authority to change how people record their work, and have the time. **lowob**'s rule of thumb is four ring-fenced hours a week for a mid-size firm's first quarter, and less than two is rarely enough. That's a small commitment next to a standing steering group, but it only works if the hours are really protected.
 
 ### What the owner is accountable for
 
 | Area | The owner decides | The owner does not need to |
-|---|---|---|
+| --- | --- | --- |
 | Scope | Which workflow comes first, and what waits | Design the architecture |
 | Measure | The one number and its review date | Build dashboards |
 | Data | What may be connected, with any approver in regulated firms | Configure connectors |
@@ -50,57 +44,57 @@ The owner does not need to be technical. They need to understand the commercial 
 
 ## Decision 2: Google Workspace or Microsoft 365
 
-The suite decides more than it appears to. It shapes which assistant fits most naturally, which connectors work without extra plumbing, and where the company's email, files and meetings can be searched. Microsoft's paid Copilot add-on reads email, files and meetings through Microsoft Graph; Google's assistant is built into Workspace in the same way. Each sees its own suite best, and both now sell the context layer on top of it.
+The suite decides more than you'd think. It shapes which assistant fits most naturally, which connectors work without extra plumbing, and where the company's email, files and meetings can be searched. Microsoft's paid Copilot add-on reads email, files and meetings through Microsoft Graph, and Google's assistant is built into Workspace in the same way. Each one sees its own suite best, and both now sell the context layer on top of it.
 
-The rule is simple: pick the suite your email already lives in. Migrating suites to suit an assistant is almost never worth it, because the assistant is the faster-changing layer and the suite is the slower one. Models improve every few months, and most now work across suites. The suite should anchor the build.
+The rule is to pick the suite your email already lives in. Migrating suites to suit an assistant is almost never worth it, because the assistant changes much faster than the suite does. Models improve every few months and most now work across suites, so anchor the build on the suite.
 
-Where a firm genuinely runs on both (one office in Google, another in Microsoft, or a merger not yet integrated), the owner's job is to decide which suite is the system of record for client communication and to accept that the other will be connected second.
+Some firms really do run on both, with one office in Google and another in Microsoft, or a merger that isn't integrated yet. If that's you, the owner's job is to decide which suite is the system of record for client communication and accept that the other gets connected second.
 
 ## Decision 3: the CRM people will actually update
 
-Not the best CRM. The one your least patient senior person will open.
+This doesn't have to be the best CRM on the market. You want the one your least patient senior person will open.
 
-The brain needs a store for the commercial line to read from and write outcomes into. That store is only as good as the people who keep it, and in many firms the people closest to the client are the least willing to type. Validity's 2025 survey of CRM users found 37% reporting revenue lost as a direct consequence of poor data quality, and its 2026 survey found only 21% of marketers considered their CRM data very well prepared for AI.
+The brain needs somewhere for the commercial line to read from and write outcomes into, and that store is only as good as the people who keep it. In many firms the people closest to the client are the least willing to type. Validity's 2025 survey of CRM users found 37% reporting revenue lost as a direct consequence of poor data quality, and its 2026 survey found only 21% of marketers considered their CRM data very well prepared for AI.
 
-So choose by behavior rather than features:
+So choose by how people will behave with it, more than by features:
 
 - **Automatic capture.** Does it sync email and calendar so activity is recorded without typing?
 - **Speed of update.** Can a senior person move a deal or add a next step in under a minute, from a phone?
 - **Required reasons.** Will people accept a short closed-lost reason as a required field?
-- **Exportable history.** Can every record and its history be exported in a documented format? (*Buy context, own judgment* sets out why this matters at renewal.)
+- **Exportable history.** Can every record and its history be exported in a documented format? ([Buy context, own judgment](https://lowob.com/research/buy-context-own-judgment-what-to-build-at-each-size/) sets out why this matters at renewal.)
 
-A simpler CRM kept current beats a powerful one maintained by a junior colleague on Friday afternoons. If the firm already has a CRM, the decision is usually to keep it and clean it, which is the subject of Part 4.
+A simpler CRM that stays current beats a powerful one that a junior colleague maintains on Friday afternoons. If your firm already has a CRM, the decision is usually to keep it and clean it, which is what [Your CRM Is the Company's Memory](https://lowob.com/research/company-brain/12-clean-data/) covers.
 
 ## A fourth decision for regulated firms
 
-In financial services, healthcare, and any firm with client-confidentiality or conflict duties, add one more: who signs off on what the system may see. Identity checks, credit files, patient records and conflict files should usually stay outside the commercial build entirely. Name the person who decides this before any connector is switched on, and record their decisions in the same way as any other. The guide *The pilot that survives security review* covers what reviewers will ask.
-
-> Seats are a purchase. Use is a project, and projects need an owner.
+If you're in financial services or healthcare, or you have client-confidentiality or conflict duties, add one more decision, which is who signs off on what the system may see. Identity checks, credit files, patient records and conflict files should usually stay out of the commercial build entirely. Name the person who decides this before any connector is switched on, and record their decisions the same way as any other. The guide [The pilot that survives security review](https://lowob.com/research/the-pilot-that-survives-security-review/) covers what reviewers will ask.
 
 ## What skipping the gateway costs
 
-Builds that skip Gateway 0 tend to fail in one of three recognizable ways:
+When a build skips Gateway 0, there are three ways it can fail that are easy to recognize:
 
 | Skipped decision | What it looks like six months later | Cost to unwind |
-|---|---|---|
+| --- | --- | --- |
 | No owner | Seats unused, renewal questioned, no measure to defend | A relaunch, and lost credibility with staff |
 | No suite decision | Two half-connected suites; an assistant that sees neither well | Re-scoping connectors and permissions |
 | No CRM decision | Confident AI answers drawn from stale, duplicated records | Data clean-up under time pressure, after trust is lost |
 
-Each is more expensive to fix than the decision would have been to make.
+Fixing any of these costs more than making the decision would have.
 
 Illustrative example: a Gateway 0 decision
 
-Illustrative: a composite of a mid-size advisory firm, built from patterns across engagements.
+- **Decision:** The head of operations owns the build; Microsoft 365 is the suite of record; the existing CRM stays and is cleaned.
+- **Reason and owner:** Email and files already live in Microsoft 365; the CRM is under-used rather than unsuitable. Signed off by the managing partner.
+- **What changed:** Unused assistant seats are cut at renewal; the remaining users become the first commercial cohort, with meeting preparation time as the measure.
 
-## What **lowob** would do
+Illustrative: a made-up mid-size advisory firm and not a client case.
+
+## What lowob would do
 
 - **Name an owner before you name a vendor.** One person, protected time, authority over how work is logged.
-- **Let the suite anchor the build.** Pick the one your email lives in; the assistant follows.
-- **Choose the CRM by behavior.** The one people keep current beats the one with more features.
+- **Let the suite anchor the build.** Pick the one your email lives in, and the assistant follows from that.
+- **Choose the CRM by behavior.** The one people keep current beats the one with more features on it.
 - **Regulated firms add a data-access approver.** Decide what stays out before the first connector goes live.
-
-Gateway card
 
 ### Gateway 0
 
@@ -118,11 +112,11 @@ Who owns the build with protected time, which suite (Google Workspace or Microso
 
 ### Should we switch from Google Workspace to Microsoft 365 to use Copilot, or the reverse?
 
-Almost never. The suite changes slowly and the assistant changes quickly; build on the suite your email already lives in and connect the other if needed.
+Almost never. The suite changes slowly while the assistant changes quickly, so build on the suite your email already lives in and connect the other one if you need to.
 
 ### Who should own an AI rollout in a mid-size firm?
 
-One named person who understands the commercial workflow, has authority to change how work is recorded, and has protected time each week. They do not need to be technical.
+One named person who understands the commercial workflow, has the authority to change how work gets recorded and has protected time each week. They don't need to be technical.
 
 ### How do I choose a CRM for AI?
 
@@ -130,28 +124,40 @@ Choose by behavior: automatic capture of email and calendar activity, quick upda
 
 ## Sources and notes
 
-- [Windows Latest, July 7, 2026](https://www.windowslatest.com/2026/07/07/microsoft-365-copilot-adoption-is-under-4-5-after-3-years-only-1-use-it-weekly-yet-prices-went-up/). Industry figures; also describes what the paid Copilot add-on can access.
+- [Windows Latest, July 7, 2026](https://www.windowslatest.com/2026/07/07/microsoft-365-copilot-adoption-is-under-4-5-after-3-years-only-1-use-it-weekly-yet-prices-went-up/). Quotes an industry report for weekly use, separate from Microsoft's own seat count. Also describes what the paid Copilot add-on can access.
 - [Validity, State of CRM Data Management in 2025](https://validity.com/resource-center/the-state-of-crm-data-management-in-2025). Survey of 602 CRM users and stakeholders.
 - Validity, State of CRM Data 2026, as reported by [MarTech](https://martech.org/marketers-know-ai-is-using-bad-data-to-make-decisions/).
-- Owner time estimates and failure patterns are drawn from **lowob**'s engagements, described in aggregate.
+- Owner time estimates and failure patterns are **lowob**'s judgment and not survey data.
+
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** RESEARCH (2026). Gateway 0: Three Decisions Before Any AI Tool. **lowob**. Published November 16, 2026, updated December 23, 2026. [https://lowob.com/research/gateway-zero-three-decisions-before-any-ai-tool/](https://lowob.com/research/gateway-zero-three-decisions-before-any-ai-tool/)
+
+BibTeX
+
+```
+@online{lowob2026gatewayzerothreedecision,
+  author  = {{lowob RESEARCH}},
+  title   = {Gateway 0: Three Decisions Before Any AI Tool},
+  organization = {lowob},
+  date    = {2026-11-16},
+  urldate = {2026-12-08},
+  url     = {https://lowob.com/research/gateway-zero-three-decisions-before-any-ai-tool/}
+}
+```
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
 
 ## Changelog
 
-- Jun 22, 2026: First published.
-
-## Related research
-
-- [Buy Context. Own Judgment. What Enterprise AI Teams Should Build](https://lowob.com/research/buy-context-own-judgment-what-to-build-at-each-size/)
-- [The Pilot That Survives Security Review](https://lowob.com/research/the-pilot-that-survives-security-review/)
-- [Run Your GTM Workflows Through Claude](https://lowob.com/research/claude-gtm-operating-system/)
-- [Why the Brain Starts at the Commercial Line](https://lowob.com/research/company-brain/16-relationship-intelligence/)
-- [Gateway 3: When Commercial Is Ready to Share Its Brain](https://lowob.com/research/company-brain/04-stage-1-to-stage-2/)
-- [Prompt Engineering vs Context Engineering](https://lowob.com/research/prompt-engineering-vs-context-engineering/)
+- December 23, 2026: Added the four-part test for choosing the first workflow, which used to point to a page without it.
+- December 23, 2026: Clarified whose Copilot figures these are and what they measure, and marked the time estimates as lowob's judgment.
+- Nov 16, 2026: First published.
 
 ## Next move
 
-Can you name your build's owner, its suite of record and its CRM in one sentence? If not, that is the first decision to make, before any vendor conversation.
+Can you name your build's owner, its suite of record and its CRM in one sentence? If you can't, make that decision first, before you talk to any vendor.
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article) Starts with a free one-hour consultation. [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

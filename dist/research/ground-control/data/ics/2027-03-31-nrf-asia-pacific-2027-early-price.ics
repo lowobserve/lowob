@@ -4,11 +4,14 @@ PRODID:-//lowob//Ground Control//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:2027-03-31-nrf-asia-pacific-2027-early-price@lowob.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:NRF 2027: Retail's Big Show Asia Pacific: early price ends
-URL:https://lowob.com/research/ground-control/deadlines/#2027-03-31-nrf-asia-pacific-2027-early-price
-DESCRIPTION:Event runs June 1 to 3\, 2027 in Singapore.
+URL:https://lowob.com/research/ground-control/deadlines/#2027-03-31-nrf-asi
+ a-pacific-2027-early-price
+DESCRIPTION:The early All-Access rate is USD 799 for retailers and USD 2\,5
+ 00 for industry partners until March 31\, 2027. The Retailer Expo Pass is 
+ free for retailers.
 END:VEVENT
 END:VCALENDAR

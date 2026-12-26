@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Customer Contact Week (CCW) Las Vegas 2027
+BEGIN:VEVENT
+UID:customer-contact-week-las-vegas-2027@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270618
+SUMMARY:Customer Contact Week (CCW) Las Vegas 2027
+LOCATION:Caesars Forum\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ customermanagementpractice.com/cmp-events/ccw/las-vegas/\nDetails: https:/
+ /lowob.com/research/ground-control/events/customer-contact-week-las-vegas-
+ 2027/
+URL:https://lowob.com/research/ground-control/events/customer-contact-week-
+ las-vegas-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

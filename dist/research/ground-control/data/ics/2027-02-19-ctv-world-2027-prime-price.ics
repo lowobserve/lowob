@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-02-19-ctv-world-2027-prime-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:CTV World 2027: prime price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-19-ctv-wor
+ ld-2027-prime-price
+DESCRIPTION:Buyer Pass USD 1\,295 and Tech & Solutions Pass USD 1\,995 from
+  January 23 to February 19\, 2027. Groups of three or more get 10% off wit
+ h code CTVWGROUP.
+END:VEVENT
+END:VCALENDAR

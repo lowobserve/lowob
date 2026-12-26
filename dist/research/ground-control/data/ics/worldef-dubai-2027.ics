@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:WORLDEF Dubai 2027
 BEGIN:VEVENT
 UID:worldef-dubai-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270129
 SUMMARY:WORLDEF Dubai 2027
 LOCATION:Dubai CommerCity\, Dubai\, United Arab Emirates
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://worl
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://worl
  def.com/\nDetails: https://lowob.com/research/ground-control/events/worlde
  f-dubai-2027/
 URL:https://lowob.com/research/ground-control/events/worldef-dubai-2027/

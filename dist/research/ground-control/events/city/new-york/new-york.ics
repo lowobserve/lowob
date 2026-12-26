@@ -6,14 +6,14 @@ METHOD:PUBLISH
 X-WR-CALNAME:groundcontrol events in New York\, 2027
 BEGIN:VEVENT
 UID:nrf-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270113
 SUMMARY:NRF 2027: Retail's Big Show
 LOCATION:Jacob K. Javits Convention Center\, New York\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://nrf
- bigshow.nrf.com/\nDetails: https://lowob.com/research/ground-control/event
- s/nrf-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://nrfb
+ igshow.nrf.com/\nDetails: https://lowob.com/research/ground-control/events
+ /nrf-2027/
 URL:https://lowob.com/research/ground-control/events/nrf-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -34,26 +34,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ondo-summit-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Ondo Summit 2027
 LOCATION:New York\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://sum
- mit.ondo.finance/\nDetails: https://lowob.com/research/ground-control/even
- ts/ondo-summit-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://summ
+ it.ondo.finance/\nDetails: https://lowob.com/research/ground-control/event
+ s/ondo-summit-2027/
 URL:https://lowob.com/research/ground-control/events/ondo-summit-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ai-x-bitcoin-investor-week-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270227
 SUMMARY:AI x Bitcoin Investor Week 2027
 LOCATION:Pier Sixty\, Chelsea Piers\, New York\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://aibi
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://aibi
  tcoinweek.com/\nDetails: https://lowob.com/research/ground-control/events/
  ai-x-bitcoin-investor-week-2027/
 URL:https://lowob.com/research/ground-control/events/ai-x-bitcoin-investor-
@@ -63,29 +63,29 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:baft-international-trade-and-payments-conference-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270226
 SUMMARY:BAFT International Trade and Payments Conference 2027
-LOCATION:New York Marriott at the Brooklyn Bridge\, 333 Adams Street\, Bro
- oklyn\, New York\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://baf
- t.org/event/2027-international-trade-and-payments-conference/\nDetails: ht
- tps://lowob.com/research/ground-control/events/baft-international-trade-an
- d-payments-conference-2027/
-URL:https://lowob.com/research/ground-control/events/baft-international-tr
- ade-and-payments-conference-2027/
+LOCATION:New York Marriott at the Brooklyn Bridge\, 333 Adams Street\, Broo
+ klyn\, New York\, United States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://baft
+ .org/event/2027-international-trade-and-payments-conference/\nDetails: htt
+ ps://lowob.com/research/ground-control/events/baft-international-trade-and
+ -payments-conference-2027/
+URL:https://lowob.com/research/ground-control/events/baft-international-tra
+ de-and-payments-conference-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:legalweek-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270304
 SUMMARY:Legalweek 2027
 LOCATION:North Javits Center\, New York\, NY\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  event.law.com/legalweek\nDetails: https://lowob.com/research/ground-contro
  l/events/legalweek-2027/
 URL:https://lowob.com/research/ground-control/events/legalweek-2027/
@@ -133,12 +133,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iab-newfronts-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270326
 SUMMARY:2027 IAB NewFronts
 LOCATION:New York\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  iab.com/events/2027-iab-newfronts/\nDetails: https://lowob.com/research/gr
  ound-control/events/iab-newfronts-2027/
 URL:https://lowob.com/research/ground-control/events/iab-newfronts-2027/
@@ -173,12 +173,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ctv-world-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270401
 SUMMARY:CTV World 2027
 LOCATION:The Times Center\, New York\, NY\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  adexchanger.com/go/ctv-world-2027/\nDetails: https://lowob.com/research/gr
  ound-control/events/ctv-world-2027/
 URL:https://lowob.com/research/ground-control/events/ctv-world-2027/
@@ -187,12 +187,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:digital-asset-summit-nyc-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270402
 SUMMARY:Digital Asset Summit (DAS) NYC 2027
 LOCATION:Javits North (Javits Center)\, New York\, NY\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://bloc
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://bloc
  kworks.com/event/digital-asset-summit-nyc-2027\nDetails: https://lowob.com
  /research/ground-control/events/digital-asset-summit-nyc-2027/
 URL:https://lowob.com/research/ground-control/events/digital-asset-summit-n
@@ -202,12 +202,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:insurtech-ny-spring-conference-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270407
 SUMMARY:InsurTech NY Spring Conference 2027
 LOCATION:Pier 60\, Chelsea Piers\, New York\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://insu
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://insu
  rtechny.com/events/insurtech-spring-conference-2027/\nDetails: https://low
  ob.com/research/ground-control/events/insurtech-ny-spring-conference-2027/
 URL:https://lowob.com/research/ground-control/events/insurtech-ny-spring-co
@@ -282,12 +282,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iab-connected-commerce-summit-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:IAB Connected Commerce Summit 2027
 LOCATION:New York\, NY\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  iab.com/events/2027-iab-connected-commerce-summit/\nDetails: https://lowob
  .com/research/ground-control/events/iab-connected-commerce-summit-2027/
 URL:https://lowob.com/research/ground-control/events/iab-connected-commerce
@@ -297,12 +297,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:inma-world-congress-of-news-media-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270501
 SUMMARY:INMA World Congress of News Media 2027 (97th)
 LOCATION:The TimesCenter and Lincoln Center\, New York\, NY\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  inma.org/modules/event/2027WorldCongress/\nDetails: https://lowob.com/rese
  arch/ground-control/events/inma-world-congress-of-news-media-2027/
 URL:https://lowob.com/research/ground-control/events/inma-world-congress-of
@@ -338,12 +338,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:uxdx-usa-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270513
 SUMMARY:UXDX USA 2027
-LOCATION:August Hall\, New York\, NY\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://uxdx
+LOCATION:New World Stages\, 340 W 50th St (talks)\, and Jay Conference\, 10
+ 9 W 39th St (workshops)\, New York\, NY\, United States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://uxdx
  .com/usa/2027/\nDetails: https://lowob.com/research/ground-control/events/
  uxdx-usa-2027/
 URL:https://lowob.com/research/ground-control/events/uxdx-usa-2027/
@@ -352,16 +353,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:social-media-week-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270514
 SUMMARY:Social Media Week 2027
-LOCATION:New York\, NY\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .adweek.com/events/\nDetails: https://lowob.com/research/ground-control/ev
- ents/social-media-week-2027/
-URL:https://lowob.com/research/ground-control/events/social-media-week-202
- 7/
+LOCATION:Metropolitan Pavilion\, 125 W 18th St\, New York\, NY\, United Sta
+ tes
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://even
+ t.adweek.com/smw-2027\nDetails: https://lowob.com/research/ground-control/
+ events/social-media-week-2027/
+URL:https://lowob.com/research/ground-control/events/social-media-week-2027
+ /
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -432,16 +434,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:commercenext-growth-show-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270610
 SUMMARY:CommerceNext Growth Show 2027
 LOCATION:Javits Center (North Javits)\, New York\, NY\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://gro
- wthshow.commercenext.com/\nDetails: https://lowob.com/research/ground-cont
- rol/events/commercenext-growth-show-2027/
-URL:https://lowob.com/research/ground-control/events/commercenext-growth-s
- how-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://grow
+ thshow.commercenext.com/\nDetails: https://lowob.com/research/ground-contr
+ ol/events/commercenext-growth-show-2027/
+URL:https://lowob.com/research/ground-control/events/commercenext-growth-sh
+ ow-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -460,12 +462,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:insurtech-insights-usa-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270611
 SUMMARY:Insurtech Insights USA 2027
 LOCATION:Javits Center\, Manhattan\, New York\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  insurtechinsights.com/america/\nDetails: https://lowob.com/research/ground
  -control/events/insurtech-insights-usa-2027/
 URL:https://lowob.com/research/ground-control/events/insurtech-insights-usa
@@ -475,14 +477,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ethconf-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270617
 SUMMARY:ETHConf 2027
 LOCATION:Javits Center\, New York\, NY\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://luma
- .com/ethconf2027\nDetails: https://lowob.com/research/ground-control/event
- s/ethconf-2027/
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ethc
+ onf.com/\nDetails: https://lowob.com/research/ground-control/events/ethcon
+ f-2027/
 URL:https://lowob.com/research/ground-control/events/ethconf-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -502,12 +504,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:datadog-dash-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270617
 SUMMARY:Datadog DASH 2027
 LOCATION:New York\, NY\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://dash
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://dash
  .datadoghq.com/\nDetails: https://lowob.com/research/ground-control/events
  /datadog-dash-2027/
 URL:https://lowob.com/research/ground-control/events/datadog-dash-2027/
@@ -516,12 +518,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:token-new-york-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270618
 SUMMARY:TOKEN2049 New York 2027
 LOCATION:Javits Center\, New York\, NY\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  token2049.com/\nDetails: https://lowob.com/research/ground-control/events/
  token-new-york-2027/
 URL:https://lowob.com/research/ground-control/events/token-new-york-2027/
@@ -569,27 +571,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iab-ai-summit-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270713
 DTEND;VALUE=DATE:20270714
 SUMMARY:IAB AI Summit 2027
 LOCATION:New York\, NY\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .iab.com/news/iab-announces-2027-events/\nDetails: https://lowob.com/resea
- rch/ground-control/events/iab-ai-summit-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ iab.com/news/iab-announces-2027-events/\nDetails: https://lowob.com/resear
+ ch/ground-control/events/iab-ai-summit-2027/
 URL:https://lowob.com/research/ground-control/events/iab-ai-summit-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:affiliate-summit-east-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270726
 DTEND;VALUE=DATE:20270728
 SUMMARY:Affiliate Summit East 2027
 LOCATION:New York Marriott Marquis\, Times Square\, New York\, NY\, United 
  States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  affiliatesummit.com/east\nDetails: https://lowob.com/research/ground-contr
  ol/events/affiliate-summit-east-2027/
 URL:https://lowob.com/research/ground-control/events/affiliate-summit-east-
@@ -599,28 +601,28 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:creator-economy-live-east-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270728
 DTEND;VALUE=DATE:20270729
 SUMMARY:Creator Economy Live East 2027
-LOCATION:New York\, NY\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .creatoreconomylive.com/\nDetails: https://lowob.com/research/ground-contr
- ol/events/creator-economy-live-east-2027/
-URL:https://lowob.com/research/ground-control/events/creator-economy-live-
- east-2027/
+LOCATION:New York Marriott Marquis\, New York\, NY\, United States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ creatoreconomylive.com/\nDetails: https://lowob.com/research/ground-contro
+ l/events/creator-economy-live-east-2027/
+URL:https://lowob.com/research/ground-control/events/creator-economy-live-e
+ ast-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:finovatefall-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270913
 DTEND;VALUE=DATE:20270916
 SUMMARY:FinovateFall 2027
 LOCATION:New York Marriott Marquis\, Times Square\, New York\, United State
  s
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://info
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://info
  rmaconnect.com/finovatefall/\nDetails: https://lowob.com/research/ground-c
  ontrol/events/finovatefall-2027/
 URL:https://lowob.com/research/ground-control/events/finovatefall-2027/
@@ -629,12 +631,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iab-creatorfronts-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270916
 SUMMARY:IAB CreatorFronts 2027
 LOCATION:New York\, NY\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  iab.com/events/2027-iab-creatorfronts/\nDetails: https://lowob.com/researc
  h/ground-control/events/iab-creatorfronts-2027/
 URL:https://lowob.com/research/ground-control/events/iab-creatorfronts-2027
@@ -644,12 +646,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:white-label-world-expo-new-york-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270924
 SUMMARY:White Label World Expo New York 2027
 LOCATION:Javits Center\, New York\, NY\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  whitelabelexpo.com/\nDetails: https://lowob.com/research/ground-control/ev
  ents/white-label-world-expo-new-york-2027/
 URL:https://lowob.com/research/ground-control/events/white-label-world-expo
@@ -672,12 +674,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:adexchanger-next-programmatic-io-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270927
 DTEND;VALUE=DATE:20270929
 SUMMARY:AdExchanger Next: Programmatic I/O 2027
 LOCATION:Marriott Marquis\, New York\, NY\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  adexchanger.com/events-calendar/list\nDetails: https://lowob.com/research/
  ground-control/events/adexchanger-next-programmatic-io-2027/
 URL:https://lowob.com/research/ground-control/events/adexchanger-next-progr
@@ -687,26 +689,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prosper-show-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270927
 DTEND;VALUE=DATE:20271001
 SUMMARY:Prosper Show 2027
 LOCATION:New York\, NY\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .prospershow.com/\nDetails: https://lowob.com/research/ground-control/even
- ts/prosper-show-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ prospershow.com/\nDetails: https://lowob.com/research/ground-control/event
+ s/prosper-show-2027/
 URL:https://lowob.com/research/ground-control/events/prosper-show-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ripple-swell-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270928
 DTEND;VALUE=DATE:20271001
 SUMMARY:Ripple Swell 2027
 LOCATION:New York\, NY\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://swel
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://swel
  l.ripple.com/\nDetails: https://lowob.com/research/ground-control/events/r
  ipple-swell-2027/
 URL:https://lowob.com/research/ground-control/events/ripple-swell-2027/
@@ -715,12 +717,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nab-show-new-york-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270929
 DTEND;VALUE=DATE:20271001
 SUMMARY:NAB Show New York 2027
 LOCATION:Javits Center\, New York\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://nabs
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://nabs
  how.com/\nDetails: https://lowob.com/research/ground-control/events/nab-sh
  ow-new-york-2027/
 URL:https://lowob.com/research/ground-control/events/nab-show-new-york-2027
@@ -756,31 +758,31 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:world-business-forum-new-york-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271119
 SUMMARY:World Business Forum New York 2027
 LOCATION:Javits Center\, New York\, NY\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://wob
- i.us/wbf-nyc/\nDetails: https://lowob.com/research/ground-control/events/w
- orld-business-forum-new-york-2027/
-URL:https://lowob.com/research/ground-control/events/world-business-forum-
- new-york-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://wobi
+ .us/wbf-nyc/\nDetails: https://lowob.com/research/ground-control/events/wo
+ rld-business-forum-new-york-2027/
+URL:https://lowob.com/research/ground-control/events/world-business-forum-n
+ ew-york-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:digital-assets-forum-new-york-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271118
 DTEND;VALUE=DATE:20271119
 SUMMARY:Digital Assets Forum New York 2027
 LOCATION:New York\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://dig
- italassets-forum.com/new-york\nDetails: https://lowob.com/research/ground-
- control/events/digital-assets-forum-new-york-2027/
-URL:https://lowob.com/research/ground-control/events/digital-assets-forum-
- new-york-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://digi
+ talassets-forum.com/new-york\nDetails: https://lowob.com/research/ground-c
+ ontrol/events/digital-assets-forum-new-york-2027/
+URL:https://lowob.com/research/ground-control/events/digital-assets-forum-n
+ ew-york-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -799,14 +801,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:the-ai-summit-new-york-2027@lowob.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271208
 DTEND;VALUE=DATE:20271210
 SUMMARY:The AI Summit New York 2027
 LOCATION:Javits Center\, New York\, NY\, United States
-DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://newy
- ork.theaisummit.com/
-URL:https://newyork.theaisummit.com/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://newy
+ ork.theaisummit.com/\nDetails: https://lowob.com/research/ground-control/e
+ vents/the-ai-summit-new-york-2027/
+URL:https://lowob.com/research/ground-control/events/the-ai-summit-new-york
+ -2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

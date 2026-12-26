@@ -4,32 +4,28 @@ Source: https://lowob.com/research/regulators-want-the-chain-not-the-model/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-18
-Updated: 2026-12-14
+Updated: 2026-12-23
 Function: Strategy
 
-> Summary: Financial regulators are not asking to inspect your model. They want an AI audit trail: what it did, step by step, and who checked, as FINRA and the FCA put it.
+> Summary: Financial regulators want you to be able to reconstruct what your AI did, step by step, and who checked it. What FINRA, the FCA and the EU expect.
 
 Supervisors want to reconstruct what your AI did, step by step, and who checked it.
 
-<section id="answer">
-
-Financial supervisors are not asking to inspect your model. They are asking you to reconstruct what it did, step by step, and who checked. FINRA's 2026 oversight report asks firms to track agent actions and decisions; the FCA's October 2026 review praises firms that kept records of prompts, outputs, model versions and escalation decisions; US bank supervisors have been asking whether banks can audit what their agents decide; and the EU AI Act requires high-risk systems to log events automatically. That trace is the same object a judgment system needs in order to learn. Build it once, as the spine of the product.
-
-</section>
+Financial regulators want you to be able to reconstruct what your AI did, step by step, and who checked it, and model documentation on its own doesn't show that. FINRA's 2026 oversight report asks firms to consider how they track agent actions and decisions, and the FCA's October 2026 review praises firms that kept records of prompts, outputs, model versions and escalation decisions. US bank supervisors have been asking whether banks can audit what their agents decide, and the EU AI Act will require high-risk systems to log events automatically, starting in December 2027. Retention runs from at least six months under the EU AI Act to six years under FINRA's default rule. It's also the record a system needs to learn from its own decisions, so it makes sense to build it once.
 
 The Build Order, end to end. This piece maps the whole route.
 
-Most firms still prepare for an AI examination by assembling model documentation: cards, validation reports, vendor attestations. That material matters, but it answers a question supervisors are asking less often. The questions now arriving are about a particular decision on a particular day: what the system saw, what it did, who approved it and what happened next. A firm that cannot answer those from its records will rebuild the answer under examination, from logs that were never designed for it.
+Most firms still prepare for an AI examination by assembling model documentation: cards, validation reports, vendor attestations. That material matters, but the questions arriving now are about a particular decision on a particular day: what the system saw, what it did, who approved it and what happened next. If you can't answer those from your records, you'll be piecing the answer together during the examination, from logs that were never designed for it.
 
 This guide sets out what each major financial regime expects a firm to be able to reconstruct, how long the evidence must be kept, and a field-level specification for the record. The explainer [What is an AI audit trail?](https://lowob.com/research/what-is-an-ai-audit-trail/) covers the basic definition; this piece is the regulatory detail behind it.
 
 ## What supervisors are asking for
 
-**FINRA.** The 2026 Annual Regulatory Oversight Report, released on December 9, 2025, added a section on AI agents, defined as "systems or programs that are capable of autonomously performing and completing tasks on behalf of a user." It lists seven risks. Three bear directly on records: agents "acting autonomously without human validation and approval"; agents that "may act beyond the user's actual or intended scope and authority"; and the warning that "complicated, multi-step agent reasoning tasks can make outcomes difficult to trace or explain, complicating auditability." Two more explain why output sampling is not enough: general-purpose agents "may lack the necessary domain knowledge", and "misaligned or poorly designed reward functions" could lead an agent to optimize decisions in ways that harm investors, firms or markets.
+**FINRA.** The 2027 Annual Regulatory Oversight Report came out on December 7, 2026 and also covers AI agents. The details here come from the 2026 report, released on December 9, 2025, which added a section on AI agents, defined as "systems or programs that are capable of autonomously performing and completing tasks on behalf of a user." It lists seven risks. Three bear directly on records: agents "acting autonomously without human validation and approval"; agents that "may act beyond the user's actual or intended scope and authority"; and the warning that "complicated, multi-step agent reasoning tasks can make outcomes difficult to trace or explain, complicating auditability." Two more explain why output sampling is not enough: general-purpose agents "may lack the necessary domain knowledge", and "misaligned or poorly designed reward functions" could lead an agent to optimize decisions in ways that harm investors, firms or markets.
 
 The report's supervisory considerations follow from that list: how to track agent actions and decisions, where to place human-in-the-loop oversight, and how to set guardrails on agent behavior. Its general generative AI section suggests "storing prompt and output logs for accountability and troubleshooting" and "tracking which model version was used and when." FINRA states that its rules are technologically neutral and apply "just as they apply when firms use any other technology or tool."
 
-The sharpest reading of the report came from a law firm. The regulator said less. Snell & Wilmer argued in December 2025 that "once an AI system can take action, rather than merely generate content", a firm's obligations shift; that agent behavior should be "subject to the same controls applicable to any associated person performing a comparable function"; that a system can reach "a superficially compliant result through noncompliant intermediate conduct"; and that "the firm must be able to reconstruct the full chain of activity" because "outputs alone are insufficient." These are the firm's interpretation, labeled as such, but they follow closely from FINRA's own list of risks.
+One law firm read the report more strongly than FINRA wrote it. Snell & Wilmer argued in December 2025 that "once an AI system can take action, rather than merely generate content", a firm's obligations shift; that agent behavior should be "subject to the same controls applicable to any associated person performing a comparable function"; that a system can reach "a superficially compliant result through noncompliant intermediate conduct"; and that "the firm must be able to reconstruct the full chain of activity" because "outputs alone are insufficient." These are the firm's interpretation, labeled as such, but they follow closely from FINRA's own list of risks.
 
 **US bank supervisors.** Reuters reported on October 13, 2026 that the Federal Reserve, OCC and FDIC were sending written and verbal questions to large, mid-size and smaller banks about advanced AI. According to the six people Reuters cited, the questions covered how agent actions are monitored and approved, whether agent decisions can be tracked and audited, what stops an agent exceeding its authority, and how a bank would shut autonomous systems down. The agencies were gathering information, not prescribing practice, and declined to comment.
 
@@ -37,54 +33,54 @@ The sharpest reading of the report came from a law firm. The regulator said less
 
 > A supervisory trace and a learning record are the same object seen from two sides.
 
-The pattern across three supervisors is consistent. None asked to see model weights. All asked, in different words, for the chain from input to action to approval to outcome.
+The pattern across three supervisors is consistent. None of the material read here mentions model weights, and all of it points, in different words, to the chain from input to action to approval to outcome.
 
 ## The AI-specific rules are late. The record-keeping rules are not.
 
 Purpose-built AI rules for financial firms are still forming, and some are moving backwards in scope.
 
-**US model risk.** On April 17, 2026 the Federal Reserve, OCC and FDIC issued SR 26-2, *Revised Guidance on Model Risk Management*, superseding SR 11-7 (2011) and the 2021 BSA/AML model risk statement. It is "most relevant to" banking organizations with over $30 billion in total assets, states that it is not enforceable, and in footnote 3 says generative and agentic AI models "are not within the scope of this guidance" because they are "novel and rapidly evolving." Orrick's reading is that banks should rely on their broader risk management and governance for those tools. The OCC said the agencies plan a request for information on model risk management that considers "banks' use of AI, including generative AI and agentic AI." As of October 24, 2026 none had appeared in the Federal Register. On November 4, 2026 the OCC filled part of the gap for its own examiners: Bulletin 2026-54 sets out a supervisory framework for generative and agentic AI, which the OCC calls "super intelligence". It is examiner guidance only and says it does not establish supervisory expectations for banks, but it tells examiners to look at use-case inventories, risk tiers and a tested way to shut systems down. The explainer [What is model risk management for AI?](https://lowob.com/research/what-is-model-risk-management/) compares SR 11-7 and SR 26-2 in detail.
+**US model risk.** On April 17, 2026 the Federal Reserve, OCC and FDIC issued SR 26-2, *Revised Guidance on Model Risk Management*, superseding SR 11-7 (2011) and the 2021 BSA/AML model risk statement. It is "most relevant to" banking organizations with over $30 billion in total assets, states that it is not enforceable, and in footnote 3 says generative and agentic AI models "are not within the scope of this guidance" because they are "novel and rapidly evolving." Orrick's reading is that banks should rely on their broader risk management and governance for those tools. The OCC said the agencies plan a request for information on model risk management that considers "banks' use of AI, including generative AI and agentic AI." None had appeared in the Federal Register as of October 24, 2026, and a search on December 23, 2026 found no sign of one. On November 4, 2026 the OCC filled part of the gap for its own examiners: Bulletin 2026-54 sets out a supervisory framework for generative and agentic AI, which the OCC calls "super intelligence". It is examiner guidance only and says it does not establish supervisory expectations for banks, but it tells examiners to look at use-case inventories, risk tiers and a tested way to shut systems down. The explainer [What is model risk management for AI?](https://lowob.com/research/what-is-model-risk-management/) compares SR 11-7 and SR 26-2 in detail.
 
 For vendor models that remain in scope, SR 26-2 says sound practice includes understanding the model's "conceptual soundness, design, development data, and performance", and "ongoing monitoring and outcome analysis" to check that vendor models remain fit for purpose. That is guidance, not a rule, but it describes evidence a bank can only produce if it records how a vendor model was used and what resulted.
 
 **EU AI Act.** Regulation (EU) 2026/1744, the Digital Omnibus on AI, entered into force on July 27, 2026. It moved Chapter III high-risk obligations to December 2, 2027 for Annex III systems and August 2, 2028 for Annex I systems. The deferral covers high-risk duties only; most Article 50 transparency duties for chatbots and synthetic content applied from August 2, 2026, with machine-readable marking for generative systems already on the market due from December 2, 2026. The Commission's consolidated text shows no amendment markers on Articles 12, 19 or 26, so the logging duties are unchanged; only their start date moved. The [EU AI Act for commercial teams](https://lowob.com/research/the-eu-ai-act-for-commercial-teams/) sets out the full timetable.
 
-**Resilience and records.** Meanwhile the older obligations apply now. DORA has applied since January 17, 2025. FINRA Rule 4511 and SEA Rule 17a-4 predate generative AI by decades. In July 2026, according to Reuters, the ECB asked euro zone banks for plans to counter AI-enabled cyber threats by the end of October, and to map AI use across their businesses and third parties so they could switch systems off and restart them in a controlled way. The FCA's October review folded AI into operational resilience, model failure planning and third-party dependency.
+**Resilience and records.** Meanwhile the older obligations apply now. DORA has applied since January 17, 2025. SEA Rule 17a-4 and the record-keeping duties behind FINRA Rule 4511 predate generative AI by many years. In July 2026, according to Reuters, the ECB asked euro zone banks for plans to counter AI-enabled cyber threats by the end of October, and to map AI use across their businesses and third parties so they could switch systems off and restart them in a controlled way. The FCA's October review folded AI into operational resilience, model failure planning and third-party dependency.
 
-The result is that the AI-specific instruments tell you less than the general ones. Supervision, books-and-records and resilience rules already apply, and supervisors are reading them to cover agents.
+The upshot is that the rules written specifically for AI tell you less than the general ones do. Supervision, books-and-records and resilience rules already apply, and supervisors are reading them to cover agents.
 
 ## Regime by regime: what must be reconstructable
 
-The table maps each regime to the evidence it implies and the retention it sets. Where a regime sets no period of its own, the period comes from the firm's other record-keeping obligations, and that is noted.
+The table maps each regime to the evidence it implies and the retention it sets. Where a regime doesn't set a period of its own, it comes from the firm's other record-keeping obligations, and the table says so.
 
 | Regime | What must be reconstructable | Retention | Source |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | US banks: SR 26-2 (Fed, OCC, FDIC) | For in-scope models: an inventory with "sufficient information to understand model risks"; vendor model design, data and performance; monitoring and outcome analysis. Generative and agentic AI out of scope, governed through broader risk management | None set; follows the bank's record policies | SR 26-2 and attachment, April 17, 2026 |
 | US banks: supervisory questions | Whether agent decisions can be tracked and audited, who approves agent actions, and how systems are shut down | None set | Reuters, October 13, 2026 (press report of non-public inquiries) |
 | US broker-dealers: FINRA | Agent actions and decisions; prompts and outputs; model version used and when; supervision under Rule 3110 | At least six years where no other period applies (Rule 4511(b)); format per SEA Rule 17a-4 | FINRA 2026 report; Rule 4511 |
 | US broker-dealers: SEC | Business communications, including AI-drafted ones sent or received | Three years for communications under 17a-4(b)(4), six years for core records under 17a-4(a), first two years easily accessible; electronic systems need a time-stamped audit trail or non-rewriteable storage | 17 CFR 240.17a-4 |
 | UK: FCA | Prompts, outputs, model versions, filters and escalation decisions; decision rationale, challenge and escalation; agent inventory with owners and controls | Existing Handbook rules; for in-scope recorded communications, five years, or seven if the FCA asks (SYSC 10A) | FCA good practice review, October 19, 2026; Global Relay summary of SYSC 10A |
-| UK: PRA SS1/23 | Model identification and classification, governance, development and use, independent validation, mitigants, for models used in business decisions "regardless of technology", including vendor and machine learning models | None set | PRA SS1/23, version effective April 23, 2026 |
+| UK: PRA SS1/23 | Model identification and classification, governance, development and use, independent validation, mitigants, for models that meet its definition, including vendor models. The text doesn't name AI or machine learning | None set | PRA SS1/23, version effective April 23, 2026 |
 | EU AI Act: providers (Art. 12, 19) | Automatic event logs over the system's lifetime, sufficient to identify risk situations, support post-market monitoring and monitor operation | At least six months; financial institutions keep logs within their financial services documentation | AI Act Service Desk, consolidated text at July 27, 2026 |
 | EU AI Act: deployers (Art. 26) | Operation monitored against the instructions for use; human oversight assigned to competent people; logs under the deployer's control | At least six months; financial institutions keep logs within their financial services documentation | As above; applies to Annex III systems from December 2, 2027 |
 | EU: DORA | ICT-related incidents and significant cyber threats; root causes; logs of access, change management, ICT operations and network traffic | Set by the firm from its ICT risk assessment; logs protected against tampering, deletion and unauthorized access; clocks synchronized | Regulation (EU) 2022/2554 Art. 17; Delegated Regulation (EU) 2024/1774 Art. 12 |
 
 Four points in the table are easy to miss.
 
-**The EU minimum is only a floor.** Six months is the AI Act's minimum. A financial institution keeps the same logs "as part of the documentation kept pursuant to the relevant Union financial service law", which in practice points to the longer periods in sector rules. A credit decision made with a high-risk system in 2028 may need its log long after six months have passed.
+**The EU minimum is only a floor.** The AI Act asks for six months at least, but a financial institution keeps the same logs "as part of the documentation kept pursuant to the relevant Union financial service law", which in practice points to the longer periods in sector rules. A credit decision made with a high-risk system in 2028 may need its log long after six months have passed.
 
 **High-risk scope is narrow but includes core lending.** Annex III point 5(b) covers systems "to evaluate the creditworthiness of natural persons or establish their credit score", excluding fraud detection; point 5(c) covers risk assessment and pricing for life and health insurance. Business account scoring and most internal drafting tools fall outside. For those, the logging duty comes from FINRA, the SEC, the FCA and DORA rather than the AI Act.
 
-**Format matters as much as content.** SEA Rule 17a-4(f) allows electronic records only if the system keeps a complete, time-stamped audit trail of modifications and deletions, with the identity of the person acting, or stores records in non-rewriteable, non-erasable form. DORA's logging standard requires protection against "tampering, deletion, and unauthorized access." A trace held in a mutable application table, editable by the team that runs the agent, meets neither.
+**Format matters as much as content.** SEA Rule 17a-4(f) allows electronic records only if the system keeps a complete, time-stamped audit trail of modifications and deletions, with the identity of the person acting, or stores records in non-rewriteable, non-erasable form. DORA's logging standard requires protection against "tampering, deletion, and unauthorized access." If your trace sits in a mutable application table that the team running the agent can edit, it meets neither of those.
 
-**Guidance labels are not the boundary of scrutiny.** SR 26-2 excludes generative AI from scope; US supervisors were asking about agent audit trails six months later. The FCA sets no new rules; its review still describes the records it expects good firms to hold.
+**Guidance labels are not the boundary of scrutiny.** SR 26-2 excludes generative AI from scope, yet US supervisors were asking about agent audit trails six months later. And while the FCA sets no new rules, its review still describes the records it expects good firms to hold.
 
 ## What the trace must contain
 
 A usable trace for an AI-assisted decision records, with timestamps and actors, the request, the evidence, the system, the output, every human action, the final action and the outcome. The table turns that into fields. Each field names the regulatory reason for keeping it, so that compliance can sign off the specification line by line.
 
 | Field | What to store | Why a supervisor needs it |
-|---|---|---|
+| --- | --- | --- |
 | Record ID and parent ID | A unique ID per run, linked to the case, account or ticket and to any earlier run it supersedes | Joins the trace, the approval and the outcome; without it nothing reconstructs |
 | Request | The instruction as made, the requester, channel and time received | Shows what the system was asked to do and by whom |
 | Inputs | Customer and case data passed to the system, by reference and version, with personal data handled under the firm's privacy rules | Lets a reviewer replay the situation; FCA good practice names consumer prompts |
@@ -100,35 +96,36 @@ A usable trace for an AI-assisted decision records, with timestamps and actors, 
 | Timestamps | Synchronized time for every event above | DORA requires clock synchronization; sequence is the chain |
 | Retention and integrity | Retention class, legal hold flag, write-once or audit-trailed storage, access log | SEA Rule 17a-4(f) format; DORA tamper protection; AI Act retention floor |
 
-Two fields cause most of the trouble in practice. The first is retrieved context. Storing a link to the current version of a policy is not enough; the trace needs the version the agent saw, with its status at that moment. The piece [Supersede, never overwrite](https://lowob.com/research/supersede-never-overwrite/) explains why records that change in place break reconstruction. The second is the reviewer. An approval click with no record of what was shown, or how long it took, cannot distinguish a real check from a rubber stamp, and the piece [An Approval Without Checking Is Only a Signature](https://lowob.com/research/a-reviewer-who-does-not-verify-is-not-a-control/) argues that distinction is the one that matters.
+In practice, two fields cause most of the trouble. The first is retrieved context, where storing a link to the current version of a policy isn't enough. The trace needs the version the agent saw, with its status at that moment, and the piece [Supersede, never overwrite](https://lowob.com/research/supersede-never-overwrite/) explains why records that change in place break reconstruction. The second is the reviewer. An approval click with no record of what was shown, or how long it took, can't distinguish a real check from a rubber stamp, and the piece [An Approval Without Checking Is Only a Signature](https://lowob.com/research/a-reviewer-who-does-not-verify-is-not-a-control/) argues that distinction is the one that matters.
 
 That list is also, almost exactly, what a judgment system needs to learn: the situation, the evidence, the recommendation, the human correction, the decision and the result. The [approval gate explainer](https://lowob.com/research/what-is-an-approval-gate/) shows where the reviewer fields are captured in the workflow.
 
 ## The spine of the process from day one
 
-Teams that treat tracing as an engineering nicety will rebuild it under examination, at speed, from logs that were never designed to answer a supervisor's questions. Observability tools capture the first half of the table well: inputs, model calls, tool calls and latency. The list of [LLM observability and evaluation platforms](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/) covers them. They rarely capture the second half: who reviewed, what they changed, what the firm finally did and what happened afterwards. That half lives in the firm's own workflow and belongs in a record the firm owns.
+Build tracing into the workflow from the start, because the tools you already have will probably only give you half of it. Observability tools capture the first half of the table well: inputs, model calls, tool calls and latency. The list of [LLM observability and evaluation platforms](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/) covers them. What they rarely capture is the second half, meaning who reviewed, what they changed, what the firm finally did and what happened afterwards. That half lives in the firm's own workflow and belongs in a record the firm owns.
 
-Teams that design the trace as the product's spine get two things at once: supervision that is close to free, and a learning loop with complete data.
+If you design the trace in from the start, you get a record you can put in front of a supervisor without much extra work, and you get complete data for the system to learn from.
 
 One caution: a trace is a record, so it inherits record-keeping obligations. Agree retention, immutability and access with compliance before the first production decision. That includes personal data. The AI Act's retention clause defers to data protection law, so a trace that stores full customer inputs needs a lawful basis and a deletion rule as well as a retention rule.
 
 Illustrative example: the three-month reconstruction drill
 
-Illustrative: a composite built from patterns across regulated firms, drawn from no single client.
+- **Decision:** A mid-size wealth manager's compliance lead picked one AI-drafted client email from three months earlier and timed how long it took to rebuild the chain.
+- **What changed:** The firm added a run ID to every draft, stored retrieved documents by version, logged reviewer edits as diffs, and moved the approval into the workflow. The same drill now takes minutes.
+
+Illustrative example, not a real client.
 
 **In practice**
 
-Write the trace specification first, with compliance, and build the workflow around it. Make every human action in the review gate a logged event with duration. Store the evidence as it stood at the moment of retrieval. A link to the current version can change. Put the trace in storage that meets the strictest format rule that applies to you.
+Write the trace specification first, with compliance, and build the workflow around it. Make every human action in the review gate a logged event with duration. Store the evidence as it stood at the moment of retrieval, because a link to the current version can change. Put the trace in storage that meets the strictest format rule that applies to you.
 
 Test reconstruction: pick a decision from three months ago and time how long it takes to rebuild the full chain.
 
 ## What would prove this wrong
 
-The argument fails if examinations of agentic systems accept model documentation and output sampling without asking for step-level reconstruction. Then the trace is good practice rather than an obligation.
+The argument fails if examinations of agentic systems accept model documentation and output sampling without asking for step-level reconstruction. If that happens, the trace is good practice rather than an obligation.
 
 The evidence so far points the other way. FINRA names auditability as a distinct agent risk. US bank supervisors, by Reuters' account, have asked directly whether agent decisions can be tracked and audited. The FCA's review describes audit trails as the evidence of how oversight "operated in practice." Two developments would change the picture: a US request for information that settles on documentation-led expectations for generative AI, or EU harmonized standards for logging that set a lighter bar than sector rules. Neither had appeared by mid-November 2026. The Commission's standardization request includes record-keeping and logging, but the only harmonized standard published so far, EN 18286 in October 2026, covers quality management.
-
-Gateway card
 
 ### Before the first production decision
 
@@ -140,9 +137,9 @@ Gateway card
 - Storage that is write-once or keeps a full audit trail of changes
 - A timed reconstruction test on a three-month-old decision
 
-## What **lowob** would do
+## What lowob would do
 
-- **Supervisors want the chain.** FINRA, US bank supervisors and the FCA all ask for reconstruction of actions, approvals and outcomes. Model internals matter less to them.
+- **Supervisors want the chain.** FINRA, US bank supervisors and the FCA all point to reconstruction of actions, approvals and outcomes. Model internals matter less to them.
 - **Old rules carry the weight.** Rule 4511, SEA Rule 17a-4, DORA and FCA record-keeping already apply to AI-assisted work.
 - **Six months is a floor.** The AI Act's retention minimum sits under sector rules that run three to six years or more.
 - **Specify the review fields.** Reviewer view, time spent, edits and reasons are where most traces are thin.
@@ -152,7 +149,7 @@ Gateway card
 
 ### What do financial regulators expect from an AI audit trail?
 
-The ability to reconstruct what an AI system did and who checked it. FINRA asks firms to consider how to track agent actions and decisions, the FCA cites records of prompts, outputs, model versions and escalation decisions as good practice, and US bank supervisors have asked whether agent decisions can be audited.
+Financial regulators expect you to be able to reconstruct what an AI system did and who checked it. FINRA asks firms to consider how to track agent actions and decisions, the FCA cites records of prompts, outputs, model versions and escalation decisions as good practice, and US bank supervisors have asked whether agent decisions can be audited.
 
 ### How long must AI decision records be kept in financial services?
 
@@ -164,13 +161,13 @@ No. Footnote 3 of SR 26-2 places generative and agentic AI models outside its sc
 
 ### What should an AI decision audit record contain?
 
-A run ID, the request, inputs, retrieved context with versions, model and version, instruction set, tool calls, output, reviewer and their action, the final action, the outcome, synchronized timestamps and retention metadata.
+An AI decision audit record should contain a run ID, the request, inputs, retrieved context with versions, model and version, instruction set, tool calls, output, reviewer and their action, the final action, the outcome, synchronized timestamps and retention metadata.
 
 ## In the news
 
-- November 4, 2026 · OCC[OCC Bulletin 2026-54: The New AI Examiner Framework for Banks](https://lowob.com/news/occ-bulletin-2026-54/)OCC Bulletin 2026-54 gives bank examiners a framework for AI (now called Super Intelligence). What it says, what examiners look at, and what vendors should prepare.
-- October 24, 2026 · ComplexDiscovery[US bank regulators ask whether lenders can stop their AI agents](https://lowob.com/news/#2026-10-24-us-bank-regulators-ask-whether-lenders-can-stop-their-ai-ag)The question is shifting from whether a model is accurate to whether someone can halt it. The kill switch is becoming a control.
-- October 19, 2026 · FCA[FCA sets out good and poor practice for AI in financial services](https://lowob.com/news/#2026-10-19-fca-sets-out-good-and-poor-practice-for-ai-in-financial-ser)Examples only, with no new rules. It is still the clearest public list of what the UK regulator wants to see.
+- November 4, 2026 · OCC [OCC Bulletin 2026-54: The New AI Examiner Framework for Banks](https://lowob.com/news/occ-bulletin-2026-54/) OCC Bulletin 2026-54 gives bank examiners a framework for AI (now called Super Intelligence). What it says, what examiners look at, and what vendors should prepare.
+- October 24, 2026 · ComplexDiscovery [US bank regulators ask whether lenders can stop their AI agents](https://lowob.com/news/#2026-10-24-us-bank-regulators-ask-whether-lenders-can-stop-their-ai-ag) The question is shifting from whether a model is accurate to whether someone can halt it. The kill switch is becoming a control.
+- October 19, 2026 · FCA [FCA sets out good and poor practice for AI in financial services](https://lowob.com/news/#2026-10-19-fca-sets-out-good-and-poor-practice-for-ai-in-financial-ser) Examples only, with no new rules. It is still the clearest public list of what the UK regulator wants to see.
 
 Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 
@@ -199,26 +196,37 @@ Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 - [Elvinger Hoss Prussen, DORA brochure](https://elvingerhoss.lu/sites/default/files/upload/media/document/2025-04/Brochure%20DORA.pdf), April 2025. Law firm compilation of the DORA text; source for Articles 17 and 64.
 - The trace specification, the reconstruction drill and the example are **lowob**'s framework and illustration.
 
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** RESEARCH (2026). Regulators Want the Chain of Decisions. **lowob**. Published September 18, 2026, updated December 23, 2026. [https://lowob.com/research/regulators-want-the-chain-not-the-model/](https://lowob.com/research/regulators-want-the-chain-not-the-model/)
+
+BibTeX
+
+```
+@online{lowob2026regulatorswantthechainno,
+  author  = {{lowob RESEARCH}},
+  title   = {Regulators Want the Chain of Decisions},
+  organization = {lowob},
+  date    = {2026-09-18},
+  urldate = {2026-09-18},
+  url     = {https://lowob.com/research/regulators-want-the-chain-not-the-model/}
+}
+```
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
+
 ## Changelog
 
+- December 23, 2026: Corrected what the UK's SS1/23 covers, because its text doesn't name AI or machine learning.
+- December 23, 2026: Updated the status of the US bank regulators' request for information on AI, which a December 23 search did not find.
+- December 23, 2026: Clarified that FINRA asks firms to consider how they track agent actions, dated the EU logging duty and added retention periods to the summary.
+- December 23, 2026: Softened a summary of what supervisors ask for and corrected how the age of the FINRA record rule is described.
 - Sep 18, 2026: First published.
-
-## Related research
-
-- [What Is an AI Audit Trail?](https://lowob.com/research/what-is-an-ai-audit-trail/)
-- [What Is Model Risk Management for AI?](https://lowob.com/research/what-is-model-risk-management/)
-- [The EU AI Act for Commercial Teams: What Applies and When](https://lowob.com/research/the-eu-ai-act-for-commercial-teams/)
-- [Top 5 AI Governance and Audit-Trail Tools](https://lowob.com/research/top-5-ai-governance-and-audit-trail-tools/)
-- [The 10 AI Regulatory Dates to Watch Through 2027](https://lowob.com/research/the-10-ai-regulatory-dates-to-watch-through-2027/)
-- [AI Vendor Due Diligence: The 24 Questions a Bank Will Send an AI Vendor, and Where Each Comes From](https://lowob.com/research/ai-vendor-due-diligence-questions-banks/)
-- [DORA and AI: What the EU Digital Operational Resilience Act Means for AI Systems](https://lowob.com/research/dora-and-ai/)
-- [AI Vendor Due Diligence: The 24 Questions a Bank Will Send an AI Vendor, and Where Each Comes From](https://lowob.com/research/ai-vendor-due-diligence-questions-banks/)
-- [DORA and AI: What the EU Digital Operational Resilience Act Means for AI Systems](https://lowob.com/research/dora-and-ai/)
 
 ## Next move
 
 Take the field table above to your compliance lead this week and mark each field as captured, partly captured or missing for one live AI workflow. Then run the reconstruction drill on a decision from three months ago and time it.
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article) Starts with a free one-hour consultation. [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

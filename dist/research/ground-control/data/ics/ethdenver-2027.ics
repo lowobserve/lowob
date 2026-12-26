@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:ETHDenver 2027
 BEGIN:VEVENT
 UID:ethdenver-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270326
 SUMMARY:ETHDenver 2027
 LOCATION:Colorado Convention Center\, Denver\, CO\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  ethdenver.com/\nDetails: https://lowob.com/research/ground-control/events/
  ethdenver-2027/
 URL:https://lowob.com/research/ground-control/events/ethdenver-2027/

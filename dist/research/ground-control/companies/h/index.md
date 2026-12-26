@@ -1,89 +1,33 @@
-# Directory: H
+# H
 
-- [HabitBull](https://lowob.com/cortex/stack/habit-tracking/): Tracks habits and offers a community for discussing them.
-- [Habitify](https://lowob.com/cortex/stack/habit-tracking/): Tracks routines across phones, desktop and web.
-- [HabitKit](https://lowob.com/cortex/stack/habit-tracking/): Displays daily check-ins as a grid of colored tiles.
-- [Hack VC](https://lowob.com/research/investors/): Thesis-driven firm that invests at the earliest stages in crypto, AI and other frontier technology.
-- [Hackceleration](https://lowob.com/research/how-to-migrate-off-a-deprecated-ai-model/)
-- [The Hacker News](https://lowob.com/research/security-2027/)
-- [HackerNoon](https://lowob.com/research/company-brain/08-ownership-and-exit/)
-- [HackerOne](https://lowob.com/research/enterprise-ai-glossary/)
-- [Hailuo](https://lowob.com/synapse/stack/video-generation-and-avatars/): MiniMax video and image generation.
-- [Hall Render](https://lowob.com/research/the-build-order-for-healthcare-and-life-sciences/)
-- [Hambro Perks](https://lowob.com/research/investors/): Now runs primary venture, secondary and growth debt funds, investing from seed to scale-up, with finance among its stated sectors.
-- [Hanabi Capital](https://lowob.com/research/ground-control/funding/)
-- [Harlem Capital](https://lowob.com/research/investors/): Investor
-- [Harness](https://lowob.com/research/ai-deal-log-2026/)
-- [Harvard](https://lowob.com/research/learn/ai/where-to-keep-learning/)
-- [Harvard Business Review](https://lowob.com/research/founder-led-gtm-expiration-date/)
-- [Hashed](https://lowob.com/research/investors/): An early-stage fund backing founders in crypto, AI and frontier tech, from decentralized apps and games to infrastructure and finance.
-- [HashKey Capital](https://lowob.com/research/investors/): Runs venture and liquid crypto funds under one asset manager.
-- [Haun Ventures](https://lowob.com/research/investors/): Backs finance built on crypto rails, from seed stage to scale.
-- [Haus](https://lowob.com/research/marketing-measurement-2027/)
-- [Haystack](https://lowob.com/synapse/stack/agent-frameworks-sdks-and-standards/): Production RAG and agents.
-- [Headline](https://lowob.com/research/investors/): Runs five funds: US, EU, Asia and Brazil early-stage funds at seed to Series A, and a global growth fund for Series B and later.
-- [Headspace](https://lowob.com/cortex/stack/mindfulness/): Offers guided meditation courses and introductory mindfulness sessions.
-- [Health Connect](https://lowob.com/cortex/tools/health-connect/): Health Connect is Google's Android feature that stores health and fitness data from many apps in one place and lets users choose what to share.
-- [Heap](https://lowob.com/synapse/stack/analytics-and-attribution/): Autocapture analytics (Contentsquare).
-- [Hedosophia](https://lowob.com/research/ground-control/funding/)
-- [Helicone](https://lowob.com/synapse/tools/helicone/): Request logging and an LLM gateway, now in maintenance mode.
-- [Hello Tomorrow](https://lowob.com/research/ground-control/events/hello-tomorrow-summit-2027/): Event or organizer
-- [Help Net Security](https://lowob.com/research/agent-observability-2027/)
-- [Help Scout](https://lowob.com/synapse/tools/help-scout/): Help Scout is a customer support platform with shared inboxes, a knowledge base, live chat and AI answers.
-- [Helpshift](https://lowob.com/research/renewal-season/08-ai-support-agents/)
-- [Hemingway Editor](https://lowob.com/synapse/stack/writing-and-research-assistants/): Readability checks.
-- [Hercules](https://lowob.com/research/ground-control/funding/)
-- [Hevy](https://lowob.com/cortex/stack/exercise-logs/): Builds workout routines and tracks progress with friends.
-- [Hewlett Packard Enterprise](https://lowob.com/research/ground-control/events/hpe-discover-2027/): Event or organizer
-- [Hex](https://lowob.com/research/investors/): Notebooks and AI analysis on your warehouse.
-- [HeyGen](https://lowob.com/synapse/tools/heygen/): Tool
-- [HeyReach](https://lowob.com/synapse/stack/outreach-and-sequencing/): LinkedIn outreach across many senders.
-- [HG Insights](https://lowob.com/research/top-5-intent-data-providers/)
-- [HHS](https://lowob.com/research/selling-ai-agents-regulated-buyers/): Public body
-- [Higgsfield](https://lowob.com/research/top-100-ai-gtm-tools-2027/): Multi-model video with camera presets.
-- [Highspot by Seismic](https://lowob.com/synapse/stack/revenue-intelligence-and-enablement/): Sales enablement and content platform, now part of Seismic.
-- [Hightouch](https://lowob.com/synapse/tools/hightouch/): Your warehouse, pushed into every tool.
-- [Hintro](https://lowob.com/research/forecasting-that-holds/)
-- [Hipcamp](https://lowob.com/cortex/stack/outdoor-recreation/): Helps travelers discover campsites, RV stays and cabins.
-- [HKMA](https://lowob.com/news/hkma-cmu-digital-asset-platform/): Public body
-- [HockeyStack](https://lowob.com/synapse/stack/analytics-and-attribution/): B2B go-to-market analytics.
-- [Holistic AI](https://lowob.com/research/ai-governance-2027/): AI risk management and inventory.
-- [Home Assistant](https://lowob.com/cortex/tools/home-assistant/): Home Assistant is free, open-source smart home software, a project of the Open Home Foundation, that keeps control and data on the home network.
-- [Home Assistant MCP server](https://lowob.com/cortex/tools/home-assistant-mcp-server/): The Home Assistant MCP server is an integration that lets AI apps such as Claude or ChatGPT read a home's state and control its devices.
-- [Homebox](https://lowob.com/cortex/stack/home-inventory/): Provides an open-source inventory system for household belongings.
-- [HomeZada](https://lowob.com/cortex/tools/homezada/): HomeZada is a home management app for tracking home inventory, maintenance, projects and finances.
-- [HoneyHive](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/)
-- [Hong Kong Crypto Festival](https://lowob.com/research/ground-control/events/hong-kong-crypto-festival-2027/): Event or organizer
-- [Hong Kong FinTech Week](https://lowob.com/research/ground-control/events/hong-kong-fintech-week-x-startmeuphk-2027/)
-- [Hong Kong Web3 Festival](https://lowob.com/research/ground-control/events/hong-kong-web3-festival-2027/)
-- [Hootsuite](https://lowob.com/synapse/tools/hootsuite/): Scheduling, social inbox and listening in one suite, priced per user.
-- [Hornbill Capital](https://lowob.com/research/ground-control/funding/)
-- [Hostinger AI Builder](https://lowob.com/synapse/stack/ai-app-builders/): Tool
-- [Housecall Pro](https://lowob.com/research/connected-stack-for-service-businesses/)
-- [How to Web](https://lowob.com/research/ground-control/events/how-to-web-2027/): Event or organizer
-- [Hoxton Ventures](https://lowob.com/research/investors/): A London pre-seed and seed firm that backs European startups creating new market categories rather than following set themes.
-- [HPCwire](https://lowob.com/research/ai-deal-log-2026/)
-- [HR Dive](https://lowob.com/research/what-is-organizational-memory/)
-- [HSBC Hong Kong](https://lowob.com/research/stablecoin-distribution/)
-- [HSG](https://lowob.com/research/investors/): Invests in technology, healthcare and consumer companies from seed through growth, alongside buyout, infrastructure and public equities.
-- [HubSpot](https://lowob.com/synapse/tools/hubspot/): HubSpot is a customer relationship management (CRM) platform with marketing, sales, customer service and content software for growing businesses.
-- [HubSpot AEO](https://lowob.com/research/lowob-top-picks-2027-marketing/): AI visibility inside HubSpot, built on XFunnel.
-- [HubSpot Agent Hub](https://lowob.com/synapse/stack/enterprise-agent-platforms/): Tool
-- [HubSpot CRM](https://lowob.com/reach/guides/higher-education-inquiry-stack/): A CRM with marketing, sales and service tools on one contact record.
-- [HubSpot Marketing Hub](https://lowob.com/synapse/tools/hubspot-marketing-hub/): HubSpot Marketing Hub is HubSpot's marketing automation software for email, forms, landing pages, lead generation and campaign reporting.
-- [HubSpot Prospecting Agent](https://lowob.com/synapse/stack/ai-sdrs-and-sales-agents/): Tool
-- [Hugging Face](https://lowob.com/research/nvidia-hugging-face-acquisition/): Model hub and inference endpoints.
-- [HUMAN](https://lowob.com/reach/compare/ad-verification-vendors/): Bot and fraud detection for ads and applications, built to filter invalid traffic before a bid is placed.
-- [Human Rights Foundation](https://lowob.com/research/ground-control/deadlines/)
-- [Humanloop](https://lowob.com/research/prompt-management-tools/)
-- [HumanX](https://lowob.com/research/top-10-applied-ai-events-nov-2026-jun-2027/): Event or organizer
-- [Hume](https://lowob.com/synapse/stack/voice-music-and-podcast/): Voice AI evaluation and measurement APIs, including the Audio Decision API and VoiceEQ benchmark.
-- [Hunter](https://lowob.com/synapse/compare/clay-alternatives/): Email finding and verification.
-- [Hunton](https://lowob.com/research/fria-vs-dpia/)
-- [Huntr](https://lowob.com/cortex/stack/job-search/): Organizes job applications, contacts and documents on a visual board.
-- [HV Capital](https://lowob.com/research/ground-control/funding/)
-- [Hygraph](https://lowob.com/synapse/stack/headless-cms/): GraphQL-native CMS.
-- [HypeAuditor](https://lowob.com/research/marketing-2027-crypto-web3/)
-- [HypeLab](https://lowob.com/research/crypto-ad-networks-compared/)
-- [Hypersphere](https://lowob.com/research/investors/): Crypto-native investment platform that invests in private and public digital asset markets and says it backs businesses at every stage.
-- [Hyve Group](https://lowob.com/research/ground-control/events/groceryshop-2027/): Event or organizer
+Source: https://lowob.com/research/ground-control/companies/h/
+Publisher: lowob (https://lowob.com/)
+Updated: 2026-12-23
+
+> Summary: 87 names that start with H. HubSpot, Help Scout, HeyGen and Home Assistant are worth a read, and Helicone users should plan a move.
+
+Of the 87 names under H, 11 open a full tool review and 16 lead to investor or funding pages. HubSpot takes up six rows on its own, counting its separate products.
+
+Begin with [HubSpot](https://lowob.com/synapse/tools/hubspot/) if you're under about 200 people and want sales, marketing and service on one record, and budget on the list price because the lower figure is an offer for new customers. A support team of up to about 25 will probably be happier with [Help Scout](https://lowob.com/synapse/tools/help-scout/). [HeyGen](https://lowob.com/synapse/tools/heygen/) is good for training and explainer video with a presenter, as long as you have written consent for the likeness. If you use [Helicone](https://lowob.com/synapse/tools/helicone/), read its page soon, because the product is in maintenance mode and you should plan a move. [Home Assistant](https://lowob.com/cortex/tools/home-assistant/) is free and keeps your smart home local, though the upkeep is yours.
+
+## Browse A to Z
+
+Looking for one name? Use the search at the top of the page.
+
+[HabitBull Tracks habits and offers a community for discussing them.](https://lowob.com/cortex/stack/habit-tracking/) [Habitify Tracks routines across phones, desktop and web.](https://lowob.com/cortex/stack/habit-tracking/) [HabitKit Displays daily check-ins as a grid of colored tiles.](https://lowob.com/cortex/stack/habit-tracking/) [Hack VC Thesis-driven firm that invests at the earliest stages in crypto, AI and other frontier technology.](https://lowob.com/research/investors/) [Hackceleration](https://lowob.com/research/how-to-migrate-off-a-deprecated-ai-model/) [The Hacker News](https://lowob.com/research/security-2027/) [HackerNoon](https://lowob.com/research/company-brain/08-ownership-and-exit/) [HackerOne](https://lowob.com/research/enterprise-ai-glossary/) [Hailuo MiniMax video and image generation.](https://lowob.com/synapse/stack/video-generation-and-avatars/) [Hall Render](https://lowob.com/research/the-build-order-for-healthcare-and-life-sciences/) [Hambro Perks Now runs primary venture, secondary and growth debt funds, investing from seed to scale-up, with finance among its stated sectors.](https://lowob.com/research/investors/) [Hanabi Capital](https://lowob.com/research/ground-control/funding/) [Harlem Capital Investor](https://lowob.com/research/investors/) [Harness](https://lowob.com/research/ai-deal-log-2026/) [Harvard](https://lowob.com/research/learn/ai/where-to-keep-learning/) [Harvard Business Review](https://lowob.com/research/founder-led-gtm-expiration-date/) [Hashed An early-stage fund backing founders in crypto, AI and frontier tech, from decentralized apps and games to infrastructure and finance.](https://lowob.com/research/investors/) [HashKey Capital Runs venture and liquid crypto funds under one asset manager.](https://lowob.com/research/investors/) [Haun Ventures Backs finance built on crypto rails, from seed stage to scale.](https://lowob.com/research/investors/) [Haus](https://lowob.com/research/marketing-measurement-2027/) [Haystack Production RAG and agents.](https://lowob.com/synapse/stack/agent-frameworks-sdks-and-standards/) [Headline Runs five funds: US, EU, Asia and Brazil early-stage funds at seed to Series A, and a global growth fund for Series B and later.](https://lowob.com/research/investors/) [Headspace Offers guided meditation courses and introductory mindfulness sessions.](https://lowob.com/cortex/stack/mindfulness/) [Health Connect Health Connect is Google's Android feature that stores health and fitness data from many apps in one place and lets users choose what to share.](https://lowob.com/cortex/tools/health-connect/) [Heap Autocapture analytics (Contentsquare).](https://lowob.com/synapse/stack/analytics-and-attribution/) [Hedosophia](https://lowob.com/research/ground-control/funding/) [Helicone Request logging and an LLM gateway, now in maintenance mode.](https://lowob.com/synapse/tools/helicone/) [Hello Tomorrow Event or organizer](https://lowob.com/research/ground-control/events/hello-tomorrow-summit-2027/) [Help Net Security](https://lowob.com/research/agent-observability-2027/) [Help Scout Help Scout is a customer support platform with shared inboxes, a knowledge base, live chat and AI answers.](https://lowob.com/synapse/tools/help-scout/) [Helpshift](https://lowob.com/research/renewal-season/08-ai-support-agents/) [Hemingway Editor Readability checks.](https://lowob.com/synapse/stack/writing-and-research-assistants/) [Hercules](https://lowob.com/research/ground-control/funding/) [Hevy Builds workout routines and tracks progress with friends.](https://lowob.com/cortex/stack/exercise-logs/) [Hewlett Packard Enterprise Event or organizer](https://lowob.com/research/ground-control/events/hpe-discover-2027/) [Hex Notebooks and AI analysis on your warehouse.](https://lowob.com/research/investors/) [HeyGen Tool](https://lowob.com/synapse/tools/heygen/) [HeyReach LinkedIn outreach across many senders.](https://lowob.com/synapse/stack/outreach-and-sequencing/) [HG Insights](https://lowob.com/research/top-5-intent-data-providers/) [HHS Public body](https://lowob.com/research/selling-ai-agents-regulated-buyers/) [Higgsfield Multi-model video with camera presets.](https://lowob.com/research/top-100-ai-gtm-tools-2027/) [Highspot by Seismic Sales enablement and content platform, now part of Seismic.](https://lowob.com/synapse/stack/revenue-intelligence-and-enablement/) [Hightouch Your warehouse, pushed into every tool.](https://lowob.com/synapse/tools/hightouch/) [Hintro](https://lowob.com/research/forecasting-that-holds/) [Hipcamp Helps travelers discover campsites, RV stays and cabins.](https://lowob.com/cortex/stack/outdoor-recreation/) [HKMA Public body](https://lowob.com/news/hkma-cmu-digital-asset-platform/) [HockeyStack B2B go-to-market analytics.](https://lowob.com/synapse/stack/analytics-and-attribution/) [Holistic AI AI risk management and inventory.](https://lowob.com/research/ai-governance-2027/) [Home Assistant Home Assistant is free, open-source smart home software, a project of the Open Home Foundation, that keeps control and data on the home network.](https://lowob.com/cortex/tools/home-assistant/) [Home Assistant MCP server The Home Assistant MCP server is an integration that lets AI apps such as Claude or ChatGPT read a home's state and control its devices.](https://lowob.com/cortex/tools/home-assistant-mcp-server/) [Homebox Provides an open-source inventory system for household belongings.](https://lowob.com/cortex/stack/home-inventory/) [HomeZada HomeZada is a home management app for tracking home inventory, maintenance, projects and finances.](https://lowob.com/cortex/tools/homezada/) [HoneyHive](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/) [Hong Kong Crypto Festival Event or organizer](https://lowob.com/research/ground-control/events/hong-kong-crypto-festival-2027/) [Hong Kong FinTech Week](https://lowob.com/research/ground-control/events/hong-kong-fintech-week-x-startmeuphk-2027/) [Hong Kong Web3 Festival](https://lowob.com/research/ground-control/events/hong-kong-web3-festival-2027/) [Hootsuite Scheduling, social inbox and listening in one suite, priced per user.](https://lowob.com/synapse/tools/hootsuite/) [Hornbill Capital](https://lowob.com/research/ground-control/funding/) [Hostinger AI Builder Tool](https://lowob.com/synapse/stack/ai-app-builders/) [Housecall Pro](https://lowob.com/research/connected-stack-for-service-businesses/) [How to Web Event or organizer](https://lowob.com/research/ground-control/events/how-to-web-2027/) [Hoxton Ventures A London pre-seed and seed firm that backs European startups creating new market categories rather than following set themes.](https://lowob.com/research/investors/) [HPCwire](https://lowob.com/research/ai-deal-log-2026/) [HR Dive](https://lowob.com/research/what-is-organizational-memory/) [HSBC Hong Kong](https://lowob.com/research/stablecoin-distribution/) [HSG Invests in technology, healthcare and consumer companies from seed through growth, alongside buyout, infrastructure and public equities.](https://lowob.com/research/investors/) [HubSpot HubSpot is a customer relationship management (CRM) platform with marketing, sales, customer service and content software for growing businesses.](https://lowob.com/synapse/tools/hubspot/) [HubSpot AEO AI visibility inside HubSpot, built on XFunnel.](https://lowob.com/research/lowob-top-picks-2027-marketing/) [HubSpot Agent Hub Tool](https://lowob.com/synapse/stack/enterprise-agent-platforms/) [HubSpot CRM A CRM with marketing, sales and service tools on one contact record.](https://lowob.com/reach/guides/higher-education-inquiry-stack/) [HubSpot Marketing Hub HubSpot Marketing Hub is HubSpot's marketing automation software for email, forms, landing pages, lead generation and campaign reporting.](https://lowob.com/synapse/tools/hubspot-marketing-hub/) [HubSpot Prospecting Agent Tool](https://lowob.com/synapse/stack/ai-sdrs-and-sales-agents/) [Hugging Face Model hub and inference endpoints.](https://lowob.com/research/nvidia-hugging-face-acquisition/) [HUMAN Bot and fraud detection for ads and applications, built to filter invalid traffic before a bid is placed.](https://lowob.com/reach/compare/ad-verification-vendors/) [Human Rights Foundation](https://lowob.com/research/ground-control/deadlines/) [Humanloop](https://lowob.com/research/prompt-management-tools/) [HumanX Event or organizer](https://lowob.com/research/top-10-applied-ai-events-nov-2026-jun-2027/) [Hume Voice AI evaluation and measurement APIs, including the Audio Decision API and VoiceEQ benchmark.](https://lowob.com/synapse/stack/voice-music-and-podcast/) [Hunter Email finding and verification.](https://lowob.com/synapse/compare/clay-alternatives/) [Hunton](https://lowob.com/research/fria-vs-dpia/) [Huntr Organizes job applications, contacts and documents on a visual board.](https://lowob.com/cortex/stack/job-search/) [HV Capital](https://lowob.com/research/ground-control/funding/) [Hygraph GraphQL-native CMS.](https://lowob.com/synapse/stack/headless-cms/) [HypeAuditor](https://lowob.com/research/marketing-2027-crypto-web3/) [HypeLab](https://lowob.com/research/crypto-ad-networks-compared/) [Hypersphere Crypto-native investment platform that invests in private and public digital asset markets and says it backs businesses at every stage.](https://lowob.com/research/investors/) [Hyve Group Event or organizer](https://lowob.com/research/ground-control/events/groceryshop-2027/)
+
+## Is your company here?
+
+Claim the page to correct a fact or add one. If you’re missing, suggest your tool and **lowob** will check it.
+
+[Claim a page](https://lowob.com/contact/?topic=groundcontrol-claim&source=groundcontrol-claim) [Suggest a tool](https://lowob.com/contact/?topic=tool&source=groundcontrol-v2)
+
+## We just launched in beta. What did we get wrong?
+
+Tell **lowob** about a wrong date, a missing event or something you wish this did. What you send decides what gets built next.
+
+## groundcontrol finds the date. lowob helps you act on it.
+
+The same team connects AI tools for companies and buys media, including around events.
+
+[Start a conversation](https://lowob.com/contact/?source=groundcontrol-v2) [Get dates by email](https://lowob.com/#ground-control-beta)

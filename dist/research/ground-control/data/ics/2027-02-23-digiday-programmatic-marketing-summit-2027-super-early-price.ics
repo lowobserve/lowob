@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-02-23-digiday-programmatic-marketing-summit-2027-super-early-price
+ @lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Digiday Programmatic Marketing Summit 2027: super early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-23-digiday
+ -programmatic-marketing-summit-2027-super-early-price
+DESCRIPTION:USD 3\,645 (Connect Pass) or USD 5\,045 (Premium Connect Pass) 
+ until February 23\, then USD 3\,895 and USD 5\,245. The page gives the dat
+ e without a year.
+END:VEVENT
+END:VCALENDAR

@@ -4,31 +4,25 @@ Source: https://lowob.com/research/ai-gross-margin-explained/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-16
-Updated: 2026-12-21
+Updated: 2026-12-23
 Function: Revenue
 
 > Summary: AI gross margin is revenue minus inference, compute and review costs, over revenue. ICONIQ put it at 45% in 2025, far below SaaS. Why, and how to raise it.
 
-*[The Build Order](https://lowob.com/research/#the-build-order) · Agents*
+AI gross margin is revenue minus the direct cost of delivering AI features, mainly inference, compute and human review, divided by revenue. ICONIQ put the average for AI products at 45% in 2025, against the 80% to 85% SaaS Capital cites for SaaS license revenue. The gap exists because every AI request has a cost, and it's widest where heavy users sit on flat-priced seats.
 
-<section id="answer">
+Margin is where you find out if a pricing model holds up. In **lowob**'s pricing hub, [Seats, usage or outcomes](https://lowob.com/research/seats-usage-or-outcomes/), a support-agent example at $0.99 per resolution falls from 71.5% to 14% margin when caching lapses and resolution rates drop. This page explains the measure itself, why it sits below SaaS, and what moves it.
 
-AI gross margin is revenue minus the direct cost of delivering AI features, mainly inference, compute and human review, divided by revenue; ICONIQ put the average for AI products at 45% in 2025, against the 80% to 85% SaaS Capital cites for SaaS license revenue. The gap exists because every AI request has a cost. It is widest where heavy users sit on flat-priced seats.
-
-</section>
-
-Margin is where the pricing model is tested. **lowob**'s pricing hub, [Seats, usage or outcomes](https://lowob.com/research/seats-usage-or-outcomes/), works a support-agent example at $0.99 per resolution that falls from 71.5% to 14% margin when caching lapses and resolution rates drop. This page explains the measure itself, why it sits below SaaS, and what moves it.
-
-For list prices across 26 AI products, see the [AI Pricing Index](https://lowob.com/research/ai-pricing-index/), updated quarterly with a free CSV.
+The [AI Pricing Index](https://lowob.com/research/ai-pricing-index/) has list prices across 26 AI products, and it's updated quarterly with a free CSV.
 
 ## What is AI gross margin?
 
 AI gross margin is the share of AI revenue left after paying the direct, mostly variable costs of serving it. The formula is revenue minus cost of revenue, divided by revenue.
 
-The definition of cost of revenue matters more than the arithmetic. SaaS Capital lists hosting, staff who keep production running, customer support and success staff (excluding account management), third-party software or data in the product, and other direct staff costs needed to deliver the service. Its article does not mention AI costs. Applying its principle that direct, primarily variable delivery costs belong in cost of revenue, AI adds lines that SaaS rarely had.
+What you count as cost of revenue matters more than the arithmetic. SaaS Capital lists hosting, staff who keep production running, customer support and success staff (excluding account management), third-party software or data in the product, and other direct staff costs needed to deliver the service, but its article doesn't mention AI costs. If you apply its principle that direct, primarily variable delivery costs belong in cost of revenue, AI adds lines that SaaS rarely had.
 
 | Cost line | In classic SaaS | In an AI product |
-|---|---|---|
+| --- | --- | --- |
 | Hosting and compute | Mostly fixed, falls per user with scale | Grows with every request |
 | Model inference | None | Per token or per call, from an API or own hardware |
 | Tools billed per use | Rare | Search, code execution and runtime, often separate |
@@ -38,71 +32,71 @@ The definition of cost of revenue matters more than the arithmetic. SaaS Capital
 
 ## Why do AI products earn less than SaaS?
 
-Because SaaS has near-zero cost per use and AI does not. A spreadsheet costs its vendor almost nothing extra when a customer opens it twice as often; an assistant answering twice as many questions sends twice as many tokens to a model.
+AI products earn less because SaaS has near-zero cost per use and AI does not. A spreadsheet costs its vendor almost nothing extra when a customer opens it twice as often, while an assistant answering twice as many questions sends twice as many tokens to a model.
 
 The cost also rises as products mature. ICONIQ's 2026 report says "as products scale, talent's share of cost falls while inference rises", and notes that inference costs rise from beta to general availability. Agents add to it: Anthropic reported in June 2025 that its agents used about 4 times the tokens of chat and multi-agent systems about 15 times.
 
-Usage is also uneven. Poyar estimates, from his own experience rather than his survey, that the top 10% of power users drive more than 70% of token consumption. On a flat seat price, those users set the margin.
+Usage is also uneven. Kyle Poyar estimates, from his own experience rather than his survey, that the top 10% of power users drive more than 70% of token consumption, and on a flat seat price those are the users who set the margin.
 
 ## What gross margins do AI companies actually earn?
 
 Investor surveys put AI product margins between about 25% and 60%, against 80% to 85% for SaaS license revenue. Each figure below is self-reported or estimated by its publisher.
 
 | Group | Gross margin | Source | Date |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | AI products, average | 45% in 2025; 53% projected 2026; 59% projected 2027 | ICONIQ, State of AI, about 300 executives | July 2026 |
 | Fastest-growing AI start-ups ("Supernovas") | About 25%, often negative | Bessemer Venture Partners, State of AI | August 2025 |
 | Fast-growing AI start-ups ("Shooting Stars") | About 60% | Bessemer Venture Partners, State of AI | August 2025 |
 | AI margin targets, median | About 50%; 12% target 80% or more | Kyle Poyar, Growth Unhinged, 230+ companies | May 2026 |
 | SaaS license revenue | Generally 80% to 85% | SaaS Capital | October 2024 |
 
-Bessemer describes the Supernovas as "often trading distribution for profit in the short term". A low margin can be a growth choice. It cannot be a permanent one.
+Bessemer describes the Supernovas as "often trading distribution for profit in the short term". A low margin can be a growth choice, but it can't be a permanent one.
 
 ## How do you calculate gross margin on an AI seat?
 
-Estimate tokens per user per month, price them at the model's list rate, and compare the cost with the seat price for the average user and for a heavy user. The example is illustrative and uses Anthropic's Claude Sonnet 5.5 list prices, checked November 16, 2026: $2 per million input tokens, $10 per million output and $0.10 per million cached input.
+Estimate tokens per user per month, price them at the model's list rate, and compare the cost with the seat price, once for the average user and once for a heavy user. The example here is illustrative and uses Anthropic's Claude Sonnet 5.5 list prices, checked November 16, 2026: $2 per million input tokens, $10 per million output and $0.10 per million cached input.
 
-A seat sells at $25 a month. The average user makes 400 requests a month, each reading 8,000 input tokens and writing 600 output tokens.
+Say a seat sells at $25 a month, and the average user makes 400 requests a month, each reading 8,000 input tokens and writing 600 output tokens.
 
 | Case | Model cost per month | Margin on a $25 seat, before other costs |
-|---|---|---|
+| --- | --- | --- |
 | Average user, no caching | $8.80 | 64.8% |
 | Average user, 6,000 of 8,000 input tokens cached | $4.24 | 83.0% |
 | Heavy user at 5 times the average, no caching | $44.00 | Negative 76% |
 | Heavy user at 5 times the average, with caching | $21.20 | 15.2% |
 
-Two lessons follow. Caching is worth almost 20 points of margin on the average user. And the heavy user decides whether the seat is viable at all. This is why business plans now pair seats with limits: Anthropic's Claude Team page says usage limits apply and sells premium seats with "5x more usage than standard seats", as checked on November 16, 2026.
+Caching is worth about 18 points of margin on the average user, but the heavy user decides whether the seat is viable at all. That helps explain why business plans now pair seats with limits. Anthropic's Claude Team page, for example, says usage limits apply and sells premium seats with "5x more usage than standard seats", as checked on November 16, 2026.
 
-The example excludes cache-write charges, hosting, support and review. In a real cost of revenue these come on top.
+The example leaves out cache-write charges, hosting, support and review, and in a real cost of revenue these come on top.
 
 ## Should human review count in AI gross margin?
 
-Yes, when the product cannot be delivered without it. SaaS Capital includes "other direct employee costs required to deliver the ongoing service" in cost of revenue. If staff check AI outputs before customers receive them, that time is a delivery cost. Leaving it out flatters the margin and hides the largest line: in the support example, review cost about five times the model.
+Yes, when the product can't be delivered without it. SaaS Capital includes "other direct employee costs required to deliver the ongoing service" in cost of revenue, so if staff check AI outputs before customers receive them, that time is a delivery cost. Leaving it out flatters the margin and hides the largest line, which in the support example in **lowob**'s [pricing hub](https://lowob.com/research/seats-usage-or-outcomes/) is review, at about five times the cost of the model.
 
 ## How do you raise AI gross margin?
 
-Lower cost per task and price the variable part of usage. The levers are covered in [what AI inference cost is](https://lowob.com/research/what-is-ai-inference-cost/) and [prompt caching](https://lowob.com/research/what-is-prompt-caching/). On Anthropic's November 16, 2026 list prices, Claude Haiku 5.5 input costs $0.10 per million tokens against $2 for Sonnet 5.5, and the Batch API halves both input and output prices.
+Lower the cost per task and price the variable part of usage. On the cost side, the levers are covered in [what AI inference cost is](https://lowob.com/research/what-is-ai-inference-cost/) and [prompt caching](https://lowob.com/research/what-is-prompt-caching/). On Anthropic's November 16, 2026 list prices, Claude Haiku 5.5 input costs $0.10 per million tokens on prompts up to 100,000 tokens ($0.50 on longer ones) against $2 for Sonnet 5.5, and the Batch API halves both input and output prices.
 
-On the price side, move heavy use into a metered or credit component. [AI credits explained](https://lowob.com/research/ai-credits-explained/) covers the mechanics, and [how to price an AI product](https://lowob.com/research/how-to-price-an-ai-product/) sets out where margin fits in the method. Investors ask about the trend: the piece on [raising for an AI company](https://lowob.com/research/raising-for-an-ai-company/) covers what they expect to see.
+On the price side, move heavy use into a metered or credit component. [AI credits explained](https://lowob.com/research/ai-credits-explained/) covers the mechanics, and [how to price an AI product](https://lowob.com/research/how-to-price-an-ai-product/) sets out where margin fits in the method. If you're raising money, investors ask about the trend, and the piece on [raising for an AI company](https://lowob.com/research/raising-for-an-ai-company/) covers what they expect to see.
 
-## What **lowob** would do
+## What lowob would do
 
-- **AI has a cost per use.** That is the structural reason margins sit below SaaS.
-- **Count review in cost of revenue.** It is a delivery cost and often the largest line.
-- **Heavy users set the margin.** Model the top decile. The average hides them.
+- **Start from the cost per use.** Every AI request costs something to serve where SaaS mostly didn't, and that's the structural reason margins sit below SaaS.
+- **Count review in cost of revenue.** It's a delivery cost, and in the pricing hub's support example it's the largest line.
+- **Model the top tenth of users on their own.** On a flat seat price the heavy users decide the margin, and the average hides them.
 - **Price the variable part.** Seats with limits, credits or metering protect margin as usage grows.
 
-Test a price before you publish it with the free [AI pricing calculator](https://lowob.com/research/ai-pricing-calculator/). It compares seat, usage, hybrid and outcome pricing from your cost per task. [More free tools](https://lowob.com/tools/).
+Before you publish a price, test it with the free [AI pricing calculator](https://lowob.com/research/ai-pricing-calculator/), which compares seat, usage, hybrid and outcome pricing from your cost per task. [More free tools](https://lowob.com/tools/).
 
 ## Common questions
 
 ### What is a typical gross margin for an AI company?
 
-Investor surveys put AI product margins well below SaaS. ICONIQ's July 2026 report found an average of 45% in 2025, projected at 53% for 2026. Bessemer's August 2025 report put its fastest-growing AI start-ups at about 25% and other fast growers at about 60%. SaaS Capital says SaaS license revenue typically earns 80% to 85%.
+A typical gross margin for an AI product is about 45%, going by ICONIQ's July 2026 report on 2025, which projects 53% for 2026. Bessemer's August 2025 report put its fastest-growing AI start-ups at about 25% and other fast growers at about 60%. SaaS Capital says SaaS license revenue typically earns 80% to 85%.
 
 ### Why are AI gross margins lower than SaaS?
 
-Every AI request has a direct cost in model inference and compute, which classic SaaS largely did not. Costs rise with usage, agents multiply tokens per task, and a small share of heavy users drives most consumption. Many AI products also need people to review outputs, which adds a delivery cost that SaaS products did not carry.
+Every AI request has a direct cost in model inference and compute, which classic SaaS largely did not. Costs rise with usage, agents multiply tokens per task, and by one analyst's estimate the top 10% of power users drive more than 70% of token consumption. Many AI products also need people to review outputs, which adds a delivery cost that SaaS products did not carry.
 
 ### How do you calculate gross margin for an AI product?
 
@@ -123,28 +117,35 @@ Kyle Poyar's May 2026 survey of more than 230 software companies found a median 
 - [Anthropic, How we built our multi-agent research system](https://www.anthropic.com/engineering/multi-agent-research-system), June 13, 2025. Vendor engineering report.
 - The seat example is **lowob**'s illustration; requests, token counts and the caching share are assumptions.
 
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** RESEARCH (2026). AI Gross Margin Explained: Why AI Products Earn Less Than SaaS. **lowob**. Published November 16, 2026, updated December 23, 2026. [https://lowob.com/research/ai-gross-margin-explained/](https://lowob.com/research/ai-gross-margin-explained/)
+
+BibTeX
+
+```
+@online{lowob2026aigrossmarginexplained,
+  author  = {{lowob RESEARCH}},
+  title   = {AI Gross Margin Explained: Why AI Products Earn Less Than SaaS},
+  organization = {lowob},
+  date    = {2026-11-16},
+  urldate = {2026-12-21},
+  url     = {https://lowob.com/research/ai-gross-margin-explained/}
+}
+```
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
+
 ## Changelog
 
+- December 23, 2026: Corrected the update date, because this page already cited sources newer than the old one.
+- December 23, 2026: Added the prompt-length condition to the Claude Haiku 5.5 price, corrected the caching gain to about 18 points and labeled the heavy-user figure as an estimate.
 - Nov 16, 2026: First published.
-
-## Related research
-
-- [Seats, Usage or Outcomes](https://lowob.com/research/seats-usage-or-outcomes/)
-- [What Is AI Inference Cost?](https://lowob.com/research/what-is-ai-inference-cost/)
-- [How to Price an AI Product: A Step-by-Step Method](https://lowob.com/research/how-to-price-an-ai-product/)
-- [Raising for an AI Company](https://lowob.com/research/raising-for-an-ai-company/)
-- [Enterprise AI Adoption Statistics for 2027 Planning: Use, Scale and ROI, Sourced and Dated](https://lowob.com/research/enterprise-ai-adoption-statistics-2026/)
-- [AI Credits Explained: What One Costs, How They Burn, and How to Budget](https://lowob.com/research/ai-credits-explained/)
-- [AI Pricing Statistics for 2027 Planning](https://lowob.com/research/ai-pricing-statistics-2026/)
-- [AI Gross Margins From Public Filings: What Listed AI Companies Report in 2026](https://lowob.com/research/ai-gross-margins-public-filings/)
-- [AI Credits Explained: What One Costs, How They Burn, and How to Budget](https://lowob.com/research/ai-credits-explained/)
-- [AI Pricing Statistics for 2027 Planning](https://lowob.com/research/ai-pricing-statistics-2026/)
-- [AI Gross Margins From Public Filings: What Listed AI Companies Report in 2026](https://lowob.com/research/ai-gross-margins-public-filings/)
 
 ## Next move
 
 Pull last month's model and review costs by customer and rank customers by cost against revenue. If the top tenth are below your margin floor, price their excess usage before the next renewal cycle.
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article) Starts with a free one-hour consultation. [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

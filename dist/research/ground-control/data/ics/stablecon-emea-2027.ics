@@ -6,15 +6,15 @@ METHOD:PUBLISH
 X-WR-CALNAME:Stablecon EMEA 2027
 BEGIN:VEVENT
 UID:stablecon-emea-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270416
 SUMMARY:Stablecon EMEA 2027
-LOCATION:FIL (Feira Internacional de Lisboa)\, Parque das Nações\, Lisbo
- n\, Portugal
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://sta
- blecon.com/emea/\nDetails: https://lowob.com/research/ground-control/event
- s/stablecon-emea-2027/
+LOCATION:FIL (Feira Internacional de Lisboa)\, Parque das Nações\, Lisbon
+ \, Portugal
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://stab
+ lecon.com/emea/\nDetails: https://lowob.com/research/ground-control/events
+ /stablecon-emea-2027/
 URL:https://lowob.com/research/ground-control/events/stablecon-emea-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

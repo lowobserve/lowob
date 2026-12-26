@@ -4,65 +4,59 @@ Source: https://lowob.com/research/distribute-through-whoever-already-holds-the-
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-06-17
-Updated: 2026-12-08
+Updated: 2026-12-23
 Function: Distribution
 
 > Summary: Fintech can't buy its way to customers. Trust moves through partners, practitioners, comparison sites and owned channels; measure cost per funded account.
 
-<section id="answer">
+If you're a fintech, the best way to win customers is through someone they already trust, which might be a partner such as a payroll or accounting platform, a practitioner who explains money, a comparison site, or your own pages. Paid ads go last and small, because ad platforms review financial products, can withdraw approval, and convert finance clicks below average. Judge every channel on what it costs to get a funded account (one with real money in it) and whether that account is still funded at 30, 90 and 365 days. This page covers which channel to use and how to pay for it, and its companion, [In Fintech, Trust Is the Product](https://lowob.com/research/fintech-gtm-trust-distribution/), covers what customers need to verify first.
 
-Fintech cannot buy its way to customers. Trust moves through partners who already hold the relationship, practitioners who explain money, comparison and affiliate publishers, and the company's own channels. Paid advertising goes last and small: it is a reviewed category, approval can take weeks and be withdrawn, and search benchmarks show finance converting below average. The only measures that matter are cost per funded account and whether the account is still funded at 30, 90 and 365 days.
+![Five steps for fintech distribution. Put paid last and small, start with one partner who holds the segment, pay practitioners and publishers per funded account, make owned pages the source of truth, and measure funded accounts and retention by channel, since sign-ups that never fund are a cost.](https://lowob.com/assets/research/visuals/distribute-through-whoever-already-holds-the-customer-at-a-glance.svg)
 
-</section>
-
-![Steps: Put paid last and small. It is reviewed, withdrawable and converts strangers poorly in finance.; Start with one partner who holds the segment. Embedded distribution is slow to win and slow to lose.; Pay practitioners and publishers per funded account.; Make owned pages the source of truth. Partners, publishers and answer engines all draw on them.; Measure funded accounts and retention by channel. Sign-ups that](https://lowob.com/assets/research/visuals/distribute-through-whoever-already-holds-the-customer-at-a-glance.svg)
-
-*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+*Chart:* ***lowob*** *RESEARCH. Source: the steps in this piece.*
 
 ## Paid is a reviewed category
 
-Ad platforms treat financial products as a category needing review. You submit licensing, business documentation, sometimes the landing pages themselves. Approval can take weeks and can be withdrawn. Certain product types are restricted outright in certain markets.
+Ad platforms treat financial products as a category that needs review, so you'll be submitting licensing, business documentation and sometimes the landing pages themselves. Approval can take weeks and can be withdrawn, and certain product types are restricted outright in certain markets.
 
-The rules are specific and they move. Google's financial products and services policy requires verification in some locations, asks for licenses and registration numbers, and requires the physical address and fees to be visible on the page. In June 2026 it extended verification to 24 more European markets, with rolling enforcement from July 23, 2026. Meta has required financial ads to US audiences to run in a special ad category since January 2025, with fixed age ranges, no gender targeting and no lookalike audiences.
+The rules are specific and they move. Google's financial products and services policy requires verification in some locations, asks for licenses and registration numbers, and wants your physical address and fees visible on the page. In June 2026 it extended verification to 24 more European markets, with enforcement rolling out from July 23, 2026. The US and Canada are [due to follow in early 2027](https://lowob.com/research/fintech-gtm-trust-distribution/), though Google hadn't listed an enforcement date for either as of December 23, 2026. Since January 2025, Meta has made financial ads to US audiences run in a special ad category, with fixed age ranges, no gender targeting and no lookalike audiences.
 
-When approved, you enter an auction shared with incumbent banks, large lenders and insurers. The incumbent next to you in the auction already has the trust you are trying to build.
+Once you're approved, you're in the same auction as incumbent banks, large lenders and insurers, and the one next to you already has the trust you're trying to build.
 
-The usual objection is cost per click, and the evidence is more nuanced than the folklore. WordStream's 2026 benchmarks, from 13,474 US search campaigns, put the average finance and insurance cost per click at $3.39, below the all-industry $5.42. The problem is what happens after the click: finance converted at 2.64%, and cost per lead was $74.44 against an all-industry $66.69. A lead is not a funded account, so the cost per funded account is higher again. Strangers clicking on a money product mostly do not convert, which is the trust problem in numbers.
+People usually complain about cost per click, and the numbers don't support that. WordStream's 2026 benchmarks for Google and Microsoft search ads, from 13,474 US campaigns, put the median finance and insurance click at $3.39, which is below the all-industry $5.42. The trouble comes after the click, where finance converted at 2.64% against 8.18% across [all industries](https://lowob.com/research/how-much-should-a-small-business-spend-on-ads/), and a lead cost $74.44 against $66.69. And a lead isn't a funded account. If one lead in four went on to fund, each funded account would cost about $298, but that one in four is only an illustration, so put in your own rate.
 
-So paid goes last, as in [Part 8](https://lowob.com/research/distribution-when-the-platforms-are-closed/). In fintech, it goes last and small: retargeting people who already visited, and search terms that signal intent to switch. Everything else runs through the four channels below.
+So [paid goes last](https://lowob.com/research/distribution-when-the-platforms-are-closed/) and stays small, which means retargeting people who've already visited and bidding on search terms that show someone wants to switch. Everything else runs through the four channels below.
 
 ## Partners who hold the relationship
 
-The customer already trusts someone with their money or their work. Employers run payroll. Accounting and payroll software holds the business's books. Marketplaces hold the seller's payouts. Community organizations hold membership and trust. Each of these can carry you to the customer inside a relationship that already exists.
+Your customer already trusts someone with their money or their work. It might be the employer that runs payroll, the accounting or payroll software that holds the business's books, the marketplace that holds a seller's payouts, or a community organization that holds membership and trust. Any of these can carry you to the customer inside a relationship that already exists.
 
-This is embedded distribution, and it has a specific shape. It is slow to establish. Expect months of integration work, security review, and legal and compliance review on both sides. The partner's compliance team will read your claims register before their marketing team does.
+This is embedded distribution, where your product shows up inside a tool the customer already uses. It's slow to set up, so expect months of integration work, plus security, legal and compliance review on both sides. Have your claims register ready, which is the approved list of what you can say about the product and the evidence for each line, because the partner's compliance team will usually read it before their marketing team does.
 
-It is also hard to revoke. Once a fintech is integrated into a payroll run or a marketplace payout, removing it costs the partner more than keeping it. Slow in, slow out. For a trust product, that is the trade you want. BCG's 2025 embedded finance research found US small-business adoption of vertical software reached 59% in 2024, described that software as a highly efficient distribution channel for embedded finance, and reported a 2.5 times lower attrition rate for embedded payments than for non-embedded.
+It's also hard to revoke. Once a fintech is integrated into a payroll run or a marketplace payout, removing it costs the partner more than keeping it, and for a trust product, slow in and slow out is the trade you want. BCG's 2025 embedded finance research found US small-business adoption of vertical software reached 59% in 2024, described that software as a highly efficient distribution channel for embedded finance, and reported a 2.5 times lower attrition rate for embedded payments than for non-embedded.
 
-Start with one partner who holds the segment you chose in [Part 7](https://lowob.com/research/your-first-ten-customers-are-design-partners/). Build the integration properly. Reference it in the next conversation. [Partner channel design](https://lowob.com/research/partner-channel-design/) covers how to set the partner's role and payment before the first call.
-
-> Slow in, slow out. For a trust product, that is the trade you want.
+A good place to start is one partner who already serves your target segment, treated the way you'd treat [a design partner](https://lowob.com/research/your-first-ten-customers-are-design-partners/). Build the integration properly and reference it in the next conversation. [Partner channel design](https://lowob.com/research/partner-channel-design/) covers how to set the partner's role and payment before the first call.
 
 ## Practitioners who explain
 
-Between the product and the customer there is often a person who explains money for a living. Accountants for small businesses. Personal-finance creators for consumers. Newsletter authors for a specific profession. Bookkeepers, financial coaches, small-business advisers.
+There's often a person between the product and the customer who explains money for a living. For small businesses that's accountants, and for consumers it's personal-finance creators. It can also be newsletter authors for a specific profession, bookkeepers, financial coaches or small-business advisers.
 
-These people are trusted because they are independent. Pay them as if they will stay that way. The terms that work are cost per funded account. Cost per click or per sign-up rewards the wrong thing. The practitioner is paid when the customer does the thing that matters, which aligns their advice with your outcome.
+People trust them because they're independent, so pay them in a way that protects that. A fee per funded account works best, since the practitioner earns when the customer does the thing that matters, while paying per click or per sign-up rewards volume. Just be careful on two points. The payment has to be disclosed, and some professions restrict commissions, so ask before you offer one.
 
-Brief them from the claims register. Give them the approved answers on safety, fees, protection and what happens when something goes wrong. Their audience will ask. If the practitioner improvises, the regulator will not blame only the practitioner.
+Their audience will ask about safety, fees, protection and what happens when something goes wrong, so brief them with the approved answers from your claims register. If a practitioner improvises, the regulator can come to you as well as to them.
 
 The rules are explicit in the main markets. The UK Financial Conduct Authority's 2024 guidance on social media promotions says influencers who promote a regulated product without approval from an authorized firm may be committing a criminal offense; in 2024 it interviewed 20 finfluencers under caution. The US Federal Trade Commission's 2023 Endorsement Guides set out the potential liability of advertisers as well as endorsers, and require disclosure that is clear and conspicuous. [Referral partners without leakage](https://lowob.com/research/referral-partners-without-leakage/) covers how to register, pay and disclose.
 
 ## Comparison and affiliate publishers
 
-Comparison sites and affiliate publishers already rank for the question your customer is typing. They already answer it, and they already list your competitors. Not being there means the buyer sees the whole category except you.
+Comparison sites and affiliate publishers already rank for the question your customer is typing, and they're already answering it and listing your competitors. If you aren't there, the buyer sees the whole category except you.
 
-Treat them as a channel with rules. They want accurate data on rates, fees and eligibility, kept current. They want a tracking link and a commission, which again should be per funded account. They want compliance-approved wording they can quote without their own legal review.
+Treat them as a channel with rules. They want accurate, current data on rates, fees and eligibility, plus compliance-approved wording they can quote without running their own legal review. They'll also want a tracking link and a commission, which again should be per funded account.
 
-A listing on a comparison site is also a trust signal in its own right. The buyer reads it as "this product is established enough to be compared."
+Being listed on a comparison site is a trust signal too, and the buyer reads it as "this product is established enough to be compared."
 
 | Channel | What transfers the trust | Time to establish | How to pay |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Partners who hold the relationship | The partner's existing relationship | Months | Revenue share or per funded account |
 | Practitioners who explain | Independence and expertise | Weeks | Per funded account |
 | Comparison and affiliate publishers | Being listed beside incumbents | Weeks | Per funded account |
@@ -71,20 +65,20 @@ A listing on a comparison site is also a trust signal in its own right. The buye
 
 ## Owned channels and findable answers
 
-Email, content and the product itself are the channels nobody can revoke. In fintech their main job is to hold the compliance-approved answers where buyers and answer engines can find them.
+Nobody can revoke your email, your content or the product itself. In fintech their main job is to hold the compliance-approved answers where buyers and answer engines can find them.
 
-Every question from [Part 21](https://lowob.com/research/trust-is-the-product/)'s table gets a page: who is behind this, who holds the money, what happens when it goes wrong, what the fees are. Written plainly, approved once, kept current. Partners link to them. Practitioners quote them. Comparison sites pull from them. Answer engines ([Part 8](https://lowob.com/research/distribution-when-the-platforms-are-closed/)) cite them.
+Give every trust question a buyer asks its own page, covering who's behind this, who holds the money, what happens when it goes wrong and what the fees are. Write it plainly, get it approved once and keep it current, so that partners can link to it, practitioners can quote it, comparison sites can pull from it and answer engines can cite it.
 
-The product is also a channel. A funded account that works well is the referral source every other channel is trying to imitate. Make it easy for a satisfied customer to send a friend, with approved wording and a tracked link, and check that referral incentives are lawful for the product and market.
+The product is a channel as well, and a funded account that works well is the referral source every other channel is trying to imitate. Make it easy for a happy customer to send a friend, with approved wording and a tracked link, and check that referral incentives are lawful for your product and market.
 
 ## Measure funded accounts. Sign-ups overstate it
 
-[Part 9](https://lowob.com/research/stop-reporting-reach/) said stop reporting reach. In fintech, stop reporting sign-ups too. A sign-up that never funds is a verification cost and a data liability.
+In fintech, stop reporting sign-ups as results, for the same reason you'd [stop reporting reach](https://lowob.com/research/stop-reporting-reach/). A sign-up that never funds leaves you with a verification cost and a data liability.
 
-Measure cost per funded account by channel. Then measure whether the account is still funded at 30, 90 and 365 days, by channel. Practitioners and comparison sites will show you different retention than partners do. That difference tells you where to put the next quarter's effort. [From funded account to lifetime value](https://lowob.com/research/from-funded-account-to-lifetime-value/) covers the next step.
+Measure cost per funded account by channel, and then check whether those accounts are still funded at 30, 90 and 365 days, again by channel. An expensive channel whose customers stay can beat a cheap one whose customers leave, and that comparison tells you where to put next quarter's effort. [From funded account to lifetime value](https://lowob.com/research/from-funded-account-to-lifetime-value/) covers the next step.
 
 | Checklist item | Done when |
-|---|---|
+| --- | --- |
 | Paid | Budgeted last, limited to retargeting and switch-intent search terms |
 | Embedded partner | One partner who holds your chosen segment is in integration or live |
 | Terms | Practitioner and affiliate terms set per funded account, never per click or sign-up |
@@ -92,7 +86,7 @@ Measure cost per funded account by channel. Then measure whether the account is 
 | Owned pages | A page exists for each trust question and is the source every channel links to |
 | Reporting | Cost per funded account and retention at 30, 90 and 365 days, by channel |
 
-## What **lowob** would do
+## What lowob would do
 
 - **Put paid last and small.** It is reviewed, withdrawable and converts strangers poorly in finance.
 - **Start with one partner who holds the segment.** Embedded distribution is slow to win and slow to lose.
@@ -104,19 +98,19 @@ Measure cost per funded account by channel. Then measure whether the account is 
 
 ### What is the best way for a fintech to acquire customers?
 
-Distribute through whoever already holds the customer: partners such as payroll, accounting software and marketplaces, practitioners who explain money, comparison and affiliate publishers, and your own channels. Paid advertising goes last and small.
+The best way for a fintech to acquire customers is to distribute through whoever already holds them. That means partners such as payroll, accounting software and marketplaces, practitioners who explain money, comparison and affiliate publishers, and your own channels, with paid advertising last and small.
 
 ### Is Google Ads expensive for fintech?
 
-Not per click: WordStream's 2026 benchmarks put finance and insurance at $3.39, below the $5.42 average. The cost shows up in conversion, at 2.64%, and in a cost per lead above average, before any account is funded.
+Not per click. WordStream's 2026 benchmarks for Google and Microsoft search ads put finance and insurance at $3.39, below the $5.42 all-industry median, but the cost shows up later, with a 2.64% conversion rate against 8.18% overall and a $74.44 cost per lead before any account is funded.
 
 ### How should fintechs pay affiliates and finance creators?
 
-Pay per funded account, not per click or sign-up, so the practitioner is paid when the customer does the thing that matters. Brief them from the claims register on safety, fees and what happens when something goes wrong, and require disclosure.
+Pay them per funded account and not per click or sign-up, so the practitioner gets paid when the customer does the thing that matters. Brief them from the claims register on safety, fees and what happens when something goes wrong, and require disclosure.
 
 ### What metrics should a fintech track for acquisition?
 
-Cost per funded account by channel, and whether accounts are still funded at 30, 90 and 365 days. A sign-up that never funds is a verification cost and a data liability.
+Track cost per funded account by channel, and whether those accounts are still funded at 30, 90 and 365 days. A sign-up that never funds is a verification cost and a data liability.
 
 ## Sources and notes
 
@@ -129,22 +123,35 @@ Cost per funded account by channel, and whether accounts are still funded at 30,
 - [UK Financial Conduct Authority, Financial promotions data 2024](https://www.fca.org.uk/data/financial-promotions-data-2024), February 7, 2025. UK regulator data.
 - [US Federal Trade Commission, Updated advertising guides to combat deceptive reviews and endorsements](https://www.ftc.gov/news-events/news/press-releases/2023/06/federal-trade-commission-announces-updated-advertising-guides-combat-deceptive-reviews-endorsements), June 29, 2023. US guidance.
 
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** RESEARCH (2026). Distribute Through Whoever Already Holds the Customer. **lowob**. Published June 17, 2026, updated December 23, 2026. [https://lowob.com/research/distribute-through-whoever-already-holds-the-customer/](https://lowob.com/research/distribute-through-whoever-already-holds-the-customer/)
+
+BibTeX
+
+```
+@online{lowob2026distributethroughwhoever,
+  author  = {{lowob RESEARCH}},
+  title   = {Distribute Through Whoever Already Holds the Customer},
+  organization = {lowob},
+  date    = {2026-06-17},
+  urldate = {2026-06-17},
+  url     = {https://lowob.com/research/distribute-through-whoever-already-holds-the-customer/}
+}
+```
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
+
 ## Changelog
 
+- December 23, 2026: Added that Google had not listed enforcement dates for US and Canadian financial advertisers as of December 23, 2026.
+- December 23, 2026: Added the all-industry conversion rate (8.18%) beside the finance rate, and corrected WordStream's figures from averages to medians.
 - Jun 17, 2026: First published.
-
-## Related research
-
-- [Partner Channel Design](https://lowob.com/research/partner-channel-design/)
-- [Referral Partners Without Leakage](https://lowob.com/research/referral-partners-without-leakage/)
-- [The Build Order for Financial Services and Fintech](https://lowob.com/research/the-build-order-for-financial-services-and-fintech/)
-- [In Fintech, Trust Is the Product and the Channel Is Whoever Already Has It.](https://lowob.com/research/fintech-gtm-trust-distribution/)
-- [Trust Is the Product](https://lowob.com/research/trust-is-the-product/)
 
 ## Next move
 
-Track cost per funded account by channel this month, and set up the cohort report for whether accounts are still funded at 30, 90 and 365 days. Then name the one partner who already holds your chosen segment and book the first conversation.
+This month, track cost per funded account by channel and set up the report that shows whether accounts are still funded at 30, 90 and 365 days. Then name the one partner who already holds your chosen segment and book the first conversation. If you want help choosing the partner and the terms, that's the work of [**lowob** SYSTEM](https://lowob.com/system/), which starts with a free one-hour call.
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article) Starts with a free one-hour consultation. [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

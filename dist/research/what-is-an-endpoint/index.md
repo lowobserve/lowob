@@ -4,48 +4,48 @@ Source: https://lowob.com/research/what-is-an-endpoint/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-12-20
-Updated: 2026-12-20
+Updated: 2026-12-24
 Function: Strategy
 
 > Summary: An endpoint is the URL where an API accepts requests. Plain examples, a dated history from URIs to OpenAPI, and the single endpoint MCP uses.
 
-<section id="answer">
-
 **An endpoint is the specific URL where an API accepts requests, such as https://api.example.com/v1/contacts.** An API usually has many endpoints, one for each kind of thing it offers, and each accepts certain methods such as GET (read) or POST (create). An endpoint is the address; the API is the whole set of endpoints plus the rules for using them. In MCP's Streamable HTTP, every message goes to a single MCP endpoint.
-
-</section>
 
 **IN SHORT:** An endpoint is the web address where an API listens, like the door number of one counter inside a large building. This page is about that meaning. In IT security, "endpoint" means a laptop or phone, which is a different thing.
 
 ## Key facts
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Term | Endpoint (API endpoint) |
 | Also called | API endpoint, route, URL, address. "Endpoint" also means a device (laptop, phone) in security: a different term |
 | Created by | No creator. Built on URIs (RFC 3986, by Berners-Lee, Fielding and Masinter) and HTTP |
 | First released | Not a product. URI syntax standardized Jan 2005 ([RFC 3986](https://www.rfc-editor.org/info/rfc3986)) |
-| Current version | Not versioned. APIs put a version in the path (https://lowob.com/v1/) or a header |
+| Current version | Not versioned. APIs put a version in the path (/v1/) or a header |
 | Standard body | IETF for URIs and HTTP; OpenAPI Initiative for describing endpoints |
 | Related terms | API, URL, method, path, base URL, REST, OpenAPI, webhook receiver |
-| Checked | December 20, 2026 |
+| Checked | December 20, 2026, with the MCP details checked December 23, 2026 |
 
 ## What is an endpoint?
 
-This is one address inside an API where one kind of request is accepted. A weather service's API has several. One address, https://api.example.com/v1/forecast, returns a forecast. Another, https://api.example.com/v1/alerts, returns warnings. Both belong to the same API, and both use the same key, but each does one job.
+An endpoint is one address inside an API where requests are accepted, and most APIs have several. In a weather service's API, https://api.example.com/v1/forecast returns a forecast and https://api.example.com/v1/alerts returns warnings. Both belong to the same API and use the same key, but each covers one kind of thing.
 
-Every endpoint is a URL, but not every URL is an endpoint. The test: does an API accept requests there?
+Every endpoint is a URL, but not every URL is an endpoint. To test one, ask whether an API accepts requests there.
 
 ## What does an endpoint look like?
 
-A base URL, a version, a path and a method. Copy this into onboarding notes:
+It's made up of a base URL, a version, a path and a method. Copy this into onboarding notes:
 
 ```
 GET https://api.example.com/v1/contacts/123
     ^method  ^base URL        ^version ^path ^id
 ```
 
-Visual: Reading an endpoint: base URL, path and method
+![An endpoint is a base URL plus a versioned path plus a method; with headers for identity and format, the service finds the item and replies with a status code and JSON.](https://lowob.com/assets/research/visuals/what-is-an-endpoint-2.svg)
+
+Reading an endpoint: base URL, path and method
+
+Text version of this visual
 
 1. Input: Base URL: https://api.example.com
 2. Input: Version and path: /v1/contacts/123
@@ -53,33 +53,38 @@ Visual: Reading an endpoint: base URL, path and method
 4. Tool call: Headers: Who you are, what format you want.
 5. Data: The service finds the thing: Contact 123.
 6. Output: Reply: Status code and JSON.
-Notice the method. The same address can do different things depending on whether you GET it (read), POST to it (create), PUT or PATCH it (update) or DELETE it (remove). The base URL is the shared start of all an API's addresses, such as https://api.example.com/v1, and changing the version there is a common way APIs release breaking changes.
+
+Notice the method. The same address can do different things depending on whether you GET it (read), POST to it (create), PUT or PATCH it (update) or DELETE it (remove). The base URL is the shared start of all an API's addresses, such as https://api.example.com. A version such as /v1 usually follows it, and changing the version there is a common way APIs release breaking changes.
 
 ## Endpoint vs API: what is the difference?
 
-An API is the whole interface a service offers. The endpoint is one address inside it. One API usually has many endpoints, each with its own path and allowed methods. See [what is an API?](https://lowob.com/research/what-is-an-api/) for the bigger picture.
+An API is the whole interface a service offers, and the endpoint is one address inside it. One API usually has many endpoints, each with its own path and allowed methods. See [what is an API?](https://lowob.com/research/what-is-an-api/) for the bigger picture.
 
 ## How it came about
 
-No one invented the API endpoint. It grew out of web addresses (URIs) and HTTP. Roy Fielding's 2000 dissertation made "resource at an address" the core of REST, and OpenAPI later gave endpoints a standard way to be described. A service that offers many functions to outside programs needs a clear, predictable address for each one, so a caller can find and use it without human help.
+No one invented the API endpoint, which grew out of web addresses (URIs) and HTTP. Roy Fielding's 2000 dissertation made "resource at an address" the core of REST, and OpenAPI later gave endpoints a standard way to be described. If a service offers many functions to outside programs, it needs a clear, predictable address for each one, so a caller can find and use it without human help.
 
 | Date | Milestone | Source |
-|---|---|---|
+| --- | --- | --- |
 | 2000 | Fielding's dissertation treats web resources, each reachable at an address, as the core of REST | [Fielding dissertation](https://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm) |
 | Jan 2005 | IETF publishes RFC 3986, the generic syntax for URIs, the addresses endpoints use | [RFC 3986](https://www.rfc-editor.org/info/rfc3986) |
 | Jul 26, 2017 | OpenAPI 3.0.0 published: endpoints are listed as paths in a machine-readable description | [OpenAPI Specification repository](https://github.com/OAI/OpenAPI-Specification), tag 3.0.0 |
 | Jun 2022 | IETF publishes HTTP Semantics, RFC 9110, defining the methods endpoints accept | [RFC 9110](https://www.rfc-editor.org/info/rfc9110) |
-| Jul 28, 2026 | MCP 2026-07-28: each message is an HTTP POST to a single MCP endpoint, with Mcp-Method and Mcp-Name headers for routing | [MCP repository](https://github.com/modelcontextprotocol/modelcontextprotocol), 2026-07-28 transports page |
+| Jul 28, 2026 | MCP 2026-07-28: each message is an HTTP POST to a single MCP endpoint, with an Mcp-Method header on every request and Mcp-Name on calls that use a tool, resource or prompt | [MCP specification](https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/streamable-http), 2026-07-28 transports page |
 
-Where it stands today: most business APIs publish a base URL and a list of endpoints in OpenAPI. MCP changed the pattern, as the next section explains.
+Where things stand today, many business APIs publish a base URL and a list of endpoints, often in an OpenAPI file. MCP changed the pattern, as the next section explains.
 
 ## What is the one endpoint in MCP?
 
-A remote MCP server has a single endpoint. In the Streamable HTTP transport, each message is an HTTP POST to that one address, and the method and tool name travel in the Mcp-Method and Mcp-Name headers, so gateways can route and authorize without reading the body. A local stdio server has no address at all. See [remote vs local MCP servers](https://lowob.com/research/remote-vs-local-mcp-servers/), [MCP vs API integrations](https://lowob.com/research/mcp-vs-api-integrations/) and [what is the Model Context Protocol?](https://lowob.com/research/what-is-the-model-context-protocol/)
+A remote MCP server has a single endpoint. In the Streamable HTTP transport, each message is an HTTP POST to that one address, and the method and tool name travel in the Mcp-Method and Mcp-Name headers, so gateways can route and inspect requests without reading the body. A local stdio server has no address at all. See [remote vs local MCP servers](https://lowob.com/research/remote-vs-local-mcp-servers/), [MCP vs API integrations](https://lowob.com/research/mcp-vs-api-integrations/) and [what is the Model Context Protocol?](https://lowob.com/research/what-is-the-model-context-protocol/)
+
+This matters if you control access by address. With an ordinary API you can let an agent GET /v1/contacts and block DELETE on the same path, because the method and the path tell your gateway what's being asked. With MCP, reading a contact and deleting one both arrive as a POST to the same address, so a rule based on the URL lets both through or stops both.
+
+The rule has to look at the tool name in the Mcp-Name header instead. The [MCP specification](https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/streamable-http) makes that workable, because a server has to reject a request whose headers don't match its body. That check came with the 2026-07-28 version, and the spec says a gateway that sets policy on these headers should turn away older versions. So before you put an agent behind a gateway, list the tools it may call, block the rest by name, and ask the vendor which MCP version the server runs.
 
 ## How do you find an API's endpoints?
 
-In its documentation, or in its OpenAPI file if it publishes one. For each endpoint you plan to use, ask:
+You'll find them in its documentation, or in its OpenAPI file if it publishes one. For each endpoint you plan to use, ask:
 
 - What method does it take?
 - What goes in the path and what in the body?
@@ -89,13 +94,13 @@ In its documentation, or in its OpenAPI file if it publishes one. For each endpo
 
 ## What else does "endpoint" mean?
 
-Two unrelated meanings share the word. In IT security, an endpoint is a device such as a laptop, phone or server being protected (endpoint security, endpoint detection). That's what most people searching the word are after. Vendors also use "endpoint" for a single URL path, a base URL, or a model deployment ("inference endpoint"). When you route traffic to AI models through a gateway, you're sending it to model endpoints. See [what is an LLM gateway?](https://lowob.com/research/what-is-an-llm-gateway/) and [best LLM gateways](https://lowob.com/research/best-llm-gateways/)
+The word gets used in other ways too. In IT security, an endpoint is a device such as a laptop, phone or server being protected (endpoint security, endpoint detection), which has nothing to do with APIs. Vendors also use "endpoint" for a single URL path, a base URL, or a model deployment ("inference endpoint"), and those are all close to the API meaning. When you route traffic to AI models through a gateway, you're sending it to model endpoints. See [what is an LLM gateway?](https://lowob.com/research/what-is-an-llm-gateway/) and [best LLM gateways.](https://lowob.com/research/best-llm-gateways/)
 
-A webhook is related too. The URL that receives a webhook is an endpoint you provide to the sender. Endpoints can be private: many are reachable only inside a company network or with a key.
+A webhook is related too, since the URL that receives one is an endpoint you provide to the sender. Endpoints can also be private, and many are reachable only inside a company network or with a key.
 
-## What we'd do
+## What lowob would do
 
-Pick one system your team uses and list its three most-used endpoints, with the method and what each returns. It takes twenty minutes with the vendor's docs open, and it turns a vague "we have an API integration" into something you can review.
+Pick one system your team uses and list its three most-used endpoints, with the method and what each returns. It's a short job with the vendor's docs open, and it turns a vague "we have an API integration" into something you can actually review.
 
 ## Common questions
 
@@ -109,7 +114,7 @@ An API is the whole interface a service offers. An endpoint is one address insid
 
 ### Does MCP have endpoints?
 
-A remote MCP server has one. Each message is an HTTP POST to that single address. A local stdio server has no address.
+A remote MCP server has one, and each message is an HTTP POST to that single address. A local stdio server has no address.
 
 ### What is an endpoint in security?
 
@@ -127,25 +132,37 @@ Yes. Many endpoints are reachable only inside a company network or with a key.
 
 The URL that receives a webhook is an endpoint you provide.
 
+In this series · AI terms
+
+- [AI terms: plain-English definitions for AI, APIs and models](https://lowob.com/research/ai-terms/) Glossary hub
+
+## Next move
+
+Take the three endpoints you listed and the job you'd like an AI tool to do with them, and bring both to a call.
+
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=p5-what-is-an-endpoint) Starts with a free one-hour consultation.
+
 ## Sources
 
 - [Fielding, Architectural Styles and the Design of Network-based Software Architectures (2000)](https://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm)
 - [RFC 3986, URI generic syntax, rfc-editor.org](https://www.rfc-editor.org/info/rfc3986)
 - [RFC 9110, HTTP Semantics, rfc-editor.org](https://www.rfc-editor.org/info/rfc9110)
 - [OpenAPI Specification repository, tag 3.0.0](https://github.com/OAI/OpenAPI-Specification)
-- [Model Context Protocol specification repository, 2026-07-28 transports page](https://github.com/modelcontextprotocol/modelcontextprotocol)
+- [Model Context Protocol specification, 2026-07-28 Streamable HTTP transport page](https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/streamable-http)
 - Related on **lowob**: [MCP vs API integrations](https://lowob.com/research/mcp-vs-api-integrations/), [What is the Model Context Protocol?](https://lowob.com/research/what-is-the-model-context-protocol/)
 
-*Checked December 20, 2026. By the **lowob** RESEARCH.*
+Checked December 20, 2026, with the MCP details checked December 23, 2026. By **lowob** RESEARCH.
+
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** RESEARCH (2026). What Is an Endpoint?. **lowob**. Published December 20, 2026, updated December 24, 2026. [https://lowob.com/research/what-is-an-endpoint/](https://lowob.com/research/what-is-an-endpoint/)
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
 
 ## Changelog
 
+- December 24, 2026: Corrected the definition, since one endpoint can accept more than one method.
+- December 23, 2026: Added what MCP's single endpoint means for access rules, and corrected which MCP requests carry which headers.
 - December 20, 2026: First published.
-
-## Related research
-
-- [MCP vs API Integrations: What Changes and What Does Not](https://lowob.com/research/mcp-vs-api-integrations/)
-- [Remote vs local MCP servers: which to use, with a table](https://lowob.com/research/remote-vs-local-mcp-servers/)
-- [What Is an LLM Gateway?](https://lowob.com/research/what-is-an-llm-gateway/)
-- [What Is the Model Context Protocol (MCP)?](https://lowob.com/research/what-is-the-model-context-protocol/)
-- [Best LLM Gateways 2027: OpenRouter, LiteLLM, Cloudflare, Vercel, Kong, Prisma AIRS, TrueFoundry and Helicone Compared](https://lowob.com/research/best-llm-gateways/)

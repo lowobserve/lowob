@@ -4,12 +4,14 @@ PRODID:-//lowob//Ground Control//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:2027-06-05-raise-the-stakes-2027@lowob.com
-DTSTAMP:20261213T000000Z
-SEQUENCE:1
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
 SUMMARY:RAISE the STAKES 2027
-URL:https://lowob.com/research/ground-control/deadlines/#2027-06-05-raise-the-stakes-2027
-DESCRIPTION:RAISE 2027 runs Jul 6 to 8 in Paris. The competition page still shows the prior cycle\; 2027 deadline not yet posted.
+URL:https://lowob.com/research/ground-control/deadlines/#2027-06-05-raise-t
+ he-stakes-2027
+DESCRIPTION:RAISE Summit 2027 runs July 6 to 8\, 2027 in Paris. The site de
+ scribes RAISE the Stakes as reshaped\, with a Demo Day for Series A startu
+ ps on July 8\, 2027. No application deadline is published.
 END:VEVENT
 END:VCALENDAR

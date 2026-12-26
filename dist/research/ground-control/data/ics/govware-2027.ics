@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:GovWare Conference and Exhibition 2027
 BEGIN:VEVENT
 UID:govware-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271025
 DTEND;VALUE=DATE:20271028
 SUMMARY:GovWare Conference and Exhibition 2027
-LOCATION:Sands Expo and Convention Centre\, Singapore\, Singapore
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+LOCATION:Sands Expo and Convention Centre\, Singapore
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  govware.sg/\nDetails: https://lowob.com/research/ground-control/events/gov
  ware-2027/
 URL:https://lowob.com/research/ground-control/events/govware-2027/

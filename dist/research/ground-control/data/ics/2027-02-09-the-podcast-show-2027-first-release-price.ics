@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-02-09-the-podcast-show-2027-first-release-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:The Podcast Show 2027: first release price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-09-the-pod
+ cast-show-2027-first-release-price
+DESCRIPTION:Until February 9\, 2027: Silver GBP 65\, Gold Day GBP 105\, Gol
+ d 2 Day GBP 179 and Diamond GBP 415. Later prices are not published.
+END:VEVENT
+END:VCALENDAR

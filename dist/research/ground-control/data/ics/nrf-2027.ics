@@ -6,14 +6,14 @@ METHOD:PUBLISH
 X-WR-CALNAME:NRF 2027: Retail's Big Show
 BEGIN:VEVENT
 UID:nrf-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270113
 SUMMARY:NRF 2027: Retail's Big Show
 LOCATION:Jacob K. Javits Convention Center\, New York\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://nrf
- bigshow.nrf.com/\nDetails: https://lowob.com/research/ground-control/event
- s/nrf-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://nrfb
+ igshow.nrf.com/\nDetails: https://lowob.com/research/ground-control/events
+ /nrf-2027/
 URL:https://lowob.com/research/ground-control/events/nrf-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

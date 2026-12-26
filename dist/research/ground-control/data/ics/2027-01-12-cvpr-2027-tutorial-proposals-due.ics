@@ -4,11 +4,13 @@ PRODID:-//lowob//Ground Control//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:2027-01-12-cvpr-2027-tutorial-proposals-due@lowob.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-SUMMARY:CVPR 2027 (IEEE/CVF Conference on Computer Vision and Pattern Recognition): tutorial proposals due
-URL:https://lowob.com/research/ground-control/deadlines/#2027-01-12-cvpr-2027-tutorial-proposals-due
-DESCRIPTION:Event runs June 20 to 24\, 2027 in the United States.
+SUMMARY:CVPR 2027 (IEEE/CVF Conference on Computer Vision and Pattern Recog
+ nition): tutorial proposals due
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-12-cvpr-20
+ 27-tutorial-proposals-due
+DESCRIPTION:Event runs June 20 to 24\, 2027 in Seattle.
 END:VEVENT
 END:VCALENDAR

@@ -4,16 +4,12 @@ Source: https://lowob.com/research/ai-vendor-security-questionnaire/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-12-23
 Function: Strategy
 
-> Summary: The 50 questions buyers send AI vendors, with what a good answer looks like, mapped to CSA AICM, OWASP LLM Top 10 and NIST AI RMF. CSV download.
-
-<section id="answer">
+> Summary: 50 questions to ask an AI vendor before it touches your data, with what a good answer looks like, a 9-question short list and a CSV download.
 
 **An AI vendor security questionnaire is the list of questions a buyer sends before an AI product can touch its data.** This one has 50, grouped into nine topics: company and assurance, data handling, training, model providers, access, infrastructure, AI-specific threats, monitoring and governance. Each comes with what a good answer looks like.
-
-</section>
 
 **IN SHORT:** Buyers send AI vendors the usual security questions plus a layer that ordinary software never faced: does our data train your model, whose model is it, and what stops someone tricking it. If you buy, use the table to ask. If you sell, use it to write your answers before the questionnaire arrives.
 
@@ -21,36 +17,36 @@ For the day-one security pack and how agent vendors earn autonomy, see [The trus
 
 ## Key facts
 
-| | |
-|---|---|
+|  |  |
+| --- | --- |
 | Questions in this template | 50, in 9 topics |
-| Closest industry standard | CSA AI-CAIQ, built on the AI Controls Matrix (243 controls, 18 domains), released July 10, 2025 |
+| Closest industry standard | CSA AI-CAIQ, 320 questions built on the AI Controls Matrix. Version 1.1 has 247 controls in 18 domains ([CSA, July 14, 2026](https://cloudsecurityalliance.org/blog/2026/07/14/ai-controls-matrix-v1-1-strengthening-the-foundation-for-trustworthy-ai)). The first version came out July 10, 2025 |
 | AI threat reference | OWASP Top 10 for LLM Applications, 2026 edition (LLM01 Prompt Injection to LLM10 Improper Output Handling) |
-| Risk framework | NIST AI RMF 1.0, January 26, 2023; Generative AI Profile (NIST AI 600-1), July 26, 2024; voluntary; NIST says 1.0 is being revised |
+| Risk framework | NIST AI RMF 1.0, January 26, 2023; Generative AI Profile (NIST AI 600-1), July 26, 2024; voluntary; NIST published a draft of version 2.0 (now the SI RMF) on December 9, 2026 |
 | Baseline assurance | SOC 2 (AICPA criteria: security, availability, processing integrity, confidentiality, privacy) |
 | EU AI Act | In force August 1, 2024; general-purpose AI model rules from August 2, 2025; most other provisions from August 2, 2026; high-risk rules from December 2, 2027 (Annex III) and August 2, 2028 (Annex I) |
 | Download | Markdown and CSV, below |
 
-![Key numbers: 50, in 9 topics; CSA AI-CAIQ, built on the AI Controls Matrix (243 controls, 18 domains), released July 10, 2025; OWASP Top 10 for LLM Applications, 2026 edition (LLM01 Prompt Injection to LLM10 Improper Output Handling); NIST AI RMF 1.0, January 26, 2023; Generative AI Profile (NIST AI 600-1), July 26, 2024; voluntary](https://lowob.com/assets/research/visuals/ai-vendor-security-questionnaire-at-a-glance.svg)
+![Key facts on the template: 50 questions in nine topics, next to the references it draws on. CSA's AI Controls Matrix version 1.1 has 247 controls in 18 domains, the OWASP Top 10 for LLM Applications is the 2026 edition, and NIST AI RMF 1.0 is from January 2023.](https://lowob.com/assets/research/visuals/ai-vendor-security-questionnaire-at-a-glance.svg)
 
-*Chart: **lowob** RESEARCH. Source: the key facts in this piece.* [Link to this chart](#figure-1)
+*Chart:* ***lowob*** *RESEARCH. Source: the key facts in this piece.*
 
 ## Why do AI vendors get a different questionnaire?
 
-Because AI products move customer data in new ways. A prompt can contain a contract, a patient note or source code. It may go to a third-party model, get logged, get stored for a period, and in the worst case get used to train something. And the model itself can be attacked through its inputs.
+They get one because AI products move customer data in new ways. A prompt can contain a contract, a patient note or source code, and it may go to a third-party model, get logged, get stored for a period, and in the worst case get used to train something. The model itself can also be attacked through its inputs.
 
-OWASP describes prompt injection as inputs that change a model's behavior in ways nobody intended, and notes the malicious instruction can come indirectly, from a web page or file the model reads. No firewall rule stops that. So buyers ask about it directly.
+OWASP describes prompt injection as inputs that change a model's behavior in ways nobody intended, and notes the malicious instruction can come indirectly, from a web page or file the model reads. You can't count on a firewall rule to stop that, so buyers ask about it directly.
 
-The industry is converging on shared references. The Cloud Security Alliance's AI Controls Matrix maps its controls to ISO/IEC 42001, ISO 27001, NIST AI RMF and BSI AI C4, and its companion questionnaire, the AI-CAIQ, is designed both for self-assessment and for evaluating vendors.
+The industry has some shared references to work from now. The Cloud Security Alliance's AI Controls Matrix maps its controls to ISO/IEC 42001, ISO 27001, NIST AI RMF, the EU AI Act and BSI AIC4, and its companion questionnaire, the AI-CAIQ, is designed both for self-assessment and for evaluating vendors.
 
 ## The 50 questions
 
-Use the "good answer" column as the bar. A vendor that can answer every row this way, with documents to back it, will clear most security reviews.
+Use the "good answer" column as the bar. A vendor that can answer every row this way, with documents to back it, is well prepared for a security review.
 
 ### 1. Company and assurance
 
 | # | Question | What a good answer looks like |
-|---|---|---|
+| --- | --- | --- |
 | 1 | Do you have a current SOC 2 report or ISO 27001 certificate? | Yes, report dated within 12 months, shared under NDA. See [SOC 2 for AI vendors](https://lowob.com/research/soc-2-for-ai-vendors/). |
 | 2 | Is your AI system in scope of that audit? | Yes, the product and its model pipeline are named in scope. |
 | 3 | Do you hold or plan ISO/IEC 42001 certification? | A dated plan, or a clear reason it isn't needed yet. |
@@ -60,7 +56,7 @@ Use the "good answer" column as the bar. A vendor that can answer every row this
 ### 2. Data handling and retention
 
 | # | Question | What a good answer looks like |
-|---|---|---|
+| --- | --- | --- |
 | 6 | What customer data does the product collect, including prompts, files and outputs? | A data inventory by type, not "only what's needed." |
 | 7 | Where is data stored and processed, by region? | Named regions; a choice of region for regulated customers. |
 | 8 | How long do you retain prompts, outputs and logs? | A number of days per data type, and how deletion works. |
@@ -72,17 +68,17 @@ Use the "good answer" column as the bar. A vendor that can answer every row this
 ### 3. Model training and data use
 
 | # | Question | What a good answer looks like |
-|---|---|---|
+| --- | --- | --- |
 | 13 | Is our data used to train or fine-tune any model? | No by default, stated in the contract. A policy page can change without notice. |
 | 14 | Does that apply to every model provider you call? | Yes, with each provider's terms cited. |
 | 15 | Do you use our data to improve the product in other ways (evals, analytics)? | Described plainly, with an opt-out. |
-| 16 | If we fine-tune a model, who owns it and who can use it? | We do; it is never served to anyone else. |
+| 16 | If we fine-tune a model, who owns it and who can use it? | The customer owns it, and it's never served to anyone else. |
 | 17 | How is feedback (thumbs up or down) handled? | Treated as customer data under the same terms. |
 
 ### 4. Model providers and supply chain
 
 | # | Question | What a good answer looks like |
-|---|---|---|
+| --- | --- | --- |
 | 18 | Which foundation models and providers do you use? | A named list, kept current, with notice before changes. |
 | 19 | Are model providers listed as subprocessors? | Yes, in the subprocessor list with locations. |
 | 20 | Do you host any open-weight models yourself? | Named models, where they run, how they were sourced. |
@@ -92,7 +88,7 @@ Use the "good answer" column as the bar. A vendor that can answer every row this
 ### 5. Access and identity
 
 | # | Question | What a good answer looks like |
-|---|---|---|
+| --- | --- | --- |
 | 23 | Do you support SSO and SCIM provisioning? | Yes, on the plan we're buying. |
 | 24 | Does the AI respect our existing permissions when it retrieves data? | Yes: users only see answers built from data they can already access. |
 | 25 | How is staff access to production controlled? | Least privilege, MFA, just-in-time access, logged and reviewed. |
@@ -102,7 +98,7 @@ Use the "good answer" column as the bar. A vendor that can answer every row this
 ### 6. Infrastructure and encryption
 
 | # | Question | What a good answer looks like |
-|---|---|---|
+| --- | --- | --- |
 | 28 | How is data encrypted at rest and in transit? | Named standards (for example AES-256 at rest, TLS 1.2 or higher in transit). |
 | 29 | Do you support customer-managed keys? | Yes, or a dated plan. |
 | 30 | Where does the infrastructure run? | Named cloud providers and regions. |
@@ -112,7 +108,7 @@ Use the "good answer" column as the bar. A vendor that can answer every row this
 ### 7. AI-specific threats
 
 | # | Question | What a good answer looks like |
-|---|---|---|
+| --- | --- | --- |
 | 33 | How do you defend against direct and indirect prompt injection? | Layered controls mapped to OWASP LLM01: input and output filtering, least privilege, segregated external content. |
 | 34 | Can content the AI reads (web pages, emails, files) trigger actions? | Not without checks; external content is marked and treated as untrusted. |
 | 35 | Which actions can the AI take on its own? | A list, with high-risk actions needing human approval (OWASP LLM03, Excessive Agency). |
@@ -125,7 +121,7 @@ Use the "good answer" column as the bar. A vendor that can answer every row this
 ### 8. Monitoring, logging and incidents
 
 | # | Question | What a good answer looks like |
-|---|---|---|
+| --- | --- | --- |
 | 41 | What do you log about AI use, and can we export it? | Prompts, actions and admin changes, exportable to our security tools. |
 | 42 | How do you detect abuse or unusual model behavior? | Named monitoring, with alert thresholds. |
 | 43 | What is your incident notification time? | A contractual number of hours. |
@@ -135,7 +131,7 @@ Use the "good answer" column as the bar. A vendor that can answer every row this
 ### 9. Governance, transparency and regulation
 
 | # | Question | What a good answer looks like |
-|---|---|---|
+| --- | --- | --- |
 | 46 | Do you follow a recognized AI risk framework? | Yes, named (NIST AI RMF, ISO/IEC 42001), with how it's applied. |
 | 47 | How do you classify the product under the EU AI Act? | A stated classification and the obligations that follow. |
 | 48 | Do you tell users when they're interacting with AI or seeing AI output? | Yes, in the interface. |
@@ -144,20 +140,20 @@ Use the "good answer" column as the bar. A vendor that can answer every row this
 
 ## What does a good answer look like in practice?
 
-Specific, dated and backed by a document. Compare two answers to question 13.
+A good answer is specific, dated and backed by a document. Here are two answers to question 13 side by side.
 
 | Weak answer | Strong answer |
-|---|---|
+| --- | --- |
 | "We take data privacy very seriously and only use data as needed." | "No. Customer data is not used to train or fine-tune models. This is in section 7.2 of our terms, and our model providers' terms prohibit it too (links attached)." |
 
-Some providers publish exactly this kind of statement. OpenAI's enterprise privacy page, for example, says it doesn't use business data for training by default, retains API inputs and outputs for up to 30 days unless an exception applies, and offers zero data retention for eligible endpoints. A vendor building on any provider should be able to point to the equivalent.
+Some providers publish exactly this kind of statement. OpenAI's enterprise privacy page, for example, says it doesn't use business data for training by default, may keep API inputs and outputs for up to 30 days with some exceptions, and offers zero data retention on eligible endpoints to customers with a qualifying use case. A vendor building on any provider should be able to point to the equivalent.
 
 ## How should you run the questionnaire?
 
 If you're buying:
 
 - [ ] Send a short list first (questions 1, 6, 8, 13, 14, 18, 24, 33, 35), and the full 50 only to finalists.
-- [ ] Ask for documents, not adjectives: reports, contract clauses, subprocessor lists.
+- [ ] Ask to see the actual reports, contract clauses and subprocessor lists, rather than settling for adjectives.
 - [ ] Score each answer: documented, stated, or missing.
 - [ ] Put the answers that matter (training, retention, notice) into the contract.
 
@@ -170,15 +166,15 @@ If you're selling:
 
 ## Worked example: scoring a vendor
 
-Illustrative. A buyer scores three vendors on the 9-question short list: 2 points for a documented answer, 1 for a stated answer with no document, 0 for missing.
+This example is illustrative. A buyer scores three vendors on the 9-question short list, giving 2 points for a documented answer, 1 for a stated answer with no document and 0 for a missing one.
 
 | Vendor | Documented | Stated | Missing | Score (out of 18) |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | A | 8 | 1 | 0 | 17 |
 | B | 4 | 4 | 1 | 12 |
 | C | 2 | 3 | 4 | 7 |
 
-Vendor C may have the best demo. It's not going to clear security in this quarter, and a buyer should plan around that.
+Vendor C may have the best demo, but with four of nine answers missing it isn't ready for a security review, so a buyer should plan for a delay or start with A.
 
 ## Download
 
@@ -186,13 +182,13 @@ Vendor C may have the best demo. It's not going to clear security in this quarte
 
 Copy the tables above, or use the Markdown and CSV downloads on this page. The CSV uses these columns:
 
-```csv
-id,topic,question,good_answer,framework_reference
-13,Model training and data use,Is our data used to train or fine-tune any model?,"No by default, stated in the contract",CSA AICM
-33,AI-specific threats,How do you defend against direct and indirect prompt injection?,"Layered controls: filtering, least privilege, segregated external content",OWASP LLM01:2026
+```
+section,number,question,what_a_good_answer_looks_like
+3. Model training and data use,13,Is our data used to train or fine-tune any model?,"No by default, stated in the contract. A policy page can change without notice."
+7. AI-specific threats,33,How do you defend against direct and indirect prompt injection?,"Layered controls mapped to OWASP LLM01: input and output filtering, least privilege, segregated external content."
 ```
 
-## What **lowob** would do
+## What lowob would do
 
 1. If you sell AI: answer all 50 this week in a shared doc, marking each documented, stated or missing.
 2. Turn every "missing" into a ticket with an owner.
@@ -212,42 +208,33 @@ The standard questions still apply. AI adds questions about where prompts and ou
 
 ### Is there a standard AI security questionnaire?
 
-The closest is the Cloud Security Alliance's AI-CAIQ, a self-assessment questionnaire built on its AI Controls Matrix of 243 controls across 18 domains. Many buyers still send their own list, often adapted from it.
+The closest is the Cloud Security Alliance's AI-CAIQ, a 320-question self-assessment built on its AI Controls Matrix, which has 247 controls across 18 domains in [version 1.1](https://cloudsecurityalliance.org/blog/2026/07/14/ai-controls-matrix-v1-1-strengthening-the-foundation-for-trustworthy-ai). A buyer can still send a shorter list of its own, like the 50 here.
 
 ### What's the most important question for an AI vendor?
 
-Whether customer data is used to train models, and where that is written down. A good answer is no by default, stated in the contract, and true for every model provider the vendor calls too.
+It's whether customer data is used to train models, and where that's written down. A good answer is no by default, stated in the contract, and true for every model provider the vendor calls too.
 
 ### Do AI vendors need SOC 2?
 
-Most enterprise buyers expect a SOC 2 report or ISO 27001 certificate before a security review gets far. It doesn't cover AI-specific risks on its own, so expect the AI questions on top.
+Many enterprise buyers ask for a SOC 2 report or ISO 27001 certificate early in a security review, so it helps to have one. It doesn't cover AI-specific risks on its own, so expect the AI questions on top.
 
 ### How long should a vendor take to answer?
 
-A prepared vendor answers a 50-question list in a few days, because most answers already sit in a trust center or security pack. Weeks of silence usually means the answers don't exist yet.
+There's no standard turnaround. In **lowob**'s view, a prepared vendor can answer in a few days, because most answers already sit in a trust center or security pack.
 
 ### Does the EU AI Act change vendor questionnaires?
 
-Yes, for anyone selling into the EU. Buyers increasingly ask how a vendor classifies its system under the Act and what it does to meet the obligations that apply, such as the general-purpose AI model rules in force since August 2, 2025.
+Yes, for anyone selling into the EU. A buyer there has reason to ask how a vendor classifies its system under the Act and what it does to meet the obligations that apply, such as the general-purpose AI model rules in force since August 2, 2025.
 
 ### Which OWASP list should AI vendors map to?
 
-The 2026 edition of the OWASP Top 10 for LLM Applications. Prompt injection is still LLM01, and Excessive Agency moved up to LLM03. If your answers cite 2025 IDs, update them, because several numbers changed.
-
-On the calendar · **groundcontrol**
-
-- Dec 2, 2026 [EU AI Act: new prohibitions and synthetic-content marking apply](https://lowob.com/research/ground-control/regulation/#2-december-2026-under-regulation-eu-2026-1744-article) Rule
-- Jan 1, 2027 [Colorado automated decision-making law takes effect](https://lowob.com/research/ground-control/regulation/#1-january-2027-colorado-s-automated-decision-making-tec) Rule
-
-[See every date →](https://lowob.com/research/ground-control/)
+Map to the 2026 edition of the OWASP Top 10 for LLM Applications. Prompt injection is still LLM01, and Excessive Agency moved up to LLM03. Several numbers changed, so if your answers cite 2025 IDs, update them.
 
 ## Next move
 
 Answer questions 13, 14 and 33 in writing today. If any takes more than ten minutes, start there, then read [SOC 2 for AI vendors](https://lowob.com/research/soc-2-for-ai-vendors/) for the audit side.
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article) Starts with a free one-hour consultation. [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -262,8 +249,31 @@ Answer questions 13, 14 and 33 in writing today. If any takes more than ten minu
 - [EU AI Act implementation timeline (artificialintelligenceact.eu)](https://artificialintelligenceact.eu/implementation-timeline/)
 - [OpenAI: enterprise privacy (example of published data terms)](https://openai.com/enterprise-privacy/)
 
-*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
+Last checked November 28, 2026. The OWASP numbers, the CSA matrix and OpenAI's terms were rechecked December 23, 2026. Written by **lowob** RESEARCH.
+
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** RESEARCH (2026). AI Vendor Security Questionnaire Template: 50 Questions and What a Good Answer Looks Like. **lowob**. Published November 29, 2026, updated December 23, 2026. [https://lowob.com/research/ai-vendor-security-questionnaire/](https://lowob.com/research/ai-vendor-security-questionnaire/)
+
+BibTeX
+
+```
+@online{lowob2026aivendorsecurityquestion,
+  author  = {{lowob RESEARCH}},
+  title   = {AI Vendor Security Questionnaire Template: 50 Questions and What a Good Answer Looks Like},
+  organization = {lowob},
+  date    = {2026-11-29},
+  urldate = {2026-12-08},
+  url     = {https://lowob.com/research/ai-vendor-security-questionnaire/}
+}
+```
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
 
 ## Changelog
 
+- December 23, 2026: Made clear in question 16 that the customer should own a model fine-tuned on its data.
+- December 23, 2026: Updated the Cloud Security Alliance figures to version 1.1 of its AI Controls Matrix and added the condition on OpenAI's zero data retention.
 - Nov 29, 2026: First published.

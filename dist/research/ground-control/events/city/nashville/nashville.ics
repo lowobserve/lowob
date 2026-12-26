@@ -6,26 +6,26 @@ METHOD:PUBLISH
 X-WR-CALNAME:groundcontrol events in Nashville\, 2027
 BEGIN:VEVENT
 UID:subsummit-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270621
 DTEND;VALUE=DATE:20270624
 SUMMARY:SubSummit 2027
-LOCATION:Nashville\, TN\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://sub
- summit.com/\nDetails: https://lowob.com/research/ground-control/events/sub
- summit-2027/
+LOCATION:Music City Center\, Nashville\, TN\, United States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://annu
+ al.subsummit.com/\nDetails: https://lowob.com/research/ground-control/even
+ ts/subsummit-2027/
 URL:https://lowob.com/research/ground-control/events/subsummit-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bitcoin-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270718
 SUMMARY:Bitcoin 2027
 LOCATION:Music City Center\, Nashville\, TN\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://conf
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://conf
  erence.b.tc/\nDetails: https://lowob.com/research/ground-control/events/bi
  tcoin-2027/
 URL:https://lowob.com/research/ground-control/events/bitcoin-2027/
@@ -34,11 +34,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shoptalk-fall-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271005
 DTEND;VALUE=DATE:20271008
 SUMMARY:Shoptalk Fall 2027
-LOCATION:Nashville\, TN\, United States
+LOCATION:United States (Nashville expected\, not confirmed)
 DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://fall
  .shoptalk.com/\nDetails: https://lowob.com/research/ground-control/events/
  shoptalk-fall-2027/
@@ -48,12 +48,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:customer-contact-week-nashville-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271020
 DTEND;VALUE=DATE:20271023
 SUMMARY:Customer Contact Week Nashville 2027
 LOCATION:Music City Center\, Nashville\, TN\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  customermanagementpractice.com/cmp-events/ccw/nashville/\nDetails: https:/
  /lowob.com/research/ground-control/events/customer-contact-week-nashville-
  2027/
@@ -64,12 +64,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vidcon-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271102
 DTEND;VALUE=DATE:20271105
 SUMMARY:VidCon 2027
 LOCATION:Nashville\, TN\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  vidcon.com/\nDetails: https://lowob.com/research/ground-control/events/vid
  con-2027/
 URL:https://lowob.com/research/ground-control/events/vidcon-2027/
@@ -77,13 +77,28 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:content-marketing-world-2027@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271105
+SUMMARY:Content Marketing World 2027
+LOCATION:Nashville\, TN\, United States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ contentmarketingworld.com/\nDetails: https://lowob.com/research/ground-con
+ trol/events/content-marketing-world-2027/
+URL:https://lowob.com/research/ground-control/events/content-marketing-worl
+ d-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ana-masters-of-advertising-law-conference-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271115
 DTEND;VALUE=DATE:20271118
 SUMMARY:ANA Masters of Advertising Law Conference 2027
 LOCATION:Omni Nashville Hotel\, Nashville\, TN\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  ana.net/conference/show/id/BAALAW-NOV27\nDetails: https://lowob.com/resear
  ch/ground-control/events/ana-masters-of-advertising-law-conference-2027/
 URL:https://lowob.com/research/ground-control/events/ana-masters-of-adverti

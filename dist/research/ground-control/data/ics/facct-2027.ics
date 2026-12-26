@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:ACM FAccT 2027
 BEGIN:VEVENT
 UID:facct-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270621
 DTEND;VALUE=DATE:20270625
 SUMMARY:ACM FAccT 2027
 LOCATION:Hilton Porto Gaia\, Vila Nova de Gaia\, Portugal
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://facc
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://facc
  tconference.org/2027/\nDetails: https://lowob.com/research/ground-control/
  events/facct-2027/
 URL:https://lowob.com/research/ground-control/events/facct-2027/

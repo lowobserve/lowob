@@ -405,7 +405,7 @@ function setMode(m){const o=A,B={find:m},c=CARRY[m]||{},mk={'media-commerce-cons
 function claim(name,kind,fact){let facts=[];const t=recs().find(t=>(t.n||t.name)==name);if(kind=='fact')facts=[fact];else if(kind=='tool'&&t)facts=needAny(t);else if(kind=='listed')facts=['What it does, in one sentence','Its plans and prices','Where it works','Who it suits, and who it doesn’t'];
  trk('match_claim_started',{id:slug(name),fields:facts.length});W='vendor';FD.vendor={name,mail:FD.vendor.mail||'',claim:slug(name),ck:kind,facts:facts.length?(kind=='fact'?'':'Still missing:\n')+facts.map(f=>'- '+f+': ').join('\n'):''};ff();$('#data').scrollIntoView();const f=$(facts.length?'#f-facts':'#f-mail');f.focus({preventScroll:true});if(facts.length)try{f.setSelectionRange(f.value.length,f.value.length)}catch(e){}}
 const ans=()=>{if(!seen){seen=1;trk('match_finished',{mode:A.find})}more=0};
-function setNum(id,raw){const v=id=='people'?parseInt(raw,10):id=='rival'?String(raw).replace(/[<>"&]/g,'').trim().slice(0,40):L.amount(raw);if(v==null||v===''||(typeof v=='number'&&!(v>=0))||(id=='people'&&!(v>0)))return false;A[id]=v;return true}
+function setNum(id,raw){const v=id=='people'?parseInt(String(raw).replace(/,/g,''),10):id=='rival'?String(raw).replace(/[<>"&]/g,'').trim().slice(0,40):L.amount(raw);if(v==null||v===''||(typeof v=='number'&&!(v>=0))||(id=='people'&&!(v>0)))return false;A[id]=v;return true}
 root.addEventListener('click',e=>{const a=e.target.closest('a[data-hash]');if(a){e.preventDefault();go(a.getAttribute('href'));$('#match').scrollIntoView();return}
  const b=e.target.closest('button');if(!b)return;const d=b.dataset;
  if(d.close){const g=$('#cmpd');if(g&&g.close)g.close();else if(g)g.removeAttribute('open');return}

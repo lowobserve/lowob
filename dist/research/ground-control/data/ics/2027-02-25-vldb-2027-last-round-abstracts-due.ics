@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-02-25-vldb-2027-last-round-abstracts-due@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:VLDB 2027: last research round abstracts due
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-25-vldb-20
+ 27-last-round-abstracts-due
+DESCRIPTION:Abstracts for the last research round listed are due February 2
+ 5\, 2027. Papers follow on March 1.
+END:VEVENT
+END:VCALENDAR

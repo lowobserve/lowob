@@ -423,10 +423,11 @@
     BGsrc = tools || jobs; return BG;
   }
   function parse(text, jobs, tools) {
-    var s = ' ' + String(text || '').toLowerCase().replace(/(\d),(\d{3})/g, '$1$2').replace(/[’']/g, "'") + ' ', m, o = { text: text };
+    var s = ' ' + String(text || '').toLowerCase().replace(/(\d),(?=\d{3}(?!\d))/g, '$1').replace(/[’']/g, "'") + ' ', m, o = { text: text };
     if ((m = /(\d+) (?:seats?|users?|logins?|people will (?:use|log in))\b/.exec(s))) o.users = +m[1];
     if ((m = /(\d+)[- ]?(?:people|person|persons|staff|employees|of us|reps?|mods?|moderators?|agents|member)\b/.exec(s)) || (m = /team of (\d+)/.exec(s)) || (m = /family of (\d+)/.exec(s))) o.people = +m[1];
     else if (o.users != null) o.people = o.users;
+    if (o.people === 0) delete o.people; if (o.users === 0) delete o.users;
     else if (/\b(just me|solo|on my own|by myself|freelancer?|one.person|indie|i'm a creator)\b/.test(s)) o.people = 1;
     if ((m = /\$ ?(\d+(?:\.\d+)?)( ?k)?\b/.exec(s)) || (m = /(?:under|below|up to|budget of|max|less than) (\d+(?:\.\d+)?)( ?k)? ?(?:dollars|usd|a month|\/mo|per month)/.exec(s))) {
       o.budget = Math.round(m[1] * (m[2] ? 1000 : 1) / (/\b(a|per) year|yearly|annual|\/yr/.test(s) ? 12 : 1));
@@ -445,6 +446,7 @@
     // job: each word scores by how rare it is across jobs (so "track" counts less than "notetaker"); phrases add 3
     var s2 = s.replace(/\bsingle sign.?on\b|\bsso\b/g, ' ').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ');
     var toks = s2.split(' ').filter(function (x) { return x.length > 1 && STOP.indexOf(x) < 0; });
+    if (o.budget != null) toks = toks.filter(function (x) { return x !== 'budget'; }); /* "budget of $300" says what you can spend, not that the job is budgeting */
     var B = bags(jobs, tools), sc = [];
     var FILL = 'month year under over budget person persons people team teams must need needs want wants cheap cheapest small large company startup growing free price prices cost costs using used work works working find found help with without someone something anything everything sure able also into able about around'.split(' ');
     var chw = Object.keys(WORKS).concat(['microsoft', 'google', 'workspace']);
@@ -472,7 +474,7 @@
       named.forEach(function (t) { var id = t.jobs && t.jobs[0] && t.jobs[0].id; if (!id) return; var hit = sc.filter(function (x) { return x[0] === id; })[0]; if (hit) hit[1] += 8; else sc.push([id, 8]); });
     }
     // support intent ("support", "tickets", "answer customers", "help desk") outranks channel words like instagram or email: those say where, not what
-    if (jobs && jobs.support && /\b((customer|client|ai|tech|technical|live|chat|email|our|my|answer|handle|automate|for) support|support (agents?|team|inbox|tickets?|bots?|chatbot|requests?|emails?|desk|queue)|tickets?|help ?desk|(answer|answering|reply to|replying to|respond to) (our |my |the )?(customers?|clients?|buyers?|shoppers?))\b/.test(s2)) {
+    if (jobs && jobs.support && /^ support for\b|\b((customer|client|ai|tech|technical|live|chat|email|our|my|answer|handle|automate|for) support|support (agents?|team|inbox|tickets?|bots?|chatbot|requests?|emails?|desk|queue|tools?|software|apps?|platforms?|systems?)|tickets?|help ?desk|(answer|answering|reply to|replying to|respond to) (our |my |the )?(customers?|clients?|buyers?|shoppers?))\b/.test(s2)) {
       var top = sc.reduce(function (m, x) { return Math.max(m, x[1]); }, 0), sh = sc.filter(function (x) { return x[0] === 'support'; })[0];
       if (sh) sh[1] = Math.max(sh[1], top) + 2; else sc.push(['support', Math.max(top, 3) + 2]);
     }

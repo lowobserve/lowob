@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-02-20-b2b-marketing-exchange-west-2027-standard-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:B2B Marketing Exchange (B2BMX) West 2027: standard price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-20-b2b-mar
+ keting-exchange-west-2027-standard-price
+DESCRIPTION:The All-Access Pass is USD 1\,895 from January 21 to February 2
+ 0\, 2027\, and USD 2\,095 on site.
+END:VEVENT
+END:VCALENDAR

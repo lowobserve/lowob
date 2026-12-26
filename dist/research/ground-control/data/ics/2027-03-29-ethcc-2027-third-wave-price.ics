@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-03-29-ethcc-2027-third-wave-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:EthCC[10] (Ethereum Community Conference 2027): third-wave price en
+ ds
+URL:https://lowob.com/research/ground-control/deadlines/#2027-03-29-ethcc-2
+ 027-third-wave-price
+DESCRIPTION:The Full Pass is EUR 750 from February 1 to March 29\, 2027\, t
+ hen EUR 990.
+END:VEVENT
+END:VCALENDAR

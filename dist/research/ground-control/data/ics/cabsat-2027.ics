@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:CABSAT 2027
 BEGIN:VEVENT
 UID:cabsat-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270702
 SUMMARY:CABSAT 2027
 LOCATION:Expo City Dubai\, Dubai\, United Arab Emirates
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  cabsat.com/\nDetails: https://lowob.com/research/ground-control/events/cab
  sat-2027/
 URL:https://lowob.com/research/ground-control/events/cabsat-2027/

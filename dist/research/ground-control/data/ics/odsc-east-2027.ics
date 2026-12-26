@@ -6,14 +6,15 @@ METHOD:PUBLISH
 X-WR-CALNAME:ODSC East 2027
 BEGIN:VEVENT
 UID:odsc-east-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270513
 SUMMARY:ODSC East 2027
-LOCATION:Boston\, MA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://odsc
- .ai/\nDetails: https://lowob.com/research/ground-control/events/odsc-east-
- 2027/
+LOCATION:Boston Convention and Exhibition Center (BCEC)\, Boston\, MA\, Uni
+ ted States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://odsc
+ .ai/east\nDetails: https://lowob.com/research/ground-control/events/odsc-e
+ ast-2027/
 URL:https://lowob.com/research/ground-control/events/odsc-east-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

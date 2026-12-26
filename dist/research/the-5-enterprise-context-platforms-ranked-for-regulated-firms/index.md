@@ -4,31 +4,27 @@ Source: https://lowob.com/research/the-5-enterprise-context-platforms-ranked-for
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-23
-Updated: 2026-12-14
+Updated: 2026-12-23
 Function: Strategy
 
 > Summary: Glean, Microsoft Work IQ, Google Gemini Enterprise, Writer and Dust ranked for regulated firms on permissions, audit trails and the ability to leave.
 
-*[The Build Order](https://lowob.com/research/#the-build-order) · The context layer*
+For a regulated firm, Glean ranks first of the five, because it has the strongest evidence of real use, with $300 million in annual recurring revenue announced in May 2026, and it checks permissions at query time. Microsoft Work IQ, Google Gemini Enterprise, Writer's Enterprise Brain and Dust follow. Many vendors now call this layer an "enterprise brain", but what they mostly sell is a context layer that connects a firm's documents, data and permissions to its AI agents. So the questions that decide it are whether permissions follow the user, whether you can reconstruct what an agent saw and did, and whether you can leave with your context intact.
 
-<section id="answer">
-
-Every vendor now calls this layer an "enterprise brain". What they actually sell is memory, meaning and governance: a context layer that connects a firm's documents, data and permissions to its AI agents. For a regulated firm the deciding questions are whether permissions follow the user, whether you can reconstruct what an agent saw and did, and whether you can leave with your context intact. Glean ranks first on evidence of real use across vendors, followed by Microsoft Work IQ, Google Gemini Enterprise, Writer's Enterprise Brain and Dust.
-
-</section>
-
-The explainer on [what an enterprise brain is](https://lowob.com/research/company-brain/01-what-a-company-brain-is/) sets out **lowob**'s view: the brain is a loop that runs across tools, and no single product is the brain. The context layer is the wiring in that loop. **lowob**'s advice is to rent the wiring and own the record, which makes exit the first test of any vendor here, ahead of features. The flagship piece [The enterprise brain is a record, not a mind](https://lowob.com/research/company-brain/13-capturing-reasoning/) makes the full argument.
+The explainer on [what an enterprise brain is](https://lowob.com/research/company-brain/01-what-a-company-brain-is/) sets out **lowob**'s view, which is that the brain is a loop running across tools and no single product is the brain. The context layer is the wiring in that loop, and **lowob**'s advice is to rent the wiring and own the record, so test whether you can get your record out before you compare features. The flagship piece [The enterprise brain is a record, not a mind](https://lowob.com/research/company-brain/13-capturing-reasoning/) makes the full argument.
 
 ## How the list was ranked
 
 | Criterion | Weight | Why it matters |
-|---|---|---|
-| Governance and permissions | 30% | Over-permissioning, not the model, is the largest real exposure in deployed copilots. |
+| --- | --- | --- |
+| Governance and permissions | 30% | Over-shared files are a major exposure once copilots are live. |
 | Evidence of real use | 25% | Weekly use and revenue. Seats sold and agents registered say little. |
 | Auditability | 25% | Supervisors now expect the full chain of automated activity to be reconstructable. |
 | Portability | 20% | Whether your context and decision history survive a change of vendor. |
 
-The permissions criterion carries the most weight because of how these products work. Microsoft's own documentation states that Copilot "only surfaces organizational data to which individual users have at least view permissions", and tells customers to use the permission models in services such as SharePoint to make sure the right people have the right access. That is the correct design, and it means the agent is exactly as safe as the permissions underneath it. A folder shared too widely five years ago becomes an answer today. The explainer on [permission-aware retrieval](https://lowob.com/research/what-is-permission-aware-retrieval/) covers what to check.
+The permissions criterion carries the most weight because of how these products work. Microsoft's own documentation states that Copilot "only surfaces organizational data to which individual users have at least view permissions", and tells customers to use the permission models in services such as SharePoint to make sure the right people have the right access. That's the correct design, but it means the agent is exactly as safe as the permissions underneath it, and a folder shared too widely five years ago becomes an answer today. The explainer on [permission-aware retrieval](https://lowob.com/research/what-is-permission-aware-retrieval/) covers what to check.
+
+Portability is 20% of the weight, but the entries below don't compare the five on it, because this page has no tested export from any of them. Treat that part as yours to settle, and ask for the export in the vendor questions further down before you go by the order here.
 
 ## The list
 
@@ -36,7 +32,7 @@ The permissions criterion carries the most weight because of how these products 
 
 **Best for:** firms running more than one productivity suite, or that want a context layer independent of their suite vendor.
 
-**Why it ranks first:** the strongest evidence of real use among independents. Glean announced $300 million in annual recurring revenue on May 28, 2026, 15 months after reaching $100 million. It says more than 85% of customers use it across five or more departments and that it holds a 45% ratio of weekly daily active to weekly monthly active users. Its site lists more than 275 connectors, and its platform now centers on a model hub and an MCP gateway, so it sits across vendors rather than inside one. Its developer documentation is specific on permissions: a document "is only returned to a user who is allowed to see it", checked at query time against allowed users and groups that should mirror the source system.
+**Why it ranks first:** the strongest evidence of real use among independents. Glean announced $300 million in annual recurring revenue on May 28, 2026, 15 months after reaching $100 million. It says more than 85% of customers use it across five or more departments and that its ratio of daily to monthly active users, measured weekly, is 45%. Its site lists more than 275 connectors, and its platform now centers on a model hub and an MCP gateway, so it sits across vendors rather than inside one. Its developer documentation is specific on permissions: a document "is only returned to a user who is allowed to see it", checked at query time against allowed users and groups that should mirror the source system.
 
 **Watch out for:** its claim that its context beats raw MCP tool access comes from its own benchmark, in which Glean says it was preferred about 2.5 times as often as off-the-shelf MCP tools, which used about 30% more tokens. A reported $7.2 billion valuation was not confirmed from a primary source.
 
@@ -60,7 +56,7 @@ The permissions criterion carries the most weight because of how these products 
 
 **Best for:** firms on Google Workspace, or those wanting the most complete memory design.
 
-**Why it ranks here:** the October 8 launch maps most closely to how memory research describes the problem. The Gemini agent uses four memory types: session, semantic, procedural and episodic. A Knowledge Catalog maps business terms to metrics from connected data, so every agent uses "net margin" the same way. An Agent Gateway acts as what Google calls "an AI network firewall", and persistent coworker agents get their own Workspace identity, email, calendar and storage, so their actions are not logged as a human user's. Google says nearly 90% of the Fortune 100 use Gemini Enterprise.
+**Why it ranks here:** the October 8 launch maps most closely to how memory research describes the problem, since the Gemini agent uses four memory types: session, semantic, procedural and episodic. A Knowledge Catalog maps business terms to metrics from connected data, so every agent uses "net margin" the same way. An Agent Gateway acts as what Google calls "an AI network firewall", and persistent coworker agents get their own Workspace identity, email, calendar and storage, so their actions aren't logged as a human user's. Google says nearly 90% of the Fortune 100 use Gemini Enterprise.
 
 **Watch out for:** it is weeks old. Futurum's analyst noted that "Google gave few general availability dates", and no independent production evaluation exists yet. The Fortune 100 figure is Google's own.
 
@@ -84,34 +80,32 @@ The permissions criterion carries the most weight because of how these products 
 
 **Best for:** mid-sized firms wanting shared, multiplayer agents quickly.
 
-**Why it ranks here:** Dust has built its position on shared agents that teams create and use together, and reports high engagement among mid-sized customers. It suits firms that want agents in use within weeks rather than a platform program.
+**Why it ranks here:** Dust has built its position on shared agents that teams create and use together, and it suits firms that want agents in use within weeks rather than a platform program.
 
-**Watch out for:** fewer of the governance and audit features a large regulated firm will need. Dust's usage and funding figures are self-reported, so treat this placement as provisional.
+**Watch out for:** governance depth. Dust lists audit logs and SCIM provisioning only on its Enterprise plan ([Dust pricing](https://dust.tt/home/pricing)), and its wider governance features weren't verified for this list. Its usage and funding figures are self-reported, so treat this placement as provisional.
 
-**Pricing:** Not published here; see Dust's pricing page.
+**Pricing:** Pro seats at €30 a month (€24 billed yearly) and Max at €150, excluding VAT; Enterprise by quote.
 
 **What would change its rank:** a large regulated reference customer, or verified usage figures.
 
 ## Side by side
 
-| | Glean | Microsoft Work IQ | Google Gemini Enterprise | Writer | Dust |
-|---|---|---|---|---|---|
+|  | Glean | Microsoft Work IQ | Google Gemini Enterprise | Writer | Dust |
+| --- | --- | --- | --- | --- | --- |
 | Position | Independent, cross-suite | Inside Microsoft 365 | Inside Google Workspace and Cloud | Single-vendor governed AI | Mid-market shared agents |
-| Permissions | Checked at query time against source ACLs | Every request runs as a named user | Agent Gateway; coworker agents with own identity | Governed layer, details not public | Not verified this month |
+| Permissions | Checked at query time against source ACLs | Every request runs as a named user | Agent Gateway; coworker agents with own identity | Governed layer, details not public | Not verified |
 | Agent protocols | MCP gateway | MCP and A2A | Gateway for agents | Not verified | Not verified |
-| Evidence of use | $300m ARR; 45% weekly active ratio | 40m agents claimed; "agent" not defined | "Nearly 90%" of Fortune 100, Google's figure | Early access | Self-reported |
+| Evidence of use | $300m ARR; 45% daily to monthly active ratio | 40m agents claimed; "agent" not defined | "Nearly 90%" of Fortune 100, Google's figure | Early access | Self-reported |
 | Availability | Generally available | Generally available since June 16, 2026 | Few dates given | Early access; Agent Memory GA | Generally available |
-| Public pricing, November 2026 | No | Consumption, variable | Not disclosed | No | Not verified |
-
-> An agent that runs as the user is exactly as safe as the permissions that user already has. Most firms have never audited them.
+| Public pricing, December 2026 | No | Consumption, variable | Not disclosed | No | Yes, from €30 a seat monthly |
 
 ## Left out, and why
 
-**Palantir.** Its ontology is the oldest working version of this layer, but it is a platform-plus-engineers engagement. Nobody picks it off a list.
+**Palantir.** Its ontology is the oldest working version of this layer, but getting it means a platform-plus-engineers engagement, and nobody picks that off a list.
 
-**Amazon Quick.** AWS's current product in this layer, which enforces document-level access controls in real time, according to an October 2026 AWS post. There was not enough evidence of use to rank it.
+**Amazon Quick.** This is AWS's current product in this layer, and it enforces document-level access controls in real time, according to an October 2026 AWS post. There wasn't enough evidence of use to rank it.
 
-**Memory-only vendors.** They store what an agent learns; they do not govern access to a firm's documents. See the list of [the five agent memory layers worth testing](https://lowob.com/research/the-5-agent-memory-layers-worth-testing-and-how-to-test-them/).
+**Memory-only vendors.** They store what an agent learns, but they don't govern access to a firm's documents. See the list of [the five agent memory layers worth testing](https://lowob.com/research/the-5-agent-memory-layers-worth-testing-and-how-to-test-them/).
 
 ## Three questions to ask any vendor
 
@@ -119,14 +113,12 @@ The permissions criterion carries the most weight because of how these products 
 2. **Export our definitions, decisions and history in a documented format**, and show it reading back without your product.
 3. **What share of your customers' users were active last week?** Seats sold and agents registered are not the same number.
 
-## What **lowob** would do
+## What lowob would do
 
-- **Glean ranks first on evidence of use.** $300 million in recurring revenue and a cross-vendor position, with permissions checked at query time.
+- **Glean ranks first on evidence of use.** It has $300 million in recurring revenue and a cross-vendor position, with permissions checked at query time.
 - **Work IQ is permission-aware by design.** That makes your existing SharePoint permissions the real control.
-- **Google has the best design and the least evidence.** Four memory types and a policy gateway, few dates and no pricing.
+- **Google has the most complete memory design and little independent proof.** You get four memory types and a policy gateway, but few dates and little pricing.
 - **Rent the wiring, own the record.** Test the export before the demo.
-
-Gateway card
 
 ### Buyer's checklist for an enterprise context platform
 
@@ -149,21 +141,21 @@ Whether permissions follow the user on every request, whether you can reconstruc
 
 ### Does Microsoft Copilot respect SharePoint permissions?
 
-Yes. Microsoft states that Copilot only surfaces data a user has at least view permission to. That means any content shared too widely in SharePoint is available to that user's Copilot and agents, so permissions need auditing first.
+Yes. Microsoft states that Copilot only surfaces data a user has at least view permission to, which means any content shared too widely in SharePoint is available to that user's Copilot and agents, so you'll want to audit permissions first.
 
 ### Why was Palantir left off the enterprise context platform list?
 
-Its ontology is the oldest working version of this layer, but it is a platform-plus-engineers engagement. Nobody picks it off a list.
+Its ontology is the oldest working version of this layer, but it comes as a platform-plus-engineers engagement, which isn't something anyone picks off a list.
 
 LISTED HERE, OR SHOULD BE?
 
-## Tell **lowob** what is new.
+## Tell lowob what is new.
 
 Building a product or service that belongs here? Running a raise, a program or a deadline founders should know about? Changed your pricing, terms or dates? Send a brief and it will be reviewed for the next update. Every claim is checked at the source.
 
 ## In the news
 
-- October 9, 2026 · Futurum Group[Google folds enterprise AI into a single Gemini agent](https://lowob.com/news/#2026-10-09-google-folds-enterprise-ai-into-a-single-gemini-agent)Suite vendors are bundling memory and context into the agent. The open question is whether your decisions stay readable outside it.
+- October 9, 2026 · Futurum Group [Google folds enterprise AI into a single Gemini agent](https://lowob.com/news/#2026-10-09-google-folds-enterprise-ai-into-a-single-gemini-agent) Suite vendors are bundling memory and context into the agent. The open question is whether your decisions stay readable outside it.
 
 Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 
@@ -179,27 +171,35 @@ Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 - [AWS Machine Learning Blog, Rethinking access control for RAG with Amazon Quick and Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/rethinking-access-control-for-rag-with-amazon-quick-and-amazon-bedrock/), October 7, 2026. Vendor-authored.
 - The ranking criteria, weights and vendor questions are **lowob**'s framework.
 
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** RESEARCH (2026). The 5 Enterprise Context Platforms, Ranked for Regulated Firms. **lowob**. Published October 23, 2026, updated December 23, 2026. [https://lowob.com/research/the-5-enterprise-context-platforms-ranked-for-regulated-firms/](https://lowob.com/research/the-5-enterprise-context-platforms-ranked-for-regulated-firms/)
+
+BibTeX
+
+```
+@online{lowob2026the5enterprisecontextpla,
+  author  = {{lowob RESEARCH}},
+  title   = {The 5 Enterprise Context Platforms, Ranked for Regulated Firms},
+  organization = {lowob},
+  date    = {2026-10-23},
+  urldate = {2026-12-14},
+  url     = {https://lowob.com/research/the-5-enterprise-context-platforms-ranked-for-regulated-firms/}
+}
+```
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
+
 ## Changelog
 
+- December 23, 2026: Said that vendor exports have not been tested for this list, and corrected how Glean's usage ratio is described.
+- December 23, 2026: Restated Dust's governance limits from its pricing page and removed an unsupported claim about audits.
 - Oct 23, 2026: First published.
-
-## Related research
-
-- [What Is an Enterprise Brain?](https://lowob.com/research/company-brain/01-what-a-company-brain-is/)
-- [What Is Permission-Aware Retrieval?](https://lowob.com/research/what-is-permission-aware-retrieval/)
-- [What Is an AI Audit Trail?](https://lowob.com/research/what-is-an-ai-audit-trail/)
-- [The Enterprise Brain Is a Record](https://lowob.com/research/company-brain/13-capturing-reasoning/)
-- [The 5 Agent Memory Layers Worth Testing, and How to Test Them](https://lowob.com/research/the-5-agent-memory-layers-worth-testing-and-how-to-test-them/)
-- [The Build Order for Healthcare and Life Sciences](https://lowob.com/research/the-build-order-for-healthcare-and-life-sciences/)
-- [Regulators Want the Chain of Decisions](https://lowob.com/research/regulators-want-the-chain-not-the-model/)
-- [Microsoft 365 Copilot Pricing for 2027: Business, Enterprise, Bundles and Copilot Credits](https://lowob.com/research/microsoft-copilot-pricing-2026/)
-- [Regulators Want the Chain of Decisions](https://lowob.com/research/regulators-want-the-chain-not-the-model/)
-- [Microsoft 365 Copilot Pricing for 2027: Business, Enterprise, Bundles and Copilot Credits](https://lowob.com/research/microsoft-copilot-pricing-2026/)
 
 ## Next move
 
-Before any vendor demo, run a permissions report on your three most-shared SharePoint or Drive locations and list who can see them. Whichever platform you choose will hand those same permissions to every agent.
+Before any vendor demo, run a permissions report on your three most-shared SharePoint or Drive locations and list who can see them, because whichever platform you choose will hand those same permissions to every agent.
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article) Starts with a free one-hour consultation. [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-15-nvidia-gtc-2027-early-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:NVIDIA GTC 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-15-nvidia-
+ gtc-2027-early-price
+DESCRIPTION:The four-day conference pass is USD 2\,172 until January 15\, 2
+ 027\, then USD 2\,525. Exhibits Only is USD 820\, then USD 930\, or USD 11
+ 0 for the Thursday.
+END:VEVENT
+END:VCALENDAR

@@ -1,20 +1,30 @@
 # Plan a month of social posts
 
-groundcontrol by **lowob** BETA · Skills library · Marketing and ads · **lowob** original · Version 1.0 · Checked December 20, 2026
+Source: https://lowob.com/research/ground-control/skills/social-calendar-month/
+Publisher: lowob (https://lowob.com/)
+Updated: 2026-12-23
+
+> Summary: Builds a four-week social calendar from your themes and real events, with a post idea, format and goal for each slot, ready for drafts and approval.
 
 **What it does:** Builds a four-week social calendar from your themes and real events, with a post idea, format and goal for each slot, ready for drafts and approval.
 
-**Works in:** Claude apps (web, desktop); Claude Code; Claude API (Agent Skills); ChatGPT (Project or custom GPT instructions); Other agent builders (any tool that takes a system prompt).
+groundcontrol by **lowob** BETA · Skills library · Marketing and ads · **lowob** original · Version 1.0 · Checked December 20, 2026
 
-**A person approves:** A person approves each post before it is scheduled or published; the calendar itself is a plan only.
+**Works in:** Claude apps (web, desktop), Claude Code, Claude API (Agent Skills), ChatGPT (Project or custom GPT instructions), Other agent builders (any tool that takes a system prompt).
+
+**A person approves:** Someone on your team approves each post before it's scheduled or published. The calendar itself is only a plan.
+
+It's for a team that already knows its themes and dates and needs them laid out. If you're still working out the audience or the message, use [Write a one-page campaign plan](https://lowob.com/research/ground-control/skills/one-page-campaign-plan/) first, because the calendar can only be as clear as what you give it.
 
 ## Want this? Copy this skill
 
-Which block do I copy? Using Claude apps, Claude Code or the Claude API: copy the SKILL.md block. Using ChatGPT or another chatbot: use the paste-in version further down.
+**Which block do I copy?** Using Claude apps, Claude Code or the Claude API? Copy the SKILL.md block. Using ChatGPT or another chatbot? Use the paste-in version further down.
 
-Copy the whole block. It is a complete skill in the open Agent Skills format: a `SKILL.md` file with a name, a description and the instructions.
+Copy the whole block. It is a complete skill in the open Agent Skills format: a SKILL.md file with a name, a description and the instructions.
 
-```markdown
+SKILL.md
+
+```
 ---
 name: social-calendar-month
 description: "Plans a month of social media content: picks a realistic cadence, maps themes (pillars) to weeks, slots real dates and events, and gives each post an idea, format (text, carousel, short video, photo), goal and source material. Drafting and posting are separate; a person approves each post before it's scheduled. Use for social media planning, content calendars and posting schedules."
@@ -45,7 +55,9 @@ A table for the four weeks. Then "Next steps": draft posts (the five-posts skill
 
 No skills feature? Paste this at the start of a chat, or into a Project or custom GPT's instructions.
 
-```text
+Paste-in version
+
+```
 Use the instructions below for this whole chat. When I send you the material, follow them exactly. If something you need is missing, ask me before you start.
 
 # Plan a month of social posts
@@ -67,9 +79,9 @@ A table for the four weeks. Then "Next steps": draft posts (the five-posts skill
 
 ### Where to put it
 
-- **Claude apps:** paste the SKILL.md text into a chat and ask Claude to turn it into a skill named `social-calendar-month`; Claude packages it for you to add. Or make a folder named `social-calendar-month`, save the text inside it as `SKILL.md`, zip the folder and upload it under Plugins (Add, then Upload). Custom skills need code execution turned on in Settings > Capabilities. Menu names move; Anthropic's help pages have the current steps.
-- **Claude Code:** make a folder `~/.claude/skills/social-calendar-month/` (for you) or `.claude/skills/social-calendar-month/` (for one project) and save the text as `SKILL.md` inside it. Claude picks it when the task fits, or type `/social-calendar-month` to call it.
-- **Claude API:** upload the skill folder through the Agent Skills endpoints and attach it to requests; skills in the API need the code execution tool. Skills don't sync between Claude surfaces, so add it to each one you use.
+- **Claude apps:** paste the SKILL.md text into a chat and ask Claude to turn it into a skill named social-calendar-month; Claude packages it for you to add. Or make a folder named social-calendar-month, save the text inside it as SKILL.md, zip the folder and upload it under Plugins (Add, then Upload). Custom skills need code execution turned on in Settings > Capabilities. Menu names move; Anthropic's help pages have the current steps.
+- **Claude Code:** make a folder ~/.claude/skills/social-calendar-month/ (for you) or .claude/skills/social-calendar-month/ (for one project) and save the text as SKILL.md inside it. Claude picks it when the task fits, or type /social-calendar-month to call it.
+- **Claude API:** upload the skill folder through the Agent Skills endpoints and attach it to requests. Skills in the API need the code execution tool, and they don't carry over to or from your Claude account. Claude Code can now copy skills from your claude.ai account (version 2.1.273 or later), but Anthropic's developer docs still say to add a skill to each place you use it, so that's the safer plan.
 - **ChatGPT:** if your plan offers skills, ask ChatGPT to build one from the SKILL.md text. Otherwise paste the "any chatbot" version into a Project's instructions or a custom GPT's instructions.
 - **Other agent builders:** paste the "any chatbot" version as the system prompt or agent instructions (for example the n8n AI Agent node, Zapier agents, Copilot Studio or Dify). Tools that read the open Agent Skills format can take the SKILL.md as is.
 
@@ -79,23 +91,31 @@ A table for the four weeks. Then "Next steps": draft posts (the five-posts skill
 2. Start a new chat and send the prompt below. It includes a short sample, so you can see the skill work before you use your own material.
 3. Compare what you get with the result under "What you should see." Then swap in your own material.
 
-```text
+Prompt to send
+
+```
 Plan January social for a neighborhood bike shop. Channels: Instagram, Facebook. Team can do 3 posts a week total. Themes: repairs and tips, new stock, community rides, customer bikes. Dates: Jan 10 group ride; winter tune-up special all January.
 ```
 
 ## What you should see
 
-*Tested by **lowob** on December 20, 2026. The output below is what came back when the skill was followed strictly on this sample. Your wording will differ; the shape should not.*
+Tested by **lowob** on December 20, 2026.
 
-**Before (the sample input)**
+This is what came back when **lowob** ran the skill on a sample bike shop that can manage three posts a week. Your ideas will differ, but you should get a dated table with a goal and a source for each slot, and an approval step at the end.
 
-```text
+### Before: the sample input
+
+Sample input
+
+```
 Bike shop. Instagram + Facebook. 3 posts a week total. Themes: repairs and tips, new stock, community rides, customer bikes. Jan 10 group ride. Winter tune-up special all January.
 ```
 
-**After (the skill's output)**
+### After: the skill’s output
 
-```text
+Skill output
+
+```
 | Date | Channel | Theme | Idea | Format | Goal | Source |
 |---|---|---|---|---|---|---|
 | Mon Jan 4 | IG + FB | Repairs and tips | Winter tune-up special: what's included | Carousel | Sales | Tune-up checklist |
@@ -119,47 +139,54 @@ Notes
 Next steps: draft each post, then a person approves each one before it's scheduled. Nothing is posted from this plan automatically.
 ```
 
-**What changed and why:** Weekdays were checked against the 2027 calendar: January 4 is a Monday and the January 10 ride falls on a Sunday, so the promo post says Sunday.
+**What changed and why:** Weekdays were checked against the 2027 calendar. January 4 is a Monday and the January 10 ride falls on a Sunday, so the promo post says Sunday. Two things still slipped through. The January 11 post calls it "Saturday's ride recap", and there are only two open slots in the month when the skill asks for one a week, so read your own calendar for both.
 
 ## Make it yours
 
-- Add your posting times and which channel gets which format.
-- Add the year so weekdays line up with real dates.
-- Connect your scheduler only for drafts; keep approval with a person.
+- Add your posting times, and say which channel gets which format.
+- Include the year, so the weekdays line up with real dates.
+- If you connect a scheduler, let it create drafts only and keep the approval with a person.
 
 ## When it goes wrong
 
 | What you see | What to do |
-|---|---|
-| Weekdays don't match real dates. | Give it the year and ask it to check each date's weekday before writing. |
-| It invents an awareness day. | The skill forbids invented events. Remove it. |
-| Plan is too ambitious. | Lower the cadence; three good posts beat seven rushed ones. |
+| --- | --- |
+| Weekdays don't match real dates. | Give it the year and ask it to check every weekday before writing, including the ones mentioned inside a post idea. |
+| It invents an awareness day. | Take it out, because the skill isn't allowed to invent events. |
+| Plan is too ambitious. | Lower the number of posts a week to what your team can keep up with. |
+
+## How many posts a week should you plan?
+
+Plan as many as your team can really make. If you don't give a number, the skill suggests three a week per channel and says why. The sample shop could only manage three in total, so ten of its 12 slots go to both Instagram and Facebook.
+
+## Does it write the posts too?
+
+No, each slot is a one-line idea with a format, a goal and the material to use. Drafting is the next step, and [Turn one article into five posts](https://lowob.com/research/ground-control/skills/one-article-to-five-posts/) can help when your source is something you've already written.
 
 ## Tools this skill uses
 
-- **Metricool**: [groundcontrol entry](https://lowob.com/synapse/tools/metricool/)
-- **Buffer**: [groundcontrol entry](https://lowob.com/synapse/tools/buffer/)
-- **Canva**: [groundcontrol entry](https://lowob.com/synapse/tools/canva/)
-- **Claude**: [groundcontrol entry](https://lowob.com/synapse/tools/claude/)
+- **Metricool**: [groundcontrol review](https://lowob.com/synapse/tools/metricool/); [vendor site](https://metricool.com)
+- **Buffer**: [groundcontrol review](https://lowob.com/synapse/tools/buffer/); [vendor site](https://buffer.com)
+- **Canva**: [groundcontrol review](https://lowob.com/synapse/tools/canva/); [vendor site](https://canva.com)
+- **Claude**: [groundcontrol review](https://lowob.com/synapse/tools/claude/); [vendor site](https://claude.ai)
 
 The skill works without any of these: paste exports or text into the chat instead. Connected tools just save the copy and paste.
 
 ## Safety
 
 - This skill has no scripts. It is plain instructions, so there is nothing to run or install beyond the text.
-- It involves posting. Before any of that happens, a person approves each post before it is scheduled or published; the calendar itself is a plan only.
+- It plans posts and doesn't publish them. A person approves each post before it's scheduled or published, and the calendar itself is only a plan.
 
 ## Related skills
 
-- [Write a one-page campaign plan](/research/ground-control/skills/one-page-campaign-plan/): Turns a goal, budget and deadline into a one-page campaign plan with the audience, message, channel split, timeline and how you'll measure it.
-- [Write ad copy variants that fit the limits](/research/ground-control/skills/ad-copy-variants/): Writes search and social ad copy in sets you can test, inside each platform's character limits, with counts and a quick policy check.
-- [Read weekly ad performance](/research/ground-control/skills/weekly-ad-performance-read/): Turns a campaign export into a one-screen read: what spent, what returned, what to change, with every budget move left for a person to approve.
+- [Write a one-page campaign plan](https://lowob.com/research/ground-control/skills/one-page-campaign-plan/): Turns a goal, budget and deadline into a one-page campaign plan with the audience, message, channel split, timeline and how you'll measure it.
+- [Write ad copy variants that fit the limits](https://lowob.com/research/ground-control/skills/ad-copy-variants/): Writes search and social ad copy in sets you can test, inside each platform's character limits, with counts and a quick policy check.
+- [Read weekly ad performance](https://lowob.com/research/ground-control/skills/weekly-ad-performance-read/): Turns a campaign export into a one-screen read: what spent, what returned, what to change, with every budget move left for a person to approve.
 
 ## Record
 
-| Field | Value |
-|---|---|
 | id | lowob/social-calendar-month |
+| --- | --- |
 | job | marketing-and-ads |
 | version | 1.0 |
 | source | **lowob** original |
@@ -169,6 +196,10 @@ The skill works without any of these: paste exports or text into the chat instea
 | tested_on | 2026-12-20, by **lowob** |
 | data | [skills.json](https://lowob.com/research/ground-control/data/skills.json), CC BY 4.0 |
 
-Free to copy, change and share under CC BY 4.0. Credit "groundcontrol by **lowob**" with a link to this page.
+Free to copy, change and share under CC BY 4.0. Credit “groundcontrol by **lowob**” with a link to this page. Every page here has a Markdown twin: [this page as Markdown](https://lowob.com/research/ground-control/skills/social-calendar-month/index.md).
 
-Want a team's skills built, connected and kept up to date? **Book **lowob** SYNAPSE.**
+## Want a team’s skills built, connected and kept up to date?
+
+**lowob** SYNAPSE builds the skills, the connectors, the approval steps and the agents that use them.
+
+[Book **lowob** SYNAPSE](https://lowob.com/contact/?source=groundcontrol-skills)

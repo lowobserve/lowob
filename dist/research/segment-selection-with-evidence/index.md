@@ -4,33 +4,27 @@ Source: https://lowob.com/research/segment-selection-with-evidence/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-10
-Updated: 2026-12-14
+Updated: 2026-12-23
 Function: Strategy
 
 > Summary: Choose target segments from win rate, deal size, cycle length and retention. Market size misleads, and the better evidence is already in the CRM.
 
-*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
+Segment selection is the decision about which groups of buyers the firm pursues first, which it serves when they arrive, and which it declines. It often gets made on market size and logo appeal, but the better evidence is usually in the CRM already, where win rate, deal size, cycle length and retention by segment can be combined into a value per opportunity. Gartner's research on key accounts found that customers elevated mainly for their large spend were 51% less likely to increase it over time, which is a reminder that size isn't the same as potential. Choose on evidence, check from the bottom up that the chosen segment is large enough, and record the choice with its disqualifiers and a review date.
 
-<section id="answer">
+Part 2 of this series argued that a position starts with a named buyer, and this piece is about choosing that buyer from evidence. It's the most consequential decision in the Strategy part of the commercial system, because every later part inherits it: Growth targets the segment, Distribution chooses partners who reach it and Revenue qualifies against it.
 
-Segment selection is the decision about which groups of buyers the firm pursues first, which it serves when they arrive, and which it declines. Most firms make it on market size and logo appeal. The better evidence is usually in the CRM already: win rate, deal size, cycle length and retention by segment, combined into a value per opportunity. Gartner's research on key accounts found that customers elevated mainly for their large spend were 51% less likely to increase it over time, a reminder that size is not the same as potential. Choose on evidence, check the chosen segment is large enough from the bottom up, and record the choice with its disqualifiers and a review date.
-
-</section>
-
-Part 2 of this series argued that a position starts with a named buyer. This piece is about choosing that buyer from evidence. It is the most consequential decision in the Strategy part of the commercial system, because every later part inherits it: Growth targets the segment, Distribution chooses partners who reach it and Revenue qualifies against it.
-
-A segment, here, is a group of potential buyers who share the characteristics that change how they buy: sector, size, situation, the problem they have and the route by which they purchase. A segment is narrower than a market and broader than an ideal customer profile. The profile describes the best accounts inside the chosen segment ([How to write an ICP](https://lowob.com/research/how-to-write-an-icp/)).
+A segment, here, is a group of potential buyers who share the characteristics that change how they buy, such as sector, size, situation, the problem they have and the route by which they purchase. It's narrower than a market and broader than an ideal customer profile, which describes the best accounts inside the chosen segment ([How to write an ICP](https://lowob.com/research/how-to-write-an-icp/)).
 
 ## Why most segment choices are made on size
 
-The usual process starts with a market report, a total addressable market figure and a slide showing the firm's share of it. That process answers a real question, whether the segment is big enough to matter, but it is the second question. Fit comes first.
+The usual process starts with a market report, a total addressable market figure and a slide showing the firm's share of it. That answers a real question, whether the segment is big enough to matter, but it's the second question, and fit comes first.
 
-Wing VC's guide to market sizing describes top-down sizing as starting from public industry data and narrowing with filters, and notes that industry sources are not always available or current in fast-moving markets. For emerging technology firms that caveat is often decisive. The category may not exist in any report yet.
+Wing VC's guide to market sizing describes top-down sizing as starting from public industry data and narrowing it with filters, and notes that industry sources aren't always available or current in fast-moving markets. For emerging technology firms that caveat is often decisive, since the category may not exist in any report yet.
 
-The bias toward size also distorts account choice. Gartner research reported in 2021 found that customers elevated to key-account status mainly because of their large spend were 51% less likely to increase that spend over time, and that 58% of B2B sales organizations missed key-account quota. Large is attractive. It is not evidence of fit.
+The bias toward size also distorts which accounts get chosen. Gartner research reported in 2021 found that customers elevated to key-account status mainly because of their large spend were 51% less likely to increase that spend over time, and that 58% of B2B sales organizations missed key-account quota. A large account is attractive, but its size isn't evidence of fit.
 
 | Question | Top-down sizing answers it | Win-loss and CRM evidence answers it |
-|---|---|---|
+| --- | --- | --- |
 | Does the segment exist and is it large? | Yes | Partly |
 | Can we win there? | No | Yes |
 | How fast do deals close? | No | Yes |
@@ -39,61 +33,63 @@ The bias toward size also distorts account choice. Gartner research reported in 
 
 ## The evidence the firm already holds
 
-Most firms with 20 or more customers can rank segments from their own records. Four numbers do most of the work.
+Once you have about ten customers you can start ranking segments from your own records, and with more than 30 and a year of history you can use the full score below. Those cutoffs are **lowob**'s rule of thumb. Four numbers do most of the work.
 
 **Win rate by segment.** Closed-won divided by closed-won plus closed-lost, including no-decision losses, over the last four to eight quarters.
 
 **Deal size.** First-year contract value, using realized price after discounts.
 
-**Cycle length.** Days from qualified opportunity to close. Ebsta's 2024 benchmarks, drawn from 4.2 million opportunities at 530 companies, found that win rates fell 67% when deals slipped, especially beyond eight weeks. Long cycles carry a hidden cost beyond time.
+**Cycle length.** Days from qualified opportunity to close. Ebsta's 2024 benchmarks, drawn from 4.2 million opportunities at 530 companies, found that win rates fell 67% when deals slipped, especially beyond eight weeks. That finding is about deals that miss their close date and not about long cycles as such, so track slippage by segment next to the cycle itself.
 
 **Retention.** Gross and net revenue retention for the segment's customers. SaaS Capital's 2025 benchmarks found net retention rises with contract value, with a median of 102% for contracts of $25,000 to $50,000. Growth Unhinged's 2025 survey of more than 800 software firms found companies with high net retention and short CAC payback grew at 71% on average, against 10% for those weak on both.
 
-Ebsta's analysis adds one behavioral finding: top performers prioritize the accounts and personas they have closed before. The best sellers already select segments from evidence. The firm's job is to make that selection explicit.
+Ebsta's analysis adds one behavioral finding, which is that top performers prioritize the accounts and personas they've closed before. The best sellers already select segments from evidence, and the firm's job is to make that selection explicit.
 
 ## Scoring segments: a worked method
 
-Combine the four numbers into a single figure: expected value per opportunity-month. It rewards segments that win often, pay well, close quickly and stay.
+Combine the four numbers into a single figure, expected value per opportunity-month, which rewards segments that win often, pay well, close quickly and stay.
 
 Expected value per opportunity-month = win rate × first-year value × gross retention ÷ cycle length in months.
 
 | Segment (illustrative) | Win rate | First-year value | Gross retention | Cycle (months) | Value per opportunity-month |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | A: mid-size operators with a regulatory trigger | 30% | $40,000 | 90% | 4 | $2,700 |
 | B: large enterprises, central IT buyer | 18% | $90,000 | 85% | 9 | $1,530 |
 | C: small firms, founder buyer | 40% | $15,000 | 70% | 2 | $2,100 |
 
-Segment B has the largest deals and would lead most board slides. On evidence, A is the better first choice: each month a seller spends on an A opportunity is worth almost twice a month on a B opportunity. Segment C wins most often but churns.
+Segment B has the largest deals and would lead most board slides. On the evidence, though, it comes last. A is the better first choice, because each month a seller spends on an A opportunity is worth about 1.8 times a month on a B opportunity. Segment C wins most often and closes fastest, but it loses 30% of its revenue a year, which is why it comes second.
 
-Two adjustments keep the score honest. First, add cost to serve where it differs materially: onboarding effort, support load or required customization. Second, add a reach factor. A segment the firm cannot reach through channels it already has will need investment in Distribution before the score is realized. Ebsta found partnership channels returned 3.8 times the velocity, yet only 8% of businesses had one.
+Two adjustments keep the score honest. First, add cost to serve where it differs materially, whether that's onboarding effort, support load or required customization. Second, add a reach factor, because a segment the firm can't reach through channels it already has will need investment in Distribution before the score is realized. Ebsta found partnership channels returned 3.8 times the velocity, yet only 8% of businesses had one.
 
-> The largest deals are rarely the best segment. The best segment is where a seller's month is worth most.
+> So the segment with the largest deals isn't always the best one. The one you want is where a seller's month is worth most.
 
 ## Sizing what you chose, from the bottom up
 
-Once a segment ranks well, check it is large enough. Bottom-up sizing starts from the firm's own numbers rather than an industry total. Wing VC's guide describes it as average price multiplied by the number of buyers, and notes it needs some sales history to work.
+Once a segment ranks well, check that it's large enough. Bottom-up sizing starts from the firm's own numbers and not from an industry total. Wing VC's guide describes it as average price multiplied by the number of buyers, and notes it needs some sales history to work.
 
 A worked check for segment A:
 
 | Step | Figure (illustrative) | Source |
-|---|---|---|
+| --- | --- | --- |
 | Accounts meeting the segment filters | 1,200 | Company registry or data provider, filtered |
 | Share showing the trigger in a year | 25%, or 300 accounts | Trigger tracking, past deal history |
-| Accounts the team can engage in a year | 100 | Seller capacity and channel reach |
+| Qualified opportunities the team can work in a year | 100 | Seller capacity and channel reach |
 | Win rate | 30% | CRM |
 | New customers per year | 30 | 100 × 30% |
 | New first-year value | $1.2m | 30 × $40,000 |
 
-If $1.2m of new business a year meets the plan, the segment is sufficient. If not, the constraint is visible: more capacity, a channel that widens reach, or a second segment. The calculation also names the assumption most worth testing, here the 25% trigger rate.
+If $1.2m of new business a year meets the plan, the segment is big enough. If it doesn't, you can see the constraint and whether you need more capacity, a channel that widens reach, or a second segment.
+
+The calculation also shows which assumption to test first. In this example the 25% trigger rate looks like the shakiest number, but it could halve and still leave 150 accounts, which is more than the team can work. Win rate is the one that moves the answer. If it came in at 20% and not 30%, the same 100 opportunities would bring 20 customers and $800,000, a third less than planned. So check that the 30% holds on recent deals before you spend time refining the account list.
 
 ## When there is not enough data
 
-Firms with fewer than ten customers cannot rank segments statistically. That is normal for early emerging technology firms, and the answer is not to choose on size by default. It is to treat the choice as a hypothesis with a test that could disprove it ([First customers in a market that doesn't exist yet](https://lowob.com/research/first-customers-in-a-market-that-doesnt-exist-yet/)).
+Firms with fewer than ten customers can't rank segments statistically. That's normal for early emerging technology firms, and it doesn't mean you should choose on size by default. Treat the choice as a hypothesis with a test that could disprove it ([First customers in a market that doesn't exist yet](https://lowob.com/research/first-customers-in-a-market-that-doesnt-exist-yet/)).
 
-A useful test has a fixed budget, a fixed period and a pre-agreed result that would change the decision. The piece on testing sets out how to design one ([Tests that close questions](https://lowob.com/research/tests-that-close-questions/)).
+A useful test has a fixed budget, a fixed period and a result you agree in advance that would change the decision. [Tests that close questions](https://lowob.com/research/tests-that-close-questions/) sets out how to design one.
 
 | Evidence available | What to do |
-|---|---|
+| --- | --- |
 | Fewer than 10 customers | Choose one segment as a hypothesis; run 20 to 30 qualified conversations; record why each did or did not progress |
 | 10 to 30 customers | Rank segments on win rate and cycle length; treat retention as provisional |
 | More than 30 customers with a year of history | Use the full score, with cost to serve and reach |
@@ -103,24 +99,26 @@ Forrester's 2023 analysis found that clients who brought three or more buying-gr
 
 ## Record the choice and the disqualifiers
 
-A segment choice is a strategic decision and belongs in the decision record: the segments chosen, the segments declined, the score and the assumptions behind it, the owner, the expected win rate and cycle length, and a review date ([The ten commercial decisions worth recording](https://lowob.com/research/the-commercial-decisions-worth-recording/)).
+A segment choice is a strategic decision and belongs in the decision record. Write down the segments chosen and declined, the score and the assumptions behind it, the owner, the expected win rate and cycle length, and a review date ([The ten commercial decisions worth recording](https://lowob.com/research/the-commercial-decisions-worth-recording/)).
 
-The declined segments matter as much as the chosen one. Disqualifiers stop sellers spending months on deals that will not close or will churn. When a declined-segment deal does arrive, the record makes the exception visible: someone can still take it, but on the record, with a reason. Over a year, those exceptions become evidence for the next review.
+The declined segments matter as much as the chosen one, because disqualifiers stop sellers spending months on deals that won't close or will churn. When a deal from a declined segment does arrive, the record makes the exception visible. Someone can still take it, but on the record and with a reason, and over a year those exceptions become evidence for the next review.
 
-This is where segment selection meets The Build Order. Agents that score inbound leads, draft outreach or prepare account briefs need the segment definition and disqualifiers as rules they can read. A brain that has them qualifies consistently. One that does not reproduces each seller's private judgment.
+This is where segment selection meets The Build Order. Agents that score inbound leads, draft outreach or prepare account briefs need the segment definition and disqualifiers as rules they can read. With those rules they qualify consistently, and without them they copy each seller's private judgment.
 
 Illustrative example: choosing the smaller deals
 
-Illustrative: a composite of an 80-person emerging technology firm, built from patterns across engagements.
+- **Decision:** Make mid-size operators with a regulatory trigger the primary segment for the next two quarters, and stop outbound to large enterprises with a central IT buyer.
+- **Reason and owner:** Segment scoring on six quarters of CRM data showed about 1.8 times the value per opportunity-month, driven by a shorter cycle and higher win rate. Owned by the commercial lead; agreed by the founders.
+- **What changed:** Outbound lists, partner briefs and qualification criteria were rewritten; enterprise deals that arrive inbound are taken as recorded exceptions; the review is set for two quarters out.
 
-## What **lowob** would do
+Illustrative: an 80-person emerging technology firm made up for this example. The decision and its figures are invented.
 
-- **Size tells you a segment exists. Winning it is a separate question.** Rank on win rate, deal size, cycle length and retention.
-- **Score value per seller-month.** It exposes segments with large deals that consume the team.
-- **Size from the bottom up.** Accounts, triggers, capacity and win rate show whether the segment is big enough and which assumption to test.
+## What lowob would do
+
+- **Don't rank on market size.** It only tells you the segment exists. Rank on win rate, deal size, cycle length and retention.
+- **Score value per opportunity-month.** It exposes segments with large deals that consume the team.
+- **Size from the bottom up.** Accounts, triggers, capacity and win rate show you whether the segment is big enough and which assumption to test.
 - **Record what you decline.** Disqualifiers and recorded exceptions are the evidence for the next review.
-
-Gateway card
 
 ### Before you commit to a segment
 
@@ -135,7 +133,7 @@ Gateway card
 
 ### How do you choose a target market segment in B2B?
 
-Rank candidate segments on win rate, deal size, cycle length and retention from your own CRM, then check the best-ranked segment is large enough using bottom-up sizing.
+Rank candidate segments on win rate, deal size, cycle length and retention from your own CRM, then use bottom-up sizing to check that the best-ranked one is large enough.
 
 ### What is the difference between a segment and an ideal customer profile?
 
@@ -143,7 +141,7 @@ A segment is a group of buyers who share characteristics that change how they bu
 
 ### Is top-down or bottom-up market sizing better?
 
-They answer different questions. Top-down shows whether a market is large; bottom-up, built from your own prices and win rates, shows what you can realistically capture.
+They answer different questions. Top-down shows whether a market is large, while bottom-up, built from your own prices and win rates, shows what you can realistically capture.
 
 ### How do you choose a segment with very few customers?
 
@@ -159,22 +157,35 @@ Treat it as a hypothesis. Pick one segment, run a fixed number of qualified conv
 - [Forrester, Saying Goodbye to MQLs](https://www.forrester.com/blogs/saying-goodbye-to-mqls-sweet-and-no-sorrow), November 2023. Analyst blog citing Forrester client data.
 - The scoring formula and both worked tables are **lowob**'s illustration; segment figures are invented for the example.
 
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** RESEARCH (2026). Segment Selection With Evidence. **lowob**. Published July 10, 2026, updated December 23, 2026. [https://lowob.com/research/segment-selection-with-evidence/](https://lowob.com/research/segment-selection-with-evidence/)
+
+BibTeX
+
+```
+@online{lowob2026segmentselectionwithevid,
+  author  = {{lowob RESEARCH}},
+  title   = {Segment Selection With Evidence},
+  organization = {lowob},
+  date    = {2026-07-10},
+  urldate = {2026-07-10},
+  url     = {https://lowob.com/research/segment-selection-with-evidence/}
+}
+```
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
+
 ## Changelog
 
+- December 23, 2026: Corrected the sizing example, which pointed to the trigger rate as the number to test when win rate matters more.
+- December 23, 2026: Clarified that the 80-person firm is invented, that Ebsta's 67% is about slipped deals, and how many customers you need before ranking segments.
 - Jul 10, 2026: First published.
-
-## Related research
-
-- [How to Write an Ideal Customer Profile Sales Will Use](https://lowob.com/research/how-to-write-an-icp/)
-- [A $10,000 Test That Closes a Question Beats a $10,000 Bet That Leaves It Open.](https://lowob.com/research/tests-that-close-questions/)
-- [First Customers in a Market That Doesn't Exist Yet](https://lowob.com/research/first-customers-in-a-market-that-doesnt-exist-yet/)
-- [Positioning for Complex Markets](https://lowob.com/research/positioning-for-complex-markets/)
-- [Built to Be Kept Without Us](https://lowob.com/research/built-to-be-kept-without-us/)
 
 ## Next move
 
-Export the last six quarters of closed deals, tag each with a segment, and calculate win rate and cycle length for each. If the ranking surprises the team, that is the conversation to have before the next planning cycle.
+Export the last six quarters of closed deals, tag each with a segment, and calculate win rate and cycle length for each segment. If the ranking surprises the team, have that conversation before the next planning cycle.
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article) Starts with a free one-hour consultation. [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

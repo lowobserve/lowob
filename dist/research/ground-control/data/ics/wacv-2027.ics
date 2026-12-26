@@ -7,13 +7,14 @@ X-WR-CALNAME:WACV 2027 (IEEE/CVF Winter Conference on Applications of Compu
  ter Vision)
 BEGIN:VEVENT
 UID:wacv-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270109
 SUMMARY:WACV 2027 (IEEE/CVF Winter Conference on Applications of Computer V
  ision)
-LOCATION:Orlando\, FL\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+LOCATION:Disney Springs\, Lake Buena Vista\, FL\, Orlando\, FL\, United Sta
+ tes
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  thecvf.com/?cat=2\nDetails: https://lowob.com/research/ground-control/even
  ts/wacv-2027/
 URL:https://lowob.com/research/ground-control/events/wacv-2027/

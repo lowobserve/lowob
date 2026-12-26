@@ -4,11 +4,15 @@ PRODID:-//lowob//Ground Control//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:2027-01-04-qualtrics-x4-2027-early-price@lowob.com
-DTSTAMP:20261216T000000Z
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270105
+DTSTAMP:20261224T000000Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
 SUMMARY:Qualtrics X4 2027: early price ends
-URL:https://lowob.com/research/ground-control/deadlines/#2027-01-04-qualtrics-x4-2027-early-price
-DESCRIPTION:USD 899 to USD 1\,699. Early bird USD 899 until January 4\, 2027\; early bird with XM Basecamp workshops USD 1\,298\; full price USD 1\,699 after March 9\, 2027.
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-04-qualtri
+ cs-x4-2027-early-price
+DESCRIPTION:USD 899 to USD 1\,699. Early bird USD 899 until January 15\, 20
+ 27\; early bird with XM Basecamp workshops USD 1\,298\; full price USD 1\,
+ 699 after March 9\, 2027.
 END:VEVENT
 END:VCALENDAR

@@ -4,68 +4,91 @@ Source: https://lowob.com/reach/planner/
 Publisher: lowob (https://lowob.com)
 Published: 2026-12-09 · Updated: 2026-12-09
 
-> Summary: Work out the most you can pay per click and per conversion, then test Google, Meta, LinkedIn, ChatGPT and native ads against your own break-even.
+> Summary: Work out the most an online store can pay per order and per click, then check its own ads, Meta, Google, ChatGPT and native ads against that break-even.
 
-Enter what a conversion is worth to you and your conversion rate. The planner works out the most you can pay per click, then checks Google, Meta, LinkedIn, ChatGPT and native ads against it, using dated benchmarks you can replace with your own.
+See the most your store can pay for an order, and whether your ads cost more than that.
 
-## 1. What a conversion is worth to you
+## What to enter
 
-Use one order, or one qualified lead. The example is the $100 order from [First-Order Contribution](https://lowob.com/research/first-order-contribution-calculator/).
+- **Average order**: After discounts, before tax.
+- **Cost to fill that order**: Product, shipping, card fees and returns.
+- **Profit you want per order**: What should be left after ads. Use 0 to just break even.
+- **Ad spend, 30 days**
+- **Orders from ads**
+- **Link clicks (optional)**: Shows the most you can pay per click.
+- **Visitors who buy**
+- **Monthly test budget**
+- **Orders per customer in 12 months**: Counts the first order. Then count new customers only under orders from ads.
 
-Value per conversion ($)Order value after discounts, or deal value times close rate for a lead.
-Contribution before media (%)What's left after product, shipping, payment and returns.
-Contribution you want to keep ($)Per conversion, after paying for the click.
-Your conversion rate from a click (%)Use your own landing page data. Industry averages vary widely.
-Monthly test budget ($)
+## What it shows
 
-## 2. What each channel costs
+One sentence, such as: "You can pay up to $34 for an order. You are paying $50." Then a picture of where each order's money goes, what would bring the cost down, the limits to use in an ad account (cost per purchase, ROAS and cost per click), and a comparison with average Meta, Google, ChatGPT and native ad costs.
 
-Benchmarks from **lowob** RESEARCH are filled in. Replace them with your own numbers when you have them. For Meta and LinkedIn, add a click-through rate and the CPC is worked out from the CPM.
+| Result | Formula |
+| --- | --- |
+| Left per customer | (Average order − cost to fill it) × orders per customer in 12 months |
+| Most per order (per new customer when customers reorder) | Left per customer − profit wanted |
+| Most per click | Most per order × conversion rate |
+| Break-even ROAS (first order) | Average order ÷ left per customer |
+| ROAS you need (first order) | Average order ÷ most per order |
+| Ahead or short a month | Orders from ads × most per order − ad spend |
 
-| Channel | CPM ($) | CTR (%) | CPC ($) |
+Example: a $65 order that costs $26 to fill, with $5 profit wanted, gives a limit of $34. Spending $3,600 for 72 orders from 5,400 link clicks costs $50 an order and $0.67 a click at a 1.33% conversion rate, 47% over. Any one of these closes the gap: a 1.97% conversion rate, a $0.45 click, or a $91.67 average order.
+
+The results can be printed on one page, copied, or shared as a link that holds only the numbers entered.
+
+[Send these results to **lowob** →](https://lowob.com/contact/?offer=reach&topic=tool-reach-planner&source=tool-reach-planner)
+
+## Benchmarks used
+
+Benchmark costs are averages, not quotes.
+
+| Channel | CPM | CTR | Cost per click |
 | --- | --- | --- | --- |
-| Google search [Average CPC across 13,000+ US search campaigns, WordStream 2026](https://lowob.com/research/the-first-10-000-of-paid-media/) |  |  |  |
-| Meta (Facebook, Instagram) [Median CPM, Aug 2025 to Jul 2026, Triple Whale (ecommerce). Add your CTR](https://lowob.com/research/marketing-2027-ecommerce/) |  |  |  |
-| LinkedIn [CPM reported by Gupta Media via Digiday. Add your CTR](https://lowob.com/research/chatgpt-ads-guide/) |  |  |  |
-| ChatGPT ads [Midpoint of OpenAI's recommended $3 to $5 starting max CPC](https://lowob.com/research/chatgpt-ads-guide/) |  |  |  |
-| Native (Taboola, Outbrain-Teads, MGID) [Midpoint of $0.20 to $0.50 typical native CPC, MGID](https://lowob.com/research/how-much-does-native-advertising-cost/) |  |  |  |
-
-## Your break-even plan
-
-| Channel | CPC | Cost per conversion | Clicks | Conversions | Verdict |
-| --- | --- | --- | --- | --- | --- |
-
-[Send to **lowob** →](https://lowob.com/contact/?offer=reach&topic=tool-reach-planner&source=tool-reach-planner)
-
-"Send to lowob" copies your results and opens the brief form, so you can paste them in.
+| Google search [Average CPC across 13,000+ US search campaigns, WordStream, April 2025 to March 2026](https://lowob.com/research/the-first-10-000-of-paid-media/) |  |  | $5.42 |
+| Meta (Facebook, Instagram) [Median CPM and CTR, Aug 2025 to Jul 2026, Triple Whale (ecommerce)](https://lowob.com/research/marketing-2027-ecommerce/) | $15.06 | 2.39% | $0.63 |
+| ChatGPT ads [Midpoint of OpenAI's recommended $3 to $5 starting max CPC, September 2026](https://lowob.com/research/chatgpt-ads-guide/) |  |  | $4.00 |
+| Native (Taboola, Outbrain-Teads, MGID) [Midpoint of $0.20 to $0.50 typical native CPC, MGID](https://lowob.com/research/how-much-does-native-advertising-cost/) |  |  | $0.35 |
 
 ## How the planner works
 
-Start from what a conversion leaves you, not from what a channel costs. Contribution before media, minus the contribution you want to keep, is the most you can pay per conversion. Multiply that by your conversion rate and you have the most you can pay per click. Any channel whose click costs more than that loses money on every conversion, however good the campaign looks in the ad platform.
+Start from what an order leaves, not from what a channel costs. Take the average order, subtract what it costs to fill (product, shipping, fees and returns), then subtract the profit you want. That is the most you can pay for an order. Multiply it by your conversion rate and you have the most you can pay per click. Ads that cost more than that miss your profit goal, however good the campaign looks in the ad account.
 
-On the $100 order from [First-Order Contribution](https://lowob.com/research/first-order-contribution-calculator/), contribution is $50. Keep $15 and the ceiling is $35 per order. At a 3% conversion rate, that's $1.05 per click: inside native's typical $0.20 to $0.50, and far below Google search's $5.42 average. That's why the same product can work on one channel and fail on another.
+The example is a $65 order that costs $26 to fill, which leaves $39. Keep $5 and the limit is $34. The store spent $3,600 on 72 orders, so each one cost $50, which is $16 over. The same math on a $100 order is worked through in [First-Order Contribution](https://lowob.com/research/first-order-contribution-calculator/).
 
-The benchmarks come from **lowob** RESEARCH, each dated and linked in the table. They are averages. Your own CPC and conversion rate, from a capped two-to-four-week test, should replace them before you commit a quarter's budget. For how to run that test, see [The First $10,000 of Paid Media](https://lowob.com/research/the-first-10-000-of-paid-media/).
+Break-even ROAS is the point where ads make nothing and lose nothing. The ROAS you need is higher, because it also covers the profit you want to keep. If you count repeat orders, both become first-order ROAS: they compare ad spend with the revenue from the first order only, and the later orders make up the rest within 12 months. That assumes repeat orders are the same size and leave the same share.
+
+The benchmarks come from **lowob** RESEARCH, each linked to its source in the table. They are averages, and the check applies your conversion rate to every channel unless you enter one for each. Your own cost per click and conversion rate, from a capped two-to-four-week test, should replace them before you commit a quarter's budget. For how to run that test, see [The First $10,000 of Paid Media](https://lowob.com/research/the-first-10-000-of-paid-media/).
 
 ## Where to go next
 
-[****lowob** REACH**Ad platform management, media buying and spend strategy](https://lowob.com/reach/)[**Paid media, step by step**The learning path from first campaign to scale](https://lowob.com/research/learn/paid-media/)[**CPM, CPC, CPA, CPL and ROAS explained**The five numbers every media plan uses](https://lowob.com/research/cpm-cpc-cpa-cpl-roas-explained/)[**Paid media tools**The directory category for ad and creative analytics tools](https://lowob.com/synapse/stack/paid-media-and-creative-analytics/)
+- [**lowob** REACH](https://lowob.com/reach/): Ad platform management, media buying and spend strategy
+- [Paid media, step by step](https://lowob.com/research/learn/paid-media/): The learning path from first campaign to scale
+- [CPM, CPC, CPA, CPL and ROAS explained](https://lowob.com/research/cpm-cpc-cpa-cpl-roas-explained/): The five numbers every media plan uses
+- [Paid media tools](https://lowob.com/synapse/stack/paid-media-and-creative-analytics/): The directory category for ad and creative analytics tools
+- [How to set up a first Google Ads campaign (2027)](https://lowob.com/research/how-to-set-up-a-google-ads-campaign-2027/): Set up a first Google Ads Search campaign in 2027 in nine steps from Google's own help pages.
+- [How to set up a Meta ads campaign](https://lowob.com/research/how-to-set-up-a-meta-ads-campaign-small-business/): Set up a first Meta ads campaign in 2027 in seven steps from Meta's own pages, with a daily budget method.
 
 ## Want a second pair of eyes on your results?
 
 Copy your results, then send them with a short brief. Chris reads every brief and replies within two working days. Every engagement starts with a free one-hour consultation.
 
-[Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=tool-reach-planner)[All free tools](https://lowob.com/tools/)
+[Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=tool-reach-planner)
+[All free tools](https://lowob.com/tools/)
 
 ## Common questions
 
 ### How much can I afford to pay per click?
 
-Your most affordable cost per click is the most you can pay per conversion times your conversion rate. The most you can pay per conversion is the contribution an order leaves before media, minus what you want to keep.
+The most you can pay per click is the most you can pay per order times your conversion rate. The most you can pay per order is what an order leaves after product, shipping, fees and returns, minus the profit you want to keep.
+
+### What ROAS does a store need to break even?
+
+Divide 1 by the share of each order left after product, shipping, fees and returns. A store that keeps 60% breaks even at a ROAS of 1.67 on the first order. The ROAS you need is higher, because it also has to cover the profit you want to keep.
 
 ### What does a Google Ads click cost?
 
-Across 13,000+ US search campaigns, the average Google Ads cost per click was $5.42, with an 8.18% average conversion rate and $66.69 average cost per lead (WordStream, April 2025 to March 2026).
+Across 13,000+ US search campaigns, the average Google Ads cost per click was $5.42 (WordStream, April 2025 to March 2026). That average covers search campaigns in general, not only online stores.
 
 ### What do ChatGPT ads cost?
 
@@ -82,8 +105,8 @@ lowob REACH covers ad platform management, media buying and spend strategy. Ad s
 ## Sources
 
 * [lowob RESEARCH: The First $10,000 of Paid Media (WordStream 2026 Google Ads benchmarks)](https://lowob.com/research/the-first-10-000-of-paid-media/)
-* [lowob RESEARCH: Marketing in 2027, ecommerce (Triple Whale Meta CPM)](https://lowob.com/research/marketing-2027-ecommerce/)
-* [lowob RESEARCH: How ChatGPT Ads Work (OpenAI CPC guidance; LinkedIn CPM via Digiday)](https://lowob.com/research/chatgpt-ads-guide/)
+* [lowob RESEARCH: Marketing in 2027, ecommerce (Triple Whale Meta CPM and click-through rate)](https://lowob.com/research/marketing-2027-ecommerce/)
+* [lowob RESEARCH: How ChatGPT Ads Work (OpenAI CPC guidance)](https://lowob.com/research/chatgpt-ads-guide/)
 * [lowob RESEARCH: How Much Does Native Advertising Cost (MGID benchmarks)](https://lowob.com/research/how-much-does-native-advertising-cost/)
 * [lowob RESEARCH: First-Order Contribution](https://lowob.com/research/first-order-contribution-calculator/)
 

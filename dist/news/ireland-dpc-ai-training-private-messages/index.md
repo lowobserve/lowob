@@ -1,16 +1,17 @@
 # Ireland's Data Regulator Says Training AI on Private Messages Breaks GDPR
 
 Source: https://lowob.com/news/ireland-dpc-ai-training-private-messages/
-Publisher: lowob (https://lowob.com)
+Publisher: lowob (https://lowob.com/)
 Published: 2026-12-07
+Updated: 2026-12-23
 
-> Summary: Ireland's Data Protection Commission called training AI on private communications a serious intrusion that doesn't comply with GDPR, and says several.
+> Summary: Ireland's data regulator said training AI on private messages is a serious intrusion that breaks GDPR, and that several firms dropped such plans.
 
-**IN SHORT:** Ireland's Data Protection Commission called training AI on private communications a serious intrusion that doesn't comply with GDPR, and says several unnamed tech firms dropped plans to do it.
+**IN SHORT:** On December 4, 2026, Ireland's Data Protection Commission called training AI on private communications a serious intrusion that doesn't comply with GDPR, and says several unnamed tech firms dropped plans to do it.
 
 ![Steps: Write down what your product trains on and what it never trains on.; Describe how you handle messages from third parties who never signed up.](https://lowob.com/assets/news/visuals/ireland-dpc-ai-training-private-messages-at-a-glance.svg)
 
-*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+*Chart:* ***lowob*** *RESEARCH. Source: the steps in this piece.*
 
 ## What happened
 
@@ -18,12 +19,23 @@ Ireland's Data Protection Commission (DPC) oversees most big US tech firms for t
 
 ## Why it matters
 
-If your agent or notetaker reads inboxes or chats, European buyers will ask what you train on and how you treat messages from people who aren't your customer.
+If your agent or notetaker reads inboxes or chats, expect European buyers to ask what you train on and how you treat messages from people who aren't your customer.
 
-## What **lowob** would do
+## What lowob would do
 
 1. Write down what your product trains on and what it never trains on.
 2. Describe how you handle messages from third parties who never signed up.
+
+When you write this down, keep training and storage apart, because buyers mix them up and the DPC's statement is about training. A promise not to train on messages says nothing about how long you or your model provider keep them. OpenAI's API, for example, keeps abuse monitoring logs for up to 30 days by default, which is covered in **lowob**'s guide to [zero data retention](https://lowob.com/research/what-is-zero-data-retention/).
+
+A one-page answer can cover four things:
+
+- **Training:** what customer data is used to train any model, yours or a vendor's, and what never is.
+- **Storage:** what's kept after the agent reads a message, where, and for how long.
+- **Other people:** what happens to messages from someone who wrote to your customer and never agreed to an AI reading them.
+- **Off switch:** how a customer disconnects a mailbox, and what's deleted when they do.
+
+If you can't fill in the third one, sort that out first, as it's the point the DPC raised about agents connected to email and direct messages.
 
 ## If you already know this
 
@@ -42,14 +54,3 @@ The statement sets no deadline and no fine. Read it as a preview of where the DP
 - [Data Protection Commission statement, Dec 4](https://www.dataprotection.ie/en/dpc-statement-ai-agents-other-personalised-intelligence-tools-and-ai-model-training)
 
 *Checked December 7, 2026. Written by **lowob** NEWSDESK.*
-
-[All News](https://lowob.com/news/)
-
-## Content List
-
-1. [What happened](#what-happened)
-2. [Why it matters](#why-it-matters)
-3. [What **lowob** would do](#what-wed-do)
-4. [If you already know this](#if-you-already-know-this)
-5. [Read next](#read-next)
-6. [Sources](#sources)

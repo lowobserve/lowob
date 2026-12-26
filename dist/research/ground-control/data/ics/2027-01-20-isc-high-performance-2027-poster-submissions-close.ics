@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-20-isc-high-performance-2027-poster-submissions-close@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:ISC High Performance 2027: poster submissions close
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-20-isc-hig
+ h-performance-2027-poster-submissions-close
+DESCRIPTION:Research posters\, project posters and Women in HPC posters are
+  due January 20\, 2027. Event runs June 7 to 11\, 2027 in Hamburg.
+END:VEVENT
+END:VCALENDAR

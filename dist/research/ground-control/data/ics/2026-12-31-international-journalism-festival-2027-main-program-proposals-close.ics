@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-31-international-journalism-festival-2027-main-program-proposal
+ s-close@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:International Journalism Festival 2027: main program proposals clos
+ e
+URL:https://lowob.com/research/ground-control/deadlines/#2026-12-31-interna
+ tional-journalism-festival-2027-main-program-proposals-close
+DESCRIPTION:Proposals for the main program close December 31\, 2026. Replie
+ s go out January 2 to 10\, 2027\, to accepted proposals only.
+END:VEVENT
+END:VCALENDAR

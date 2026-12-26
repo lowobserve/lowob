@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-04-ebaday-2027-early-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:EBAday 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-04-ebaday-
+ 2027-early-price
+DESCRIPTION:EBA members pay EUR 1\,300 early bird\, then EUR 1\,400. Non-me
+ mbers pay EUR 3\,450\, then EUR 3\,600. The ticket terms give January 4\, 
+ 2027\, though the organizer's FAQ still says December 7\, 2026.
+END:VEVENT
+END:VCALENDAR

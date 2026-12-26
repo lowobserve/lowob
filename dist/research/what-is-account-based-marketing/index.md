@@ -4,20 +4,16 @@ Source: https://lowob.com/research/what-is-account-based-marketing/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-05-27
-Updated: 2026-12-08
+Updated: 2026-12-23
 Function: Revenue
 
 > Summary: Account-based marketing concentrates effort on a named list of accounts. What it involves, when it is the right motion, and a version a small team can run.
 
-<section id="answer">
-
-Account-based marketing (ABM) is a way of concentrating sales and marketing effort on a named set of companies that fit the product, rather than trying to reach everyone and hoping the right buyers respond. It fits sales of meaningful value that take time and involve several people; Forrester finds an average of 13 people involved in a B2B purchase. A small team can run it without a large platform: a short list, research on each account, one owner per account and measures that track account progress. Email volume tells you nothing.
-
-</section>
+Account-based marketing (ABM) is a way of concentrating sales and marketing effort on a named set of companies that fit the product, rather than trying to reach everyone and hoping the right buyers respond. It fits sales of meaningful value that take time and involve several people, and Forrester finds an average of 13 people involved in a B2B purchase. A small team can run it without a large platform, using a short list, research on each account, one owner per account, and measures that track how each account is progressing instead of how many emails went out.
 
 ![Steps: Start with identifiable, high-fit buyers. A short, worked list beats a large, unworked one.; Research the business need. Personalize the reason to talk.; One owner per account. Coordinated sales and marketing, one coherent approach.; Read the ROI surveys carefully. They are self-reported by practitioners; measure your own account movement.](https://lowob.com/assets/research/visuals/what-is-account-based-marketing-at-a-glance.svg)
 
-*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+*Chart:* ***lowob*** *RESEARCH. Source: the steps in this piece.*
 
 A small B2B company does not always need thousands of leads. If ten customers could meaningfully change its revenue, it may make more sense to identify those customers and work deliberately to earn their business. That is account-based marketing.
 
@@ -27,14 +23,14 @@ Start with a shortlist of companies whose problems the product can solve. Learn 
 
 LinkedIn's marketing glossary defines ABM as "a strategic approach that focuses on targeting and engaging specific high-value accounts or companies" and describes three stages: account research, content creation for each account, and execution and measurement. A small team can do those jobs with ordinary research tools and a CRM rather than an enterprise software package.
 
-This is not a mass-email sequence with someone's first name inserted. It is a coordinated way of deciding where limited sales and marketing effort should go. The unit of attention changes from the lead (one person who filled in a form) to the account (the company and the group of people inside it who will decide). The comparison of [lead scoring and account scoring](https://lowob.com/research/lead-scoring-vs-account-scoring/) covers what that change does to qualification.
+ABM isn't a mass-email sequence with someone's first name inserted. It's a coordinated way of deciding where your limited sales and marketing effort should go, and the unit of attention changes from the lead (one person who filled in a form) to the account (the company and the group of people inside it who will decide). The comparison of [lead scoring and account scoring](https://lowob.com/research/lead-scoring-vs-account-scoring/) covers what that change does to qualification.
 
 ## When ABM is the right motion
 
 ABM is a natural fit when a sale has meaningful value, takes time and involves several stakeholders. Forrester's State of Business Buying 2024 found an average of 13 people involved in a purchase decision, and 89% of purchases involving two or more departments. When that many people decide, reaching one of them through a form fill is not enough. The explainer on [the buying committee](https://lowob.com/research/what-is-a-buying-committee/) sets out the roles.
 
 | Signal | ABM likely fits | Broad inbound or product-led likely fits |
-|---|---|---|
+| --- | --- | --- |
 | Deal value | High enough that one win changes the quarter | Low; volume carries the economics |
 | Buyer identity | You can name target companies in advance | Buyers are anonymous until they arrive |
 | Buying group | Several departments, technical and commercial diligence | One person can buy alone |
@@ -45,22 +41,22 @@ It is less suitable when the product is cheap, self-serve and bought spontaneous
 
 ## What the evidence says, and what it does not
 
-Most ABM research comes from people who practice it, so read it as direction rather than proof. Momentum ITSMA's benchmark study, run with the ABM Leadership Alliance and published in March 2023, surveyed 279 ABM heads and practitioners. It found 72% said ABM delivers higher ROI than other types of marketing, and ABM accounted for 28% of their 2022 marketing budgets. It also found only 17% of programs were fully embedded in go-to-market strategy. Most programs, in other words, are still bolted on.
+Most ABM research comes from people who practice it, so take it as a sense of direction and not as proof. Momentum ITSMA's benchmark study, run with the ABM Leadership Alliance and published in March 2023, surveyed 279 ABM heads and practitioners. It found 72% said ABM delivers higher ROI than other types of marketing, and ABM accounted for 28% of their 2022 marketing budgets. It also found only 17% of programs were fully embedded in go-to-market strategy, which means most programs are still bolted on.
 
 Forrester's 2022 State of ABM survey found the most common reason for adopting account-based strategies was sourcing new pipeline, and Forrester advised against over-relying on sourcing metrics. It also found average ABM budgets of $590,000 excluding headcount, a figure far above what a small team will spend, and that 39% of programs were still pilots.
 
-The fair reading: ABM works for the people who choose it and run it well, which is a self-selected group. It is not automatically cheaper than other channels. It works when the value of winning a fitting account justifies the research and follow-up time.
-
-> A hundred opens are not a substitute for one serious buyer conversation.
+A fair way to read all this is that ABM works for the people who choose it and run it well, which is a self-selected group. It isn't automatically cheaper than other channels, and it works when the value of winning a fitting account justifies the research and follow-up time.
 
 ## Build a short list you can actually work
 
-For a hypothetical fintech infrastructure company, a sensible starting list might be 20 to 50 accounts. A large database dilutes the effort. The right size depends on deal value and team capacity: a list is the right length when every account on it gets real research and a named owner.
+If you were a fintech infrastructure company, say, a sensible starting list might be 20 to 50 accounts. A large database just dilutes the effort. The right size depends on deal value and team capacity, and a list is the right length when every account on it gets real research and a named owner.
+
+It helps to count the people as well as the companies. At Forrester's average of 13 people in a purchase, 20 accounts is about 260 people and 50 accounts is about 650. Even the minimum in the table below, two names at each account, means 40 to 100 people to find and keep up with. If one person is running this alongside another job, start at 20, and only add accounts once every one on the list has a reason to talk, two names and a next step.
 
 For each account, record four things:
 
 | Field | What goes in it | Test |
-|---|---|---|
+| --- | --- | --- |
 | Fit | Why the product demonstrably solves this company's problem | Would it pass your [ideal customer profile](https://lowob.com/research/how-to-write-an-icp/)? |
 | Reason to talk | A relevant, verified change: a launch, a hire, an expansion, a public statement, an introduction | Can you link to the evidence? |
 | Buying roles | Likely sponsor, evaluator, finance, security, legal | Do you know at least two names? |
@@ -70,11 +66,11 @@ Verify the signal rather than inventing a problem from a job title. A company la
 
 ## Run a small program before buying a platform
 
-Prepare a short research note for each account. Write a message based on the business problem. Biographical trivia reads as filler. Support it with material that does a job for that reader: a relevant product explanation, technical documentation or a properly evidenced case study.
+Prepare a short research note for each account, then write a message based on the business problem and leave out biographical trivia, which reads as filler. Support it with material that does a job for that reader, such as a relevant product explanation, technical documentation or a properly evidenced case study.
 
 Use partner introductions, thoughtful email and professional communities where relevant. A small roundtable can help with conversations that need several stakeholders in the room. Coordinate follow-ups in a shared CRM, and give each account one owner so marketing and sales are not contacting the same people with conflicting messages.
 
-Review the list every two weeks. Ask which accounts have progressed, what objections came up and whether the list still makes sense. Accounts that have shown no movement in two review cycles should be replaced. Chasing them harder rarely works. For the largest accounts, [account planning for the top twenty](https://lowob.com/research/account-planning-for-the-top-twenty/) describes the next level of depth.
+Review the list every two weeks, asking which accounts have progressed, what objections came up and whether the list still makes sense. If an account hasn't moved in two review cycles, replace it. Moving can be as small as a reply, a meeting or a new name in the buying group, and an account with a live conversation stays on the list, because these sales can take months. For your largest accounts, [account planning for the top twenty](https://lowob.com/research/account-planning-for-the-top-twenty/) describes the next level of depth.
 
 ## Measure progress by account
 
@@ -85,14 +81,14 @@ Track what moves an account towards a decision:
 3. **Diligence completed.** Technical, security or commercial review started or passed.
 4. **Qualified opportunities and wins.** The outcome, with the time from first contact recorded.
 
-Include the team's research and follow-up hours in the economics. ABM is often more expensive per account than broad channels, and that is fine when the accounts are worth it.
+Include your team's research and follow-up hours in the economics. ABM is often more expensive per account than broad channels, and that's fine when the accounts are worth it.
 
-## What **lowob** would do
+## What lowob would do
 
-- **Start with identifiable, high-fit buyers.** A short, worked list beats a large, unworked one.
-- **Research the business need.** Personalize the reason to talk. The greeting doesn't matter.
-- **One owner per account.** Coordinated sales and marketing, one coherent approach.
-- **Read the ROI surveys carefully.** They are self-reported by practitioners; measure your own account movement.
+- **Start with identifiable, high-fit buyers.** You'll get further with a short list you work properly than with a large one you don't.
+- **Research the business need.** Personalize the reason you want to talk, and don't worry about the greeting.
+- **One owner per account.** That keeps sales and marketing coordinated, with one coherent approach to each company.
+- **Read the ROI surveys carefully.** They're self-reported by practitioners, so measure your own account movement.
 
 ## Common questions
 
@@ -106,7 +102,7 @@ It can be, when deals are valuable, buyers can be identified in advance and purc
 
 ### How many accounts should an ABM program target?
 
-As many as the team can research properly and assign an owner to. For a small team that is often 20 to 50. The constraint is research and follow-up time. The size of the database matters less.
+As many as the team can research properly and assign an owner to, which for a small team is often 20 to 50. The real limit is research and follow-up time, more than the size of the database.
 
 ### How do you measure account-based marketing?
 
@@ -120,23 +116,34 @@ By account progress: meetings with decision makers, buying roles engaged, dilige
 - [Forrester, New State of Account-Based Marketing survey](https://www.forrester.com/blogs/new-forrester-state-of-account-based-marketing-survey-reveals-how-abm-budgets-are-shifting/), July 6, 2022. Analyst blog; respondent count not stated; sample skewed to smaller firms.
 - The fit table, account record and fintech list size are **lowob**'s framework and illustration.
 
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** RESEARCH (2026). What Is Account-Based Marketing? A Small-Team Version. **lowob**. Published May 27, 2026, updated December 23, 2026. [https://lowob.com/research/what-is-account-based-marketing/](https://lowob.com/research/what-is-account-based-marketing/)
+
+BibTeX
+
+```
+@online{lowob2026whatisaccountbasedmarket,
+  author  = {{lowob RESEARCH}},
+  title   = {What Is Account-Based Marketing? A Small-Team Version},
+  organization = {lowob},
+  date    = {2026-05-27},
+  urldate = {2026-05-27},
+  url     = {https://lowob.com/research/what-is-account-based-marketing/}
+}
+```
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
+
 ## Changelog
 
+- December 23, 2026: Added how many people a list of 20 to 50 accounts means in practice, and what counts as an account moving.
 - May 27, 2026: First published.
-
-## Related research
-
-- [Account Planning for the Top Twenty](https://lowob.com/research/account-planning-for-the-top-twenty/)
-- [Lead Scoring vs Account Scoring](https://lowob.com/research/lead-scoring-vs-account-scoring/)
-- [What Is a Buying Committee?](https://lowob.com/research/what-is-a-buying-committee/)
-- [Cold Outreach Works Better With a Real Reason to Talk](https://lowob.com/research/signal-based-outbound/)
-- [How to Write an Ideal Customer Profile Sales Will Use](https://lowob.com/research/how-to-write-an-icp/)
-- [How to Choose Your Next 20 Commercial Accounts](https://lowob.com/research/choose-next-20-commercial-accounts/)
 
 ## Next move
 
-Write down the 20 companies that would most change your revenue if they bought this year. For each, fill in the four fields above, assign an owner, and book the first two-weekly review.
+Write down the 20 companies that would most change your revenue if they bought this year. For each, fill in the four fields above, assign an owner, and book the first review for two weeks from now.
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article) Starts with a free one-hour consultation. [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

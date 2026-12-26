@@ -1,29 +1,31 @@
 # Tell us where the business is getting stuck.
 
 Source: https://lowob.com/contact/
-Publisher: lowob (https://lowob.com)
+Publisher: lowob (https://lowob.com/)
 
 > Summary: Tell lowob where the business is getting stuck, suggest a tool or pitch a story. READ, SYNAPSE, REACH and VOICE all start with a free one-hour consultation.
 
 Contact
 
-Start with the problem, not the engagement. A few lines is enough, and the first hour is free.
+You can start with the problem and leave the engagement for later. A few lines is enough, and the first hour is free.
 
-* **lowob** READ: 2 to 3 weeks, from $2,000.
-* **lowob** SYNAPSE: stack audit from $1,000. Builds run as an 8-week project.
-* **lowob** REACH: ads, from $1,000 a month plus your ad spend.
-* **lowob** VOICE: press and founder posts, from $2,000 a month.
-* **lowob** CORTEX: your own personal setup, from $500.
-* Ongoing support: monthly, scoped from what the READ finds.
+- **lowob** READ: 2 to 3 weeks, from $2,000.
+- **lowob** SYNAPSE: stack audit from $1,000. Builds run as an 8-week project.
+- **lowob** REACH: ads, quoted after a READ. Your ad spend is separate.
+- **lowob** VOICE: press pitching from $2,000 a month, or the Retainer with founder posts and AI search from $5,000 a month.
+- **lowob** CORTEX: your own personal setup, from $500.
+- Ongoing support: monthly, scoped from what the READ finds.
 
 All of them start with a free one-hour consultation.
 
-No proposal before a conversation.
+There's no proposal until there's been a conversation.
+
+![Chris Wells, founder of lowob](data:image/jpeg;base64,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)
 
 [Chris Wells](https://www.linkedin.com/in/cwcaus/)
 
 Founder · reads every brief · [chris@lowob.com](mailto:chris@lowob.com) · [LinkedIn ↗](https://www.linkedin.com/in/cwcaus/)
 
-1. 01A reply within two working days.
-2. 02A free one-hour call on what's stuck and what you want looked at.
-3. 03A fixed quote, or a straight answer that you don't need us.
+1. A reply within two working days.
+2. A free one-hour call on what's stuck and what you want looked at.
+3. A fixed quote, or a straight answer that you don't need **lowob**.

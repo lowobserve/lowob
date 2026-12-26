@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-11-ijcai-2027-full-papers-due@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:IJCAI-27 (International Joint Conference on Artificial Intelligence
+ ): full papers due
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-11-ijcai-2
+ 027-full-papers-due
+DESCRIPTION:Main-track full papers are due January 11\, 2027\, anywhere on 
+ Earth time. Abstracts were due January 4.
+END:VEVENT
+END:VCALENDAR

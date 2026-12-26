@@ -19,27 +19,28 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:odsc-east-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270513
 SUMMARY:ODSC East 2027
-LOCATION:Boston\, MA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://odsc
- .ai/\nDetails: https://lowob.com/research/ground-control/events/odsc-east-
- 2027/
+LOCATION:Boston Convention and Exhibition Center (BCEC)\, Boston\, MA\, Uni
+ ted States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://odsc
+ .ai/east\nDetails: https://lowob.com/research/ground-control/events/odsc-e
+ ast-2027/
 URL:https://lowob.com/research/ground-control/events/odsc-east-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:red-hat-summit-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270524
 DTEND;VALUE=DATE:20270528
 SUMMARY:Red Hat Summit 2027
 LOCATION:Thomas M. Menino Convention & Exhibition Center\, Boston\, MA\, Un
  ited States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  redhat.com/en/summit\nDetails: https://lowob.com/research/ground-control/e
  vents/red-hat-summit-2027/
 URL:https://lowob.com/research/ground-control/events/red-hat-summit-2027/
@@ -48,12 +49,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ibm-think-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270611
 SUMMARY:IBM Think 2027
 LOCATION:Boston\, MA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  ibm.com/events/think\nDetails: https://lowob.com/research/ground-control/e
  vents/ibm-think-2027/
 URL:https://lowob.com/research/ground-control/events/ibm-think-2027/
@@ -62,12 +63,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:unbound-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20270911
 SUMMARY:UNBOUND 2027 (HubSpot\; formerly INBOUND)
 LOCATION:Boston\, MA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://unbo
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://unbo
  und.hubspot.com/\nDetails: https://lowob.com/research/ground-control/event
  s/unbound-2027/
 URL:https://lowob.com/research/ground-control/events/unbound-2027/
@@ -102,12 +103,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:marketingprofs-b2b-forum-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271110
 DTEND;VALUE=DATE:20271113
 SUMMARY:MarketingProfs B2B Forum 2027
 LOCATION:Omni Boston Hotel at the Seaport\, Boston\, MA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://mpb2
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://mpb2
  b.marketingprofs.com/\nDetails: https://lowob.com/research/ground-control/
  events/marketingprofs-b2b-forum-2027/
 URL:https://lowob.com/research/ground-control/events/marketingprofs-b2b-for

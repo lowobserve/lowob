@@ -19,14 +19,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:data-innovation-summit-2027@lowob.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270521
 SUMMARY:Data Innovation Summit 2027
-LOCATION:Stockholm\, Sweden
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://data
- innovationsummit.com/
-URL:https://datainnovationsummit.com/
+LOCATION:Kistamässan\, Stockholm\, Sweden
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://data
+ innovationsummit.com/region/nordics\nDetails: https://lowob.com/research/g
+ round-control/events/data-innovation-summit-2027/
+URL:https://lowob.com/research/ground-control/events/data-innovation-summit
+ -2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -45,16 +47,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:78th-world-news-media-congress-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270610
 SUMMARY:78th World News Media Congress 2027
-LOCATION:Stockholm\, Sweden
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://wan
- -ifra.org/event_categories/conferences/\nDetails: https://lowob.com/resear
- ch/ground-control/events/78th-world-news-media-congress-2027/
-URL:https://lowob.com/research/ground-control/events/78th-world-news-media
- -congress-2027/
+LOCATION:Folkets hus\, Stockholm\, Sweden
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://wan-
+ ifra-congress.com/2027/\nDetails: https://lowob.com/research/ground-contro
+ l/events/78th-world-news-media-congress-2027/
+URL:https://lowob.com/research/ground-control/events/78th-world-news-media-
+ congress-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

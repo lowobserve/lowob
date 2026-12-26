@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-31-techchill-riga-2027-founders-battle-applications-close@lowob
+ .com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:TechChill Riga 2027: Founders Battle applications close
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-31-techchi
+ ll-riga-2027-founders-battle-applications-close
+DESCRIPTION:TechChill's pitch competition puts startups on stage in front o
+ f international investors. Applications close January 31\, 2027. A Startup
+  Pass is EUR 159.
+END:VEVENT
+END:VCALENDAR

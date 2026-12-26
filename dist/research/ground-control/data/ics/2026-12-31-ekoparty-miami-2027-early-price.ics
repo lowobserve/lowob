@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-31-ekoparty-miami-2027-early-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Ekoparty Miami 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2026-12-31-ekopart
+ y-miami-2027-early-price
+DESCRIPTION:USD 200 until December 31\, 2026\, then USD 250. Champion ticke
+ ts go from USD 400 to USD 450.
+END:VEVENT
+END:VCALENDAR

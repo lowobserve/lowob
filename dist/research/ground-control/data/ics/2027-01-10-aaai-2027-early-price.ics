@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-10-aaai-2027-early-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:AAAI-27: standard rate ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-10-aaai-20
+ 27-early-price
+DESCRIPTION:AAAI members pay USD 995 through January 10\, 2027\, then USD 1
+ \,250. With a new or renewed membership it's USD 1\,120\, then USD 1\,370.
+  Student members pay USD 475\, then USD 600.
+END:VEVENT
+END:VCALENDAR

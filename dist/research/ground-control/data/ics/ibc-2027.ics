@@ -6,11 +6,11 @@ METHOD:PUBLISH
 X-WR-CALNAME:IBC2027
 BEGIN:VEVENT
 UID:ibc-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270914
 SUMMARY:IBC2027
-LOCATION:Amsterdam\, Netherlands
+LOCATION:Amsterdam expected\, not confirmed\, Netherlands
 DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://show
  .ibc.org/\nDetails: https://lowob.com/research/ground-control/events/ibc-2
  027/

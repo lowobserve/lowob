@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-05-re-publica-2027-call-for-participation-closes@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:re:publica 2027: call for participation closes
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-05-re-publ
+ ica-2027-call-for-participation-closes
+DESCRIPTION:The call for participation closes January 5\, 2027\, with answe
+ rs by mid-March.
+END:VEVENT
+END:VCALENDAR

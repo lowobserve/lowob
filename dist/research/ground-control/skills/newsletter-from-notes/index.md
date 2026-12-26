@@ -1,20 +1,32 @@
 # Write a newsletter from rough notes
 
-groundcontrol by **lowob** BETA · Skills library · Content writing · **lowob** original · Version 1.0 · Checked December 20, 2026
+Source: https://lowob.com/research/ground-control/skills/newsletter-from-notes/
+Publisher: lowob (https://lowob.com/)
+Updated: 2026-12-23
+
+> Summary: Turns rough notes and links into a newsletter draft with subject lines, a lead story and short items. A person checks and sends it. Free AI skill.
 
 **What it does:** Turns a pile of links, bullet notes and half-thoughts into a readable newsletter issue with a subject line, a lead story and short items, ready for a person to review and send.
 
-**Works in:** Claude apps (web, desktop); Claude Code; Claude API (Agent Skills); ChatGPT (Project or custom GPT instructions); Other agent builders (any tool that takes a system prompt).
+groundcontrol by **lowob** BETA · Skills library · Content writing · **lowob** original · Version 1.0 · Checked December 20, 2026
 
-**A person approves:** A person reads the final draft, checks every link and approves before the issue is sent or scheduled.
+**Works in:** Claude apps (web, desktop), Claude Code, Claude API (Agent Skills), ChatGPT (Project or custom GPT instructions), Other agent builders (any tool that takes a system prompt).
+
+**A person approves:** Someone reads the final draft, clicks every link and approves it before the issue is sent or scheduled.
+
+## What to give it
+
+It sorts and writes, so the issue can only be as good as the notes. A lead item needs two or three facts, like what happened, who it affects and what the reader should do. With one line to go on you'll get a short lead, which is still better than padding. It suits a customer update or a weekly roundup, and it makes less sense for a personal essay where the voice is the whole point. The rules for bulk senders are in [how to write a newsletter from your notes](https://lowob.com/research/agents/write-the-newsletter/).
 
 ## Want this? Copy this skill
 
-Which block do I copy? Using Claude apps, Claude Code or the Claude API: copy the SKILL.md block. Using ChatGPT or another chatbot: use the paste-in version further down.
+**Which block do I copy?** Using Claude apps, Claude Code or the Claude API? Copy the SKILL.md block. Using ChatGPT or another chatbot? Use the paste-in version further down.
 
-Copy the whole block. It is a complete skill in the open Agent Skills format: a `SKILL.md` file with a name, a description and the instructions.
+Copy the whole block. It is a complete skill in the open Agent Skills format: a SKILL.md file with a name, a description and the instructions.
 
-```markdown
+SKILL.md
+
+```
 ---
 name: newsletter-from-notes
 description: "Drafts an email newsletter issue from rough notes and links: three subject line options, a preview line, a lead item, three to five short items with why-it-matters lines, and one call to action. Never sends; a person approves before any send or scheduling. Use for weekly roundups, customer updates, community digests and founder letters."
@@ -46,7 +58,9 @@ End with a checklist for the human sender: links clicked, `[check]` items confir
 
 No skills feature? Paste this at the start of a chat, or into a Project or custom GPT's instructions.
 
-```text
+Paste-in version
+
+```
 Use the instructions below for this whole chat. When I send you the material, follow them exactly. If something you need is missing, ask me before you start.
 
 # Write a newsletter from rough notes
@@ -69,9 +83,9 @@ End with a checklist for the human sender: links clicked, `[check]` items confir
 
 ### Where to put it
 
-- **Claude apps:** paste the SKILL.md text into a chat and ask Claude to turn it into a skill named `newsletter-from-notes`; Claude packages it for you to add. Or make a folder named `newsletter-from-notes`, save the text inside it as `SKILL.md`, zip the folder and upload it under Plugins (Add, then Upload). Custom skills need code execution turned on in Settings > Capabilities. Menu names move; Anthropic's help pages have the current steps.
-- **Claude Code:** make a folder `~/.claude/skills/newsletter-from-notes/` (for you) or `.claude/skills/newsletter-from-notes/` (for one project) and save the text as `SKILL.md` inside it. Claude picks it when the task fits, or type `/newsletter-from-notes` to call it.
-- **Claude API:** upload the skill folder through the Agent Skills endpoints and attach it to requests; skills in the API need the code execution tool. Skills don't sync between Claude surfaces, so add it to each one you use.
+- **Claude apps:** paste the SKILL.md text into a chat and ask Claude to turn it into a skill named newsletter-from-notes; Claude packages it for you to add. Or make a folder named newsletter-from-notes, save the text inside it as SKILL.md, zip the folder and upload it under Plugins (Add, then Upload plugin), or under Customize > Skills if your sidebar still shows that. Custom skills need code execution turned on, which is in Settings > Capabilities on a personal plan and in Organization settings on Team and Enterprise. Menu names move; Anthropic's help pages have the current steps.
+- **Claude Code:** make a folder ~/.claude/skills/newsletter-from-notes/ (for you) or .claude/skills/newsletter-from-notes/ (for one project) and save the text as SKILL.md inside it. Claude picks it when the task fits, or type /newsletter-from-notes to call it.
+- **Claude API:** upload the skill folder through the Agent Skills endpoints and attach it to requests. Skills in the API need the code execution tool, and they don't carry over to or from your Claude account. Claude Code can now copy skills from your claude.ai account (version 2.1.273 or later), but Anthropic's developer docs still say to add a skill to each place you use it, so that's the safer plan.
 - **ChatGPT:** if your plan offers skills, ask ChatGPT to build one from the SKILL.md text. Otherwise paste the "any chatbot" version into a Project's instructions or a custom GPT's instructions.
 - **Other agent builders:** paste the "any chatbot" version as the system prompt or agent instructions (for example the n8n AI Agent node, Zapier agents, Copilot Studio or Dify). Tools that read the open Agent Skills format can take the SKILL.md as is.
 
@@ -81,7 +95,9 @@ End with a checklist for the human sender: links clicked, `[check]` items confir
 2. Start a new chat and send the prompt below. It includes a short sample, so you can see the skill work before you use your own material.
 3. Compare what you get with the result under "What you should see." Then swap in your own material.
 
-```text
+Prompt to send
+
+```
 Write this week's newsletter for our customers (owners of small gyms) from my notes.
 
 - booking app update: waitlists now auto-fill when someone cancels. shipped tuesday. link: example.com/waitlists
@@ -93,11 +109,17 @@ Write this week's newsletter for our customers (owners of small gyms) from my no
 
 ## What you should see
 
-*Tested by **lowob** on December 20, 2026. The output below is what came back when the skill was followed strictly on this sample. Your wording will differ; the shape should not.*
+Tested by **lowob** on December 20, 2026.
 
-**Before (the sample input)**
+This came back from the gym owners' sample. Your issue will read differently, but it should have three subject lines, a preview line, a lead, short items, one call to action and a checklist.
 
-```text
+Two things to notice. The lead is about 43 words, well under the 80 the skill asks for, because the notes only had one line on the feature. And the pricing item says "nothing changes for you this year", which isn't in the notes and isn't marked [check]. The notes say customers are locked in until renewal, so anyone renewing in February would pay the new price. That's the kind of line to catch before you press send.
+
+### Before: the sample input
+
+Sample input
+
+```
 - booking app update: waitlists now auto-fill when someone cancels. shipped tuesday. link: example.com/waitlists
 - reminder: price change for annual plans jan 15, current customers locked in until renewal
 - blog: 5 ways to cut no-shows (example.com/no-shows)
@@ -105,9 +127,11 @@ Write this week's newsletter for our customers (owners of small gyms) from my no
 - office closed dec 24-26
 ```
 
-**After (the skill's output)**
+### After: the skill’s output
 
-```text
+Skill output
+
+```
 Subject options
 1. Waitlists now fill themselves
 2. The cancellation you'll never notice
@@ -143,43 +167,42 @@ Before sending
 
 ## Make it yours
 
-- Add your fixed sections (a sign-off, a footer line, a 'from the team' note) to Step 2.
-- Set your subject-line length to match your email tool's preview width.
-- If you use Klaviyo, beehiiv or HubSpot, keep the skill on drafting and paste the result in yourself; the approval step stays with you.
+- Add the sections you always run, like a sign-off, a footer line or a 'from the team' note, to Step 2.
+- Set the subject line length to match the preview width in your email tool.
+- If you send with Klaviyo, beehiiv or HubSpot, keep the skill on drafting and paste the result in yourself, so the approval stays with you.
 
 ## When it goes wrong
 
 | What you see | What to do |
-|---|---|
-| Subject lines are clickbait. | Add: 'Subject lines describe the lead honestly.' |
-| It invents details about a feature. | Ask for each sentence's source note; delete anything without one. |
-| Too long. | Cap it: 'Whole issue under 350 words.' |
+| --- | --- |
+| Subject lines are clickbait. | Add this rule: 'Subject lines describe the lead honestly.' |
+| It invents details about a feature. | Ask which note each sentence came from, and delete any sentence that doesn't have one. |
+| It's too long. | Give it a cap, such as 'Whole issue under 350 words.' |
 
 ## Tools this skill uses
 
-- **Claude**: [groundcontrol entry](https://lowob.com/synapse/tools/claude/)
-- **ChatGPT**: [groundcontrol entry](https://lowob.com/cortex/tools/chatgpt/)
-- **Klaviyo**: [groundcontrol entry](https://lowob.com/synapse/tools/klaviyo/)
-- **HubSpot**: [groundcontrol entry](https://lowob.com/synapse/tools/hubspot/)
+- **Claude**: [groundcontrol review](https://lowob.com/synapse/tools/claude/); [vendor site](https://claude.ai)
+- **ChatGPT**: [groundcontrol review](https://lowob.com/cortex/tools/chatgpt/); [vendor site](https://chatgpt.com)
+- **Klaviyo**: [groundcontrol review](https://lowob.com/synapse/tools/klaviyo/); [vendor site](https://klaviyo.com)
+- **HubSpot**: [groundcontrol review](https://lowob.com/synapse/tools/hubspot/); [vendor site](https://hubspot.com)
 
 The skill works without any of these: paste exports or text into the chat instead. Connected tools just save the copy and paste.
 
 ## Safety
 
 - This skill has no scripts. It is plain instructions, so there is nothing to run or install beyond the text.
-- It involves email. Before any of that happens, a person reads the final draft, checks every link and approves before the issue is sent or scheduled.
+- It won't send, schedule or load the issue into an email tool unless you approve that step in the chat. Before any of that, a person reads the final draft, checks every link and approves it.
 
 ## Related skills
 
-- [Write a content brief](/research/ground-control/skills/write-a-content-brief/): Turns a topic and a target reader into a one-page brief a writer (or an agent) can execute: angle, questions to answer, outline, sources, and how you'll know it worked.
-- [Turn one article into five posts](/research/ground-control/skills/one-article-to-five-posts/): Breaks one article into five different social posts, each built around a different idea from the piece, ready for a person to review and schedule.
-- [Write a beginner how-to guide](/research/ground-control/skills/write-a-how-to-guide/): Writes a clear 101-level guide that walks a beginner through a task step by step, with the answer first, real checkpoints and the common mistakes.
+- [Write a content brief](https://lowob.com/research/ground-control/skills/write-a-content-brief/): Turns a topic and a target reader into a one-page brief a writer (or an agent) can execute: angle, questions to answer, outline, sources, and how you'll know it worked.
+- [Turn one article into five posts](https://lowob.com/research/ground-control/skills/one-article-to-five-posts/): Breaks one article into five different social posts, each built around a different idea from the piece, ready for a person to review and schedule.
+- [Write a beginner how-to guide](https://lowob.com/research/ground-control/skills/write-a-how-to-guide/): Writes a clear 101-level guide that walks a beginner through a task step by step, with the answer first, real checkpoints and the common mistakes.
 
 ## Record
 
-| Field | Value |
-|---|---|
 | id | lowob/newsletter-from-notes |
+| --- | --- |
 | job | content-writing |
 | version | 1.0 |
 | source | **lowob** original |
@@ -189,6 +212,10 @@ The skill works without any of these: paste exports or text into the chat instea
 | tested_on | 2026-12-20, by **lowob** |
 | data | [skills.json](https://lowob.com/research/ground-control/data/skills.json), CC BY 4.0 |
 
-Free to copy, change and share under CC BY 4.0. Credit "groundcontrol by **lowob**" with a link to this page.
+Free to copy, change and share under CC BY 4.0. Credit “groundcontrol by **lowob**” with a link to this page. Every page here has a Markdown twin: [this page as Markdown](https://lowob.com/research/ground-control/skills/newsletter-from-notes/index.md).
 
-Want a team's skills built, connected and kept up to date? **Book **lowob** SYNAPSE.**
+## Want a team’s skills built, connected and kept up to date?
+
+**lowob** SYNAPSE builds the skills, the connectors, the approval steps and the agents that use them.
+
+[Book **lowob** SYNAPSE](https://lowob.com/contact/?source=groundcontrol-skills)

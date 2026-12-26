@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-07-transact-2027-price-rises@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:TRANSACT 2027: price rises
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-07-transac
+ t-2027-price-rises
+DESCRIPTION:USD 1\,310 standard and USD 1\,045 for ETA members\, with rates
+  rising January 7\, 2027. Startups pay USD 1\,250 or USD 995\, and retaile
+ rs and merchants USD 525.
+END:VEVENT
+END:VCALENDAR

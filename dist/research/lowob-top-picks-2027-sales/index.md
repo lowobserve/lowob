@@ -9,26 +9,22 @@ Function: Revenue
 
 > Summary: The 2027 picks for prospect data, signals, outreach, AI SDRs, CRM, call recording and proposals, with prices checked December 13, 2026 and the test each passed.
 
-<section id="answer">
-
 **The 2027 sales picks, with prices checked December 13, 2026: Clay or Apollo for prospect data, UserGems or Common Room for buying signals, lemlist or Instantly for outreach, HubSpot or Attio as the record, Gong or Avoma for revenue intelligence, Granola or Fathom on every call, and PandaDoc for proposals. For AI SDRs the top pick is now HubSpot's Prospecting Agent at about $1.00 a lead, with Artisan for standalone outbound and Reply.io's Jason AI as best value, because those three document an approval step before anything sends.**
-
-</section>
 
 **IN SHORT:** Buy your data, own your ranking and keep a person on the send button. For most teams under 20 people, that means a free CRM (HubSpot for 2 users or Attio for 3), Apollo or Clay's free plan for data, Instantly at $47 a month for cold email and Fathom's free plan on calls. Add an AI SDR only once a hand-sent sequence already books meetings, and run it with approval on for every message. This page agrees with the deeper **lowob** RESEARCH reviews in every category. Where they disagreed on December 1, the pick changed.
 
 ## Key facts
 
-| Fact | Detail | Checked |
-|---|---|---|
-| Picks on this page | 16 picks across 8 categories, plus alternatives | December 13, 2026 |
-| Cheapest paid pick for 20 people | Clay Launch, $167 a month for the workspace (unlimited seats) ([Clay](https://www.clay.com/pricing)) | December 13, 2026 |
-| Most expensive pick | UserGems Core, $40,000 a year plus a $3,000 implementation fee ([UserGems](https://www.usergems.com/pricing)) | December 13, 2026 |
-| HubSpot Prospecting Agent | 100 HubSpot Credits per lead recommended, $1.00 a lead, since April 14, 2026 ([HubSpot](https://www.hubspot.com/company-news/hubspots-customer-agent-and-prospecting-agent-now-you-pay-when-the-task-is-complete)) | December 13, 2026 |
-| Reply.io Jason AI | $400 a month for 1,000 active contacts on annual billing, $500 monthly ([Reply.io](https://reply.io/pricing/)) | December 13, 2026 |
-| Regie.ai | Free plan (1,000 one-time credits a person, up to 10 people); Pro $41 a month annual; Team $125 a seat annual ([Regie.ai](https://regie.ai/pricing)) | December 13, 2026 |
-| Artisan | No price on any plan; every plan says "Talk to sales" ([Artisan](https://www.artisan.co/pricing)) | December 13, 2026 |
-| Picks with no public price | Apollo, Gong, Artisan, Cognism | December 13, 2026 |
+| Fact                             | Detail                                                                                                                                                                                                              | Checked           |
+|----------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|
+| Picks on this page               | 16 picks across 8 categories, plus alternatives                                                                                                                                                                     | December 13, 2026 |
+| Cheapest paid pick for 20 people | Clay Launch, $167 a month for the workspace (unlimited seats) ([Clay](https://www.clay.com/pricing))                                                                                                               | December 13, 2026 |
+| Most expensive pick              | UserGems Core, $40,000 a year plus a $3,000 implementation fee ([UserGems](https://www.usergems.com/pricing))                                                                                                     | December 13, 2026 |
+| HubSpot Prospecting Agent        | 100 HubSpot Credits per lead recommended, $1.00 a lead, since April 14, 2026 ([HubSpot](https://www.hubspot.com/company-news/hubspots-customer-agent-and-prospecting-agent-now-you-pay-when-the-task-is-complete)) | December 13, 2026 |
+| Reply.io Jason AI                | $500 a month for 1,000 active contacts on annual billing, $800 monthly ([Reply.io](https://reply.io/pricing/))                                                                                                    | December 13, 2026 |
+| Regie.ai                         | Free plan (1,000 one-time credits a person, up to 10 people); Pro $41 a month annual; Team $125 a seat annual ([Regie.ai](https://regie.ai/pricing))                                                              | December 13, 2026 |
+| Artisan                          | No price on any plan; every plan says "Talk to sales" ([Artisan](https://www.artisan.co/pricing))                                                                                                                   | December 13, 2026 |
+| Picks with no public price       | Gong, Artisan, Cognism                                                                                                                                                                                              | December 13, 2026 |
 
 ## How the picks are made
 
@@ -45,7 +41,7 @@ Sales tooling consolidated, and the tools opened up to outside AI agents.
 - **April 1, 2026:** Salesforce completed its acquisition of Qualified, the inbound pipeline agent ([Salesforce](https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-qualified)).
 - **April 14, 2026:** HubSpot moved its Prospecting Agent to $1.00 per lead recommended for outreach, paid as 100 credits ([HubSpot](https://www.hubspot.com/company-news/hubspots-customer-agent-and-prospecting-agent-now-you-pay-when-the-task-is-complete)).
 - **June 2, 2026:** Outreach shipped an MCP client alongside its earlier MCP server, so tools such as Claude, ChatGPT, Microsoft Copilot, Agentforce and Codex can sequence prospects and update Outreach records ([Outreach](https://www.outreach.ai/company/newsroom/outreach-becomes-the-first-agentic-ai-platform-for-revenue-teams-with-full-mcp-suite)).
-- **By December 13, 2026:** Regie.ai sells a free plan and self-serve Pro and Team plans with no contract ([Regie.ai](https://regie.ai/pricing)); UserGems publishes annual prices from $40,000 ([UserGems](https://www.usergems.com/pricing)); and Apollo's pricing page names its plans without dollar figures ([Apollo](https://www.apollo.io/pricing)). None of the three pages dates the change.
+- **By December 13, 2026:** Regie.ai sells a free plan and self-serve Pro and Team plans with no contract ([Regie.ai](https://regie.ai/pricing)), and UserGems publishes annual prices from $40,000 ([UserGems](https://www.usergems.com/pricing)). Neither page dates the change.
 
 The practical upshot: check who owns your tools now, and favor the ones your agents can reach through open standards.
 
@@ -61,7 +57,7 @@ Prospect data tools find the people and companies you sell to, then fill in emai
 
 **Clay (top pick).** You own the logic. Clay pulls from many data sources in sequence, so one bad source doesn't sink the list, and you decide how accounts are researched and scored. The free plan gives 500 actions and 100 data credits a month with unlimited seats; Launch is $167 a month and Growth $446 ([Clay](https://www.clay.com/pricing), checked December 13, 2026). Clay's own FAQ quotes $185 and $495 for the same plans, so confirm at checkout. Credits go fast, and top-ups on Launch and Growth cost a 30% premium. Someone has to own the tables. [Clay review](https://lowob.com/synapse/tools/clay/).
 
-**Apollo (best value).** Data, enrichment and sequencing in one seat, with a free plan that has no time limit. It's the right first tool under about 20 people. Apollo's pricing page now names Free, Basic, Professional and Custom plans without dollar figures, and credits reset each cycle with no rollover ([Apollo](https://www.apollo.io/pricing), checked December 13, 2026). Verify emails before big sends. [Apollo review](https://lowob.com/synapse/tools/apollo/).
+**Apollo (best value).** Data, enrichment and sequencing in one seat, with a free plan that has no time limit. It's the right first tool under about 20 people. Basic is $49 and Professional $79 a seat a month on annual billing, and credits reset each cycle with no rollover ([Apollo](https://www.apollo.io/pricing), checked December 13, 2026; corrected in a later read). Verify emails before big sends. [Apollo review](https://lowob.com/synapse/tools/apollo/).
 
 **Also worth a look.** Cognism for European coverage (quote only, tiers start at 5 seats with MCP and API access). People Data Labs if you're building your own scoring (free for 100 credits a month without contact data; Pro from $98 a month). Crunchbase for funding triggers; price not published here ([Cognism](https://www.cognism.com/pricing), [People Data Labs](https://www.peopledatalabs.com/pricing), checked December 13, 2026).
 
@@ -91,15 +87,13 @@ An AI SDR (software that researches prospects, writes outreach and handles repli
 
 **Artisan (best standalone).** Second in the review at 4.0. A per-campaign "require approval before sending" switch, daily caps on new prospects, a bounce test and a choice of secondary sending domains. Every plan still says "Talk to sales," so there is no public price ([Artisan](https://www.artisan.co/pricing), checked December 13, 2026).
 
-**Reply.io Jason AI (best value).** Third in the review at 3.8, with the most granular approval mode: approve every step, or only the first touch. Jason AI is $500 a month for 1,000 active contacts on monthly billing and $400 on annual billing; 10,000 contacts is $2,400 a month annual ([Reply.io](https://reply.io/pricing/), checked December 13, 2026). The full tier ladder is in [AI SDR pricing compared](https://lowob.com/research/ai-sdr-pricing-compared/).
+**Reply.io Jason AI (best value).** Third in the review at 3.8, with the most granular approval mode: approve every step, or only the first touch. Jason AI is $800 a month for 1,000 active contacts on monthly billing and $500 on annual billing; 10,000 contacts is $5,000 monthly or $3,000 annual ([Reply.io](https://reply.io/pricing/), checked December 13, 2026; corrected in a later read). It is best value from about 530 contacts a month on monthly billing; below that, AiSDR at $1.50 a person costs less. The full tier ladder is in [AI SDR pricing compared](https://lowob.com/research/ai-sdr-pricing-compared/).
 
 **Also worth a look.** AiSDR charges $1.50 per person prospected with no monthly fee, which makes a 200-contact pilot $300; its approval of first touches is weaker ([AiSDR](https://aisdr.com/pricing), checked December 13, 2026). Salesforce Agentforce suits Salesforce-first teams: Flex Credits are $0.005 each at 20 credits per action, about $0.10 an action, or $150 per user a month for the unmetered add-on ([Salesforce](https://www.salesforce.com/agentforce/pricing/), checked December 13, 2026). Regie.ai is the cheapest way to try AI research, drafting and dialing: the free plan has 1,000 one-time credits a person for up to 10 people, Pro is $41 a month annual and Team $125 a seat annual with a two-seat minimum ([Regie.ai](https://regie.ai/pricing), checked December 13, 2026). Keep a person sending until it documents an approval step. [Regie.ai review](https://lowob.com/synapse/tools/regie-ai/).
 
-![Reply.io's annual Jason AI tier is cheapest of three at 1,000 contacts. Illustrative bar chart of the monthly list cost of reaching 1,000 new contacts, December 13, 2026: AiSDR $1,500, HubSpot $970, Reply.io $500 monthly and $400 annual.](https://lowob.com/assets/research/batch-e/lowob-top-picks-2027-sales-2.svg)
+![Reply.io's annual Jason AI tier is cheapest of three at 1,000 contacts. Illustrative bar chart of the monthly list cost of reaching 1,000 new contacts, December 13, 2026: AiSDR $1,500, HubSpot $970, Reply.io $800 monthly and $500 annual.](https://lowob.com/assets/research/batch-e/lowob-top-picks-2027-sales-2.svg) *Chart:* ***lowob*** *RESEARCH. Source: AiSDR, HubSpot and Reply.io pricing pages, checked December 13, 2026;* ***lowob*** *worked example* [Link to this chart](#figure-1)
 
-*Chart: **lowob** RESEARCH. Source: AiSDR, HubSpot and Reply.io pricing pages, checked December 13, 2026; **lowob** worked example* [Link to this chart](#figure-1)
-
-The arithmetic, for 1,000 new contacts a month (illustrative): AiSDR is 1,000 × $1.50 = $1,500. HubSpot is 100,000 credits, less the 3,000 included with Sales Hub Professional, so 97,000 × $0.010 = $970, plus the seats. Reply.io's Starter tier covers 1,000 active contacts for $400 annual or $500 monthly. Regie.ai, Artisan and Agentforce don't publish a cost per contact, so they can't be placed on the chart.
+The arithmetic, for 1,000 new contacts a month (illustrative): AiSDR is 1,000 × $1.50 = $1,500. HubSpot is 100,000 credits, less the 3,000 included with Sales Hub Professional, so 97,000 × $0.010 = $970, plus the seats. Reply.io's Starter tier covers 1,000 active contacts for $500 a month on annual billing or $800 on monthly, so it is the cheapest of the three either way. Regie.ai, Artisan and Agentforce don't publish a cost per contact, so they can't be placed on the chart.
 
 Whatever you choose, run it in shadow mode for two cycles: the agent and a person do the same work, then compare. Measure meetings held, because emails sent is a vanity count.
 
@@ -133,57 +127,55 @@ A notetaker records or listens to calls and writes the notes. For sales, what ma
 
 ## At a glance
 
-| Category | Pick | Price, checked December 13, 2026 | Best for | Exit test before you sign | Where **lowob** reviews it in depth |
-|---|---|---|---|---|---|
-| Prospect data | Clay (top pick) | Free; Launch $167 a month | Custom lists from many sources | Export a table to CSV and see which columns depend on Clay credits | [Clay review](https://lowob.com/synapse/tools/clay/) |
-| Prospect data | Apollo (best value) | Free plan; paid prices not published | First tool under 20 people | Export contacts and sequences; credits don't roll over | [Apollo review](https://lowob.com/synapse/tools/apollo/) |
-| Buying signals | UserGems (top pick) | $40,000 a year plus $3,000 setup | Mid-market teams with a large customer base | Ask how job-change history exports if you leave | [UserGems review](https://lowob.com/synapse/tools/usergems/) |
-| Buying signals | Common Room (community-led) | $2,500 a month, annual, 5 seats | Developer, open-source and web3 audiences | Check that account matches export with their source | [Common Room review](https://lowob.com/synapse/tools/common-room/) |
-| Outreach | lemlist (top pick) | $69 a month Email; $109 per user Multichannel | Email plus LinkedIn per rep | Export sequences and reply history | [lemlist review](https://lowob.com/synapse/tools/lemlist/) |
-| Outreach | Instantly (best value) | $47 a month Growth | Cold email volume | Keep sending domains in your own registrar | [Instantly review](https://lowob.com/synapse/tools/instantly/) |
-| AI SDR | HubSpot Prospecting Agent (top pick) | $1.00 a lead in credits, plus a Professional plan | Teams already on HubSpot | Turn on "Review emails" and log the edit rate | [Top 5 AI SDR tools](https://lowob.com/research/top-5-ai-sdr-tools/) |
-| AI SDR | Artisan (best standalone) | Not published | Standalone outbound with tight sending controls | Get cost per contact in the order form | [Top 5 AI SDR tools](https://lowob.com/research/top-5-ai-sdr-tools/) |
-| AI SDR | Reply.io Jason AI (best value) | $400 a month annual for 1,000 contacts | Approval on first touches, automated follow-ups | Check monthly versus annual before you sign | [AI SDR pricing compared](https://lowob.com/research/ai-sdr-pricing-compared/) |
-| CRM | HubSpot (top pick) | Free for 2 users; Professional $90 to $100 a seat | One record for sales, marketing and service | Full record export; budget the onboarding fee | [HubSpot review](https://lowob.com/synapse/tools/hubspot/) |
-| CRM | Attio (relationship-led) | Free for 3 seats; Pro $125 a month with one seat | Custom data models | Export objects and relationships | [Attio review](https://lowob.com/synapse/tools/attio/) |
-| Revenue intelligence | Gong (top pick) | Not published | Call data at scale | Ask for transcript export terms in writing | [Gong review](https://lowob.com/synapse/tools/gong/) |
-| Revenue intelligence | Avoma (best value) | $29 per recorder seat ($19 annual) | Small and mid-sized teams | Export notes and recordings | [Avoma review](https://lowob.com/synapse/tools/avoma/) |
-| Meeting capture | Granola (top pick) | Free; Business $14 per user | Notes you edit, no bot | Notes reachable through API and MCP on Business | [Granola review](https://lowob.com/synapse/tools/granola/) |
-| Meeting capture | Fathom (best value) | Free; Team $19 per user; CRM sync on Business, $34 | Free unlimited recording | Check what the free plan lets you export | [Fathom review](https://lowob.com/synapse/tools/fathom/) |
-| Proposals | PandaDoc (top pick) | $35 per seat Starter; $65 Business | Proposal, pricing and signature in one link | Download signed documents and the audit trail | [PandaDoc review](https://lowob.com/synapse/tools/pandadoc/) |
+| Category             | Pick                                 | Price, checked December 13, 2026                     | Best for                                        | Exit test before you sign                                          | Where **lowob** reviews it in depth                                            |
+|----------------------|--------------------------------------|------------------------------------------------------|-------------------------------------------------|--------------------------------------------------------------------|--------------------------------------------------------------------------------|
+| Prospect data        | Clay (top pick)                      | Free; Launch $167 a month                           | Custom lists from many sources                  | Export a table to CSV and see which columns depend on Clay credits | [Clay review](https://lowob.com/synapse/tools/clay/)                           |
+| Prospect data        | Apollo (best value)                  | Free plan; Basic $49 a seat a month, annual         | First tool under 20 people                      | Export contacts and sequences; credits don't roll over             | [Apollo review](https://lowob.com/synapse/tools/apollo/)                       |
+| Buying signals       | UserGems (top pick)                  | $40,000 a year plus $3,000 setup                   | Mid-market teams with a large customer base     | Ask how job-change history exports if you leave                    | [UserGems review](https://lowob.com/synapse/tools/usergems/)                   |
+| Buying signals       | Common Room (community-led)          | $2,500 a month, annual, 5 seats                     | Developer, open-source and web3 audiences       | Check that account matches export with their source                | [Common Room review](https://lowob.com/synapse/tools/common-room/)             |
+| Outreach             | lemlist (top pick)                   | $69 a month Email; $109 per user Multichannel      | Email plus LinkedIn per rep                     | Export sequences and reply history                                 | [lemlist review](https://lowob.com/synapse/tools/lemlist/)                     |
+| Outreach             | Instantly (best value)               | $47 a month Growth                                  | Cold email volume                               | Keep sending domains in your own registrar                         | [Instantly review](https://lowob.com/synapse/tools/instantly/)                 |
+| AI SDR               | HubSpot Prospecting Agent (top pick) | $1.00 a lead in credits, plus a Professional plan   | Teams already on HubSpot                        | Turn on "Review emails" and log the edit rate                      | [Top 5 AI SDR tools](https://lowob.com/research/top-5-ai-sdr-tools/)           |
+| AI SDR               | Artisan (best standalone)            | Not published                                        | Standalone outbound with tight sending controls | Get cost per contact in the order form                             | [Top 5 AI SDR tools](https://lowob.com/research/top-5-ai-sdr-tools/)           |
+| AI SDR               | Reply.io Jason AI (best value)       | $800 a month for 1,000 contacts ($500 annual)      | Approval on first touches, automated follow-ups | Check monthly versus annual before you sign                        | [AI SDR pricing compared](https://lowob.com/research/ai-sdr-pricing-compared/) |
+| CRM                  | HubSpot (top pick)                   | Free for 2 users; Professional $90 to $100 a seat  | One record for sales, marketing and service     | Full record export; budget the onboarding fee                      | [HubSpot review](https://lowob.com/synapse/tools/hubspot/)                     |
+| CRM                  | Attio (relationship-led)             | Free for 3 seats; Pro $125 a month with one seat    | Custom data models                              | Export objects and relationships                                   | [Attio review](https://lowob.com/synapse/tools/attio/)                         |
+| Revenue intelligence | Gong (top pick)                      | Not published                                        | Call data at scale                              | Ask for transcript export terms in writing                         | [Gong review](https://lowob.com/synapse/tools/gong/)                           |
+| Revenue intelligence | Avoma (best value)                   | $29 per recorder seat ($19 annual)                 | Small and mid-sized teams                       | Export notes and recordings                                        | [Avoma review](https://lowob.com/synapse/tools/avoma/)                         |
+| Meeting capture      | Granola (top pick)                   | Free; Business $14 per user                         | Notes you edit, no bot                          | Notes reachable through API and MCP on Business                    | [Granola review](https://lowob.com/synapse/tools/granola/)                     |
+| Meeting capture      | Fathom (best value)                  | Free; Team $19 per user; CRM sync on Business, $34 | Free unlimited recording                        | Check what the free plan lets you export                           | [Fathom review](https://lowob.com/synapse/tools/fathom/)                       |
+| Proposals            | PandaDoc (top pick)                  | $35 per seat Starter; $65 Business                 | Proposal, pricing and signature in one link     | Download signed documents and the audit trail                      | [PandaDoc review](https://lowob.com/synapse/tools/pandadoc/)                   |
 
-![UserGems Core costs the most of the priced picks for 20 people. Bar chart of monthly list cost for 20 users, checked December 13, 2026: UserGems $3,333, lemlist $2,180, Attio $2,006, HubSpot $2,000, PandaDoc $1,300, Avoma $580, Fathom $380, Granola $280, Clay $167.](https://lowob.com/assets/research/batch-e/lowob-top-picks-2027-sales-1.svg)
+![UserGems Core costs the most of the priced picks for 20 people. Bar chart of monthly list cost for 20 users, checked December 13, 2026: UserGems $3,333, lemlist $2,180, Attio $2,006, HubSpot $2,000, PandaDoc $1,300, Avoma $580, Fathom $380, Granola $280, Clay $167.](https://lowob.com/assets/research/batch-e/lowob-top-picks-2027-sales-1.svg) *Chart:* ***lowob*** *RESEARCH. Source: vendor pricing pages checked December 13, 2026; per-seat plans at 20 users on monthly billing* [Link to this chart](#figure-2)
 
-*Chart: **lowob** RESEARCH. Source: vendor pricing pages checked December 13, 2026; per-seat plans at 20 users on monthly billing* [Link to this chart](#figure-2)
-
-The bases behind the chart: UserGems is $40,000 a year divided by 12. lemlist is 20 × $109. Attio is $125 plus 19 extra seats at $99. HubSpot is 20 × $100, before the $1,500 onboarding fee. PandaDoc is 20 × $65. Avoma is 20 recorder seats at $29. Fathom is 20 × $19. Granola is 20 × $14. Clay prices the workspace, so Launch stays $167 at any headcount. Gong, Apollo, Artisan and Instantly can't be placed on it: the first three publish no price, and Instantly prices by send volume.
+The bases behind the chart: UserGems is $40,000 a year divided by 12. lemlist is 20 × $109. Attio is $125 plus 19 extra seats at $99. HubSpot is 20 × $100, before the $1,500 onboarding fee. PandaDoc is 20 × $65. Avoma is 20 recorder seats at $29. Fathom is 20 × $19. Granola is 20 × $14. Clay prices the workspace, so Launch stays $167 at any headcount. Gong, Apollo, Artisan and Instantly aren't on it: Gong and Artisan publish no price, Apollo's $49 Basic rate is for annual billing (20 × $49 = $980 a month), and Instantly prices by send volume.
 
 ## Picks by situation
 
-| Situation | Start with | Why |
-|---|---|---|
-| Under 20 people | HubSpot free CRM or Attio free, Apollo free or Clay free, Instantly Growth, Fathom free | Everything here except Instantly ($47 a month) has a free plan |
-| Salesforce shop | Keep the CRM; add Agentforce for SDR work, Gong, and Clay Growth for CRM sync | Agentforce runs on the same data and governance; Qualified is now Salesforce-owned for inbound |
-| HubSpot shop | HubSpot Prospecting Agent before any standalone AI SDR | No new vendor, and $1.00 a lead is the clearest price in the category |
-| Regulated industry | Granola Enterprise (from $35 per user, annual, with SSO and SCIM; SSO needs 50+ seats), Attio Ultra ($1,000 a month for 5 seats, annual, with SSO and SCIM), approval on for every AI message | Security features sit on top tiers; Regie.ai lists SOC 2 under Enterprise |
-| Open source only | None of these picks is open source | Ask each vendor for full export and API access instead |
-| Community-led or developer audience | Common Room plus lemlist | Signals from community activity, sent by a person |
+| Situation                           | Start with                                                                                                                                                                                      | Why                                                                                            |
+|-------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|
+| Under 20 people                     | HubSpot free CRM or Attio free, Apollo free or Clay free, Instantly Growth, Fathom free                                                                                                         | Everything here except Instantly ($47 a month) has a free plan                                |
+| Salesforce shop                     | Keep the CRM; add Agentforce for SDR work, Gong, and Clay Growth for CRM sync                                                                                                                   | Agentforce runs on the same data and governance; Qualified is now Salesforce-owned for inbound |
+| HubSpot shop                        | HubSpot Prospecting Agent before any standalone AI SDR                                                                                                                                          | No new vendor, and $1.00 a lead is the clearest price in the category                         |
+| Regulated industry                  | Granola Enterprise (from $35 per user, annual, with SSO and SCIM; SSO needs 50+ seats), Attio Ultra ($1,000 a month for 5 seats, annual, with SSO and SCIM), approval on for every AI message | Security features sit on top tiers; Regie.ai lists SOC 2 under Enterprise                      |
+| Open source only                    | None of these picks is open source                                                                                                                                                              | Ask each vendor for full export and API access instead                                         |
+| Community-led or developer audience | Common Room plus lemlist                                                                                                                                                                        | Signals from community activity, sent by a person                                              |
 
 ## How to choose in ten minutes
 
-1. Name your CRM. HubSpot or Salesforce narrows the AI SDR choice before any demo.
-2. Count your team. Under 20 people, start every category on a free plan.
-3. Write down your list. If "VP Sales at 50 to 200 person fintechs" is enough, take Apollo; if it needs custom signals, take Clay.
-4. Open each pick's pricing page and look for the unit: seat, workspace, contact, credit or action.
-5. Run the exit test in the table above before you sign anything annual.
+1.  Name your CRM. HubSpot or Salesforce narrows the AI SDR choice before any demo.
+2.  Count your team. Under 20 people, start every category on a free plan.
+3.  Write down your list. If "VP Sales at 50 to 200 person fintechs" is enough, take Apollo; if it needs custom signals, take Clay.
+4.  Open each pick's pricing page and look for the unit: seat, workspace, contact, credit or action.
+5.  Run the exit test in the table above before you sign anything annual.
 
 ## What **lowob** would do
 
-1. Pick the CRM and clean it before buying anything else.
-2. Choose one notetaker for everyone and make sure transcripts export.
-3. Add one data tool and one signal source, then rank accounts by fit times heat (how well they match your best customers, times how active they are now).
-4. Sequence only after a reply or a clear signal, and send by hand.
-5. Trial an AI SDR with approval on for every message once the first four steps work, and cap new contacts per mailbox for the first two weeks.
+1.  Pick the CRM and clean it before buying anything else.
+2.  Choose one notetaker for everyone and make sure transcripts export.
+3.  Add one data tool and one signal source, then rank accounts by fit times heat (how well they match your best customers, times how active they are now).
+4.  Sequence only after a reply or a clear signal, and send by hand.
+5.  Trial an AI SDR with approval on for every message once the first four steps work, and cap new contacts per mailbox for the first two weeks.
 
 **Disclosure.** Reviews are editorial. Prices are checked on the vendor's own page and dated. If **lowob** ever works with a vendor named here, the pick will say so. Prices are as published on December 13, 2026 and change often; check before you buy.
 
@@ -199,7 +191,7 @@ Apollo if you want one tool that works on day one. Clay if you want to design yo
 
 ### What is the best AI SDR tool in 2027?
 
-HubSpot's Prospecting Agent for teams on HubSpot, at about $1.00 a lead with a review-every-email mode. Artisan for standalone outbound. Reply.io's Jason AI for the lowest published cost per contact, $400 a month for 1,000 contacts on annual billing.
+HubSpot's Prospecting Agent for teams on HubSpot, at about $1.00 a lead with a review-every-email mode. Artisan for standalone outbound. Reply.io's Jason AI for the lowest published cost per contact at 1,000 a month: $800, or $500 on annual billing.
 
 ### Why isn't Regie.ai the top AI SDR pick anymore?
 
@@ -207,7 +199,7 @@ The deeper review weights approval before sending at 30%, and Regie.ai's own pag
 
 ### How much does an AI SDR cost?
 
-Published prices on December 13, 2026: AiSDR $1.50 per person prospected, HubSpot about $1.00 a lead in credits, Reply.io Jason AI $400 a month for 1,000 contacts annual, Regie.ai Pro $41 a month annual. Artisan publishes no price.
+Published prices on December 13, 2026: AiSDR $1.50 per person prospected, HubSpot about $1.00 a lead in credits, Reply.io Jason AI $800 a month for 1,000 contacts ($500 annual), Regie.ai Pro $41 a month annual. Artisan publishes no price.
 
 ### Should a small team buy an AI SDR?
 
@@ -220,58 +212,3 @@ Different jobs. Granola writes notes for the person on the call, from $0 to $14 
 ### Is UserGems worth it for a startup?
 
 Usually not yet. Core starts at $40,000 a year plus $3,000 setup and needs a base of past customers to track. Start with Clay's signals or lemlist's $29 intent add-on.
-
-## Next move
-
-Build your 2027 sales stack in the free [stack builder](https://lowob.com/synapse/stack/), then bring it to a call.
-
-[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batche-lowob-top-picks-2027-sales)
-
-[Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batche-lowob-top-picks-2027-sales) to connect your CRM, data and agents. It starts with a free one-hour consultation. Or read [Building the Stack in 2027](https://lowob.com/research/building-the-stack-2027/) first.
-
-## Sources
-
-- [Clay: pricing](https://www.clay.com/pricing) (checked December 13, 2026)
-- [Apollo: pricing](https://www.apollo.io/pricing) (checked December 13, 2026)
-- [Cognism: pricing](https://www.cognism.com/pricing) (checked December 13, 2026)
-- [People Data Labs: pricing](https://www.peopledatalabs.com/pricing) (checked December 13, 2026)
-- [UserGems: pricing](https://www.usergems.com/pricing) (checked December 13, 2026)
-- [Common Room: pricing](https://www.commonroom.io/pricing/) (checked December 13, 2026)
-- [lemlist: pricing](https://www.lemlist.com/pricing) (checked December 13, 2026)
-- [Instantly: pricing](https://instantly.ai/pricing) (checked December 13, 2026)
-- [HubSpot: Customer Agent and Prospecting Agent pricing news](https://www.hubspot.com/company-news/hubspots-customer-agent-and-prospecting-agent-now-you-pay-when-the-task-is-complete) (checked December 13, 2026)
-- [HubSpot: Sales Hub pricing](https://www.hubspot.com/pricing/sales) (checked December 13, 2026)
-- [Artisan: pricing](https://www.artisan.co/pricing) (checked December 13, 2026)
-- [Reply.io: pricing](https://reply.io/pricing/) (checked December 13, 2026)
-- [AiSDR: pricing](https://aisdr.com/pricing) (checked December 13, 2026)
-- [Regie.ai: pricing](https://regie.ai/pricing) (checked December 13, 2026)
-- [Regie.ai: RegieOne product page](https://www.regie.ai/regie-one) (checked December 13, 2026)
-- [Salesforce: Agentforce pricing](https://www.salesforce.com/agentforce/pricing/) (checked December 13, 2026)
-- [Attio: pricing](https://attio.com/pricing) (checked December 13, 2026)
-- [Gong: pricing](https://www.gong.io/pricing/) (checked December 13, 2026)
-- [Avoma: pricing](https://www.avoma.com/pricing) (checked December 13, 2026)
-- [Granola: pricing](https://www.granola.ai/pricing) (checked December 13, 2026)
-- [Fathom: pricing](https://www.fathom.ai/pricing) (checked December 13, 2026)
-- [PandaDoc: pricing](https://www.pandadoc.com/pricing/) (checked December 13, 2026)
-- [Salesloft: Clari and Salesloft complete merger](https://salesloft.com/company/newsroom/clari-salesloft-merger) (December 3, 2025)
-- [Apollo: Apollo acquires Pocus](https://www.apollo.io/newsroom/announcements/apollo-acquires-pocus-to-advance-its-vision-for-an-ai-native-gtm-operating-system) (March 19, 2026)
-- [Salesforce: Salesforce signs definitive agreement to acquire Qualified, with completion note](https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-qualified) (completed April 1, 2026)
-- [Outreach: full MCP suite](https://www.outreach.ai/company/newsroom/outreach-becomes-the-first-agentic-ai-platform-for-revenue-teams-with-full-mcp-suite) (June 2, 2026)
-
-*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
-
-## Changelog
-
-- December 13, 2026: Rebuilt on the top picks template. Changed the AI SDR top pick from Regie.ai to HubSpot's Prospecting Agent to match the top 5 AI SDR review, and added Artisan (best standalone) and Reply.io Jason AI (best value). Moved Regie.ai to alternatives with its new free and self-serve plans. Added prices checked December 13 for every pick, key facts, a method, dated 2026 changes, an "At a glance" table with exit tests and review links, picks by situation, two charts and new questions. Replaced the vendor blog sources with vendors' own pages. Dropped the Amplemarket MCP line: no primary source.
-- December 8, 2026: Updated date shown on page.
-- December 1, 2026: First published.
-
-## Related research
-
-- [Top 5 AI SDR Tools in 2027, Ranked by What They Actually Send](https://lowob.com/research/top-5-ai-sdr-tools/)
-- [AI SDR Pricing Compared](https://lowob.com/research/ai-sdr-pricing-compared/)
-- [Clay vs Apollo vs ZoomInfo](https://lowob.com/research/clay-vs-apollo-vs-zoominfo/)
-- [Top 5 B2B Intent Data Providers](https://lowob.com/research/top-5-intent-data-providers/)
-- [Revenue Intelligence Platforms Compared](https://lowob.com/research/revenue-intelligence-platforms-compared/)
-- [Top 5 AI Notetakers for Decision Capture](https://lowob.com/research/top-5-ai-notetakers-for-decision-capture/)
-- [The Top 100 AI Tools for GTM Teams in 2027](https://lowob.com/research/top-100-ai-gtm-tools-2027/)

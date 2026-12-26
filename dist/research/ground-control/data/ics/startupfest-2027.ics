@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:Startupfest 2027
 BEGIN:VEVENT
 UID:startupfest-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270710
 SUMMARY:Startupfest 2027
-LOCATION:Grand Quay\, Montreal\, Canada
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+LOCATION:Old Port of Montreal\, Canada
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  startupfest.com/\nDetails: https://lowob.com/research/ground-control/event
  s/startupfest-2027/
 URL:https://lowob.com/research/ground-control/events/startupfest-2027/

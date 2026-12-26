@@ -4,25 +4,22 @@ Source: https://lowob.com/research/methods/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-12-13
+Updated: 2026-12-23
 Function: Research
 
-> Summary: Primary sources first, four fact tags, a checked date on every price, an independent fact check and a dated changelog. How lowob RESEARCH is made.
+> Summary: Primary sources first, four fact tags, checked dates on price tables, an independent fact check and a dated changelog. How lowob RESEARCH is made.
 
-<section id="answer">
+**lowob** RESEARCH starts from primary sources and tags every fact by how it was sourced: CONFIRMED, REPORTED, THIRD-PARTY or NOT PUBLISHED. Price tables carry the date they were checked. **lowob** checks figures against their sources, and fixes and logs any that turn out to be wrong or out of date. Worked examples are labeled, with their assumptions written out, and each page keeps a dated changelog.
 
-**lowob** RESEARCH starts from primary sources and tags every fact by how it was sourced: CONFIRMED, REPORTED, THIRD-PARTY or NOT PUBLISHED. Every price carries the date it was checked. Before a page is published, an independent fact check compares its figures with their sources. Worked examples are labeled illustrative, each page keeps a dated changelog, and corrections are fixed and logged.
-
-</section>
-
-**IN SHORT:** A reader should be able to see where each number came from, when it was last true, and what changed since. The rules below are the same for definitions, comparisons, [lists and top picks](https://lowob.com/research/lists/), indexes and how-to guides. Tool picks follow one extra set of scorecards, published on [How **lowob** reviews tools](https://lowob.com/how-we-review/).
+**IN SHORT:** You should be able to see where each number came from, when it was last true and what's changed since. The rules below are the same for definitions, comparisons, [lists and top picks](https://lowob.com/research/lists/), indexes and how-to guides, and tool picks follow one extra set of scorecards, published on [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 ## The rules at a glance
 
 | Rule | What it means on the page |
-|---|---|
+| --- | --- |
 | Primary sources first | Vendor pricing pages, documentation, filings and regulators come before press or analysts |
 | Fact tags | Every fact in the page's claims log is CONFIRMED, REPORTED, THIRD-PARTY or NOT PUBLISHED |
-| Checked dates | Prices and plan details carry the day they were read, such as "checked December 13, 2026" |
+| Checked dates | Price tables carry the day they were read, such as "checked December 13, 2026" |
 | Independent fact check | Figures are checked against their sources in a separate pass, apart from the writing, before publishing |
 | Illustrative examples | Worked examples are labeled, with every assumption stated |
 | Changelog | Each page lists its changes, dated, newest first |
@@ -31,9 +28,9 @@ Function: Research
 
 ## Where do the facts come from?
 
-The first source for any fact is the organization that controls it. A price comes from the vendor's own pricing page or rate card. A product limit comes from the vendor's documentation. A deal comes from the companies' announcements or filings, and a rule comes from the regulator or the text of the law. Named press is used when no primary source has been published yet, and analyst or blog figures are used only when nothing better exists, labeled as third-party in the source list.
+The first place to look for any fact is the organization that controls it. A price comes from the vendor's own pricing page or rate card, a product limit comes from the vendor's documentation, a deal comes from the companies' announcements or filings, and a rule comes from the regulator or the text of the law. Named press is used when no primary source has been published yet. Analyst or blog figures are used only when nothing better exists, and they're labeled as third-party in the source list.
 
-Facts are never filled in from memory. A figure that can't be traced to a source read for that page doesn't go in.
+Facts are never filled in from memory, so if a figure can't be traced to a source read for that page, it doesn't go in.
 
 ## What do the four fact tags mean?
 
@@ -46,55 +43,55 @@ Every page has a claims log behind it: a table of each factual claim, its source
 
 ## How are prices dated?
 
-Prices change often, so every price on a **lowob** page carries the day it was read. A page footer reads "Last checked" with a date, and price tables and charts show the check date beside the figure. A price is never guessed. When a vendor's page can't be read on a given day, the older figure keeps its older date, and the page says which rows carry it.
+Prices change often, so price tables carry the day they were read. Page footers with a check date read "Checked" or "Last checked", and price tables and charts show the check date beside the figure. A price is never guessed, and when a vendor's page can't be read on a given day, the older figure keeps its older date and the page says which rows carry it.
 
 Tool reviews describe how a product is priced (per seat, by usage, by credits, free tier or not) and send readers to the vendor's pricing page before they buy, as set out on [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 ## How is a page checked before it is published?
 
-The writing and the checking are separate steps. After a draft is written, an independent fact check works through the claims log line by line: each figure on the page must match its source, each date must be current, and each tag must fit the source it names. A claim that can't be matched is cut or rewritten before the page goes live. The same check runs again when a page is rebuilt.
+Writing and checking are separate steps. Once there's a draft, its prices, dates and main figures are checked against the sources it names, and a claim that can't be matched is cut or rewritten. Errors can still get through, and when one is found it's fixed and noted in the changelog. The same check runs again when a page is rebuilt.
 
 ## How are worked examples marked?
 
-Many pages work through a sample budget, contract or test to show how a number behaves. Those examples are labeled illustrative, and every assumption is written out so a reader can rerun the arithmetic with their own figures. [AI Credits Explained](https://lowob.com/research/ai-credits-explained/) uses an illustrative quarter in which a 390,000-credit pool is used up around day 80. The chart's description and the text both say it is illustrative, and both give the weekly usage and growth rate behind it.
+A lot of pages work through a sample budget, contract or test to show how a number behaves. Those are labeled as examples, with the assumptions written out so you can rerun the arithmetic with your own figures. [AI Credits Explained](https://lowob.com/research/ai-credits-explained/), for instance, prices a helpdesk agent that gives 10,000 generated answers and takes 2,000 actions a month. It shows how that adds up to 30,000 credits and what they cost bought three different ways, from $250 to $400 a month.
 
 ## What does the changelog record?
 
-Each research page ends with a changelog: dated entries, newest first, saying what changed and why. A rebuild lists the prices that moved, the sources that were swapped and any figure that was fixed. A reader who cited an earlier version can see exactly what is different.
+Each research page ends with a changelog, which is a set of dated entries, newest first, saying what changed and why. A rebuild lists the prices that moved, the sources that were swapped and any figure that was fixed, so if you cited an earlier version you can see exactly what's different.
 
 ## How are corrections handled?
 
-Anyone can report an error or a price that has changed through the [corrections form](https://lowob.com/contact/?topic=correction&source=research-methods). A confirmed error is fixed on the page, and the changelog records the date, what was wrong and what replaced it.
+Anyone can report an error or a price that's changed through the [corrections form](https://lowob.com/contact/?topic=correction&source=research-methods). If the error is confirmed, it's fixed on the page, and the changelog records the date, what was wrong and what replaced it.
 
 ## How are tool reviews kept editorial?
 
-Reviews are editorial. Prices are checked on the vendor's own page and dated. None of the links in **lowob** tool reviews earn a commission. If **lowob** works with a vendor named in a review, that page says so. When **lowob** recommends a partner it has a relationship with, it says so. [How **lowob** reviews tools](https://lowob.com/how-we-review/) sets out the same commitment for **lowob** SYNAPSE and **lowob** CORTEX picks.
+Reviews are editorial, and prices are checked on the vendor's own page and dated. None of the links in **lowob** tool reviews earn a commission. If **lowob** works with a vendor named in a review, that page says so, and the same goes for recommending a partner it has a relationship with. [How **lowob** reviews tools](https://lowob.com/how-we-review/) sets out the same commitment for **lowob** SYNAPSE and **lowob** CORTEX picks.
 
 ## How often is research updated?
 
-It depends on the format. Tool picks are reviewed twice a year: the current reviews were last checked on December 8, 2026, and the next review is due in June 2027. Named indexes are quarterly and carry the quarter in their title; the Q2 2027 edition of the [AI Pricing Index](https://lowob.com/research/ai-pricing-index/) is due in March 2027. Other pages are rechecked when a source changes, and the changelog shows when.
+It depends on the format. Tool picks are reviewed twice a year. The current reviews were last checked on December 13 and 14, 2026, and the next review is due in June 2027. Named indexes are quarterly, carry the quarter in their title and come out ahead of the quarter they cover, so the Q2 2027 edition of the [AI Pricing Index](https://lowob.com/research/ai-pricing-index/) is due in March 2027. Other pages are rechecked when a source changes, and the changelog shows when.
 
-## How to cite **lowob** research
+## How to cite lowob research
 
-Research pages end with a "How to cite this" block. Quoting and linking are free with credit: link to the page when using a figure, chart or framework from it. Each chart has its own link. If a chart is quoted, credit "Source: **lowob** RESEARCH" and link to the page. The citation format is:
+Research pages end with a "How to cite this" block. You're free to quote and link with credit, so link to the page when you use a figure, chart or framework from it. Each chart has its own link, and if you quote one, credit "Source: **lowob** RESEARCH" and link to the page. The citation format is:
 
-> **lowob** RESEARCH (2026). *Title of the page*. **lowob** RESEARCH. Published date, updated date. URL
+> **lowob** RESEARCH (2026). *Title of the page*. **lowob**. Published date, updated date. URL
 
 Rebuilt pages such as [AI Credits Explained](https://lowob.com/research/ai-credits-explained/) also give a BibTeX entry.
 
 ## Common questions
 
-### Who writes **lowob** research?
+### Who writes lowob research?
 
 The **lowob** desks: **lowob** RESEARCH, **lowob** SYNAPSE, **lowob** CORTEX, **lowob** REACH, **lowob** NEWSDESK and groundcontrol by **lowob**. Every desk follows the sourcing, checking and corrections rules on this page.
 
 ### Are vendors consulted for picks?
 
-Vendors can suggest a tool or a correction through the [review form](mailto:chris@lowob.com?subject=Tool%20review), and the review stays editorial.
+Vendors can suggest a tool or a correction by [email](mailto:chris@lowob.com?subject=Tool%20review), and the review stays editorial.
 
 ### What does "checked" mean next to a price?
 
-It is the day the price was read on the vendor's own page. Check the vendor's pricing page again before buying, because list prices change.
+It's the day the price was read on the vendor's own page. List prices change, so check the vendor's pricing page again before you buy.
 
 ### What happens when a figure is not published?
 
@@ -121,4 +118,7 @@ To see the method applied to one company's commercial system, **lowob** READ is 
 
 ## Changelog
 
+- December 23, 2026: Updated the worked example described here to match the one now on AI Credits Explained.
+- December 23, 2026: Corrected the date the current tool reviews were last checked.
+- December 23, 2026: Clarified that index editions come out ahead of the quarter they cover, and how check dates are worded.
 - December 13, 2026: First published.

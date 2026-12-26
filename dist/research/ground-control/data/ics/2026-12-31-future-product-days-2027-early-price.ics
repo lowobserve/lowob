@@ -4,11 +4,14 @@ PRODID:-//lowob//Ground Control//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:2026-12-31-future-product-days-2027-early-price@lowob.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Future Product Days 2027: early price ends
-URL:https://lowob.com/research/ground-control/deadlines/#2026-12-31-future-product-days-2027-early-price
-DESCRIPTION:From EUR 430 excluding VAT until December 31\, 2026\; the price rises on January 1\, 2027. Later prices are not published.
+URL:https://lowob.com/research/ground-control/deadlines/#2026-12-31-future-
+ product-days-2027-early-price
+DESCRIPTION:Until December 31\, 2026\, excluding VAT: EUR 430 for two days 
+ or EUR 730 for three with a masterclass. Regular prices are EUR 650 and EU
+ R 950\, reached in steps from January 1\, 2027.
 END:VEVENT
 END:VCALENDAR

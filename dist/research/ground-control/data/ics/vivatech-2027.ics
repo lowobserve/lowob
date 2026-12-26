@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:VivaTech 2027
 BEGIN:VEVENT
 UID:vivatech-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270620
 SUMMARY:VivaTech 2027
 LOCATION:Paris Expo Porte de Versailles\, Paris\, France
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://viva
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://viva
  tech.com\nDetails: https://lowob.com/research/ground-control/events/vivate
  ch-2027/
 URL:https://lowob.com/research/ground-control/events/vivatech-2027/

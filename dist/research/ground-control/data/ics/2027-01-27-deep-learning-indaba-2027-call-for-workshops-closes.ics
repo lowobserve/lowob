@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-27-deep-learning-indaba-2027-call-for-workshops-closes@lowob.co
+ m
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Deep Learning Indaba 2027: call for workshops closes
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-27-deep-le
+ arning-indaba-2027-call-for-workshops-closes
+DESCRIPTION:Workshop proposals close January 27\, 2027. The organizer gives
+  the day without a year\, so confirm it on the form. Event runs July 11 to
+  16\, 2027 in Johannesburg.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-02-14-e-commerce-berlin-expo-2027-free-retailer-tickets@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:E-commerce Berlin Expo 2027: free retailer tickets end
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-14-e-comme
+ rce-berlin-expo-2027-free-retailer-tickets
+DESCRIPTION:Free for retailers\, online shops\, manufacturers and brands un
+ til February 14\, 2027\, then a EUR 29 administrative fee.
+END:VEVENT
+END:VCALENDAR

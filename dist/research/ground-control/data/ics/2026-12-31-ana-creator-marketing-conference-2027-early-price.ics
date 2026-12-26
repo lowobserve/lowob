@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-31-ana-creator-marketing-conference-2027-early-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:ANA Creator Marketing Conference 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2026-12-31-ana-cre
+ ator-marketing-conference-2027-early-price
+DESCRIPTION:Client-side members USD 0\, other members USD 1\,299 to USD 1\,
+ 599 and nonmembers USD 1\,999 until December 31\, 2026\, then USD 299\, US
+ D 2\,199 to USD 2\,699 and USD 3\,299. It's also the last day to cancel fo
+ r a full refund.
+END:VEVENT
+END:VCALENDAR

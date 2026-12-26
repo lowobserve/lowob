@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-07-nrf-2027-all-access-discount@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:NRF 2027: Retail's Big Show: All-Access discount ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-07-nrf-202
+ 7-all-access-discount
+DESCRIPTION:All-Access is USD 1\,300 for retailer members and USD 2\,300 fo
+ r retailer non-members until January 7\, 2027\, then USD 1\,400 and USD 2\
+ ,400.
+END:VEVENT
+END:VCALENDAR

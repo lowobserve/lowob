@@ -4,14 +4,14 @@ Source: https://lowob.com/research/what-to-log-from-an-ai-agent/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-12-14
-Updated: 2026-12-14
+Updated: 2026-12-23
 Function: Strategy
 
 > Summary: A 25-field list for AI agent logs: 11 to always keep, 2 as pseudonymous IDs, 7 masked or by reference and 5 never, with what vendor docs and the GDPR say.
 
-An AI agent's log needs 11 fields on every run that carry no customer content (IDs, versions, model, tokens, cost, timing, errors, tool names, scores and approvals), 2 identifiers kept as pseudonymous IDs, 7 content fields kept only masked or by reference, and 5 kinds of data kept out entirely: credentials, card numbers, government IDs, special-category data and raw headers. The split follows one rule: metadata answers most debugging questions, and content is where the privacy risk sits.
+**An AI agent's log needs 11 fields on every run that carry no customer content (IDs, versions, model, tokens, cost, timing, errors, tool names, scores and approvals), 2 identifiers kept as pseudonymous IDs, 7 content fields kept only masked or by reference, and 5 kinds of data kept out entirely: credentials, card numbers, government IDs, special-category data and raw headers. The split follows one rule: metadata answers most debugging questions, and content is where the privacy risk sits.**
 
-**IN SHORT:** Log the shape of every run in full and the words of a run sparingly. Mask content inside the application, before it is sent anywhere. Keep content for a shorter time than metadata. The observability vendors' own docs treat content capture as something to switch on deliberately, and the GDPR's minimization and storage rules point the same way.
+**IN SHORT:** Log the shape of every run in full, but be sparing with its words. Mask content inside the application, before it's sent anywhere, and keep it for a shorter time than metadata. The observability vendors' own docs treat content capture as something you switch on deliberately, and the GDPR's minimization and storage rules point the same way.
 
 **Download:** [the 25-field list as a CSV](https://lowob.com/assets/research/what-to-log-from-an-ai-agent/agent-log-fields.csv). Free to use and adapt with credit.
 
@@ -24,7 +24,7 @@ Verdicts: **Always** (every run, as is). **Pseudonymous** (an internal ID in pla
 ### Always: 11 fields with no customer content
 
 | # | Field | Why it earns its place | Privacy reasoning |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 1 | Run ID, and parent and child step IDs | Joins every step, score and complaint to one run | Random identifiers; nothing personal |
 | 2 | Start and end time of each step | Latency, ordering, incident timelines | None alone |
 | 3 | Agent, prompt and tool-set version | Ties a change in results to a change in the system | None |
@@ -40,14 +40,14 @@ Verdicts: **Always** (every run, as is). **Pseudonymous** (an internal ID in pla
 ### Pseudonymous: 2 identifiers
 
 | # | Field | Why it earns its place | Privacy reasoning |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 12 | User or account identifier | Finding one customer's runs; carrying out a deletion request | An internal ID, with the name and email left in the customer system. Still personal data where it can be linked back |
 | 13 | Session or conversation ID | Reading a multi-turn exchange in order | As field 12 |
 
 ### Masked or by reference: 7 content fields
 
 | # | Field | Verdict | Why it earns its place | Privacy reasoning |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | 14 | User input text | Masked | The only way to see what was asked | The field most likely to hold personal data, typed freely |
 | 15 | Model output text | Masked | The only way to see what was answered | Repeats what was in the input and the tools |
 | 16 | Tool call arguments | Masked | Shows what the agent tried to do | Often a customer record in miniature: email, order, address |
@@ -59,7 +59,7 @@ Verdicts: **Always** (every run, as is). **Pseudonymous** (an internal ID in pla
 ### Never: 5 kinds of data
 
 | # | Data | Why it stays out |
-|---|---|---|
+| --- | --- | --- |
 | 21 | API keys, access tokens, passwords, session cookies | A trace viewer is read by more people than a secrets manager |
 | 22 | Full payment card numbers and security codes | Nothing in debugging an agent needs them |
 | 23 | Government ID numbers | As 22 |
@@ -71,21 +71,21 @@ Verdicts: **Always** (every run, as is). **Pseudonymous** (an internal ID in pla
 Read December 14, 2026; the OpenTelemetry page from a copy captured November 9, 2026.
 
 | Source | What it says | Where masking runs |
-|---|---|---|
+| --- | --- | --- |
 | OpenTelemetry GenAI conventions | The attributes for output messages and system instructions are marked Opt-In. Output messages are "likely to contain sensitive information including user/PII data" | Not captured unless switched on |
 | Langfuse | Masking functions "redact sensitive information before trace data leaves your application", applied to inputs, outputs and metadata. Its examples mask card numbers, emails and phone numbers by pattern | In the application |
 | LangSmith | Two environment variables hide all inputs and all outputs. An anonymizer applies patterns or a function to redact strings. All of it runs in the SDK before data is sent | In the application |
 | Braintrust | Two routes: SDK masking before upload, "so what they remove never reaches Braintrust", or redaction at ingestion, after Braintrust receives the logs and before it stores them | In the application, or at the vendor |
 | Datadog | Agent Observability can "Automatically scan and redact any sensitive data in your AI applications" | Not stated on the page read |
 
-The column on the right is the one to read. Masking in the application means the data never leaves. Redaction at the vendor means it was sent and then removed. Both reduce what is stored; only the first reduces what is transmitted.
+The column on the right is the one to read. If you mask in the application, the data never leaves, while redaction at the vendor means it was sent and then removed. Both reduce what's stored, but only the first reduces what's transmitted.
 
 Pattern masking has a known limit: it catches what has a shape (card numbers, emails, phone numbers) and misses what doesn't (a name, a diagnosis, an address written as a sentence). That limit is the reason content also gets a short retention period.
 
 ## How long do the tools keep logs?
 
 | Tool | Published retention by plan | Source and date |
-|---|---|---|
+| --- | --- | --- |
 | Langfuse | Data access: Hobby 30 days, Core 90 days, Pro and Enterprise 3 years. A deleting retention policy, minimum 3 days, is on Pro and Enterprise | Langfuse pricing page via the **lowob** review; Langfuse docs, December 14, 2026 |
 | LangSmith | Base traces 14 days; extended 180 days at extra cost | LangChain pricing page via the **lowob** review, December 14, 2026 |
 | Braintrust | Starter 14 days, Pro 30 days, longer at $0.50 per GB a month; custom on Enterprise | Braintrust pricing page via the **lowob** review, December 14, 2026 |
@@ -94,7 +94,7 @@ Pattern masking has a known limit: it catches what has a shape (card numbers, em
 | Helicone | Hobby 7 days, Pro 1 month, Team 3 months | Helicone pricing page via the **lowob** review, December 14, 2026 |
 | PostHog | Free 1 year, pay as you go 2 years | PostHog pricing page, December 14, 2026 |
 
-One detail in Langfuse's docs is easy to miss. The plan's access window limits what can be viewed; without a retention policy, Langfuse does not delete event data automatically. Where a policy is set, the docs say: "Deleted assets cannot be recovered." Audit logs and dataset items are not covered by it. A team that copies production runs into a test dataset has made a second copy with its own lifetime.
+One detail in Langfuse's docs is easy to miss. The plan's access window limits what you can view, but without a retention policy, Langfuse doesn't delete event data automatically. Where a policy is set, the docs say: "Deleted assets cannot be recovered." Audit logs and dataset items aren't covered by it, so a team that copies production runs into a test dataset has made a second copy with its own lifetime.
 
 ## What do the regulations say?
 
@@ -113,7 +113,7 @@ The two pull in different directions, one toward keeping less and one toward kee
 A customer writes: "I was charged twice. My card ends 4242 and my email is pat@customer.example." The agent looks up the invoice and replies.
 
 | Field | What is stored |
-|---|---|
+| --- | --- |
 | Run ID | run_7f3a… |
 | Time | 2026-12-14 10:02:11 to 10:02:19 (8 seconds) |
 | Versions | agent 3.2, prompt 41, tools 7 |
@@ -129,21 +129,35 @@ A customer writes: "I was charged twice. My card ends 4242 and my email is pat@c
 
 The cost line is 3,120 × $2 + 410 × $10 per million tokens = $0.00624 + $0.0041 = $0.01034, at Anthropic's list prices for Claude Sonnet 5.5, read December 14, 2026.
 
-**lowob**'s starting point for retention on a run like this: masked content for 30 days, metadata for 12 months. Thirty days covers a billing cycle of complaints; twelve months covers a year-on-year comparison of cost and quality. Both figures are opinion, to be set by the security lead against the team's own obligations.
+For a run like this, **lowob**'s starting point on retention is 30 days for masked content and 12 months for metadata. Thirty days covers a billing cycle of complaints, and twelve months lets you compare cost and quality year on year. Both figures are opinion, so the security lead should set them against the team's own obligations.
 
 ## Common questions
 
 ### Does an AI agent need to log the full prompt and response?
-The OpenTelemetry GenAI conventions treat message content as opt-in, not default, and note it is likely to contain sensitive information. **lowob**'s starting point is to log content only after masking it inside the application, and to keep it for a shorter period than the metadata.
+
+No, not in full by default. The OpenTelemetry GenAI conventions treat message content as opt-in, and note it is likely to contain sensitive information. **lowob**'s starting point is to log content only after masking it inside the application, and to keep it for a shorter period than the metadata.
 
 ### Where does masking happen: in the app or at the vendor?
-Both exist, and they are not the same. Langfuse and LangSmith document masking in the SDK before data is sent. Braintrust documents both: masking before upload, and redaction at ingestion after it receives the logs and before it stores them. Only the first keeps the data from leaving the application.
+
+It can happen in either place, and the two aren't the same. Langfuse and LangSmith document masking in the SDK before data is sent. Braintrust documents both, which means masking before upload, or redaction at ingestion after it receives the logs and before it stores them. Only the first keeps the data from leaving the application.
 
 ### How long are AI agent logs kept?
-It depends on the plan. On list plans checked December 14, 2026, defaults range from 7 days on Helicone Hobby and 14 days on LangSmith and Braintrust Starter to 3 years on Langfuse Pro. The EU AI Act sets a floor of at least six months for logs of high-risk systems, and the GDPR limits how long identifiable data is kept.
+
+It depends on the plan. On list plans checked December 14, 2026, defaults range from 7 days on Helicone Hobby and 14 days on LangSmith and Braintrust Starter to 3 years on Langfuse Pro. For high-risk systems, the EU AI Act sets a floor of at least six months unless other EU or national law provides otherwise, and for the Annex III uses that applies from December 2, 2027. The GDPR limits how long identifiable data is kept.
 
 ### Is a user ID personal data in a log?
+
 Under the GDPR a pseudonymous ID that can be linked back to a person is still personal data. It is still worth using in place of a name or email: it keeps the identity in one system and lets a deletion request be carried out by ID.
+
+## Next move
+
+Open one trace from last week and go down the 25 rows. Look for which fields are there, which are missing, and whether anything from rows 21 to 25, the ones to keep out, turns up in the input text. That one trace gives you plenty to take to the security lead.
+
+Setting up tracing with masking in the application, retention by field and an export path is **lowob** SYNAPSE work. **lowob** SYNAPSE audit: starting from $1,000, set by scope on a free one-hour consultation.
+
+[Book **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
+Starts with a free one-hour consultation.
 
 ## Sources
 
@@ -161,10 +175,10 @@ Under the GDPR a pseudonymous ID that can be linked back to a person is still pe
 
 The field list, the verdicts and the retention starting point are **lowob**'s. The worked example is invented.
 
-## Next move
+## How to cite this
 
-Open one trace from last week and go down the 25 rows: which fields are there, which are missing, and which of the five in the last table turn up in the input text. That one trace usually sets the agenda for the conversation with the security lead.
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-Setting up tracing with masking in the application, retention by field and an export path is **lowob** SYNAPSE work. **lowob** SYNAPSE audit: starting from $1,000, set by scope on a free one-hour consultation.
+**Cite as:** **lowob** RESEARCH (2026). What to log from an AI agent, and what to leave out. **lowob**. Published December 14, 2026, updated December 23, 2026. [https://lowob.com/research/what-to-log-from-an-ai-agent/](https://lowob.com/research/what-to-log-from-an-ai-agent/)
 
-**[Book lowob SYNAPSE →](https://lowob.com/synapse/)** Starts with a free one-hour consultation.
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.

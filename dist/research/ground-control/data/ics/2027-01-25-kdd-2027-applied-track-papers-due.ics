@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-25-kdd-2027-applied-track-papers-due@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:KDD 2027: research and applied track papers due
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-25-kdd-202
+ 7-applied-track-papers-due
+DESCRIPTION:Research and applied data science track papers\, second cycle\,
+  are due January 25\, 2027\, anywhere on Earth time. Decisions come out Ma
+ y 3.
+END:VEVENT
+END:VCALENDAR

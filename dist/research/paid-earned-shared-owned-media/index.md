@@ -4,35 +4,31 @@ Source: https://lowob.com/research/paid-earned-shared-owned-media/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-03-06
-Updated: 2026-12-08
+Updated: 2026-12-23
 Function: Growth
 
 > Summary: Paid, earned, shared and owned media explained plainly: what each costs, who controls it, and how the four fit together.
 
-<section id="answer">
-
-Every channel a company can use to reach people falls into one of four kinds of media. Paid is bought, earned is given, shared is borrowed, owned is kept. The model, popularized as PESO by Gini Dietrich of Spin Sucks, is useful because it shows where control and cost sit. Research explains why each does a different job: Nielsen found recommendations from people you know are the most trusted source, and a meta-analysis found publicity outperforms advertising for unfamiliar products. A working system routes attention from the first three toward the owned layer.
-
-</section>
+Every channel a company can use to reach people falls into one of four kinds of media, where paid is bought, earned is given, shared is borrowed and owned is kept. The model, popularized as PESO by Gini Dietrich of Spin Sucks, is useful because it shows where control and cost sit. Research explains why each does a different job, with Nielsen finding that people trust recommendations from someone they know more than any other source, and a meta-analysis finding publicity outperforms advertising for unfamiliar products. A working system routes attention from the first three toward the owned layer.
 
 ![Steps: Know who controls each channel. The answer predicts what happens when you stop paying.; Use earned media while you are unknown. Its credibility advantage is largest before buyers know you.; Do not over-rely on shared reach. Platforms change ranking and referral volumes without notice.; Route everything to owned. Every paid, earned or shared contact should have a way to stay in touch.](https://lowob.com/assets/research/visuals/paid-earned-shared-owned-media-at-a-glance.svg)
 
-*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+*Chart:* ***lowob*** *RESEARCH. Source: the steps in this piece.*
 
-The categories are old, but they remain the clearest way to see where control and cost sit. Spin Sucks credits its founder Gini Dietrich with the PESO model, launched formally in 2014; the paid, earned and owned distinction it builds on was in wide use before that, and Nielsen was publishing trust research on it by 2012.
+The categories are old, but they're still the clearest way to see who has control and what you pay. Spin Sucks credits its founder Gini Dietrich with the PESO model, launched formally in 2014. The paid, earned and owned distinction it builds on was in wide use before that, and Nielsen was publishing trust research on it by 2012.
 
 ## The four
 
-**Paid media** is attention you buy. Search and social ads, programmatic display and video, sponsored content, paid creator posts, affiliate commissions, clipping programs. You control the message and the timing; the platform or partner controls the access and the price.
+**Paid media** is attention you buy, such as search and social ads, programmatic display and video, sponsored content, paid creator posts, affiliate commissions and clipping programs. You control the message and the timing, while the platform or partner controls the access and the price.
 
-**Earned media** is attention other people give you without payment. Press coverage, reviews, organic mentions, word of mouth, unpaid creator content, podcast invitations. You control none of it directly, which is exactly why it carries trust. It is unpredictable, slow to build, and the cheapest form of credibility available once it arrives.
+**Earned media** is attention other people give you without payment, like press coverage, reviews, organic mentions, word of mouth, unpaid creator content and podcast invitations. You don't control any of it directly, which is exactly why it carries trust. It's unpredictable and slow to build, but once it arrives it can be one of the cheaper forms of credibility you'll get.
 
-**Shared media** is attention that happens on social platforms and in communities, where you participate but do not own the space. Spin Sucks' definition is blunt: "Shared media is also known as social media." You control what you post; the platform controls who sees it and can change the rules on a Tuesday.
+**Shared media** is attention that happens on social platforms and in communities, where you take part but don't own the space. Spin Sucks' definition is blunt: "Shared media is also known as social media." You control what you post, but the platform controls who sees it and can change the rules whenever it likes.
 
-**Owned media** is attention on property you control. Your website, your email list, your content, your product's own messaging, your events. You control everything except whether anyone shows up, which is the whole challenge of it.
+**Owned media** is attention on property you control, which means your website, your email list, your content, your product's own messaging and your events. You control everything except whether anyone shows up, and that's the whole challenge of it.
 
-| | Paid | Earned | Shared | Owned |
-|---|---|---|---|---|
+|  | Paid | Earned | Shared | Owned |
+| --- | --- | --- | --- | --- |
 | Short definition | Bought | Given | Borrowed | Kept |
 | You control | Message, timing | Nothing directly | What you post | Almost everything |
 | They control | Access, price | Whether and what they say | Reach, ranking, rules | Whether anyone arrives |
@@ -42,69 +38,67 @@ The categories are old, but they remain the clearest way to see where control an
 
 ## What the evidence says about trust
 
-Nielsen's 2012 analysis of its global trust survey described a continuum running from earned media, the most trusted, through owned to paid, the least. Recommendations from people respondents knew were trusted completely or somewhat by 92%, online consumer opinions by 70% and branded websites by 58%; a majority said they did not trust TV, print, digital or radio ads much or at all. Nielsen's 2021 edition again found recommendations from people they know the most trusted channel, at 89%.
+Nielsen's 2012 analysis of its global trust survey described a continuum where earned media was the most trusted, then owned, with paid the least. In that survey, 92% completely or somewhat trusted recommendations from people they knew, compared with 70% for online consumer opinions and 58% for branded websites, and a majority said they didn't trust TV, print, digital or radio ads much or at all. Nielsen's 2021 edition again found recommendations from people they know the most trusted channel, at 89%.
 
-The same analysis showed the categories working together. Paid digital campaigns that drove people to the brand's site, and owned experiences on that site, produced larger effects than paid ads alone. That is the routing argument below, measured.
+The same analysis showed the categories working together. Display ads sent more people to the brand's site, and exposure to a brand's website drove almost three times the offline sales lift of paid digital ads alone. That supports the routing argument below, though the analysis is from 2012.
 
-Academic research adds a condition. Martin Eisend and Franziska Küster's 2011 meta-analysis in the Journal of the Academy of Marketing Science found publicity more effective than advertising on average, driven mainly by its credibility advantage. But the advantage "only holds for products about which recipients lack prior knowledge"; for well-known products, advertising did better. They also found that running publicity and advertising together weakened publicity's effect.
+Academic research adds a condition. Martin Eisend and Franziska Küster's 2011 meta-analysis in the Journal of the Academy of Marketing Science found publicity more effective than advertising on average, driven mainly by its credibility advantage. But that advantage "only holds for products about which recipients lack prior knowledge", and for well-known products, advertising did better. They also found that running publicity and advertising together weakened publicity's effect.
 
-The practical reading: earned media matters most for companies and categories the buyer does not yet know, which describes most emerging-technology firms. Once you are known, paid reach does more of the work.
-
-> Paid is bought, earned is given, shared is borrowed, owned is kept.
+In practice, earned media matters most when the buyer doesn't know your company or category yet, which is where most emerging-technology firms are. Since ads weakened publicity's effect in that research, **lowob**'s view is that it's worth giving good coverage some room before you run ads right beside it. Once you're known, paid reach does more of the work.
 
 ## What each actually costs
 
-Paid media costs money on a meter. Its price is set by how many other companies are bidding for the same attention, which is why it is expensive where the crowd is and cheap where it is not.
+Paid media costs money on a meter. The price is set by how many other companies are bidding for the same attention, so it's expensive where the crowd is and cheap where it isn't.
 
-Earned media costs time, relationships and having something worth saying. It also costs the discipline to accept that it cannot be scheduled. The guide to [what a press release is for](https://lowob.com/research/what-is-a-press-release/) covers one of its supporting tools.
+Earned media costs time, relationships and having something worth saying, and you also have to accept that it can't be scheduled. The guide to [what a press release is for](https://lowob.com/research/what-is-a-press-release/) covers one of the tools that supports it.
 
-Shared media costs staff time continuously and delivers reach that the platform can reduce at will. The Reuters Institute's 2026 trends report cites Chartbeat data showing referrals to news sites from Facebook down 43% and from X down 46% over recent years. News publishers are not typical companies, but they are among the most motivated users of social distribution, and the platforms have been sending them less. It is the category most companies overinvest in relative to what they control.
+Shared media takes staff time continuously and gives you reach that the platform can cut whenever it wants. The Reuters Institute's 2026 trends report cites Chartbeat data showing referrals to news sites from Facebook down 43% and from X down 46% over recent years. News publishers aren't typical companies, but they're among the most motivated users of social distribution, and the platforms have been sending them less. It's easy to put more into it than makes sense for something you control so little of.
 
-Owned media costs the most up front (building a list, producing content, maintaining a site) and the least over time, because nothing is rented.
+Owned media costs the most up front, because you're building a list, producing content and maintaining a site. **lowob**'s view is that it costs less over time than the other three, because nothing is rented, though you still have to keep it up.
 
 ## How they fit together
 
-A working system routes attention from the rented categories toward the owned one. Paid and shared media create the first contact. Earned media supplies the trust. Owned media is where the relationship is kept.
+A working system moves attention from the rented categories toward the one you own. Paid and shared media make the first contact, earned media supplies the trust, and owned media is where you keep the relationship.
 
 | Starting point | Route | Where it ends |
-|---|---|---|
+| --- | --- | --- |
 | A creator post (paid or earned) | Links to a page you own that asks for an email address | You can reach that person next year without paying the creator again |
-| A press mention (earned) | Republished on your newsroom page (owned), shared on your accounts (shared) | The canonical record sits on your site |
-| A programmatic buy (paid) | Drives to a guide (owned) | The guide ranks and is cited for years |
+| A press mention (earned) | Summarized and linked on your newsroom page (owned), shared on your accounts (shared) | Your site keeps a record of the coverage |
+| A programmatic buy (paid) | Drives to a guide (owned) | The guide can keep ranking and being cited |
 | A community discussion (shared) | Points to a resource on your site | The resource becomes the reference |
 
-Companies that skip the owned layer spend on paid and shared media forever, because they have nowhere to keep what they reach. The piece on [owned channels](https://lowob.com/research/owned-channels-email-content/) covers how to build that layer, and [demand generation economics](https://lowob.com/research/demand-generation-economics/) covers how to put a cost on each route.
+If you skip the owned layer, you end up spending on paid and shared media forever, because you've got nowhere to keep the people you reach. The piece on [owned channels](https://lowob.com/research/owned-channels-email-content/) covers how to build that layer, and [demand generation economics](https://lowob.com/research/demand-generation-economics/) covers how to put a cost on each route.
 
 ## Why the categories matter more for restricted businesses
 
-For a company in a category the ad platforms review, the paid and shared categories are partly closed: the largest ad platforms may refuse the account, and the social platforms may limit the reach of the content. That leaves the open band of paid media (affiliate, creator, clipping and programmatic), plus earned and owned.
+If you're in a category the ad platforms review, paid and shared media are partly closed to you, since the largest ad platforms may refuse the account and the social platforms may limit the reach of the content. That still leaves the open band of paid media (affiliate, creator, clipping and programmatic), plus earned and owned.
 
-That is not a weak position. It is a position that forces a company to build the two categories most businesses neglect, earned and owned, earlier than its competitors will. Given the Eisend and Küster finding, it is also the right order for a firm buyers do not yet know.
+That isn't a weak position. It forces you to build earned and owned, the two categories most businesses neglect, earlier than your competitors will. Given the Eisend and Küster finding, it's also the right order for a firm buyers don't know yet.
 
-## What **lowob** would do
+## What lowob would do
 
-- **Know who controls each channel.** The answer predicts what happens when you stop paying.
+- **Know who controls each channel.** That tells you what happens when you stop paying.
 - **Use earned media while you are unknown.** Its credibility advantage is largest before buyers know you.
-- **Do not over-rely on shared reach.** Platforms change ranking and referral volumes without notice.
+- **Don't lean too hard on shared reach.** Platforms change ranking and referral volumes without notice.
 - **Route everything to owned.** Every paid, earned or shared contact should have a way to stay in touch.
 
 ## Common questions
 
 ### What is the PESO model in marketing?
 
-It sorts channels into paid (attention you buy), earned (attention given without payment), shared (attention on social platforms you do not own) and owned (attention on property you control). Spin Sucks founder Gini Dietrich created the model, formally launched in 2014.
+It sorts channels into paid (attention you buy), earned (attention given without payment), shared (attention on social platforms you don't own) and owned (attention on property you control). Spin Sucks founder Gini Dietrich created the model, which was formally launched in 2014.
 
 ### What is the difference between shared and owned media?
 
-Shared media happens on social platforms and communities where you post but the platform controls who sees it. Owned media is your website, email list, content and events, which you control.
+Shared media happens on social platforms and communities where you can post but the platform controls who sees it, while owned media is your website, email list, content and events, which you control.
 
 ### Is earned media more effective than paid advertising?
 
-On average it is more credible, and a 2011 meta-analysis found publicity more effective than advertising, but mainly for products buyers know little about. For familiar products, advertising performed better.
+On average it's more credible, and a 2011 meta-analysis found publicity more effective than advertising, but mainly for products buyers know little about. For familiar products, advertising performed better.
 
 ### Which media channels are open to restricted categories like crypto?
 
-Usually affiliate, creator, clipping and programmatic paid media, plus earned and owned media, since large ad and social platforms may refuse or limit them. Policies vary by platform and country.
+Restricted categories such as crypto can usually use affiliate, creator, clipping and programmatic paid media, plus earned and owned media, since large ad and social platforms may refuse or limit them. Policies vary by platform and country.
 
 ## Sources and notes
 
@@ -115,23 +109,34 @@ Usually affiliate, creator, clipping and programmatic paid media, plus earned an
 - [Reuters Institute, Journalism, media and technology trends and predictions 2026](https://reutersinstitute.politics.ox.ac.uk/journalism-media-and-technology-trends-and-predictions-2026), January 12, 2026. Chartbeat publisher data; news sites only; referral time frames differ between chapters.
 - The comparison and routing tables are **lowob**'s framework.
 
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** RESEARCH (2026). Paid, Earned, Shared, Owned Media Explained. **lowob**. Published March 6, 2026, updated December 23, 2026. [https://lowob.com/research/paid-earned-shared-owned-media/](https://lowob.com/research/paid-earned-shared-owned-media/)
+
+BibTeX
+
+```
+@online{lowob2026paidearnedsharedownedmed,
+  author  = {{lowob RESEARCH}},
+  title   = {Paid, Earned, Shared, Owned Media Explained},
+  organization = {lowob},
+  date    = {2026-03-06},
+  urldate = {2026-03-06},
+  url     = {https://lowob.com/research/paid-earned-shared-owned-media/}
+}
+```
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
+
 ## Changelog
 
+- December 23, 2026: Added Nielsen's figure for brand websites and softened two claims about what earned and owned media cost.
 - Mar 6, 2026: First published.
-
-## Related research
-
-- [The Channels Nobody Can Take Away From You Are the Ones You Keep Neglecting.](https://lowob.com/research/owned-channels-email-content/)
-- [Demand Generation Economics](https://lowob.com/research/demand-generation-economics/)
-- [Measuring Brand in B2B](https://lowob.com/research/measuring-brand-in-b2b/)
-- [What Is a Press Release, and When Is It Worth It?](https://lowob.com/research/what-is-a-press-release/)
-- [Founder, Brand and Community Accounts Need Different Jobs](https://lowob.com/research/founder-brand-community-social-strategy/)
-- [Native Advertising and Sponsored Content Explained](https://lowob.com/research/native-advertising-and-sponsored-content/)
 
 ## Next move
 
 Sort last quarter's marketing spend and staff time into the four columns. If owned media has the smallest share, pick one paid or shared channel and give it a route to an owned page this month.
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article) Starts with a free one-hour consultation. [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

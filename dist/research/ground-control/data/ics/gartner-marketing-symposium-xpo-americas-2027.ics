@@ -6,17 +6,18 @@ METHOD:PUBLISH
 X-WR-CALNAME:Gartner Marketing Symposium/Xpo 2027 (Americas)
 BEGIN:VEVENT
 UID:gartner-marketing-symposium-xpo-americas-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270610
 SUMMARY:Gartner Marketing Symposium/Xpo 2027 (Americas)
-LOCATION:Denver\, CO\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .gartner.com/en/conferences/hub/marketing-conferences\nDetails: https://lo
- wob.com/research/ground-control/events/gartner-marketing-symposium-xpo-ame
- ricas-2027/
-URL:https://lowob.com/research/ground-control/events/gartner-marketing-sym
- posium-xpo-americas-2027/
+LOCATION:Gaylord Rockies Resort & Convention Center\, Denver\, CO\, United 
+ States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ gartner.com/en/conferences/na/marketing-symposium-us/register\nDetails: ht
+ tps://lowob.com/research/ground-control/events/gartner-marketing-symposium
+ -xpo-americas-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-marketing-symp
+ osium-xpo-americas-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

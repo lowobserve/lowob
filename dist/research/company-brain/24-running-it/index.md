@@ -1,16 +1,19 @@
 # Who keeps your company brain running, and how?
 
 Source: https://lowob.com/research/company-brain/24-running-it/
-Publisher: lowob (https://lowob.com)
-Published: 2026-12-02 · Updated: 2026-12-14
+Publisher: lowob (https://lowob.com/)
+Published: 2026-12-02
+Updated: 2026-12-23
 
 > Summary: AI operations for small teams: the owner's role, a 15-minute weekly triage, a monthly review, a runbook, handovers and a yearly re-audit of the company brain.
 
-*Updated 8 December 2026 · Next review: June 2027*
+One named owner with about two protected hours a week, a 15-minute weekly check and a monthly review is the routine that gets you through retired models and people leaving.
+
+*Updated December 23, 2026 · Next review: June 2027*
 
 The 60-second version
 
-AI operations for a small team means one named owner, a 15-minute weekly triage, a one-hour monthly review and a runbook anyone could follow. Models get retired, integrations break, prompts drift, people leave and habits fade. Add a backup with protected hours, a handover routine for when people change and a re-audit once a year, and the system survives all of it. Most of this is small, and all of it is easy to skip, which is exactly why systems built in a burst of enthusiasm quietly decay by the second quarter. This chapter is the operating manual.
+AI operations for a small team means one named owner, a 15-minute weekly triage, a one-hour monthly review and a runbook anyone could follow. Models get retired, integrations break, prompts drift, people leave and habits fade. Add a backup with protected hours, a handover routine for when people change and a re-audit once a year, and the system has a good chance of surviving all of it. Most of this is small and all of it is easy to skip, which is how a system built in a burst of enthusiasm can quietly decay within a couple of quarters. Think of this chapter as the operating manual.
 
 **Do this first:** **Name the owner and backup,** with protected hours in their calendars.
 
@@ -21,14 +24,16 @@ Short on time? Start with [how to build a company brain in 5 steps](https://lowo
 | Fact | As of | Source |
 | --- | --- | --- |
 | Gartner predicts over 40% of agentic AI projects will be canceled by the end of 2027, citing escalating costs, unclear value and inadequate risk controls | Jun 2025 | [Gartner](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027) |
-| 46.9% of enterprises reported AI spend over budget in the second half of 2026 | 2026 | [Futurum](https://futurumgroup.com/press-release/46-9-of-enterprises-report-ai-spend-over-budget-in-2h-2026/) |
-| Only 18% of organizations use AI evaluation tools | Feb 2026 | [Sayari, citing Gartner](https://sayari.com/blog/gartner-ai-tprm-category/) |
+| 46.9% of 1,636 technology decision makers said their organization's AI spend was over budget | Sep 2026 | [Futurum](https://futurumgroup.com/press-release/46-9-of-enterprises-report-ai-spend-over-budget-in-2h-2026/) |
+| 18% of software engineering teams used AI evaluation and observability platforms in 2025, and Gartner projects 60% by 2028 | Feb 2026 | [Comet, quoting Gartner's Market Guide](https://www.comet.com/site/blog/gartner-market-guide-february2026/) |
 
-Chart: **lowob** RESEARCH. [Link to this chart](#figure-1)
+![The operating rhythm: daily, weekly, monthly, quarterly and yearly.](https://lowob.com/assets/research/company-brain/24-running-it-1.svg)
+
+Chart: **lowob** RESEARCH.
 
 ## Who should own the company brain?
 
-Every company brain needs one named owner. Not a committee, not "operations," a person.
+Every company brain needs one named owner, which means an actual person and not a committee or "operations."
 
 | The owner... | Time |
 | --- | --- |
@@ -40,15 +45,17 @@ Every company brain needs one named owner. Not a committee, not "operations," a 
 | Is the person called when something breaks | Always |
 | **Total** | **About two hours a week for a team of 10 to 50 people** |
 
-Plus a **backup** who could take over for a month, and an **outside support arrangement** for fixes and upgrades the owner can't do alone.
+On top of that you want a **backup** who could take over for a month, and an **outside support arrangement** for the fixes and upgrades the owner can't do alone.
 
-Who should it be? Usually someone in operations, revenue operations or the founder's office: close to the work, organized, and trusted by the team. Not necessarily technical. If nobody can give it two protected hours a week, stop building until someone can. In our builds it's been the most reliable predictor of whether a small company's system survives its first year.
+Who should it be? Usually someone in operations, revenue operations or the founder's office, who's close to the work, organized and trusted by the team. They don't have to be technical. If nobody can give it two protected hours a week, stop building until someone can, because every routine in this chapter depends on that person having the time.
 
 ## What happens in the weekly triage?
 
-Chart: **lowob** RESEARCH. [Link to this chart](#figure-2)
+![The six items of the 15-minute Friday triage.](https://lowob.com/assets/research/company-brain/24-running-it-2.svg)
 
-Same time every week; Friday works well. The owner and one or two regular users.
+Chart: **lowob** RESEARCH.
+
+Hold it at the same time every week (Friday works well), with the owner and one or two regular users.
 
 | Item | Question | Source |
 | --- | --- | --- |
@@ -59,11 +66,11 @@ Same time every week; Friday works well. The owner and one or two regular users.
 | **Decisions** | Which decision records are due an outcome check? | Decision log ([Chapter 13](https://lowob.com/research/company-brain/13-capturing-reasoning/)) |
 | **Broken** | Anything that went wrong, and is it fixed? | Incident notes |
 
-Write three lines afterward: what's working, what broke, what changes next week. Fifteen minutes. If it regularly runs longer, something upstream needs fixing.
+Afterward, write three lines on what's working, what broke and what changes next week. It should take fifteen minutes, and if it regularly runs longer, something upstream needs fixing.
 
 ## What happens in the monthly review?
 
-The owner plus whoever approves spending.
+This one is the owner plus whoever approves spending.
 
 | Item | What |
 | --- | --- |
@@ -76,7 +83,7 @@ The owner plus whoever approves spending.
 | **Unused parts** | Anything nobody used this month gets fixed or removed |
 | **Next month** | One improvement, chosen and owned |
 
-The "unused parts" rule matters more than it looks. Systems accumulate agents, automations and dashboards that seemed useful once. Each one costs attention and money and is a place for failures to hide.
+The "unused parts" rule matters more than it looks. Systems pile up agents, automations and dashboards that seemed useful once, and each one costs attention and money and gives failures somewhere to hide.
 
 ## The quarterly check
 
@@ -91,13 +98,15 @@ The "unused parts" rule matters more than it looks. Systems accumulate agents, a
 
 ## The yearly re-audit
 
-Once a year, run the seven-pass audit again ([The 2027 Stack Audit](https://lowob.com/research/the-2027-stack-audit/)) and re-score every tool ([Chapter 9](https://lowob.com/research/company-brain/09-tool-scorecard/)). A year is long enough for vendors to change hands, models to be retired, and your business to change shape. Treat the result as next year's plan.
+Once a year, run the seven-pass audit again ([The 2027 Stack Audit](https://lowob.com/research/the-2027-stack-audit/)) and re-score every tool ([Chapter 9](https://lowob.com/research/company-brain/09-tool-scorecard/)). A year is long enough for vendors to change hands, models to be retired and your business to change shape, so treat the result as next year's plan.
 
 ## The runbook
 
-Chart: **lowob** RESEARCH. [Link to this chart](#figure-3)
+![What the runbook holds.](https://lowob.com/assets/research/company-brain/24-running-it-3.svg)
 
-One document, kept current by the owner, that lets someone else run the system for a month.
+Chart: **lowob** RESEARCH.
+
+It's one document, kept current by the owner, that would let someone else run the system for a month.
 
 | Section | Contents |
 | --- | --- |
@@ -111,25 +120,25 @@ One document, kept current by the owner, that lets someone else run the system f
 | **Contacts** | Backup, outside support, vendor support routes |
 | **Change routine** | Scored tasks before any change; who approves |
 
-Test the runbook by having the backup run the weekly triage alone once a quarter.
+To test the runbook, have the backup run the weekly triage alone once a quarter.
 
 ## Handovers: when people change
 
-People leaving, joining or changing roles is where company brains lose the most ([the transitions that break the brain](https://lowob.com/research/company-brain/01-what-a-company-brain-is/)). Three routines:
+A company brain is at its most exposed when people leave, join or change roles, because that's when context walks out the door ([what a company brain is](https://lowob.com/research/company-brain/01-what-a-company-brain-is/)), so set up three routines:
 
-**When someone leaves:** the offboarding checklist in [Chapter 6](https://lowob.com/research/company-brain/06-owners-and-permissions/): transfer tool ownership, contacts and open deals, agents and automations they set up; remove access; capture reasoning behind open decisions.
+**When someone leaves:** work through the offboarding checklist in [Chapter 6](https://lowob.com/research/company-brain/06-owners-and-permissions/), which means transferring their tool ownership, contacts, open deals and any agents and automations they set up, removing access and capturing the reasoning behind open decisions.
 
-**When someone joins:** read the glossary, the permission table and the decision log for their area in the first week; set up their contacts with strength and visibility; join the Friday triage for a month.
+**When someone joins:** in their first week they read the glossary, the permission table and the decision log for their area. Set up their contacts with strength and visibility, and have them join the Friday triage for a month.
 
-**When the owner changes:** a two-week overlap. The new owner runs the weekly triage with the old owner watching, then the monthly review. The runbook is updated by the new owner as they go; gaps they find are the gaps that would have caused the next failure.
+**When the owner changes:** overlap for two weeks. The new owner runs the weekly triage while the old one watches, then runs the monthly review. They update the runbook as they go, and any gap they find is one that could have caused the next failure.
 
 ## Change control, lightly
 
-Small teams don't need a change board. They need one rule: **no change to a prompt, tool, model or permission ships until the scored tasks for the affected agents have been run and the owner has approved.** Record the change and the results in one line. That's enough to make drift visible and rollbacks possible.
+Small teams don't need a change board, just one rule, which is that **no change to a prompt, tool, model or permission ships until the scored tasks for the affected agents have been run and the owner has approved.** Record the change and the results in one line, and you've got enough to see drift and roll things back.
 
 ## A worked month
 
-An illustrative first month of running for a 15-person firm with one module live:
+Here's an illustrative first month of running it at a 15-person firm with one module live:
 
 | Week | What happened in the triage | Action |
 | --- | --- | --- |
@@ -138,7 +147,7 @@ An illustrative first month of running for a 15-person firm with one module live
 | 3 | Conflict queue grew to 60 items | Found an enrichment tool overwriting titles; switched it to propose-only |
 | 4 | Monthly review: scored tasks steady; costs at 55% of cap; follow-up time halved against baseline | Chose next month's improvement: add the decision log to briefs |
 
-None of these needed new software. All of them would have quietly degraded the system without the routine.
+None of these needed new software, and without the routine they could have quietly degraded the system.
 
 ## What does running it cost?
 
@@ -151,7 +160,7 @@ None of these needed new software. All of them would have quietly degraded the s
 | Outside support | Retainer or as-needed |
 | Licenses and usage | Under caps, reviewed monthly |
 
-[Chapter 25](https://lowob.com/research/company-brain/25-cost-and-90-day-plan/) puts numbers around the whole thing. If you'd rather not staff it yourself, the run step of **lowob** SYNAPSE covers it, scoped to fit.
+For a 15-person team, [Chapter 25](https://lowob.com/research/company-brain/25-cost-and-90-day-plan/) puts the owner, backup and check-ins at 154 hours a year, or about $608 a month at $47.39 an hour. People checking 200 drafts a month adds about 10 hours, another $474. That's an illustrative estimate, and there's a planning table there for your own numbers. If you'd rather not staff it yourself, the run step of **lowob** SYNAPSE covers it, scoped to fit.
 
 ## How does this change by type of business?
 
@@ -165,7 +174,7 @@ None of these needed new software. All of them would have quietly degraded the s
 
 ## Outside support: what to ask for
 
-If someone outside helps run the system, agree:
+If someone from outside helps run the system, agree on these:
 
 | Item | Why |
 | --- | --- |
@@ -180,7 +189,7 @@ This is what the run step of **lowob** SYNAPSE covers.
 
 ## Where does running it fit in the series?
 
-Running it is where the whole series turns into a habit.
+This is the chapter where the whole series turns into a habit.
 
 | Direction | Chapter | Why |
 | --- | --- | --- |
@@ -193,7 +202,9 @@ Running it is where the whole series turns into a habit.
 
 ## How do you know the routine is working?
 
-Chart: **lowob** RESEARCH. [Link to this chart](#figure-4)
+![What good looks like for running it at 30, 60 and 90 days: Day 30: Owner and backup named with protected hours; Day 60: First monthly review held; Day 90: Backup has run a week alone.](https://lowob.com/assets/research/company-brain/24-running-it-4.svg)
+
+Chart: **lowob** RESEARCH.
 
 | By day | You should see | If you don't |
 | --- | --- | --- |
@@ -203,27 +214,27 @@ Chart: **lowob** RESEARCH. [Link to this chart](#figure-4)
 
 ## What do people push back on about the routine?
 
-**"Two hours a week is too much."** It's less than the time the system saves, and it's what keeps it saving time.
+**"Two hours a week is too much."** It should be less time than the system saves you, and the monthly review is where you check that. If it isn't, trim the system before you trim the routine.
 
-**"We'll hire someone to own it later."** Name an interim owner now. Systems without owners decay before the hire arrives.
+**"We'll hire someone to own it later."** Name an interim owner now, since a system without an owner can decay before the hire arrives.
 
-**"The weekly triage will become a status meeting."** Keep it to the six items and 15 minutes. Write three lines and stop.
+**"The weekly triage will become a status meeting."** Keep it to the six items and 15 minutes, write your three lines and stop.
 
-**"We don't need a runbook for a small setup."** Small setups have one person who understands them. The runbook is for the day they're unavailable.
+**"We don't need a runbook for a small setup."** A small setup has one person who understands it, and the runbook is for the day they're not available.
 
-**"We'll re-audit when something breaks."** By then you're fixing, with no time left to audit. Once a year keeps the plan current.
+**"We'll re-audit when something breaks."** By then you're busy fixing and there's no time left to audit, whereas doing it once a year keeps the plan current.
 
 ## What should you do in the first two weeks?
 
-Use this if you're a new owner taking over a system that's already running.
+Use this one if you're new to owning a system that's already running.
 
 | Day | Do | Output |
 | --- | --- | --- |
 | 1 | Read runbook, configuration register, glossary, permissions | Orientation |
 | 2 | Check every job's last run and every cap | Health check |
 | 3 | Run the scored tasks | Baseline |
-| 4 | Join the Friday triage | Rhythm |
-| 5 | Write three things to change | Priorities |
+| 4 | Write three things to change | Priorities |
+| 5 | Join the Friday triage | Rhythm |
 | 6 | Book the monthly review | Calendar |
 | 7 | Fix the first runbook gap | Better runbook |
 | 8 | Review access and admins | Access tidy |
@@ -232,7 +243,7 @@ Use this if you're a new owner taking over a system that's already running.
 
 ## A closer look: removing what nobody uses
 
-Systems grow by addition. Every month someone adds an agent, a dashboard, an automation or a report. Few are ever removed, and each one adds cost, risk and attention. The monthly rule ("anything unused this month is fixed or removed") needs a way to see use:
+Systems grow by addition, because every month someone adds an agent, a dashboard, an automation or a report. Few ever get removed, and each one adds cost, risk and attention. The monthly rule ("anything unused this month is fixed or removed") needs a way to see what's being used:
 
 | Part | Sign of use |
 | --- | --- |
@@ -242,29 +253,29 @@ Systems grow by addition. Every month someone adds an agent, a dashboard, an aut
 | Report | Referenced in a decision or meeting |
 | Signal type | Acted on as well as found |
 
-If a part fails its sign of use for a month, ask its owner whether to fix or remove it. Removal is a decision record too: what it was for, why it's gone, what would bring it back.
+If a part goes a month without showing its sign of use, ask its owner whether to fix it or remove it. A removal gets a decision record too, covering what it was for, why it's gone and what would bring it back.
 
 ## Three ways to run it
 
 | Approach | What you do | Best when | Start here |
 | --- | --- | --- | --- |
 | **On your own** | Follow this chapter's steps and fill in the matching table in the free workbook | You have an owner with a few hours a week and a team of under 20 | [The 2027 Stack Audit workbook](https://lowob.com/downloads/lowob-2027-stack-audit.pdf) |
-| **With the right tools** | Use the tool categories that do this job well, and score each tool before you commit ([Chapter 9](https://lowob.com/research/company-brain/09-tool-scorecard/)) | You know the job and want the tooling right | [Observability and evals](https://lowob.com/synapse/stack/#dir-eval), [Automation](https://lowob.com/synapse/stack/#dir-auto) in the **lowob** SYNAPSE directory, and our [2027 picks](https://lowob.com/research/lowob-top-picks-2027-ai-governance/) |
-| **With us** | We run it with you as part of **lowob** SYNAPSE: audit, pilot, build or run | You'd rather move faster, or nobody has the time | [Book a free one-hour consultation](https://lowob.com/contact/?offer=synapse&source=brain-ch24-ways) |
+| **With the right tools** | Use the tool categories that do this job well, and score each tool before you commit ([Chapter 9](https://lowob.com/research/company-brain/09-tool-scorecard/)) | You know the job and want the tooling right | [Observability and evals](https://lowob.com/synapse/stack/#dir-eval), [Automation](https://lowob.com/synapse/stack/#dir-auto) in the **lowob** SYNAPSE directory, and the [2027 picks](https://lowob.com/research/lowob-top-picks-2027-ai-governance/) |
+| **Done with you** | Run with you as part of **lowob** SYNAPSE: audit, pilot, build or run | You'd rather move faster, or nobody has the time | [Book a free one-hour consultation](https://lowob.com/contact/?offer=synapse&source=brain-ch24-ways) |
 
-Not sure which tools you need at all? The [2027 stack builder](https://lowob.com/synapse/stack/) asks seven questions and gives you a starting stack by layer.
+Not sure which tools you need at all? The [2027 stack builder](https://lowob.com/synapse/stack/) asks ten questions and gives you a starting stack by layer.
 
-## More from **lowob** RESEARCH
+## More from lowob RESEARCH
 
-* [RevOps vs sales ops](https://lowob.com/research/revops-vs-sales-ops/)
-* [AI governance framework template](https://lowob.com/research/ai-governance-framework-template/)
-* [AI agents in commercial operations](https://lowob.com/research/ai-agents-in-commercial-operations/)
+- [RevOps vs sales ops](https://lowob.com/research/revops-vs-sales-ops/)
+- [AI governance framework template](https://lowob.com/research/ai-governance-framework-template/)
+- [AI agents in commercial operations](https://lowob.com/research/ai-agents-in-commercial-operations/)
 
 ## If you already know this:
 
-The owner's protected time and the weekly 15 minutes are the two things that decide whether the system survives. Everything else (monthly review, quarterly checks, the runbook, change control) exists to make those two sustainable. Test the runbook by having the backup run a week alone, and remove anything nobody used last month.
+Whether the system survives comes down to two things, the owner's protected time and the weekly 15 minutes. Everything else (monthly review, quarterly checks, the runbook, change control) is there to make those two sustainable. Test the runbook by having the backup run a week alone, and remove anything nobody used last month.
 
-## What we'd do
+## What lowob would do
 
 1. **Name the owner and backup,** with protected hours in their calendars.
 2. **Book the Friday triage** and the monthly review as recurring meetings.
@@ -285,8 +296,7 @@ The owner's protected time and the weekly 15 minutes are the two things that dec
 
 ## Common questions
 
-**Who should own AI in a small company?**
-One named person with about two protected hours a week, close to the work and trusted by the team, plus a backup and outside support. They don't need to be technical.
+**Who should own AI in a small company?** One named person with about two protected hours a week who's close to the work and trusted by the team, plus a backup and outside support. They don't need to be technical.
 
 **How do you maintain AI agents?**
 Watch run logs and alerts daily, triage use and quality weekly, run scored tasks and review costs monthly, refresh inventory and access quarterly, and re-audit yearly.
@@ -297,28 +307,27 @@ A map of tools and agents, where access is managed, daily checks, common fixes, 
 **How much time does running a company brain take?**
 For a team of 10 to 50 people, about two hours a week for the owner, 15 minutes a week for a small group, and an hour a month for a review.
 
-**What happens when the person who built it leaves?**
-If there's a runbook, a backup and the offboarding checklist, very little. Without them, it's how most small-company systems decay.
+**What happens when the person who built it leaves?** Very little should change if there's a runbook, a backup and the offboarding checklist. Without them, it's a common way for a small company's system to decay, because nobody else knows how to fix it.
 
 ## Next move
 
-Put the Friday triage in the calendar today. Then read [Chapter 25: what it costs, and your 90-day plan](https://lowob.com/research/company-brain/25-cost-and-90-day-plan/). If you'd rather we ran it, [book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=brain-ch24)Starts with a free one-hour consultation..
+Put the Friday triage in the calendar today. Then read [Chapter 25: what it costs, and your 90-day plan](https://lowob.com/research/company-brain/25-cost-and-90-day-plan/). If you'd rather hand it off, [book **lowob** SYNAPSE.](https://lowob.com/contact/?offer=synapse&source=brain-ch24) It starts with a free one-hour consultation.
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)Starts with a free one-hour consultation.[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article) Starts with a free one-hour consultation. [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 Previous: [Chapter 23: What breaks](https://lowob.com/research/company-brain/23-failure-modes/) · Next: [Chapter 25: Cost and your 90-day plan](https://lowob.com/research/company-brain/25-cost-and-90-day-plan/)
 
 ## Sources
 
-* [Gartner: Over 40% of agentic AI projects will be canceled by end of 2027 (Jun 2025)](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027)
-* [Futurum: 46.9% of enterprises report AI spend over budget in 2H 2026](https://futurumgroup.com/press-release/46-9-of-enterprises-report-ai-spend-over-budget-in-2h-2026/)
-* [Sayari: Gartner names AI evaluation a category (Feb 2026)](https://sayari.com/blog/gartner-ai-tprm-category/)
+- [Gartner: Over 40% of agentic AI projects will be canceled by end of 2027 (Jun 2025)](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027)
+- [Futurum: 46.9% of enterprises report AI spend over budget in 2H 2026](https://futurumgroup.com/press-release/46-9-of-enterprises-report-ai-spend-over-budget-in-2h-2026/)
+- [Comet: Recognized in the 2026 Gartner Market Guide](https://www.comet.com/site/blog/gartner-market-guide-february2026/), a vendor post quoting the 18% and 60% figures
 
 ## How to cite this
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**Cite as:** **lowob** SYNAPSE (2026). Keeping your company brain running. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/24-running-it/](https://lowob.com/research/company-brain/24-running-it/)
+**Cite as:** **lowob** SYNAPSE (2026). Keeping your company brain running. **lowob**. Published December 2, 2026, updated December 23, 2026. [https://lowob.com/research/company-brain/24-running-it/](https://lowob.com/research/company-brain/24-running-it/)
 
 BibTeX
 
@@ -335,38 +344,8 @@ BibTeX
 
 Using a chart? Each chart has its own link (for example [https://lowob.com/research/company-brain/24-running-it/#figure-1](https://lowob.com/research/company-brain/24-running-it/#figure-1)). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
 
-Changelog
+## Changelog
 
-* 2 Dec 2026: First published.
-
-[All Research](https://lowob.com/research/#all)
-
-## Content List
-
-1. [Key facts](#key-facts)
-2. [Who should own the company brain?](#who-should-own-the-company-brain)
-3. [What happens in the weekly triage?](#what-happens-in-the-weekly-triage)
-4. [What happens in the monthly review?](#what-happens-in-the-monthly-review)
-5. [The quarterly check](#the-quarterly-check)
-6. [The yearly re-audit](#the-yearly-re-audit)
-7. [The runbook](#the-runbook)
-8. [Handovers: when people change](#handovers-when-people-change)
-9. [Change control, lightly](#change-control-lightly)
-10. [A worked month](#a-worked-month)
-11. [What does running it cost?](#what-does-running-it-cost)
-12. [How does this change by type of business?](#how-does-this-change-by-type-of-business)
-13. [Outside support: what to ask for](#outside-support-what-to-ask-for)
-14. [Where does running it fit in the series?](#where-does-running-it-fit-in-the-series)
-15. [How do you know the routine is working?](#how-do-you-know-the-routine-is-working)
-16. [What do people push back on about the routine?](#what-do-people-push-back-on-about-the-routine)
-17. [What should you do in the first two weeks?](#what-should-you-do-in-the-first-two-weeks)
-18. [A closer look: removing what nobody uses](#a-closer-look-removing-what-nobody-uses)
-19. [Three ways to run it](#three-ways-to-run-it)
-20. [More from lowob RESEARCH](#more-from-lowob-research)
-21. [If you already know this:](#if-you-already-know-this)
-22. [What we'd do](#what-wed-do)
-23. [Worksheet: operating calendar](#worksheet-operating-calendar)
-24. [Common questions](#common-questions)
-25. [Next move](#next-move)
-26. [Sources](#sources)
-27. [How to cite this](#cite-this-heading)
+- December 23, 2026: Added what the running time costs for a 15-person team.
+- December 23, 2026: Removed a claim about lowob builds that had no evidence behind it, and said who the AI budget and evaluation figures cover.
+- Dec 2, 2026: First published.

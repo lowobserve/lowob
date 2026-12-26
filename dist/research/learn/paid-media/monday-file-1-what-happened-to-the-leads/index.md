@@ -1,12 +1,15 @@
 # The Monday File, Part 1: What happened to the leads?
 
 Source: https://lowob.com/research/learn/paid-media/monday-file-1-what-happened-to-the-leads/
-Publisher: lowob (https://lowob.com)
+Publisher: lowob (https://lowob.com/)
 Published: 2026-12-01
+Updated: 2026-12-23
 
 > Summary: Reconcile ad platform conversions, form receipts and CRM records for one week of paid search, and decide what to tell the owner.
 
-At 9 a.m. the owner forwards the platform dashboard with “$82.50 a lead?” in the subject. At 9:04 the sales manager sends a screenshot of a rep's queue and says they only have four leads. Both are looking at figures the business should keep. The first report counts platform-attributed events. The second refers to qualified CRM records.
+Reconcile ad platform conversions, form receipts and CRM records for one week of paid search, and decide what to tell the owner. In this example, 20 live form requests led to 18 CRM records and four qualified leads so far, and two requests never arrived.
+
+At 9 a.m. the owner forwards the platform dashboard with “$82.50 a lead?” in the subject, and at 9:04 the sales manager sends a screenshot of a rep's queue and says they only have four leads. Both are looking at figures the business should keep. The first report counts platform-attributed events, while the second refers to qualified CRM records.
 
 ## Monday records
 
@@ -20,7 +23,7 @@ At 9 a.m. the owner forwards the platform dashboard with “$82.50 a lead?” in
 | CRM | 18 | Distinct live records joined to those 20 receipts |
 | Sales | 4 qualified, 7 rejected, 7 pending | Dispositions as of Friday for the 18 matched records |
 
-The two unreconciled form records have real receipt IDs. There is also one CRM entry that originated from a paid phone call and is absent from the form export. It belongs in the overall pipeline count. Keep it out of the 20-receipt comparison and review the call route separately.
+The two unreconciled form records have real receipt IDs. There's also one CRM entry that came from a paid phone call and isn't in the form export. It belongs in the overall pipeline count, but keep it out of the 20-receipt comparison and review the call route separately.
 
 | Receipt | Form time | Routing record | CRM lookup | Action to decide |
 | --- | --- | --- | --- | --- |
@@ -29,15 +32,19 @@ The two unreconciled form records have real receipt IDs. There is also one CRM e
 
 ## What the first diagnosis can support
 
-The account is $275 ahead of plan, or 20%. The $82.50 figure is spend divided by platform-attributed conversion events. It cannot establish the cost of a CRM-qualified lead. The form path delivered 18 of 20 live receipts, or 90%, and 11 of the 18 had been reviewed. Four of those eleven qualified. Treat seven as pending and two as a delivery incident. The fact that the platform and form reports both say 20 is coincidental within this exercise. Their dates, attribution and scope can differ.
+The account is $275 ahead of plan, or 20%. The $82.50 figure is spend divided by platform-attributed conversion events, so it can't tell you the cost of a CRM-qualified lead. The form path delivered 18 of 20 live receipts, or 90%, and 11 of the 18 had been reviewed, with four of those eleven qualifying. Treat seven as pending and two as a delivery incident. [Module 3](https://lowob.com/research/learn/paid-media/module-3-run-the-monday-spend-meeting/) counts the same nine together as unresolved. It's a coincidence within this exercise that the platform and form reports both say 20, since their dates, attribution and scope can differ.
 
-At this meeting, put the reserve decision on hold. Recover the two requests, check acknowledgment and look at the current form route. If new confirmed requests still fail and there's no staffed fallback, pause or divert the affected traffic until the handoff works. Keep that decision specific to the broken route.
+At this meeting, put the reserve decision on hold. Recover the two requests, check acknowledgment and look at the current form route. If new confirmed requests are still failing and there's no staffed fallback, pause or divert the affected traffic until the handoff works, and keep that decision specific to the broken route.
 
-*Chart:* *lowob* *RESEARCH. Source: illustrative worked example (not client data).*
+**What to tell the owner.** The $82.50 is a real figure, but it's the cost of one conversion as the ad account counts them. The media cost per qualified lead is $412.50 so far ($1,650 ÷ 4), and because that week's spend is already fixed, it can only hold or come down as the other nine requests get settled. If none of them qualify it stays at $412.50, and if all nine did it would be about $127 ($1,650 ÷ 13). So give the owner that range, say that two requests went missing and are being recovered, and name the day sales will be done reviewing. In Module 3, two of the nine turn out to qualify and the figure lands at $275.
 
-**Exercise.** You have one hour and three people. Assign a buyer, a web or CRM operator and a sales lead. Write their first action and what proof each brings back. Include how the buyer will handle new spend if the route still fails.
+![Bar chart: 22 confirmed receipts, 20 live after removing tests, 18 matched in the CRM, 11 reviewed by sales and 4 qualified.](https://lowob.com/assets/learning/case-01-reconciliation.svg)
 
-**Debrief.** The buyer records the pacing variance and checks which ads use the affected page. The operator reconciles by receipt ID and confirms a test reaches sales. Sales uses approved records to follow up and then distinguishes recovered, pending, and rejected work. Reserve approval remains a separate decision.
+*Chart:* ***lowob*** *RESEARCH. Source: illustrative worked example (not client data).*
+
+**Exercise.** You have one hour and three people. Assign a buyer, a web or CRM operator and a sales lead, then write down each one's first action and what proof they bring back. Include how the buyer will handle new spend if the route still fails.
+
+**Debrief.** The buyer records the pacing variance and checks which ads use the affected page, and the operator reconciles by receipt ID and confirms that a test reaches sales. Sales follows up using approved records and then separates recovered, pending, and rejected work. Reserve approval is still a separate decision.
 
 The commercial maintenance firm in this course is fictional. Figures are illustrative worked examples built for this course; none come from client data.
 
@@ -45,48 +52,4 @@ The commercial maintenance firm in this course is fictional. Figures are illustr
 
 Want the budget, tracking and Monday meeting run for you? **lowob** REACH runs your ad platforms against goals you set together.
 
-[Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=learn)Starts with a free one-hour consultation.[Or compare paid media tools in **lowob** SYNAPSE →](https://lowob.com/synapse/stack/paid-media-and-creative-analytics/)
-
-[All Research](https://lowob.com/research/#all)
-
-## Content List
-
-1. [Monday records](#monday-records)
-2. [What the first diagnosis can support](#what-the-first-diagnosis-can-support)
-
-In this course
-
-* [Course home](https://lowob.com/research/learn/paid-media/)
-
-Modules
-
-* [Plan the first $10,000](https://lowob.com/research/learn/paid-media/module-1-plan-the-first-10000/)
-* [Follow one lead through the stack](https://lowob.com/research/learn/paid-media/module-2-follow-one-lead-through-the-stack/)
-* [Run the Monday spend meeting](https://lowob.com/research/learn/paid-media/module-3-run-the-monday-spend-meeting/)
-* [Find the problem after the click](https://lowob.com/research/learn/paid-media/module-4-find-the-problem-after-the-click/)
-* [Decide where the next dollar goes](https://lowob.com/research/learn/paid-media/module-5-decide-where-the-next-dollar-goes/)
-* [Add a tool when the work calls for it](https://lowob.com/research/learn/paid-media/module-6-add-a-tool-when-the-work-calls-for-it/)
-
-Funnel track
-
-* [Lessons 1 to 5](https://lowob.com/research/learn/paid-media/funnel-1-5-plan-the-funnel/)
-* [Lessons 6 to 10](https://lowob.com/research/learn/paid-media/funnel-6-10-make-the-content/)
-* [Lessons 11 to 15](https://lowob.com/research/learn/paid-media/funnel-11-15-ai-assisted-content-safely/)
-* [Lessons 16 to 20](https://lowob.com/research/learn/paid-media/funnel-16-20-from-page-to-sales/)
-* [Lessons 21 to 25](https://lowob.com/research/learn/paid-media/funnel-21-25-read-and-launch/)
-
-The Monday file
-
-* [Part 1](https://lowob.com/research/learn/paid-media/monday-file-1-what-happened-to-the-leads/)
-* [Part 2](https://lowob.com/research/learn/paid-media/monday-file-2-fix-the-path-from-article-to-inquiry/)
-* [Part 3](https://lowob.com/research/learn/paid-media/monday-file-3-automate-the-recovery/)
-* [Part 4](https://lowob.com/research/learn/paid-media/monday-file-4-make-the-budget-call/)
-* [Part 5](https://lowob.com/research/learn/paid-media/monday-file-5-hire-for-the-work-you-can-describe/)
-
-Tools and practice
-
-* [Paid Media Automation](https://lowob.com/research/learn/paid-media/paid-media-automation/)
-* [Who Should Run Paid Media](https://lowob.com/research/learn/paid-media/who-should-run-paid-media/)
-* [Field Kit for the First Organic Funnel](https://lowob.com/research/learn/paid-media/field-kit/)
-* [Paid Media Tool Map](https://lowob.com/research/learn/paid-media/tool-map/)
-* [Paid Media Course Workbook and Answer Key](https://lowob.com/research/learn/paid-media/workbook/)
+[Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=learn) Starts with a free one-hour consultation. [Or compare paid media tools in **lowob** SYNAPSE →](https://lowob.com/synapse/stack/paid-media-and-creative-analytics/)

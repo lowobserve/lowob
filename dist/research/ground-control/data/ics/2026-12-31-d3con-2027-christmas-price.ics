@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-31-d3con-2027-christmas-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:d3con 2027: Christmas price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2026-12-31-d3con-2
+ 027-christmas-price
+DESCRIPTION:EUR 779 to EUR 2\,549 plus VAT until December 31\, 2026\, then 
+ EUR 799 to EUR 2\,599. The combo ticket for both days is EUR 1\,309\, then
+  EUR 1\,349.
+END:VEVENT
+END:VCALENDAR

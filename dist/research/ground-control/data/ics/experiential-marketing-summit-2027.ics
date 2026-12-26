@@ -6,16 +6,18 @@ METHOD:PUBLISH
 X-WR-CALNAME:Experiential Marketing Summit 2027
 BEGIN:VEVENT
 UID:experiential-marketing-summit-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270430
 SUMMARY:Experiential Marketing Summit 2027
-LOCATION:Las Vegas\, NV\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .eventmarketer.com/experiential-marketing-summit/\nDetails: https://lowob.
- com/research/ground-control/events/experiential-marketing-summit-2027/
-URL:https://lowob.com/research/ground-control/events/experiential-marketin
- g-summit-2027/
+LOCATION:MGM Grand Las Vegas\, 3799 S Las Vegas Blvd\, Las Vegas\, NV\, Uni
+ ted States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ eventmarketer.com/event/experiential-marketing-summit-2027/\nDetails: http
+ s://lowob.com/research/ground-control/events/experiential-marketing-summit
+ -2027/
+URL:https://lowob.com/research/ground-control/events/experiential-marketing
+ -summit-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

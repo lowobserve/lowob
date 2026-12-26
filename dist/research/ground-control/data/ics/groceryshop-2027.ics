@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:Groceryshop 2027
 BEGIN:VEVENT
 UID:groceryshop-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270913
 DTEND;VALUE=DATE:20270916
 SUMMARY:Groceryshop 2027
 LOCATION:Mandalay Bay\, Las Vegas\, NV\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://groc
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://groc
  eryshop.com/\nDetails: https://lowob.com/research/ground-control/events/gr
  oceryshop-2027/
 URL:https://lowob.com/research/ground-control/events/groceryshop-2027/

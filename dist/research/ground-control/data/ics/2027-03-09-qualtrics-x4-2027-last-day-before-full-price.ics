@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-03-09-qualtrics-x4-2027-last-day-before-full-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Qualtrics X4 2027: last day before full price
+URL:https://lowob.com/research/ground-control/deadlines/#2027-03-09-qualtri
+ cs-x4-2027-last-day-before-full-price
+DESCRIPTION:The full price of USD 1\,699 applies after March 9\, 2027. The 
+ USD 899 early-bird price ends before that\, on January 15.
+END:VEVENT
+END:VCALENDAR

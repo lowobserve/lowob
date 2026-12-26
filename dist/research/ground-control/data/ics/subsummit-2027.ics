@@ -6,14 +6,14 @@ METHOD:PUBLISH
 X-WR-CALNAME:SubSummit 2027
 BEGIN:VEVENT
 UID:subsummit-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270621
 DTEND;VALUE=DATE:20270624
 SUMMARY:SubSummit 2027
-LOCATION:Nashville\, TN\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://sub
- summit.com/\nDetails: https://lowob.com/research/ground-control/events/sub
- summit-2027/
+LOCATION:Music City Center\, Nashville\, TN\, United States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://annu
+ al.subsummit.com/\nDetails: https://lowob.com/research/ground-control/even
+ ts/subsummit-2027/
 URL:https://lowob.com/research/ground-control/events/subsummit-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

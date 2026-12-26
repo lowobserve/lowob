@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-21-siggraph-2027-technical-papers-form-due@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:SIGGRAPH 2027: technical papers form due
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-21-siggrap
+ h-2027-technical-papers-form-due
+DESCRIPTION:The submission form for technical papers is due January 21\, 20
+ 27\, a week before the papers themselves.
+END:VEVENT
+END:VCALENDAR

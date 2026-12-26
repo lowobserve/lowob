@@ -4,24 +4,20 @@ Source: https://lowob.com/research/agents/website-uptime-and-change-alerts/
 Publisher: lowob (https://lowob.com/)
 Author: lowob SYNAPSE
 Published: 2026-12-20
-Updated: 2026-12-20
+Updated: 2026-12-24
 Function: Strategy
 
 > Summary: Monitors find the problem. This skill reads the alert, says what is real and how urgent, and what to check first. Free tools and a free skill.
 
-<section id="answer">
+**To watch your website, set up an uptime monitor and a page-change monitor on your key pages, send the alerts to an agent that says which are real, how urgent and what to check first, and let a person decide what to do. The monitor finds the problem and the agent turns a 3 a.m. email into a decision, but it doesn't restart, edit, redeploy or send anything.**
 
-**To watch your website, set up an uptime monitor and a page-change monitor on your key pages, send the alerts to an agent that says which are real, how urgent and what to check first, and let a person decide what to do. The monitor finds the problem. The agent turns a 3 a.m. email into a decision. It restarts, edits and redeploys nothing, and it sends nothing.**
-
-</section>
-
-**IN SHORT:** Monitors are good at noticing and bad at explaining. One failed check isn't an outage, and a changed price on your pricing page is urgent even when every server is up. The skill below reads each alert, says what is confirmed and what isn't, rates it, and names the first thing to look at.
+**IN SHORT:** Monitors are good at noticing that something happened and bad at explaining it. One failed check isn't an outage, while a changed price on your pricing page is urgent even when every server is up. The skill below reads each alert, says what is confirmed and what isn't, rates it, and names the first thing to look at.
 
 ## Want this? Copy this skill
 
 A monitor finds the problem. This skill reads the alert and tells a person what is real, how urgent it is and what to check first. It handles down alerts, certificate warnings and page-change diffs.
 
-```markdown
+```
 ---
 name: uptime-alert-triage
 description: "Reads website uptime, certificate and page-change alerts, decides which are real, rates severity, says what to check first and who to tell, and drafts the message. Separates what the alert shows from what is guessed. Never restarts, edits or redeploys anything and never sends messages; a person acts. Use for UptimeRobot-style emails, change-detection diffs and certificate warnings."
@@ -54,11 +50,11 @@ End: "Nothing has been changed or sent. A person decides what to do."
 
 ## Try it in 5 minutes
 
-**Install it once.** In the Claude app, save the block as `SKILL.md` inside a folder named `uptime-alert-triage`, ZIP the folder and upload it at Customize > Skills > + > "Upload a skill" (code execution needs to be on; see [Anthropic's skills article](https://support.claude.com/en/articles/12512180)). In Claude Code, save it to `.claude/skills/uptime-alert-triage/SKILL.md` for one project or `~/.claude/skills/uptime-alert-triage/SKILL.md` for all projects, then type `/uptime-alert-triage` ([Claude Code docs](https://code.claude.com/docs/en/skills)). In ChatGPT, paste the block with your input, or ask it to build you a skill from the text ([OpenAI](https://openai.com/academy/skills)). Which plans can add custom skills isn't confirmed for every app, so check yours.
+**Install it once.** In the Claude app, save the block as `SKILL.md` inside a folder named `uptime-alert-triage`, ZIP the folder and upload it under Plugins (Add, then "Upload plugin"), or at Customize > Skills > + > Create skill > "Upload a skill" if your sidebar still shows Customize (code execution needs to be on; see [Anthropic's skills article](https://support.claude.com/en/articles/12512180)). In Claude Code, save it to `.claude/skills/uptime-alert-triage/SKILL.md` for one project or `~/.claude/skills/uptime-alert-triage/SKILL.md` for all projects, then type `/uptime-alert-triage` ([Claude Code docs](https://code.claude.com/docs/en/skills)). In ChatGPT, paste the block with your input, or ask it to build you a skill from the text ([OpenAI](https://openai.com/academy/skills)). Anthropic lists skill uploads on every Claude plan, including Free, but which ChatGPT plans have them isn't confirmed, so check yours.
 
 Your first message: "Triage these three alerts. A deploy ran at 08:40 UTC today; nothing else is scheduled." Then paste the alerts below.
 
-```text
+```
 A. UptimeRobot: https://example.com/ is DOWN. HTTP 502. 2026-12-20 03:14 UTC. Monitor: homepage, Frankfurt.
 B. Change detection: https://example.com/pricing/ changed at 2026-12-20 09:02 UTC. "$49 a month" is now "$4.9 a month".
 C. Certificate for example.com expires in 12 days (2027-01-01).
@@ -66,9 +62,9 @@ C. Certificate for example.com expires in 12 days (2027-01-01).
 
 ## What you should see
 
-Tested by **lowob** on December 20, 2026, following the skill text exactly. Your wording will differ. The shape shouldn't.
+Tested by **lowob** on December 20, 2026, following the skill text exactly. Your wording will differ, but the shape should be the same.
 
-```text
+```
 Alert | Confirmed? | Severity | First check | Who to tell
 A. Down, 502, homepage | Unconfirmed: one monitor, one failure | Normal until a second check fails | Wait for the next check (5 minutes); if still down, look at the host's status page and the last deploy | On-call owner if it repeats
 B. /pricing/ price changed | Yes: the diff shows it. Not expected: the deploy ran at 08:40, 22 minutes before | Urgent: a changed page shows a wrong price ($4.9 vs $49) | Open the page and the diff; compare with the last deploy; roll back via the host if it is wrong | Ops lead now
@@ -97,7 +93,7 @@ Two things to notice. It didn't call alert A an outage after one failed check. A
 ## Key facts
 
 | Fact | Detail |
-|---|---|
+| --- | --- |
 | UptimeRobot Free | 50 monitors at a 5-minute interval, no credit card; the page calls it good for personal and commercial projects ([UptimeRobot](https://uptimerobot.com/pricing/)) |
 | Visualping Free | 150 checks a month across 5 pages ([Visualping](https://visualping.io/pricing)) |
 | Cloudflare Pages rollback | Roll a project back to a previous production deployment that built successfully; preview deployments aren't valid targets, and deleted deployments can't be restored ([Cloudflare](https://developers.cloudflare.com/pages/configuration/rollbacks/)) |
@@ -111,22 +107,28 @@ Start with the pages where a failure costs you money or trust: the home page, pr
 
 ## Which free and cheap monitors can you start with?
 
-Two free tiers are enough to start. Paid plans exist at both, and this page doesn't print their prices, because they aren't in groundcontrol yet.
+Two free tiers are enough to start. UptimeRobot's cheapest paid plan, Solo, starts at $12 a month billed annually ($144 a year) for 10 monitors checked every 60 seconds, so what you'd be paying for is faster checks, since the free plan already covers more monitors ([UptimeRobot](https://uptimerobot.com/pricing/), from a copy dated December 23, 2026). Visualping's cheapest paid plan is $10 a month on annual billing or $14 monthly, as of December 23, 2026.
 
 | Tool | What it watches | Free tier | Source |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | UptimeRobot | Is the URL up? | 50 monitors, 5-minute interval, no card | [Vendor page](https://uptimerobot.com/pricing/) |
 | Visualping | Did the page change? | 150 checks a month across 5 pages | [Vendor page](https://visualping.io/pricing) |
 
-Read December 20, 2026. Both vendors change tiers, so check before you rely on a number. If you'd rather wire your own checks together, the tools already in groundcontrol include [n8n](https://lowob.com/synapse/tools/n8n/) (€20 a month billed annually, Community Edition free to self-host), Zapier (from $19.99 a month billed annually) and Make ($12 a month at 10,000 credits), per [groundcontrol](https://lowob.com/research/ground-control/prices/).
+Read December 20, 2026. Both vendors change tiers, so check before you rely on a number. If you'd rather wire your own checks together, the tools already in groundcontrol include [n8n](https://lowob.com/synapse/tools/n8n/) (€20 a month billed annually, Community Edition free to self-host), Zapier (from $19.99 a month billed annually) and Make ($12 a month billed annually at 10,000 credits), per [groundcontrol](https://lowob.com/research/ground-control/prices/).
+
+Visualping's 150 free checks don't stretch far. Across all 5 pages that's 30 checks a page each month, so about one a day, while putting all 150 on your pricing page gets you about five a day, or one roughly every five hours. In the sample above, the wrong price was picked up 22 minutes after the deploy, but at one check a day it could be live for most of a day before anyone hears about it. So on the free plan, put the checks on pricing first, and have whoever deploys open that page straight after.
 
 ## Is it a real alarm or a false one?
 
-One failed check at a single location is unconfirmed. Two failed checks in a row, or two monitors failing, is confirmed. A page-change alert is expected only if a deploy or change pack is listed for that time. In the sample, the pricing change came 22 minutes after the 08:40 deploy, and the diff showed a $49 price reading $4.9. That's confirmed, and not expected.
+One failed check at a single location is unconfirmed, and it's confirmed once you have two failed checks in a row or two monitors failing. A page-change alert is expected only if a deploy or change pack is listed for that time. In the sample, the pricing change came 22 minutes after the 08:40 deploy, and the diff showed a $49 price reading $4.9. That's confirmed, and although a deploy had just run, no price change should read $4.9, so treat it as a mistake.
 
 Never say "the site was hacked" or "it's fine" from one alert. Say what is confirmed and what is not.
 
-Visual: An alert is read, rated and explained; a person decides what to do
+![An alert is read, rated and explained; a person decides what to do. Steps: Alert arrives; What, where, when (UTC); Real or false alarm?; Rate: urgent, high, normal; Name the first check; A person decides; Fixed, rolled back or dismissed.](https://lowob.com/assets/agents/website-uptime-and-change-alerts-1.svg)
+
+Confirm, rate, hand over.
+
+Text version of this visual
 
 1. Trigger: Alert arrives
 2. Input: What, where, when (UTC)
@@ -139,7 +141,7 @@ Visual: An alert is read, rated and explained; a person decides what to do
 ## How urgent is it?
 
 | Severity | What counts |
-|---|---|
+| --- | --- |
 | Urgent | Home page or checkout down and confirmed; a certificate that expires within 7 days; a changed page showing wrong prices or someone else's content |
 | High | A key page down or slow; a certificate within 30 days |
 | Normal | One unconfirmed failure; a wording change on a low-traffic page |
@@ -158,9 +160,13 @@ A down page also matters for search. Google drops 4xx URLs from the index (excep
 
 ## What does the message to send look like?
 
-For each urgent or high alert, the skill drafts a message under 60 words. For the pricing alert: "Pricing page changed at 09:02 UTC: $49 a month now reads $4.9 a month. Last deploy 08:40 UTC. Please check and roll back if it is a mistake." It's a draft. Nothing is sent. At Quillmoor, a made-up 12-person firm, the ops lead gets alerts by email, and the skill adds severity and a first check so the 3 a.m. email is a decision, not a puzzle.
+For each urgent or high alert, the skill drafts a message under 60 words. For the pricing alert: "Pricing page changed at 09:02 UTC: $49 a month now reads $4.9 a month. Last deploy 08:40 UTC. Please check and roll back if it is a mistake." It's only a draft, and nothing gets sent. At Quillmoor, a made-up 12-person firm, the ops lead gets alerts by email, and the skill adds a severity and a first thing to check, so an email that lands at 3 a.m. already points to a decision.
 
-Visual: The alert agent reads and advises; it has no write tools
+![The alert agent reads and advises; it has no write tools. The five parts of an agent and which ones are used here.](https://lowob.com/assets/agents/website-uptime-and-change-alerts-2.svg)
+
+The alert agent reads and advises; it has no write tools
+
+Text version of this visual
 
 1. Model, used. Claude reads the alert.
 2. Instructions, used. The skill with severity rules.
@@ -170,11 +176,15 @@ Visual: The alert agent reads and advises; it has no write tools
 
 ## Why does the agent never fix anything?
 
-Because the cost of a wrong guess is a second outage. Rolling back, restarting or telling customers are decisions with a price: the ops lead rolls back, and a founder tells customers. The agent reads and advises, and the only thing it can produce is text. If you use Cloudflare Pages, a person can roll back to any earlier successful production deployment. That's the fix to keep ready. **lowob** works the same way: alerts go to a person, and no agent changes the live site.
+It never fixes anything because the cost of a wrong guess is a second outage. Rolling back, restarting or telling customers are decisions with a price, and people make them: the ops lead rolls back, and a founder tells customers. The agent reads and advises, and the only thing it can produce is text. If you use Cloudflare Pages, a person can roll back to any earlier successful production deployment, so that's the fix to keep ready. **lowob** works the same way, with alerts going to a person and no agent changing the live site.
 
 To lock this in technically, give the agent a tool list with no write tools, and in the Claude Agent SDK pair `allowed_tools` with `permission_mode="dontAsk"`. The memory it needs is small: a recent-deploy log.
 
-Visual: The agent advises; a person acts
+![The agent advises; a person acts. What runs alone, what needs a person, and what is never done.](https://lowob.com/assets/agents/website-uptime-and-change-alerts-4.svg)
+
+A page change is expected only if a deploy is listed.
+
+Text version of this visual
 
 1. Runs alone: Read alerts: Read only
 2. Runs alone: Rate severity: Rules
@@ -203,11 +213,30 @@ Yes: 50 monitors at a 5-minute interval, and the page says it's good for commerc
 
 ### What does an unexpected page change mean?
 
-Not necessarily an attack. Check the last deploy first, then the diff.
+It means the page changed at a time when no deploy or change pack was listed, which isn't necessarily an attack. Check the last deploy first, then the diff.
 
 ### Can the agent roll back the site?
 
 No. A person does it, for example with Cloudflare Pages' rollback to a previous production deployment.
+
+In this series · **lowob** AGENTS · Module 4: Site management and web
+
+- [**lowob** AGENTS: build AI agents one job at a time](https://lowob.com/research/agents/) Hub
+- [How to build a website change pack from live, with undo copies](https://lowob.com/research/agents/site-change-pack-with-undo/) Site management and web
+- [How to deploy a website through GitHub and Cloudflare Pages with an agent](https://lowob.com/research/agents/deploy-github-cloudflare-pages/) Site management and web
+- [How to check links and watch for 404s with an agent](https://lowob.com/research/agents/link-checker-and-404-watch/) Site management and web
+- [How to recheck your data on a schedule: the groundcontrol recheck, step by step](https://lowob.com/research/agents/scheduled-data-rechecks/) Site management and web
+- [How to get a weekly analytics report written for you](https://lowob.com/research/agents/weekly-analytics-report-agent/) Site management and web
+- [How to route website form leads to the right person with an agent](https://lowob.com/research/agents/website-forms-and-lead-routing/) Site management and web
+- [How to run an accessibility check on your website with an agent](https://lowob.com/research/agents/website-accessibility-check/) Site management and web
+- [How to check and fix page speed with an agent](https://lowob.com/research/agents/page-speed-check/) Site management and web
+- [How to tidy up your website images and assets with an agent](https://lowob.com/research/agents/image-and-asset-tidy-up/) Site management and web
+
+## Next move
+
+Set up two free monitors, one asking whether your home page is up and one watching your pricing page for changes. Then write down who gets the alert and how they'd roll the site back, and if you can't answer the second part, bring that to a call.
+
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=p5-website-uptime-and-change-alerts) Starts with a free one-hour consultation.
 
 ## Sources
 
@@ -220,18 +249,21 @@ No. A person does it, for example with Cloudflare Pages' rollback to a previous 
 - [groundcontrol prices](https://lowob.com/research/ground-control/prices/)
 - Related on **lowob**: [hosting and deploy](https://lowob.com/synapse/stack/hosting-and-deploy/), [Cloudflare](https://lowob.com/synapse/tools/cloudflare/), [AI agent monitoring checklist](https://lowob.com/research/ai-agent-monitoring-checklist/), [how to monitor AI agents in production](https://lowob.com/research/how-to-monitor-ai-agents-in-production/), [n8n](https://lowob.com/synapse/tools/n8n/)
 
-Want an alert routine your team trusts? **lowob** SYNAPSE engagements start from a fixed scope. [Book **lowob** SYNAPSE](/contact/?offer=synapse).
+Want an alert routine your team trusts? **lowob** SYNAPSE engagements start from a fixed scope. [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse).
 
-*Checked December 20, 2026. By the **lowob** SYNAPSE.*
+*Checked December 20, 2026. By* ***lowob*** *SYNAPSE.*
+
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** SYNAPSE (2026). How to watch your website for downtime and unexpected changes. **lowob**. Published December 20, 2026, updated December 24, 2026. [https://lowob.com/research/agents/website-uptime-and-change-alerts/](https://lowob.com/research/agents/website-uptime-and-change-alerts/)
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** SYNAPSE" and link to this page.
 
 ## Changelog
 
+- December 24, 2026: Added the price of Visualping's cheapest paid plan.
+- December 23, 2026: Worked out how often Visualping's free plan can check a page, and what that means for a pricing mistake.
+- December 23, 2026: Added UptimeRobot's cheapest paid plan and confirmed that every Claude plan can upload a skill.
 - December 20, 2026: First published.
-
-## Related research
-
-- [The Best Web Hosting and Deploy Platforms for 2027](https://lowob.com/synapse/stack/hosting-and-deploy/)
-- [Cloudflare Review (2027)](https://lowob.com/synapse/tools/cloudflare/)
-- [AI Agent Monitoring Checklist: What to Watch in Production](https://lowob.com/research/ai-agent-monitoring-checklist/)
-- [How to Monitor AI Agents in Production: Drift, Cost, Failures and Escalations, Mapped to OCC and NIST](https://lowob.com/research/how-to-monitor-ai-agents-in-production/)
-- [n8n Review (2027)](https://lowob.com/synapse/tools/n8n/)

@@ -1,12 +1,15 @@
 # How do you keep one record of every customer?
 
 Source: https://lowob.com/research/company-brain/10-the-record-layer/
-Publisher: lowob (https://lowob.com)
-Published: 2026-12-02 · Updated: 2026-12-08
+Publisher: lowob (https://lowob.com/)
+Published: 2026-12-02
+Updated: 2026-12-23
 
 > Summary: Build a single source of truth in your CRM: one dated, sourced record per customer, joined from email, meetings, forms, billing and support.
 
-*Updated 8 December 2026 · Next review: June 2027*
+This is how you join email, meetings, the CRM, billing and support into one dated, sourced history that your team and your AI tools can search.
+
+*Updated December 23, 2026 · Next review: June 2027*
 
 Read this first
 
@@ -20,7 +23,7 @@ New here? You don't need the earlier chapters. A company brain is what your comp
 
 The 60-second version
 
-A single source of truth for customers means one system of record per kind of fact, with your CRM holding people, organizations and deals and linking to everything else. Most companies already hold the record and can't use it, because it's spread across six tools that don't agree. B2B sellers estimate about a third of their CRM records are wrong, incomplete or out of date. The fix isn't a new tool. Choose one system of record per kind of fact, connect the others so information moves once and automatically, and make every record carry its source and date. Get this layer right first: reasoning, connections, actions and every agent you'll ever run all read from it, and an agent reading a messy record gives confident wrong answers.
+A single source of truth for customers means one system of record per kind of fact, with your CRM holding people, organizations and deals and linking to everything else. You may well hold most of the record already and not be able to use it, because it's spread across several tools that don't agree. In a September 2026 survey, B2B sellers estimated that about a third of their CRM records are wrong, incomplete or out of date. The fix usually isn't a new tool. Choose one system of record per kind of fact, connect the others so information moves once and automatically, and make every record carry its source and date. Get this layer right first. Reasoning, connections, actions and every agent you'll ever run all read from it, and an agent reading a messy record can give confident wrong answers.
 
 **Do this first:** **Write the system-of-record table** for your business.
 
@@ -30,16 +33,18 @@ Short on time? Start with [how to build a company brain in 5 steps](https://lowo
 
 | Fact | As of | Source |
 | --- | --- | --- |
-| B2B sellers estimated 32% of their CRM contact and account records are inaccurate, incomplete or outdated; most said they'd rather have clean data than a better AI assistant | Sep 2026 | [PPC Land, on Firmable](https://ppc.land/b2b-sales-teams-estimate-32-of-their-crm-data-is-flawed-firmable-finds/) |
+| In a survey of 222 B2B sales professionals, respondents estimated 32% of their CRM contact and account records are inaccurate, incomplete or outdated, and 75% would pick perfect prospect data over the best AI sales assistant | Sep 2026 | [PPC Land, on Firmable](https://ppc.land/b2b-sales-teams-estimate-32-of-their-crm-data-is-flawed-firmable-finds/) |
 | 46% of sales professionals using AI agents said data quality issues are hurting their sales, with manual errors and duplicates at the top | 2026 | [WalkMe, citing Salesforce State of Sales](https://www.walkme.com/blog/crm-adoption-forecast-accuracy/) |
 | Reps spend about 40% of their week selling | 2026 | [Cirrus Insight, citing Salesforce State of Sales](https://www.cirrusinsight.com/blog/sales-productivity-statistics) |
-| 62% of revenue leaders reported only partial CRM-to-back-office integration | Oct 2026 | [Velosio](https://www.velosio.com/research/crm-modernization-report-revenue-friction-to-revenue-flow/) |
+| 62% of 151 US sales and revenue leaders, at companies with $100 million to $999 million in revenue, reported only partial CRM-to-back-office integration | Oct 2026 | [Velosio](https://www.velosio.com/research/crm-modernization-report-revenue-friction-to-revenue-flow/) |
 
-Chart: **lowob** RESEARCH. Sources: Firmable via PPC Land, Sep 2026; Salesforce State of Sales via WalkMe. [Link to this chart](#figure-1)
+![B2B sellers estimate that 32% of their CRM records are wrong, incomplete or out of date. Among sales professionals using AI agents, 46% say data quality hurts their sales, and reps spend about 40% of the week selling.](https://lowob.com/assets/research/company-brain/10-the-record-layer-1.svg)
+
+Chart: **lowob** RESEARCH. Sources: Firmable via PPC Land, Sep 2026, and Salesforce State of Sales via WalkMe and Cirrus Insight.
 
 ## What belongs in the record layer?
 
-Anything that happened with a customer, prospect, partner or member, that you'd want to know before talking to them again.
+The record layer holds anything that happened with a customer, prospect, partner or member that you'd want to know before talking to them again.
 
 | Kind of fact | Examples | Usual home |
 | --- | --- | --- |
@@ -51,24 +56,26 @@ Anything that happened with a customer, prospect, partner or member, that you'd 
 | **Delivered work** | Projects, deliverables, outcomes | Project tool, drive |
 | **Public signals** | News, hires, funding, posts about the organization | Web, feeds ([Chapter 19](https://lowob.com/research/company-brain/19-outside-signals/)) |
 
-Two things don't belong here: the *why* behind decisions (that's the reasoning layer, [Chapter 13](https://lowob.com/research/company-brain/13-capturing-reasoning/)) and the next steps (the actions layer, [Chapter 15](https://lowob.com/research/company-brain/15-the-actions-layer/)). Keeping them separate stops the record from filling up with opinions dressed as facts.
+Two things don't belong here, which are the why behind decisions (that's the reasoning layer, [Chapter 13](https://lowob.com/research/company-brain/13-capturing-reasoning/)) and the next steps (the actions layer, [Chapter 15](https://lowob.com/research/company-brain/15-the-actions-layer/)). Keeping them separate stops the record from filling up with opinions dressed as facts.
 
 ## Why is the record the foundation?
 
 Every other layer reads from the record.
 
-* **Reasoning** links each decision to the evidence in the record.
-* **Connections** are links between records: this person, at this company, on this deal.
-* **Actions** are triggered by changes in the record: a deal stalls, a renewal approaches, a client mentions a budget freeze.
-* **Agents** answer questions and draft work using the record as context.
+- **Reasoning** links each decision to the evidence in the record.
+- **Connections** are links between records: this person, at this company, on this deal.
+- **Actions** are triggered by changes in the record: a deal stalls, a renewal approaches, a client mentions a budget freeze.
+- **Agents** answer questions and draft work using the record as context.
 
-When the record is wrong, everything built on it is wrong with confidence. That's why data quality is such a common complaint among teams using AI agents: in 2026, 46% of sales professionals using agents said it was hurting their sales. And it's why, asked to choose, most B2B sellers in one 2026 survey said they'd rather have clean data than a better AI assistant.
+When the record is wrong, everything built on it is wrong with confidence. That helps explain why data quality is such a common complaint among teams using AI agents, with 46% of sales professionals using agents saying in 2026 that it was hurting their sales. Asked to choose, 75% of the B2B sellers in one 2026 survey said they'd take perfect prospect data over the best AI sales assistant.
 
 ## Which tool should own each kind of fact?
 
-Most record problems come from two tools both claiming to be the truth about the same thing. Decide, for each kind of fact, which tool is the source and which tools only read from it.
+A lot of record problems come from two tools both claiming to be the truth about the same thing. Decide, for each kind of fact, which tool is the source and which tools only read from it.
 
-Chart: **lowob** RESEARCH. [Link to this chart](#figure-2)
+![One system of record per kind of fact, and what the CRM holds for each.](https://lowob.com/assets/research/company-brain/10-the-record-layer-2.svg)
+
+Chart: **lowob** RESEARCH.
 
 | Kind of fact | System of record | Reads from it |
 | --- | --- | --- |
@@ -79,13 +86,15 @@ Chart: **lowob** RESEARCH. [Link to this chart](#figure-2)
 | Tickets and member questions | Help desk or community inbox | CRM (summary and link) |
 | Contracts and proposals | Drive or proposal tool | CRM (link and status) |
 
-Write this table down; it's part of your governance files. Then follow one rule strictly: **a fact is created and changed only in its system of record.** Everywhere else it's a copy or a link. If sales edits an invoice amount in the CRM, the CRM and billing now disagree, and an agent will quote whichever it reads first.
+Write this table down, because it's part of your governance files. Then follow one rule strictly, which is that **a fact is created and changed only in its system of record.** Everywhere else it's a copy or a link. If sales edits an invoice amount in the CRM, the CRM and billing now disagree, and an agent will quote whichever one it reads first.
 
 ## Connecting the record: move information once
 
-The traced handoff in [Chapter 7](https://lowob.com/research/company-brain/07-trace-one-handoff/) usually shows information being retyped between tools. Each retype is a chance for an error and a delay. Connect the tools so each fact moves once, automatically.
+The traced handoff in [Chapter 7](https://lowob.com/research/company-brain/07-trace-one-handoff/) usually shows information being retyped between tools, and each retype is a chance for an error and a delay. Connect the tools so each fact moves once, automatically.
 
-Chart: **lowob** RESEARCH. [Link to this chart](#figure-3)
+![Five connections in order of value: email and calendar, notetaker, website forms, billing, help desk.](https://lowob.com/assets/research/company-brain/10-the-record-layer-3.svg)
+
+Chart: **lowob** RESEARCH.
 
 The five connections most small teams need, in order of value:
 
@@ -99,25 +108,25 @@ The five connections most small teams need, in order of value:
 
 Three rules for every connection:
 
-1. **Match before create.** Every sync checks for an existing person or organization before creating a new one. This alone prevents most duplicates ([Chapter 12](https://lowob.com/research/company-brain/12-clean-data/)).
+1. **Match before create.** Every sync checks for an existing person or organization before it creates a new one, which heads off a lot of duplicates on its own ([Chapter 12](https://lowob.com/research/company-brain/12-clean-data/)).
 2. **Carry the source and date.** Every synced item records where it came from and when, so anyone (or any agent) can check it.
 3. **Never overwrite silently.** When a sync would change a field a person set, flag the conflict for the owner instead ([supersede, never overwrite](https://lowob.com/research/supersede-never-overwrite/)).
 
 ## Bringing in the channels nobody records
 
-The biggest gaps in most records today are conversations that never reach any system: WhatsApp, LinkedIn messages, X and Instagram DMs, Discord and Telegram communities, text messages. For many businesses these are now where customers ask most of their questions.
+Right now some of the biggest gaps in a record are conversations that never reach any system, like WhatsApp, LinkedIn messages, X and Instagram DMs, Discord and Telegram communities, and text messages. For some businesses these are where customers now ask most of their questions.
 
-You don't need to log every message. You do need:
+You don't need to log every message, but you do need:
 
-* **Every channel in one inbox,** so nothing is answered from someone's personal phone and lost ([Chapter 18](https://lowob.com/research/company-brain/18-community-queue/)).
-* **A summary and link on the CRM record** for any conversation that changes the relationship: a question about pricing, a complaint, a buying signal.
-* **Consent and privacy rules** for what's stored, written into your permission table.
+- **Every channel in one inbox,** so nothing is answered from someone's personal phone and lost ([Chapter 18](https://lowob.com/research/company-brain/18-community-queue/)).
+- **A summary and link on the CRM record** for any conversation that changes the relationship: a question about pricing, a complaint, a buying signal.
+- **Consent and privacy rules** for what's stored, written into your permission table.
 
 ## The record by business type
 
-The kinds of fact are the same everywhere; which ones matter most changes.
+The kinds of fact are the same everywhere, but which ones matter most changes with the business.
 
-| Business | Most important records | The gap we see most |
+| Business | Most important records | The most common gap |
 | --- | --- | --- |
 | B2B software | Deals, product usage, support tickets | Usage and tickets never reach the account record |
 | Agency or consultancy | Meetings, proposals, delivered work | Meeting content and the reasons behind proposals |
@@ -127,7 +136,7 @@ The kinds of fact are the same everywhere; which ones matter most changes.
 
 ## How agents use the record, and what they need from it
 
-An agent working for you reads the record the way a new employee would, only faster and without asking. Before you point any agent at it, check four things:
+An agent working for you reads the record the way a new employee would, only faster and without asking. So before you point any agent at it, check four things:
 
 | An agent needs | Because | Check |
 | --- | --- | --- |
@@ -136,7 +145,7 @@ An agent working for you reads the record the way a new employee would, only fas
 | **Links in place of copies** | It should quote the system of record directly. A pasted copy may be out of date | Summaries carry a link back |
 | **Your definitions** | "Active client" in the record must mean what your glossary says | [Chapter 11](https://lowob.com/research/company-brain/11-shared-definitions/) |
 
-Give agents read access to the record and make them propose changes rather than write them. The record is the thing every other agent, report and person relies on; it should only change through a person or a reviewed sync.
+Give agents read access to the record and make them propose changes, not write them. Every other agent, report and person relies on the record, and it should only change through a person or a reviewed sync.
 
 ## How do you know the record is good?
 
@@ -149,13 +158,13 @@ Give agents read access to the record and make them propose changes rather than 
 | **The channel test** | A question asked by DM last week can be found from the customer's record |
 | **The money test** | The CRM shows the same invoice status as billing |
 
-Run these quarterly. They take about an hour and catch most problems before an agent does.
+Run these quarterly. Set aside about an hour, and you'll catch a lot of problems before an agent does.
 
 ## A worked example: one client's record, before and after
 
-An illustrative 15-person agency, drawn from patterns in our 2026 audits.
+This is an illustrative 15-person agency, so read it for the order of the changes and not as a client result.
 
-**Before:** a client's history lived in four inboxes, two notetakers (one personal), the CRM (with two duplicate company records), a shared drive and the finance tool. The account lead was leaving. Asked "what happened with this client last quarter?", the team needed two days and three people.
+**Before:** One client's history lived in four inboxes, two notetakers (one personal), the CRM (with two duplicate company records), a shared drive and the finance tool, and the account lead was leaving. When someone asked "what happened with this client last quarter?", the team needed two days and three people.
 
 **After six weeks:**
 
@@ -172,13 +181,13 @@ Nothing in that list required new software. Every change was configuration of to
 
 ## Common mistakes
 
-**Making the CRM hold everything.** The CRM is the system of record for people, organizations and deals. It doesn't need full transcripts, invoices or tickets. A summary, a status and a link are enough.
+**Making the CRM hold everything.** The CRM is the system of record for people, organizations and deals, so it doesn't need full transcripts, invoices or tickets. A summary, a status and a link are enough.
 
-**Syncing without matching.** Turning on five integrations at once with no matching rules creates hundreds of duplicates in a week.
+**Syncing without matching.** If you turn on five integrations at once with no matching rules, you can create hundreds of duplicates in a week.
 
-**Letting agents write to the record unreviewed.** An agent that updates fields on its own will eventually write a confident mistake into the system everything else reads. Agents propose corrections; a person approves them ([Chapter 20](https://lowob.com/research/company-brain/20-human-gates/)).
+**Letting agents write to the record unreviewed.** An agent that updates fields on its own will eventually write a confident mistake into the system everything else reads, so have agents propose corrections and a person approve them ([Chapter 20](https://lowob.com/research/company-brain/20-human-gates/)).
 
-**Recording without dating.** A price, stage or contact detail without a date can't be trusted, because nobody knows if it's current.
+**Recording without dating.** If a price, stage or contact detail doesn't have a date you can't trust it, because nobody knows if it's current.
 
 ## Record checklist by channel
 
@@ -195,19 +204,19 @@ Nothing in that list required new software. Every change was configuration of to
 
 ## Privacy and retention
 
-Recording more of what happens means holding more personal data. A few rules keep it proportionate:
+When you record more of what happens, you're holding more personal data, and a few rules keep that proportionate:
 
-* **Record what you'd need to serve the customer,** and leave out what you could collect but won't use.
-* **Keep full transcripts and sensitive detail in their own systems,** with tighter access, and only summaries in the CRM.
-* **Set retention periods** for transcripts, messages and archived contacts, and apply them.
-* **Respect consent** for recording calls and for marketing contact.
-* **Know where it's stored.** Some customer contracts specify a region ([Chapter 4](https://lowob.com/research/company-brain/04-stage-1-to-stage-2/)).
+- **Record what you'd need to serve the customer,** and leave out what you could collect but won't use.
+- **Keep full transcripts and sensitive detail in their own systems,** with tighter access, and only summaries in the CRM.
+- **Set retention periods** for transcripts, messages and archived contacts, and apply them.
+- **Respect consent** for recording calls and for marketing contact.
+- **Know where it's stored.** Some customer contracts specify a region ([Chapter 4](https://lowob.com/research/company-brain/04-stage-1-to-stage-2/)).
 
-Write these into the permission table and the runbook so agents and people apply them the same way.
+Write these into the permission table and the runbook, so your agents and your people apply them the same way.
 
 ## How does the record layer connect to the other chapters?
 
-Every other layer reads from the record.
+The trace in Chapter 7 tells you what to connect, and the chapters after this one keep the record clean and put it to use.
 
 | Direction | Chapter | Why |
 | --- | --- | --- |
@@ -220,7 +229,9 @@ Every other layer reads from the record.
 
 ## What does good look like at 30, 60 and 90 days?
 
-Chart: **lowob** RESEARCH. [Link to this chart](#figure-4)
+![What good looks like for the record layer at 30, 60 and 90 days: Day 30: System-of-record table written; Day 60: Five connections live; Day 90: All six record tests pass.](https://lowob.com/assets/research/company-brain/10-the-record-layer-4.svg)
+
+Chart: **lowob** RESEARCH.
 
 | By day | You should see | If you don't |
 | --- | --- | --- |
@@ -230,17 +241,17 @@ Chart: **lowob** RESEARCH. [Link to this chart](#figure-4)
 
 ## Why do teams put off fixing the record?
 
-**"Everything should be in the CRM."** Summaries and links in the CRM; full content in its own system. Otherwise the CRM becomes unreadable and over-exposed.
+**"Everything should be in the CRM."** Keep summaries and links in the CRM and full content in its own system, or the CRM becomes unreadable and over-exposed.
 
-**"Syncing creates duplicates."** Only without match rules. Match before create on every sync.
+**"Syncing creates duplicates."** It only does without match rules, so match before create on every sync.
 
-**"Our team won't update the CRM."** They shouldn't have to. Connections move information once, automatically.
+**"Our team won't update the CRM."** They shouldn't have to, since connections move information once, automatically.
 
-**"We'll do this when we're bigger."** The record is cheapest to set up when it's small.
+**"We'll do this when we're bigger."** The record is at its cheapest to set up while it's small.
 
 ## What do the first two weeks look like?
 
-This is the order we connect the record in, one working day at a time.
+This is the order to connect the record in, taking one working day at a time.
 
 | Day | Do | Output |
 | --- | --- | --- |
@@ -259,29 +270,29 @@ This is the order we connect the record in, one working day at a time.
 
 | Approach | What you do | Best when | Start here |
 | --- | --- | --- | --- |
-| **On your own** | Follow this chapter's steps and fill in the matching table in the free workbook | You have an owner with a few hours a week and a team of under 20 | [The 2027 Stack Audit workbook](https://lowob.com/downloads/lowob-2027-stack-audit.pdf) |
-| **With the right tools** | Use the tool categories that do this job well, and score each tool before you commit ([Chapter 9](https://lowob.com/research/company-brain/09-tool-scorecard/)) | You know the job and want the tooling right | [CRM](https://lowob.com/synapse/stack/#dir-crm), [Meeting capture](https://lowob.com/synapse/stack/#dir-meet), [Automation](https://lowob.com/synapse/stack/#dir-auto) in the **lowob** SYNAPSE directory, and our [2027 picks](https://lowob.com/research/lowob-top-picks-2027-sales/) |
-| **With us** | We run it with you as part of **lowob** SYNAPSE: audit, pilot, build or run | You'd rather move faster, or nobody has the time | [Book a free one-hour consultation](https://lowob.com/contact/?offer=synapse&source=brain-ch10-ways) |
+| **On your own** | Follow this chapter's steps and fill in the record map worksheet on this page | You have an owner with a few hours a week and a team of under 20 | The record map, then [The 2027 Stack Audit workbook](https://lowob.com/downloads/lowob-2027-stack-audit.pdf) |
+| **With the right tools** | Use the tool categories that do this job well, and score each tool before you commit ([Chapter 9](https://lowob.com/research/company-brain/09-tool-scorecard/)) | You know the job and want the tooling right | [CRM](https://lowob.com/synapse/stack/#dir-crm), [Meeting capture](https://lowob.com/synapse/stack/#dir-meet), [Automation](https://lowob.com/synapse/stack/#dir-auto) in the **lowob** SYNAPSE directory, and the [2027 picks](https://lowob.com/research/lowob-top-picks-2027-sales/) |
+| **With lowob** | Run with you as part of **lowob** SYNAPSE: audit, pilot, build or run | You'd rather move faster, or nobody has the time | [Book a free one-hour consultation](https://lowob.com/contact/?offer=synapse&source=brain-ch10-ways) |
 
-Not sure which tools you need at all? The [2027 stack builder](https://lowob.com/synapse/stack/) asks seven questions and gives you a starting stack by layer.
+If you're not sure which tools you need at all, the [2027 stack builder](https://lowob.com/synapse/builder/) asks ten questions and gives you a starting stack by layer.
 
-## More from **lowob** RESEARCH
+## More from lowob RESEARCH
 
-* [CRM vs CDP vs data warehouse](https://lowob.com/research/crm-vs-cdp-vs-data-warehouse/)
-* [MCP vs API integrations](https://lowob.com/research/mcp-vs-api-integrations/)
-* [What is CRM data hygiene?](https://lowob.com/research/what-is-crm-data-hygiene/)
+- [CRM vs CDP vs data warehouse](https://lowob.com/research/crm-vs-cdp-vs-data-warehouse/)
+- [MCP vs API integrations](https://lowob.com/research/mcp-vs-api-integrations/)
+- [What is CRM data hygiene?](https://lowob.com/research/what-is-crm-data-hygiene/)
 
 ## If you already know this:
 
-The single highest-value step is writing the system-of-record table and enforcing "a fact is changed only in its system of record." The second is matching before creating on every sync. Both cost nothing but a decision and a settings change, and they prevent most of the confident wrong answers agents give.
+The single highest-value step is writing the system-of-record table and enforcing "a fact is changed only in its system of record." The second is matching before creating on every sync. Both cost nothing but a decision and a settings change, and they take away a common cause of the confident wrong answers agents give.
 
-## What we'd do
+## What lowob would do
 
 1. **Write the system-of-record table** for your business.
 2. **Turn on the five connections** in order, each with match-before-create.
 3. **Move shared customer conversations** off personal phones into one inbox.
 4. **Run the six record tests** and fix the worst failure.
-5. **Set agents to propose changes, with a person writing them,** corrections to the record.
+5. **Set agents to propose** corrections to the record, and have a person make them.
 
 ## Worksheet: the record map
 
@@ -291,8 +302,7 @@ The single highest-value step is writing the system-of-record table and enforcin
 
 ## Common questions
 
-**What is a single source of truth for customer data?**
-One system that's the authority for each kind of fact. Usually the CRM for people, organizations and deals, billing for money, and the help desk for tickets, with the others reading from them.
+**What is a single source of truth for customer data?** It's one system that's the authority for each kind of fact. That's usually the CRM for people, organizations and deals, billing for money, and the help desk for tickets, with the others reading from them.
 
 **Should everything live in the CRM?**
 No. The CRM should hold people, organizations and deals, plus summaries, statuses and links to everything else. Full transcripts, invoices and tickets stay in their own systems.
@@ -300,32 +310,31 @@ No. The CRM should hold people, organizations and deals, plus summaries, statuse
 **How do I get meeting notes into the CRM automatically?**
 Connect the notetaker to the CRM so each meeting's summary and link attach to the right contact and deal. [Chapter 17](https://lowob.com/research/company-brain/17-meeting-notes-to-crm/) walks through it as a pilot.
 
-**Why do AI agents give wrong answers about our customers?**
-Usually because the record is wrong: duplicates, stale fields, missing conversations or two tools disagreeing. Fix the record and definitions before tuning the agent.
+**Why do AI agents give wrong answers about our customers?** It's often because the record is wrong, with duplicates, stale fields, missing conversations or two tools disagreeing. Fix the record and definitions before you tune the agent.
 
 **How often should we check data quality?**
 Run the six record tests quarterly, and after any new integration.
 
 ## Next move
 
-Run the five-minute test on three random clients today. Then read [Chapter 11: shared definitions](https://lowob.com/research/company-brain/11-shared-definitions/). See **lowob** picks for CRM, meeting capture and data tools in the [directory](https://lowob.com/synapse/stack/#directory) and our [data and memory picks](https://lowob.com/research/lowob-top-picks-2027-data-and-memory/). To connect it with us, [book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=brain-ch10)Starts with a free one-hour consultation..
+Run the five-minute test on three random clients today. Then read [Chapter 11: shared definitions](https://lowob.com/research/company-brain/11-shared-definitions/). See **lowob** picks for CRM, meeting capture and data tools in the [directory](https://lowob.com/synapse/stack/#directory) and the [data and memory picks](https://lowob.com/research/lowob-top-picks-2027-data-and-memory/). To connect it with help, [book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=brain-ch10) and start with a free one-hour consultation.
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)Starts with a free one-hour consultation.[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article) Starts with a free one-hour consultation. [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 Previous: [Chapter 9: The ten-question scorecard](https://lowob.com/research/company-brain/09-tool-scorecard/) · Next: [Chapter 11: Shared definitions](https://lowob.com/research/company-brain/11-shared-definitions/)
 
 ## Sources
 
-* [PPC Land: B2B sales teams estimate 32% of their CRM data is flawed (Firmable, Sep 2026)](https://ppc.land/b2b-sales-teams-estimate-32-of-their-crm-data-is-flawed-firmable-finds/)
-* [WalkMe: The real cost of low CRM adoption (citing Salesforce State of Sales)](https://www.walkme.com/blog/crm-adoption-forecast-accuracy/)
-* [Cirrus Insight: Sales productivity statistics (citing Salesforce State of Sales 2026)](https://www.cirrusinsight.com/blog/sales-productivity-statistics)
-* [Velosio: CRM Modernization Report (Oct 2026)](https://www.velosio.com/research/crm-modernization-report-revenue-friction-to-revenue-flow/)
+- [PPC Land: B2B sales teams estimate 32% of their CRM data is flawed (Firmable, Sep 2026)](https://ppc.land/b2b-sales-teams-estimate-32-of-their-crm-data-is-flawed-firmable-finds/)
+- [WalkMe: The real cost of low CRM adoption (citing Salesforce State of Sales)](https://www.walkme.com/blog/crm-adoption-forecast-accuracy/)
+- [Cirrus Insight: Sales productivity statistics (citing Salesforce State of Sales 2026)](https://www.cirrusinsight.com/blog/sales-productivity-statistics)
+- [Velosio: CRM Modernization Report (Oct 2026)](https://www.velosio.com/research/crm-modernization-report-revenue-friction-to-revenue-flow/)
 
 ## How to cite this
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**Cite as:** **lowob** SYNAPSE (2026). One record of what happened with every customer. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/10-the-record-layer/](https://lowob.com/research/company-brain/10-the-record-layer/)
+**Cite as:** **lowob** SYNAPSE (2026). How do you keep one record of every customer? **lowob**. Published December 2, 2026, updated December 23, 2026. [https://lowob.com/research/company-brain/10-the-record-layer/](https://lowob.com/research/company-brain/10-the-record-layer/)
 
 BibTeX
 
@@ -342,37 +351,8 @@ BibTeX
 
 Using a chart? Each chart has its own link (for example [https://lowob.com/research/company-brain/10-the-record-layer/#figure-1](https://lowob.com/research/company-brain/10-the-record-layer/#figure-1)). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
 
-Changelog
+## Changelog
 
-* 2 Dec 2026: First published.
-
-[All Research](https://lowob.com/research/#all)
-
-## Content List
-
-1. [Key facts](#key-facts)
-2. [What belongs in the record layer?](#what-belongs-in-the-record-layer)
-3. [Why is the record the foundation?](#why-is-the-record-the-foundation)
-4. [Which tool should own each kind of fact?](#which-tool-should-own-each-kind-of-fact)
-5. [Connecting the record: move information once](#connecting-the-record-move-information-once)
-6. [Bringing in the channels nobody records](#bringing-in-the-channels-nobody-records)
-7. [The record by business type](#the-record-by-business-type)
-8. [How agents use the record, and what they need from it](#how-agents-use-the-record-and-what-they-need-from-it)
-9. [How do you know the record is good?](#how-do-you-know-the-record-is-good)
-10. [A worked example: one client's record, before and after](#a-worked-example-one-clients-record-before-and-after)
-11. [Common mistakes](#common-mistakes)
-12. [Record checklist by channel](#record-checklist-by-channel)
-13. [Privacy and retention](#privacy-and-retention)
-14. [How does the record layer connect to the other chapters?](#how-does-the-record-layer-connect-to-the-other-chapters)
-15. [What does good look like at 30, 60 and 90 days?](#what-does-good-look-like-at-30-60-and-90-days)
-16. [Why do teams put off fixing the record?](#why-do-teams-put-off-fixing-the-record)
-17. [What do the first two weeks look like?](#what-do-the-first-two-weeks-look-like)
-18. [Three ways to fix the record](#three-ways-to-fix-the-record)
-19. [More from lowob RESEARCH](#more-from-lowob-research)
-20. [If you already know this:](#if-you-already-know-this)
-21. [What we'd do](#what-wed-do)
-22. [Worksheet: the record map](#worksheet-the-record-map)
-23. [Common questions](#common-questions)
-24. [Next move](#next-move)
-25. [Sources](#sources)
-26. [How to cite this](#cite-this-heading)
+- December 23, 2026: Corrected the number of questions the stack builder asks, which is ten.
+- December 23, 2026: Added sample sizes to two survey figures and softened claims that had no source.
+- Dec 2, 2026: First published.

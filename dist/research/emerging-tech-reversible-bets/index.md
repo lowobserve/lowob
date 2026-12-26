@@ -4,65 +4,59 @@ Source: https://lowob.com/research/emerging-tech-reversible-bets/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-02
-Updated: 2026-12-08
+Updated: 2026-12-23
 Function: Strategy
 
 > Summary: In emerging categories, sort decisions by whether they can be undone: move fast on reversible bets, slow down on the few that lock you in.
 
-<section id="answer">
-
-Companies in emerging categories are told two contradictory things: move fast, because the window is closing, and be careful, because the rules are still being written. Both are true. The way to hold them together is not a balance between speed and caution. It is a sorting rule: which decisions can be taken back, and which cannot. Reversible decisions should be made quickly, cheaply and in parallel. Irreversible ones should be made slowly, one at a time, after the reversible ones have produced evidence.
-
-</section>
+If you're building in an emerging category, you're told two contradictory things: move fast, because the window is closing, and be careful, because the rules are still being written. Both are true. The way to hold them together is to sort your decisions by which ones can be taken back and which can't. Make the reversible ones quickly, cheaply and in parallel, and make the irreversible ones slowly, one at a time, after the reversible ones have produced evidence.
 
 ![Steps: Sort before you debate. Mark every decision reversible or irreversible before arguing about it.; Move fast on the reversible.; Slow down on the irreversible.; Let tests settle arguments. Most arguments about one-way doors are settled by two-way tests nobody has run.](https://lowob.com/assets/research/visuals/emerging-tech-reversible-bets-at-a-glance.svg)
 
-*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+*Chart:* ***lowob*** *RESEARCH. Source: the steps in this piece.*
 
 ## Two kinds of decision
 
-A reversible decision is one where being wrong costs a bounded amount and the company can return to roughly where it started. A channel test. A pricing experiment. A partnership with a short term. A market segment tried for a quarter. A feature built behind a flag.
+A reversible decision is one where being wrong costs a bounded amount and the company can get back to roughly where it started. Think of a channel test, a pricing experiment, a partnership with a short term, a market segment you try for a quarter or a feature built behind a flag.
 
-An irreversible decision is one where being wrong changes what the company is. A regulatory posture chosen before the rules are clear. A token launched. A category claimed publicly. A large client accepted at a share of revenue that makes the company dependent on it. A platform relied on as the only channel. A name filed as a trademark. Capital raised on a thesis the company will be held to.
+An irreversible decision is one where being wrong changes what the company is. That covers choosing a regulatory posture before the rules are clear, launching a token or claiming a category publicly. It also covers taking a large client at a share of revenue that leaves you dependent on them, relying on a platform as your only channel, filing a name as a trademark, or raising capital on a thesis you'll be held to.
 
 The distinction is old and well tested. Jeff Bezos's 2016 letter to Amazon shareholders described many decisions as "reversible, two-way doors" that can use a lightweight process, and argued that most decisions "should probably be made with somewhere around 70% of the information you wish you had."
 
-Emerging-tech companies fail in a characteristic way: they treat irreversible decisions as if they were reversible, because everyone around them is moving fast, and they treat reversible decisions with a slowness that belongs to the irreversible ones, because the uncertainty makes everything feel weighty.
+Where emerging-tech companies often go wrong is mixing the two up. They treat irreversible decisions as if they could be taken back, because everyone around them is moving fast, and they take the reversible ones too slowly, because the uncertainty makes everything feel weighty.
 
 ## The rule
 
-Reversible decisions should be made quickly, cheaply and in parallel. Irreversible ones should be made slowly, expensively and one at a time, after the reversible ones have produced evidence.
+Reversible decisions should be made quickly, cheaply and in parallel, and irreversible ones slowly and one at a time. The order matters too. Before you commit to a model provider for the long term, for example, run the core workflow on a second model, so you know the cost, the quality and how long a switch would take.
 
-That is the same discipline **lowob** applies to distribution: observe cheaply in several places, commit completely to one. It generalizes to company strategy because the underlying problem is the same. Uncertainty is high, information is expensive, and the cost of a wrong commitment is asymmetric. The piece on [GTM strategy versus tactics](https://lowob.com/research/gtm-strategy-vs-tactics/) makes the distribution version of the argument.
+**lowob** applies the same discipline to distribution, where you observe cheaply in several places and commit completely to one. It carries over to company strategy because the underlying problem is the same: uncertainty is high, information is expensive, and the cost of a wrong commitment is asymmetric. The piece on [GTM strategy versus tactics](https://lowob.com/research/gtm-strategy-vs-tactics/) makes the distribution version of the argument.
 
-> Speed belongs to decisions you can take back, and care belongs to the ones you cannot.
-
-Record the irreversible ones as you make them. A [decision record](https://lowob.com/research/what-is-a-decision-record/) with the reason, the owner, the evidence relied on and the expected outcome is what lets a company learn from a one-way door it has already walked through.
+Record the irreversible ones as you make them. A [decision record](https://lowob.com/research/what-is-a-decision-record/) with the reason, the owner, the evidence relied on and the expected outcome is what lets a company learn from a one-way door it has already gone through.
 
 ## Applying it in AI
 
-In AI, the reversible decisions are which buyer to serve first, which channels to test, which integrations to build, what to charge. The irreversible ones are which model providers to depend on, which data the product accumulates and under what terms, which claims about accuracy and safety the company makes in public, and which regulated use cases it enters.
+In AI, you can take back which buyer to serve first, which channels to test, which integrations to build and what to charge. You can't easily take back which model providers you depend on, which data the product accumulates and under what terms, which claims about accuracy and safety you make in public, and which regulated use cases you enter.
 
-The evidence shows why those four belong on the slow list.
+There's public evidence for putting three of those four on the slow list. The fourth, the data your product accumulates and the terms it came with, is **lowob**'s own judgment, because terms your customers have already agreed to are hard to rewrite afterward.
 
-**Model dependency hardens over time.** Andreessen Horowitz's 2025 survey of 100 CIOs found agentic workflows were making it harder to switch between models, because the surrounding prompts, tools and checks are tuned to each. A model choice that was reversible at prototype stage becomes much less so once customers depend on the workflow. Menlo Ventures' 2026 data shows the supply side is not stable enough to bet on a single provider: Google's share of enterprise model API spend fell from 21% to 9% in a year while Anthropic's rose from 40% to 55%. The guide to [build versus buy for AI agents](https://lowob.com/research/build-vs-buy-ai-agents/) covers how to keep that door open.
+**Model dependency hardens over time.** Andreessen Horowitz's 2025 survey of 100 CIOs found agentic workflows were making it harder to switch between models, because the surrounding prompts, tools and checks are tuned to each. You might be able to swap models at the prototype stage, but that gets much harder once customers depend on the workflow. Menlo Ventures' 2026 data shows the supply side isn't stable enough to bet on a single provider, with Google's share of enterprise model API spend falling from 21% to 9% in a year while Anthropic's rose from 40% to 55%. (Menlo is an Anthropic investor, so weigh that with it in mind.) The guide to [build versus buy for AI agents](https://lowob.com/research/build-vs-buy-ai-agents/) covers how to keep that door open.
 
-**Public claims do not come back.** In March 2024 the SEC settled charges against two investment advisers for saying they used AI in ways they did not, with $400,000 in combined penalties. In September 2024 the FTC's Operation AI Comply targeted companies whose AI claims could not be substantiated. An enforcement record stays public long after the copy is corrected.
+**Public claims do not come back.** In March 2024 the SEC settled charges against two investment advisers for saying they used AI in ways they did not, with $400,000 in combined penalties. In September 2024 the FTC's Operation AI Comply targeted companies over AI claims the agency called deceptive. An enforcement record stays public long after the copy is corrected.
 
-**The rules move under you.** The EU AI Act's stand-alone high-risk obligations under Annex III were deferred to December 2, 2027 by the amendments in Regulation (EU) 2026/1744. A company that rebuilt its product around the original timeline made a reasonable choice that turned out to be early. A company that entered a high-risk use case without a compliance plan made one that will be expensive to reverse. The guide to [the EU AI Act for commercial teams](https://lowob.com/research/the-eu-ai-act-for-commercial-teams/) covers the current dates.
+**The rules move under you.** The EU AI Act's stand-alone high-risk obligations under Annex III were deferred to December 2, 2027 by the amendments in Regulation (EU) 2026/1744. If you rebuilt your product around the original timeline, you made a reasonable choice that turned out to be early. If you entered a high-risk use case without a compliance plan, you made one that'll be expensive to reverse. The guide to [the EU AI Act for commercial teams](https://lowob.com/research/the-eu-ai-act-for-commercial-teams/) covers the current dates.
 
-A company that spends its first year testing buyers and channels cheaply, while being deliberately slow about its data terms and public claims, will look less decisive than one that announced a category on day one. It will also still exist when the category's rules are written.
+Say a company spends its first year testing buyers and channels cheaply, while being deliberately slow about its data terms and public claims. It'll look less decisive than one that announced a category on day one, but it has a better chance of still being around when the category's rules are written.
 
 ## Applying it in Web3
 
-In Web3, the reversibility line is unusually sharp, because so much is literally irreversible. A token, once distributed, cannot be un-distributed. A treasury decision made on-chain is public forever. A regulatory posture, once a product is live in a jurisdiction, is a fact the regulator has already observed.
+In Web3 the line between reversible and not is unusually sharp, because so much is literally irreversible. You can't un-distribute a token once it's out, and a treasury decision made on-chain is public forever. And once your product is live in a jurisdiction, your regulatory posture is a fact the regulator has already observed.
 
-The EU shows what that last point means in practice. ESMA's June 2026 statement on the end of MiCA's transitional period on July 1, 2026 told unauthorized crypto-asset service providers to stop onboarding new EU clients, stop marketing, restrict services to an orderly exit and tell clients repeatedly about wind-down timelines. A firm that treated its EU posture as something it could settle later found the decision had been made for it. The piece on [token or no token](https://lowob.com/research/token-or-no-token/) applies the same logic to the launch decision.
+The EU shows what that last point means in practice. MiCA's transitional period ended on July 1, 2026, and ESMA's June 2026 statement on it told unauthorized crypto-asset service providers to stop onboarding new EU clients, stop marketing, restrict services to an orderly exit and tell clients repeatedly about wind-down timelines. A firm that thought it could settle its EU posture later found the decision had been made for it. The piece on [token or no token](https://lowob.com/research/token-or-no-token/) applies the same logic to the launch decision.
 
-The reversible decisions (which audience to serve first, which distribution partners to try, which incentives to test at small scale) deserve speed. The irreversible ones deserve the slowest, most expensive process the company can afford, including advice the founders would rather not pay for.
+Give speed to the reversible decisions, like which audience to serve first, which distribution partners to try and which incentives to test at small scale. The irreversible ones deserve the slowest, most expensive process you can afford, including advice the founders would rather not pay for.
 
 | Decision | Reversible? | Fast path | Slow path: evidence needed first |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | First buyer segment | Yes | Test two segments for a quarter each | Not needed |
 | Channel mix | Yes | Small budgets in several channels, one owner | Not needed |
 | Price point | Mostly | Price experiment with a review date | Not needed |
@@ -73,27 +67,25 @@ The reversible decisions (which audience to serve first, which distribution part
 
 ## Timing windows are real, and they are narrower than they look
 
-Emerging categories have moments when decisions get made: budget cycles, regulatory clarity, a platform opening or closing a category, a competitor's failure, the weeks after a major model release. A company should know which windows matter to its buyers and prepare reversible experiments to run inside them.
+Emerging categories have moments when decisions get made, such as budget cycles, regulatory clarity, a platform opening or closing a category, a competitor's failure or the weeks after a major model release. Figure out which windows matter to your buyers and line up reversible experiments to run inside them.
 
-But a window is a reason to be ready, not a reason to make an irreversible commitment in a hurry. The company that has already run its cheap tests enters the window with evidence. The company that has not enters it with conviction, which is what a bet feels like from the inside.
+A window is a reason to be ready, and it doesn't justify rushing into an irreversible commitment. If you've already run your cheap tests, you go into the window with evidence. If you haven't, you're going in on a hunch.
 
 ## A one-page strategy discipline
 
-List the ten decisions in front of the company this quarter. Mark each reversible or irreversible. For the reversible ones, write the test, the budget and the date. For the irreversible ones, write what evidence would have to exist before the decision is made, and which reversible decisions produce that evidence.
+List the ten decisions in front of your company this quarter and mark each one reversible or irreversible. For the reversible ones, write down the test, the budget and the date. For the irreversible ones, write down what evidence would have to exist before you decide, and which reversible decisions would produce it.
 
 | Column | For a reversible decision | For an irreversible decision |
-|---|---|---|
+| --- | --- | --- |
 | Owner | One named person | One named person, plus who must agree |
 | Test or evidence | The test and what result would change the plan | The evidence that must exist before deciding |
 | Budget | The most it can cost if wrong | The cost of being wrong, written down |
 | Date | When the test reports | The earliest date the evidence can exist |
 | Feeds | Which irreversible decision this informs | Which reversible tests produce the evidence |
 
-Most companies discover that they have been arguing about the irreversible decisions and neglecting the reversible ones that would settle the argument.
+A lot of companies find they've been arguing about the irreversible decisions while neglecting the reversible ones that would settle the argument.
 
-In an emerging category, speed belongs to decisions you can take back and care belongs to the ones you cannot. Run the reversible tests first, and let them earn the irreversible commitment.
-
-## What **lowob** would do
+## What lowob would do
 
 - **Sort before you debate.** Mark every decision reversible or irreversible before arguing about it.
 - **Move fast on the reversible.** Audience, channels, small incentive tests and prices deserve speed and parallel tests.
@@ -108,7 +100,7 @@ A reversible decision costs a bounded amount if wrong and lets the company retur
 
 ### How should startups make decisions under uncertainty?
 
-Make reversible decisions quickly, cheaply and in parallel, and irreversible ones slowly and one at a time, after the reversible tests have produced evidence. Write down, for each irreversible decision, what evidence must exist first.
+Make the reversible ones quickly, cheaply and in parallel, and the irreversible ones slowly and one at a time, after the reversible tests have produced evidence. For each irreversible decision, write down what evidence has to exist first.
 
 ### Which AI startup decisions are hard to reverse?
 
@@ -116,7 +108,7 @@ Dependence on one model provider, the data the product accumulates and its terms
 
 ### Why is timing so important in emerging technology markets?
 
-Categories have windows, such as budget cycles, regulatory clarity or a major model release. A window is a reason to have tests ready, not a reason to make an irreversible commitment in a hurry.
+Categories have windows, such as budget cycles, regulatory clarity or a major model release. A window is a reason to have your tests ready, but it isn't a reason to make an irreversible commitment in a hurry.
 
 ## Sources and notes
 
@@ -129,22 +121,35 @@ Categories have windows, such as budget cycles, regulatory clarity or a major mo
 - [Gibson Dunn, EU AI Act Omnibus Agreement: Postponed High-Risk Deadlines and Other Key Changes](https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/), 2026. Law firm analysis of the agreement later adopted as Regulation (EU) 2026/1744.
 - The decision tables are **lowob**'s framework.
 
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** RESEARCH (2026). In Emerging Tech, the Only Strategy Question Is Which Bets You Can Take Back. **lowob**. Published August 2, 2026, updated December 23, 2026. [https://lowob.com/research/emerging-tech-reversible-bets/](https://lowob.com/research/emerging-tech-reversible-bets/)
+
+BibTeX
+
+```
+@online{lowob2026emergingtechreversiblebe,
+  author  = {{lowob RESEARCH}},
+  title   = {In Emerging Tech, the Only Strategy Question Is Which Bets You Can Take Back.},
+  organization = {lowob},
+  date    = {2026-08-02},
+  urldate = {2026-08-02},
+  url     = {https://lowob.com/research/emerging-tech-reversible-bets/}
+}
+```
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
+
 ## Changelog
 
+- December 23, 2026: Noted that Menlo Ventures is an Anthropic investor, and that the FTC's AI cases were the agency's claims.
+- December 23, 2026: Made clear which of the four slow AI decisions have public evidence behind them and which is lowob's judgment.
 - Aug 2, 2026: First published.
-
-## Related research
-
-- [What Is a Decision Record?](https://lowob.com/research/what-is-a-decision-record/)
-- [Build vs Buy AI Agents: A Decision Guide for Mid-Size Firms](https://lowob.com/research/build-vs-buy-ai-agents/)
-- [The EU AI Act for Commercial Teams: What Applies and When](https://lowob.com/research/the-eu-ai-act-for-commercial-teams/)
-- [From a List of Tactics to a GTM Strategy](https://lowob.com/research/gtm-strategy-vs-tactics/)
-- [Token or No Token](https://lowob.com/research/token-or-no-token/)
 
 ## Next move
 
-List the ten decisions in front of the company this quarter and mark each reversible or irreversible. For every irreversible one, write the evidence that would have to exist first, and start the cheapest reversible test that would produce it this week.
+List the ten decisions in front of your company this quarter and mark each one reversible or irreversible. For every irreversible one, write down the evidence that would have to exist first, and start the cheapest reversible test that would produce it this week.
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article) Starts with a free one-hour consultation. [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-10-avca-conference-2027-early-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:AVCA Annual Conference 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-10-avca-co
+ nference-2027-early-price
+DESCRIPTION:GBP 750 to GBP 3\,530 in person. The full week is GBP 2\,075 fo
+ r members and GBP 3\,530 for non-members. Free for qualified limited partn
+ ers\, up to three per organization.
+END:VEVENT
+END:VCALENDAR

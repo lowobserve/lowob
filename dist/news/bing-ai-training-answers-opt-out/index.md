@@ -1,8 +1,9 @@
 # Bing Splits AI Training and AI Answer Opt-Outs, Honored From February 1, 2027
 
 Source: https://lowob.com/news/bing-ai-training-answers-opt-out/
-Publisher: lowob (https://lowob.com)
-Published: 2026-12-13 · Updated: 2026-12-13
+Publisher: lowob (https://lowob.com/)
+Published: 2026-12-13
+Updated: 2026-12-23
 
 > Summary: Bing will honor separate AI training and AI grounding opt-outs from February 1, 2027. Temporary Webmaster Tools settings open December 15, 2026.
 
@@ -14,13 +15,23 @@ A December 9, 2026 Microsoft Advertising post restated controls Bing first annou
 
 ## Why it matters
 
-Microsoft states the trade in plain terms: blocking grounding costs AI visibility, and allowing it guarantees nothing. Its post says Allow "doesn't guarantee inclusion, citations, or traffic." Sites that rely on NoArchive or NoCache to limit AI use must move to the new controls by March 1, 2027.
+Microsoft is plain about the trade-off, which is that blocking grounding costs you AI visibility and allowing it guarantees nothing. Its post says Allow "doesn't guarantee inclusion, citations, or traffic." If your site relies on NoArchive or NoCache to limit AI use, you must move to the new controls by March 1, 2027.
 
-## What **lowob** would do
+The part most likely to catch people out is what happens to the old tags. Bing says that once it detects one of the new training or grounding preferences on a site, it ignores any NoArchive or NoCache tags left on that site. So if you add only the training rule to robots.txt and rely on NoCache to limit grounding, you could switch your grounding limit off without meaning to. After March 1, 2027 the old tags stop counting for either one.
 
-1. Decide training and grounding as two policies. Most brands selling a product gain from grounding and have less reason to allow training.
+| If you want to | Training | Grounding |
+| --- | --- | --- |
+| Appear in AI answers but stay out of training | robots.txt rule for `__usage_ai-training` | Nothing to add, Allow is the default |
+| Stay in Microsoft's own AI products only | Your choice | `ai-grounding:disallowextended` on each page |
+| Stay out of AI answers | Your choice | `ai-grounding:disallow` on each page |
+
+Grounding tags go on the page itself, so Bing has to crawl each page again before it sees them. If you used NoArchive or NoCache, publish the page tags and set the temporary preference in Webmaster Tools as well, because without it those pages go back to Allow after March 1 until they're recrawled.
+
+## What lowob would do
+
+1. Treat training and grounding as two separate decisions. Most brands selling a product gain from grounding and have less reason to allow training.
 2. Leave grounding on Allow for product, pricing and comparison pages that should appear in AI answers. The [**lowob** research on what gets cited by AI search](https://lowob.com/research/ai-search-citations-2027/) covers which pages earn citations.
-3. Add the `__usage_ai-training` rule to robots.txt if training is refused, then check the file in Bing Webmaster Tools.
+3. Add the `__usage_ai-training` rule to robots.txt if you're refusing training, then check the file in Bing Webmaster Tools. If you've relied on NoArchive or NoCache to limit grounding, put the new grounding tags on those pages first, because Bing ignores the old tags once it sees the new rule.
 4. Record Copilot citations for core queries before February 1, 2027, to measure any change.
 
 ## If you already know this
@@ -32,4 +43,4 @@ Temporary grounding preferences in Bing Webmaster Tools apply only to sites usin
 - [Microsoft Advertising blog, GEO in 2026: What's changed, what still works (December 9, 2026)](https://about.ads.microsoft.com/en/blog/post/december-2026/geo-in-2026-whats-changed-what-still-works)
 - [Bing Blog, Your content, your choice: clearer preferences for training and grounding (October 30, 2026)](https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/)
 
-*Checked December 13, 2026. Written by **lowob** NEWSDESK.*
+*Checked December 13, 2026. Written by* ***lowob*** *NEWSDESK.*

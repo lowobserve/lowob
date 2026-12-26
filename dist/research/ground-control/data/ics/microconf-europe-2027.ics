@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:MicroConf Europe 2027
 BEGIN:VEVENT
 UID:microconf-europe-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271003
 DTEND;VALUE=DATE:20271006
 SUMMARY:MicroConf Europe 2027
 LOCATION:Hotel Dubrovnik Palace\, Dubrovnik\, Croatia
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://micr
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://micr
  oconf.com/europe\nDetails: https://lowob.com/research/ground-control/event
  s/microconf-europe-2027/
 URL:https://lowob.com/research/ground-control/events/microconf-europe-2027/

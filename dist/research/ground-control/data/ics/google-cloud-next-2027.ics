@@ -6,17 +6,17 @@ METHOD:PUBLISH
 X-WR-CALNAME:Google Cloud Next '27
 BEGIN:VEVENT
 UID:google-cloud-next-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270416
 SUMMARY:Google Cloud Next '27
 LOCATION:Mandalay Bay Convention Center\, Las Vegas\, NV\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://clo
- ud.google.com/blog/topics/google-cloud-next/google-cloud-next-27-registrat
- ion-is-open\nDetails: https://lowob.com/research/ground-control/events/goo
- gle-cloud-next-2027/
-URL:https://lowob.com/research/ground-control/events/google-cloud-next-202
- 7/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://clou
+ d.google.com/blog/topics/google-cloud-next/google-cloud-next-27-registrati
+ on-is-open\nDetails: https://lowob.com/research/ground-control/events/goog
+ le-cloud-next-2027/
+URL:https://lowob.com/research/ground-control/events/google-cloud-next-2027
+ /
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

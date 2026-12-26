@@ -46,41 +46,47 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gartner-cybersecurity-and-risk-management-summit-australia-2027@lowob.c
  om
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270317
 SUMMARY:Gartner Cybersecurity & Risk Management Summit 2027 (Australia)
 LOCATION:ICC Sydney\, Sydney\, Australia
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- gartner.com/en/conferences/apac/security-risk-management-australia
-URL:https://www.gartner.com/en/conferences/apac/security-risk-management-au
- stralia
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ gartner.com/en/conferences/apac/security-risk-management-australia\nDetail
+ s: https://lowob.com/research/ground-control/events/gartner-cybersecurity-
+ and-risk-management-summit-australia-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-cybersecurity-
+ and-risk-management-summit-australia-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mumbrella360-2027@lowob.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270507
 SUMMARY:Mumbrella360 2027
 LOCATION:Carriageworks\, Eveleigh\, Sydney\, Australia
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://mumb
- rella.com.au/mumbrella360
-URL:https://mumbrella.com.au/mumbrella360
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://mumb
+ rella.com.au/mumbrella360\nDetails: https://lowob.com/research/ground-cont
+ rol/events/mumbrella360-2027/
+URL:https://lowob.com/research/ground-control/events/mumbrella360-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gartner-data-and-analytics-summit-sydney-2027@lowob.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270609
 SUMMARY:Gartner Data & Analytics Summit 2027 (Sydney)
 LOCATION:ICC Sydney\, Sydney\, Australia
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- gartner.com/en/conferences/apac/data-analytics-australia
-URL:https://www.gartner.com/en/conferences/apac/data-analytics-australia
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ gartner.com/en/conferences/apac/data-analytics-australia\nDetails: https:/
+ /lowob.com/research/ground-control/events/gartner-data-and-analytics-summi
+ t-sydney-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-data-and-analy
+ tics-summit-sydney-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -99,14 +105,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:online-retailer-2027@lowob.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270721
 DTEND;VALUE=DATE:20270723
 SUMMARY:Online Retailer 2027
 LOCATION:ICC Sydney\, Darling Harbour\, Sydney\, Australia
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- onlineretailer.com/
-URL:https://www.onlineretailer.com/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ onlineretailer.com/\nDetails: https://lowob.com/research/ground-control/ev
+ ents/online-retailer-2027/
+URL:https://lowob.com/research/ground-control/events/online-retailer-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

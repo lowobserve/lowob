@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-14-sushi-tech-tokyo-2027-startup-booth-applications-close@lowob
+ .com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:SusHi Tech Tokyo 2027: startup booth applications close
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-14-sushi-t
+ ech-tokyo-2027-startup-booth-applications-close
+DESCRIPTION:Applications close January 14\, 2027 at 5:00 pm Japan time\, af
+ ter an extension. The site is down for maintenance from December 28 to Jan
+ uary 4.
+END:VEVENT
+END:VCALENDAR

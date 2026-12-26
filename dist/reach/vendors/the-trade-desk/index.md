@@ -1,27 +1,24 @@
 # The Trade Desk Review (2027)
 
 Source: https://lowob.com/reach/vendors/the-trade-desk/
-Publisher: lowob (https://lowob.com)
-Published: 2026-12-14 · Updated: 2026-12-14
+Publisher: lowob (https://lowob.com/)
+Published: 2026-12-14
+Updated: 2026-12-23
 
 > Summary: The Trade Desk review for 2027: reported minimums and fees, Trading Modes, agency vs direct access, crypto and health ad rules, and what to check before buying.
 
-The largest independent DSP, across the open internet, connected TV, audio and digital outdoor.
+The Trade Desk is a large independent DSP that buys across the open internet, connected TV, audio and digital outdoor. It doesn't publish prices, but press reports put its effective fees at 15% to 20% and the commitment for its newest buying modes at $20,000 to $30,000.
 
-Vendor review · **lowob** REACH
-By **lowob** REACH · Published Dec 14, 2026
-
-**Verdict on The Trade Desk:** The widest independent DSP, for budgets of $25,000+ a month with a trader; publishes no fees or minimums.
+**Verdict on The Trade Desk:** It's **lowob**'s pick for broad reach, suited to budgets of $25,000+ a month with a trader, and it publishes no fees or minimums.
 
 **What it is:** The Trade Desk is a demand-side platform that buys audio, CTV, digital out-of-home, display, mobile, native and video across many exchanges, mostly through agencies. It is **lowob**'s first pick for broad programmatic reach once a budget can support a dedicated trader.
 
-**lowob take:** The widest reach of any independent DSP, but no published price, fee or minimum. Press reports put the entry commitment for its newest buying modes at $20,000 to $30,000 and effective fees at 15% to 20%.
+**lowob take:** It scores 5 of 5 for inventory reach in **lowob** RESEARCH's [five-DSP comparison](https://lowob.com/research/self-serve-dsps-compared/), level with Amazon DSP, but only 2 of 5 for access, since a small team can't easily start here. Every price on this page is second-hand, so get the fee, the commitment and the period it covers in writing before you plan a budget around them.
 
 ## Key facts
 
-| | |
-|---|---|
 | Category | DSP (self-serve platform, sold mainly through agencies) |
+| --- | --- |
 | **lowob** verdict | Top pick for broad programmatic reach at larger budgets |
 | Best for | Advertisers spending $25,000+ a month with an experienced trader or agency |
 | Minimum spend | Not published. $20,000 to $30,000 commitment for Trading Modes (reported, Digiday, April 6, 2026) |
@@ -37,7 +34,7 @@ By **lowob** REACH · Published Dec 14, 2026
 The Trade Desk's own platform page, checked December 14, 2026, lists no prices, fees or minimums. Access starts with "Get started," which goes to a contact form. Everything below on price comes from press reports and is labeled that way.
 
 | Item | What's known | Source |
-|---|---|---|
+| --- | --- | --- |
 | Platform fee | Not published | The Trade Desk |
 | Effective fees | Often 15% to 20%, now negotiable (reported) | eMarketer, December 3, 2025 |
 | Agency discounts | 1% to 2% reductions or post-auction discounts when agencies hit quarterly spend thresholds (reported) | eMarketer, December 3, 2025 |
@@ -47,15 +44,17 @@ The Trade Desk's own platform page, checked December 14, 2026, lists no prices, 
 
 **Costs to watch:** Data marketplace segments, measurement partners and agency fees sit on top of platform fees. Ask for a sample invoice that separates platform, audience and inventory charges.
 
+**What the fee is worth arguing about.** On $25,000 a month, the reported 15% to 20% comes to $3,750 to $5,000, so getting from the top of that range to the bottom saves you $1,250. Running the whole buy well is worth about twice that. In the ANA's Q3 2026 benchmark, 43.1% of programmatic spend reached good-quality impressions on average and better buyers got 53.2% ([DSP comparison](https://lowob.com/research/self-serve-dsps-compared/)), which on the same budget is $10,775 against $13,300. That gap comes from both [costs and where the ads ran](https://lowob.com/research/managed-vs-self-serve-dsp/), and it covers programmatic buying in general and not The Trade Desk alone, so ask for a report of the sites your ads ran on as well as the fee.
+
 ## Who it's for
 
-The Trade Desk fits advertisers with enough budget for dedicated programmatic management: in **lowob** RESEARCH's comparison, $25,000 a month or more with an experienced in-house trader, or an agency that already holds a seat. Below about $20,000 a month, the reported commitment alone rules it out for most teams; StackAdapt or AdRoll will take a smaller test.
+The Trade Desk fits advertisers with enough budget for dedicated programmatic management, which in **lowob** RESEARCH's comparison means $25,000 a month or more with an experienced in-house trader, or an agency that already holds a seat. If your budget is small, StackAdapt or AdRoll will take a smaller test. The reported $20,000 to $30,000 commitment is a high bar, though its period isn't stated.
 
 ## Managed vs self-serve
 
 The platform page describes "a simple self-serve experience." In practice most advertisers reach it through an agency or partner, so managed usually means an agency running campaigns on its seat, with the agency's fee on top. If an agency runs it, get the seat, pixels and audience lists in your company's name.
 
-Digiday reported in April 2026 that two Trading Modes were in closed beta inside Kokai, The Trade Desk's platform. **Performance Mode** runs its Koa optimization by default and "bundles media, data and other fee-based features into one CPM." **Control Mode** is manual, keeps an itemized breakdown, and became the platform default on February 20, 2026 (reported). Whether the modes have left beta is unconfirmed.
+Digiday reported in April 2026 that two Trading Modes were in closed beta inside Kokai, The Trade Desk's platform. **Performance Mode** runs its Koa optimization by default and "bundles media, data and other fee-based features into one CPM." **Control Mode** is manual, keeps an itemized breakdown, and became the platform default on February 20, 2026 (reported). Digiday's April 2026 report calls the modes a closed beta and also says Control Mode became the default, so ask your rep what's generally available.
 
 ## Restricted categories: crypto, fintech, health and AI
 
@@ -77,10 +76,10 @@ The platform page lists outcome-based measurement and a data and measurement mar
 
 - **Bundled pricing.** Performance Mode's single CPM hides the split between media, data and fees. Ask for Control Mode or an itemized report.
 - **Commitment before learning.** A reported $20,000 to $30,000 commitment is a big first test. Get the term and shortfall rules in writing.
-- **Agency layer.** An agency fee on top of a 15% to 20% effective platform fee changes the math. Price both.
+- **Agency layer.** An agency fee on top of a reported 15% to 20% effective platform fee changes the math. Price both.
 - **Old content rules.** The public guidelines date from August 2024.
 
-## Where it sits in **lowob**'s picks
+## Where it sits in lowob's picks
 
 The Trade Desk is No. 1 in **lowob** REACH's [DSPs and programmatic buying options](https://lowob.com/reach/guides/dsps-and-programmatic-buying-options/) guide and appears in 19 guides. In **lowob** RESEARCH's [self-serve DSP scores](https://lowob.com/research/self-serve-dsps-compared/) it scores 3.4 of 5: top marks for inventory reach, low marks for access at small budgets.
 
@@ -92,7 +91,7 @@ The Trade Desk is No. 1 in **lowob** REACH's [DSPs and programmatic buying optio
 - **[AdRoll](https://lowob.com/reach/vendors/adroll/):** for retargeting on a small budget.
 - **[Viant](https://lowob.com/reach/directory/dsps/#viant):** household-based CTV targeting. See every option in the [DSP directory](https://lowob.com/reach/directory/dsps/).
 
-## Where **lowob** RESEARCH covers The Trade Desk
+## Where lowob RESEARCH covers The Trade Desk
 
 - [Self-serve DSPs compared for B2B advertisers](https://lowob.com/research/self-serve-dsps-compared/)
 - [Managed vs self-serve DSP: which one fits your budget](https://lowob.com/research/managed-vs-self-serve-dsp/)
@@ -107,7 +106,7 @@ The Trade Desk is No. 1 in **lowob** REACH's [DSPs and programmatic buying optio
 
 **Can you buy The Trade Desk self-serve?** Its platform page describes a self-serve experience, but access starts with a contact form, and most advertisers buy through an agency or partner.
 
-**What are Performance Mode and Control Mode?** Two Trading Modes Digiday reported in closed beta. Performance Mode bundles media, data and fee-based features into one CPM. Control Mode keeps an itemized breakdown and became the platform default on February 20, 2026 (reported).
+**What are Performance Mode and Control Mode?** They're two Trading Modes that Digiday reported were in closed beta. Performance Mode bundles media, data and fee-based features into one CPM. Control Mode keeps an itemized breakdown and became the platform default on February 20, 2026 (reported).
 
 **Can crypto or health brands advertise on The Trade Desk?** Its Ad Content Guidelines allow crypto "in limited circumstances" through your Trade Desk representative. Under its Reseller Program, health-related products and patient services are not allowed.
 
@@ -121,4 +120,10 @@ The Trade Desk is No. 1 in **lowob** REACH's [DSPs and programmatic buying optio
 
 Reviews are editorial. Prices are checked on the vendor's own page and dated. This page is not legal, financial or medical advice. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
-[Book **lowob** REACH →](https://lowob.com/reach/) Starting from $1,000 a month, set by scope on a free one-hour consultation. Ad spend is paid by the client, directly, on its own accounts.
+Want this planned and run for you?
+
+Start with a free one-hour consultation.
+
+**lowob** REACH is quoted after a **lowob** READ of your ads, and the first hour is free. Ad spend is paid by the client, directly, on its own accounts.
+
+[Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=reach-vendors-the-trade-desk) · [See pricing](https://lowob.com/reach/#pricing)

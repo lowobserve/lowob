@@ -6,14 +6,14 @@ METHOD:PUBLISH
 X-WR-CALNAME:ANA Media Conference 2027
 BEGIN:VEVENT
 UID:ana-media-conference-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271006
-DTEND;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271009
 SUMMARY:ANA Media Conference 2027
-LOCATION:Los Angeles\, CA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- ana.net/conference/index\nDetails: https://lowob.com/research/ground-contr
- ol/events/ana-media-conference-2027/
+LOCATION:Fairmont Century Plaza\, Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ ana.net/conference/show/id/MLC-JUN27\nDetails: https://lowob.com/research/
+ ground-control/events/ana-media-conference-2027/
 URL:https://lowob.com/research/ground-control/events/ana-media-conference-2
  027/
 STATUS:CONFIRMED

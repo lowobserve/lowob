@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:groundcontrol events in Chicago\, 2027
 BEGIN:VEVENT
 UID:promat-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270422
 SUMMARY:ProMat 2027
 LOCATION:McCormick Place\, Chicago\, IL\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  promatshow.com/\nDetails: https://lowob.com/research/ground-control/events
  /promat-2027/
 URL:https://lowob.com/research/ground-control/events/promat-2027/
@@ -33,32 +33,32 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:salesforce-connections-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270521
 SUMMARY:Salesforce Connections 2027
 LOCATION:Chicago\, IL\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .salesforce.com/connections/\nDetails: https://lowob.com/research/ground-c
- ontrol/events/salesforce-connections-2027/
-URL:https://lowob.com/research/ground-control/events/salesforce-connection
- s-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ salesforce.com/connections/\nDetails: https://lowob.com/research/ground-co
+ ntrol/events/salesforce-connections-2027/
+URL:https://lowob.com/research/ground-control/events/salesforce-connections
+ -2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ana-masters-of-b2b-conference-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270524
 DTEND;VALUE=DATE:20270527
 SUMMARY:ANA Masters of B2B Conference 2027
-LOCATION:Marriott Chicago Downtown Magnificent Mile\, Chicago\, IL\, Unite
- d States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .ana.net/conference/show/id/B2BANC-MAY27\nDetails: https://lowob.com/resea
- rch/ground-control/events/ana-masters-of-b2b-conference-2027/
-URL:https://lowob.com/research/ground-control/events/ana-masters-of-b2b-co
- nference-2027/
+LOCATION:Marriott Chicago Downtown Magnificent Mile\, Chicago\, IL\, United
+  States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ ana.net/conference/show/id/B2BANC-MAY27\nDetails: https://lowob.com/resear
+ ch/ground-control/events/ana-masters-of-b2b-conference-2027/
+URL:https://lowob.com/research/ground-control/events/ana-masters-of-b2b-con
+ ference-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -90,17 +90,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ana-measurement-and-analytics-conference-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270913
 DTEND;VALUE=DATE:20270916
 SUMMARY:ANA Measurement & Analytics Conference 2027
-LOCATION:Marriott Chicago Downtown Magnificent Mile\, Chicago\, IL\, Unite
- d States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .ana.net/conference/show/id/ROI-SEP27\nDetails: https://lowob.com/research
- /ground-control/events/ana-measurement-and-analytics-conference-2027/
-URL:https://lowob.com/research/ground-control/events/ana-measurement-and-a
- nalytics-conference-2027/
+LOCATION:Marriott Chicago Downtown Magnificent Mile\, Chicago\, IL\, United
+  States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ ana.net/conference/show/id/ROI-SEP27\nDetails: https://lowob.com/research/
+ ground-control/events/ana-measurement-and-analytics-conference-2027/
+URL:https://lowob.com/research/ground-control/events/ana-measurement-and-an
+ alytics-conference-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -119,14 +119,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prsa-icon-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271024
 DTEND;VALUE=DATE:20271027
 SUMMARY:PRSA ICON 2027
 LOCATION:Chicago Hilton\, Chicago\, IL\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .prsa.org/conferences-and-awards/icon-2027\nDetails: https://lowob.com/res
- earch/ground-control/events/prsa-icon-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ prsa.org/conferences-and-awards/icon-2027\nDetails: https://lowob.com/rese
+ arch/ground-control/events/prsa-icon-2027/
 URL:https://lowob.com/research/ground-control/events/prsa-icon-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

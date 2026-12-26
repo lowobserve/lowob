@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-10-pytorch-conference-europe-2027-super-early-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:PyTorch Conference Europe 2027: super early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-10-pytorch
+ -conference-europe-2027-super-early-price
+DESCRIPTION:EUR 299 until January 10\, 2027\, then EUR 449. Academic ticket
+ s are EUR 199 throughout\, with ID. Prices exclude 21% VAT.
+END:VEVENT
+END:VCALENDAR

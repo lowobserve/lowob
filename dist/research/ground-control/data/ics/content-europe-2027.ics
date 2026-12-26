@@ -6,15 +6,14 @@ METHOD:PUBLISH
 X-WR-CALNAME:Content Europe 2027
 BEGIN:VEVENT
 UID:content-europe-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270423
 SUMMARY:Content Europe 2027
-LOCATION:Lisbon\, Portugal
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- c21media.net/news/content-europe-announces-2027-dates-with-international-f
- ormat-awards-gala-final-to-take-place-during-event/\nDetails: https://lowo
- b.com/research/ground-control/events/content-europe-2027/
+LOCATION:Marriott Hotel\, Lisbon\, Lisbon\, Portugal
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ contentevents.net/event/72395f90-2c8c-449e-a589-251f3c99cc36/summary\nDeta
+ ils: https://lowob.com/research/ground-control/events/content-europe-2027/
 URL:https://lowob.com/research/ground-control/events/content-europe-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

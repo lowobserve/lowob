@@ -4,12 +4,12 @@ Source: https://lowob.com/research/investors/greycroft/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-12-15
-Updated: 2026-12-15
+Updated: 2026-12-23
 Function: Strategy
 
 > Summary: Greycroft invests from seed to growth in AI, consumer brands and sustainability, with checks of $500K to $50M. Latest funds: over $1B (April 2023).
 
-**IN SHORT:** Greycroft is a New York firm that invests from seed to growth, and its latest close is more than $1 billion across Greycroft Partners VII and Greycroft Growth IV, announced in April 2023. It groups its work into AI, sustainability and consumer brands. In March 2026 it backed AMI Labs, a world-model lab.
+**IN SHORT:** Greycroft is a New York firm that invests from seed to growth, and it groups its work into AI, sustainability and consumer brands. Its latest close is more than $1 billion across Greycroft Partners VII and Greycroft Growth IV, announced in April 2023. The 2026 deals **lowob** could date are all in AI: AMI Labs in March, Rocker in October and Boltz in November.
 
 *This page reports what Greycroft publishes about itself and its investments, checked on the dates shown. It is not investment advice and does not rate the firm.*
 
@@ -23,17 +23,17 @@ Function: Strategy
 | Stages it backs | Seed, Series A, Series B, Growth |
 | Check size | $500K to $50M ([source](https://www.greycroft.com/)) |
 | Latest fund | More than $1 billion across Greycroft Partners VII and Greycroft Growth IV, April 2023 ([source](https://www.businesswire.com/news/home/20230425006100/en/Greycroft-Closes-On-More-Than-1-Billion-To-Back-the-Next-Generation-of-Category-Defining-Companies)) |
-| Markets in the lowob universe | AI and software · Media, commerce and consumer |
+| Markets **lowob** covers | AI and software · Media, commerce and consumer |
 | Portfolio page | [firm portfolio](https://www.greycroft.com/portfolio) |
 | Checked | December 15, 2026 |
 
 ## The current read
 
-Greycroft's latest close is more than $1 billion across two funds, from April 2023. In March 2026 it backed AMI Labs, which raised a $1.03 billion seed round to train world models. Its portfolio page now groups companies into technology, consumer brands and sustainability.
+Greycroft's latest close is still the one from April 2023, more than $1 billion across two funds. In March 2026 it backed AMI Labs, which raised a $1.03 billion seed round to train world models, and in the fall it [led Rocker's $12.85 million round and joined Boltz's $110 million Series A](https://lowob.com/research/ground-control/funding/). If you look at its portfolio page now, companies are grouped into technology, consumer brands and sustainability.
 
 ## History
 
-- 2006: Founded in New York by Dana Settle and Ian Sigalow ([Greycroft](https://www.greycroft.com/)).
+- 2006: Founded in New York. The firm lists Dana Settle and Ian Sigalow as co-founders ([Greycroft](https://www.greycroft.com/)).
 - 2017: Announced a $250 million growth fund ([TechCrunch](https://techcrunch.com/2017/02/09/greycroft-announces-250-million-growth-fund)).
 - 2020: Raised $678 million across two new funds ([TechCrunch](https://techcrunch.com/2020/10/06/greycroft-has-rounded-up-678-million-in-capital-across-two-new-funds)).
 - 2023: Closed more than $1 billion across Greycroft Partners VII and Greycroft Growth IV ([Business Wire](https://www.businesswire.com/news/home/20230425006100/en/Greycroft-Closes-On-More-Than-1-Billion-To-Back-the-Next-Generation-of-Category-Defining-Companies)).
@@ -54,27 +54,29 @@ Source: [Greycroft team page](https://www.greycroft.com/team).
 
 ## What it invests in
 
-Greycroft says it invests from seed to growth in three areas. They are AI, from foundation models to applications; sustainability; and consumer brands in beauty, food, beverage and pet. Stated check sizes run from $500K to $50M, which is wide enough to cover a seed round and a growth round.
+Greycroft says it invests from seed to growth in three areas, which are AI (from foundation models to applications), sustainability, and consumer brands in beauty, food, beverage and pet. Its stated check sizes run from $500K to $50M, and that's wide enough to cover a seed round and a growth round.
 
-The portfolio page mirrors that split. Technology names include Together AI and Stability AI. Consumer names include Cometeer, Avaline and Jesse & Ben's. Sustainability names include Twelve and Samsara Eco. The AMI Labs post shows how the firm writes about a large AI bet ([Greycroft](https://www.greycroft.com/perspectives/investing-in-ami/)).
+The portfolio page is split the same way, with Together AI and Stability AI among the technology names, Cometeer, Avaline and Jesse & Ben's on the consumer side, and Twelve and Samsara Eco under sustainability. If you want to see how the firm writes about a large AI bet, the AMI Labs post is worth a look ([Greycroft](https://www.greycroft.com/perspectives/investing-in-ami/)).
 
 ## Recent investments
 
 | Company | Round | When | Source |
 | --- | --- | --- | --- |
 | AMI Labs | Seed (Greycroft's role and amount not stated in its post) | March 2026 | [Greycroft](https://www.greycroft.com/perspectives/investing-in-ami/) |
+| Rocker | $12.85 million, led by Greycroft (stage not stated, reported by one outlet) | October 2026 | [Upstarts Media](https://upstartsmedia.com/p/stripe-alums-launch-rocker-ai-assistant) |
+| Boltz | Series A, $110 million, led by Bessemer with Greycroft joining | November 2026 | [Startup Mag](https://www.startupmag.co.uk/funding/boltz-2026-series-a-funding/) |
 
 ## Who it has backed
 
 Descriptions are paraphrased from the firm's [portfolio page](https://www.greycroft.com/portfolio).
 
-**AI and software:** AMI Labs (research lab on world-model AI), World Labs (spatial intelligence startup), Boltz (software for biomolecular AI), Together AI (cloud platform for open-source AI), OpenEvidence (organizes medical knowledge).
+**AI and software:** AMI Labs (research lab on world-model AI), World Labs (spatial intelligence startup, bought by AMD in November 2026), Boltz (software for biomolecular AI), Together AI (cloud platform for open-source AI), OpenEvidence (organizes medical knowledge).
 
 **Media, commerce and consumer:** Whatnot (live auction marketplace), Goop Kitchen (restaurant concept), Experiment Beauty (skincare brand), Cometeer (flash-frozen coffee), Avaline (wine brand). Scopely and Anine Bing are listed on the firm's portfolio page.
 
 ## How it says it works with founders
 
-The firm says it works as one team across offices in New York, Los Angeles and San Francisco. It also runs a jobs board for portfolio companies ([Greycroft](https://www.greycroft.com/)). It does not describe a formal platform program on the pages checked.
+The firm says it works as one team across offices in New York, Los Angeles and San Francisco, and it runs a jobs board for portfolio companies ([Greycroft](https://www.greycroft.com/)). The pages **lowob** checked don't describe a formal platform program.
 
 ## What it publishes
 
@@ -83,7 +85,7 @@ The firm says it works as one team across offices in New York, Los Angeles and S
 
 ## Where it overlaps the lowob universe
 
-Greycroft overlaps the lowob universe in AI infrastructure and applications and in consumer brands, including beauty and food. The pages below cover how those brands advertise and what AI investors ask for.
+Greycroft and the **lowob** universe meet in AI infrastructure and applications, and in consumer brands, beauty and food among them. The pages below cover how those brands advertise and what AI investors ask for.
 
 - [Marketing in 2027 for Ecommerce: What Deserves More Spend](https://lowob.com/research/marketing-2027-ecommerce/)
 - [Where to Advertise Color Cosmetics: 10 Channels, Ranked](https://lowob.com/reach/guides/color-cosmetics/)
@@ -102,15 +104,15 @@ Greycroft overlaps the lowob universe in AI infrastructure and applications and 
 
 **Does Greycroft invest at seed?**
 
-Yes. Seed is the first of its four listed stages, and the AMI Labs deal in 2026 was a seed round.
+Yes, seed is the first of its four listed stages, and the AMI Labs deal in 2026 was a seed round.
 
 **What is the range of its checks?**
 
-The firm states $500K to $50M, so the top end suits growth rounds rather than first checks.
+The firm states $500K to $50M. The top end of that suits growth rounds, not first checks.
 
 **Does it back crypto or fintech?**
 
-Not as a stated focus. Its three areas are AI, sustainability and consumer brands, and no web3 or fintech companies appear in the record checked.
+Neither one is a stated focus, since its three areas are AI, sustainability and consumer brands. Its [portfolio page](https://www.greycroft.com/portfolio) does include fintech companies, though, such as Lead Bank and Credit Key. A few of its companies also touch crypto, like Public, an investing app that offers it alongside ETFs, and Hamsa, a payments platform that uses blockchain technology.
 
 ## Next move
 
@@ -128,5 +130,12 @@ Raising a round? Start with a free one-hour consultation. [Book **lowob** READ �
 - [SiliconANGLE, AMI Labs round](https://siliconangle.com/2026/03/10/yann-lecuns-new-startup-ami-labs-raises-1-03b-train-world-models/)
 - [TechCrunch, growth fund, 2017](https://techcrunch.com/2017/02/09/greycroft-announces-250-million-growth-fund)
 - [TechCrunch, two funds, 2020](https://techcrunch.com/2020/10/06/greycroft-has-rounded-up-678-million-in-capital-across-two-new-funds)
+- [HPCwire, AMD completes World Labs purchase, November 2026](https://www.hpcwire.com/aiwire/2026/11/16/amd-completes-acquisition-of-world-labs/)
 
 *Last checked December 15, 2026. Written by **lowob** RESEARCH.*
+
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** RESEARCH (2026). Greycroft: What It Invests In, Its Thesis and How It Works, 2027. **lowob**. Published December 15, 2026, updated December 23, 2026. [https://lowob.com/research/investors/greycroft/](https://lowob.com/research/investors/greycroft/)

@@ -6,14 +6,14 @@ METHOD:PUBLISH
 X-WR-CALNAME:K5 Konferenz 2027
 BEGIN:VEVENT
 UID:k5-konferenz-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270622
 DTEND;VALUE=DATE:20270624
 SUMMARY:K5 Konferenz 2027
 LOCATION:Estrel Berlin\, Berlin\, Germany
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- k5.de/\nDetails: https://lowob.com/research/ground-control/events/k5-konfe
- renz-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://konf
+ erenz.k5.de/\nDetails: https://lowob.com/research/ground-control/events/k5
+ -konferenz-2027/
 URL:https://lowob.com/research/ground-control/events/k5-konferenz-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

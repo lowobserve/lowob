@@ -4,12 +4,14 @@ PRODID:-//lowob//Ground Control//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:2027-01-15-berkeley-skydeck-batch-24-applications-open@lowob.com
-DTSTAMP:20261213T000000Z
-SEQUENCE:1
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Berkeley SkyDeck Batch 24\, applications open
-URL:https://lowob.com/research/ground-control/deadlines/#2027-01-15-berkeley-skydeck-batch-24-applications-open
-DESCRIPTION:$210k from the SkyDeck Fund\, roughly 20 startups every six months. Batch 23 closed Aug 21\, 2026\; Batch 24 window not yet published.
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-15-berkele
+ y-skydeck-batch-24-applications-open
+DESCRIPTION:$210\,000 for 7.25% from the SkyDeck Fund. The program page sti
+ ll shows only Batch 23\, which closed August 21\, 2026. The Batch 24 windo
+ w is not published.
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-05-step-dubai-2027-first-master-pass-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Step Dubai 2027: first Master Pass price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-05-step-du
+ bai-2027-first-master-pass-price
+DESCRIPTION:The Master Pass is AED 1\,285 until January 5\, 2027\, then AED
+  1\,559\, then AED 1\,833 from January 26.
+END:VEVENT
+END:VCALENDAR

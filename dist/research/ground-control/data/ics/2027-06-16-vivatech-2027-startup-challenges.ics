@@ -4,11 +4,14 @@ PRODID:-//lowob//Ground Control//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:2027-06-16-vivatech-2027-startup-challenges@lowob.com
-DTSTAMP:20261130T043550Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:VivaTech 2027 Startup Challenges
-URL:https://lowob.com/research/ground-control/deadlines/#2027-06-16-vivatech-2027-startup-challenges
-DESCRIPTION:Corporate-sponsored startup challenges at VivaTech. The 2026 cycle ran February to April\; no 2027 challenges listed yet.
+URL:https://lowob.com/research/ground-control/deadlines/#2027-06-16-vivatec
+ h-2027-startup-challenges
+DESCRIPTION:Corporate-sponsored startup challenges at VivaTech. The challen
+ ges page lists no 2027 challenges or deadlines\; the 2026 cycle ran Februa
+ ry to April 2026.
 END:VEVENT
 END:VCALENDAR

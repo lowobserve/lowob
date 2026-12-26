@@ -4,12 +4,13 @@ PRODID:-//lowob//Ground Control//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:2027-03-19-consensus-miami-2027@lowob.com
-DTSTAMP:20261213T000000Z
-SEQUENCE:1
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Consensus Miami 2027
-URL:https://lowob.com/research/ground-control/deadlines/#2027-03-19-consensus-miami-2027
-DESCRIPTION:Event runs May 4 to 6\, 2027 in Miami. Speaker applications close Mar 19\, 2027.
+URL:https://lowob.com/research/ground-control/deadlines/#2027-03-19-consens
+ us-miami-2027
+DESCRIPTION:Event runs May 4 to 6\, 2027 in Miami. Speaker applications clo
+ se March 19\, 2027 and are reviewed on a rolling basis.
 END:VEVENT
 END:VCALENDAR

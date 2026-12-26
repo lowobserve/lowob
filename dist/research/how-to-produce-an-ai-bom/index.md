@@ -4,24 +4,20 @@ Source: https://lowob.com/research/how-to-produce-an-ai-bom/
 Publisher: lowob (https://lowob.com/)
 Author: lowob SYNAPSE
 Published: 2026-12-20
-Updated: 2026-12-20
+Updated: 2026-12-23
 Function: Strategy
 
 > Summary: Make an AI bill of materials in six steps: inventory models, datasets and services, pick CycloneDX or SPDX 3, generate, enrich and validate it.
 
-<section id="answer">
-
 **To produce an AI BOM, inventory every model, dataset, library and service in your AI system, then record it in CycloneDX (ML-BOM) or SPDX 3.0 (AI profile) using a generator, fill the gaps by hand and validate the file. A generator finds what's in your code. You supply what isn't, such as model versions, licenses, training data and known limits.**
 
-</section>
-
-**IN SHORT:** An AI BOM (AI bill of materials) is a list of everything an AI system is built from, in a standard file format. Software already has SBOMs for libraries. An AI BOM adds models and datasets. Six steps get you a file a customer or security team can read.
+**IN SHORT:** An AI BOM (AI bill of materials) is a list of everything an AI system is built from, in a standard file format. Software already has SBOMs for libraries, and an AI BOM adds models and datasets to that. Six steps get you a file a customer or security team can read.
 
 ## Key facts
 
 | Fact | Detail |
-|---|---|
-| CycloneDX version | Current version 1.7, with a release date of 2025-10-21 on the spec page, which also shows a second date, 2025-12-10, unexplained ([CycloneDX](https://cyclonedx.org/specification/overview/)) |
+| --- | --- |
+| CycloneDX version | Current version 1.7, released 2025-10-21 ([CycloneDX](https://cyclonedx.org/specification/overview/)) |
 | CycloneDX formats | JSON, XML, Protobuf; built on ECMA-424 ([CycloneDX](https://cyclonedx.org/specification/overview/)) |
 | CycloneDX ML-BOM | Represents "datasets, models, and configurations for AI and machine learning systems" ([CycloneDX](https://cyclonedx.org/capabilities/mlbom/)); added in version 1.5 ([release notes](https://github.com/CycloneDX/specification/releases)) |
 | SPDX AI profile | Class AIPackage with properties including autonomyType, energyConsumption, limitation, metric, safetyRiskAssessment and typeOfModel ([SPDX 3.0.1](https://spdx.github.io/spdx-spec/v3.0.1/model/AI/AI/)) |
@@ -32,69 +28,70 @@ Function: Strategy
 
 ## What is an AI BOM, and how is it different from an SBOM?
 
-An AI BOM lists the models, datasets, configurations and services in an AI system, alongside the libraries an SBOM already covers. It's the same idea, a parts list, applied to AI. For definitions and the differences with ML-BOM, read [AI SBOM vs AIBOM vs ML-BOM](https://lowob.com/research/ai-sbom-vs-aibom-vs-ml-bom/).
+An AI BOM lists the models, datasets, configurations and services in an AI system, alongside the libraries an SBOM already covers, so it's the same parts-list idea applied to AI. For definitions and the differences with ML-BOM, read [AI SBOM vs AIBOM vs ML-BOM](https://lowob.com/research/ai-sbom-vs-aibom-vs-ml-bom/).
 
 ## Who asks for one, and what do they expect?
 
-Security and procurement teams ask, usually as part of a vendor review. They expect a machine-readable file, a list of models with versions, the data sources and licenses. Whether any regulator requires an AI BOM isn't something **lowob** has researched, so **lowob** doesn't say one does. If a requirement matters to you, check the regulator's own page and take advice. This is general information, not legal advice.
+Security and procurement teams ask, usually as part of a vendor review, and they expect a machine-readable file, a list of models with versions, the data sources and licenses. **lowob** hasn't found a regulator that requires an AI BOM by name. The closest thing to an official list is the minimum elements that CISA and its G7 partners published in May 2026, which CISA calls "not exhaustive or mandatory" ([what is an AI bill of materials](https://lowob.com/research/what-is-an-ai-bill-of-materials/)). If a requirement matters to you, check the regulator's own page and take advice. This is general information, not legal advice.
 
 ## Step 1: How do you inventory models, datasets, prompts and services?
 
-Write a flat list of everything the system calls or loads. Include four kinds of item:
+Write a flat list of everything the system calls or loads, and include four kinds of item:
 
 - **Models**, hosted or local, with the exact version or checkpoint.
 - **Datasets**, for training, fine-tuning and retrieval.
 - **Libraries and frameworks**, as in an ordinary SBOM.
 - **Services**, such as hosted APIs, vector stores and other third-party tools.
 
-Prompts and system instructions belong in the list if your reviewers will want them. Don't skip the "unpinned" ones, such as a model called by a name that points to whatever's latest. Flag them.
+If your reviewers will want prompts and system instructions, put them in the list too. Don't skip the "unpinned" items, such as a model called by a name that points to whatever's latest. Flag them.
 
 ## Step 2: CycloneDX or SPDX 3.0: which format should you use?
 
-Use CycloneDX if you already run SBOM tooling and want a JSON file a vulnerability scanner can read. Use SPDX 3.0.1 with the AI and Dataset profiles if a buyer or regulator asks for SPDX, or you want its named fields for energy consumption and safety risk. That's **lowob**'s decision rule.
+Use CycloneDX if you already run SBOM tooling and want a JSON file a vulnerability scanner can read. Use SPDX 3.0.1 with the AI and Dataset profiles if a buyer or regulator asks for SPDX, or you want its named fields for energy consumption and safety risk. That's **lowob**'s decision rule. The choice narrows your tools too, because Cisco aibom is the only generator **lowob** found that writes both formats ([AI BOM tools](https://lowob.com/research/ai-bom-tools/)).
 
-| | CycloneDX | SPDX 3.0.1 |
-|---|---|---|
+|  | CycloneDX | SPDX 3.0.1 |
+| --- | --- | --- |
 | AI support | ML-BOM, added in 1.5; modelCard fields for model parameters, quantitative analysis and considerations | AI profile (AIPackage) plus a separate Dataset profile |
 | Current version | 1.7 | 3.0.1 |
-| Formats | JSON, XML, Protobuf | See the SPDX spec |
-| License rule | Not covered here | One hasConcludedLicense and one hasDeclaredLicense per AIPackage |
+| Formats | JSON, XML, Protobuf | JSON-LD, Turtle, N-Triples, RDF/XML |
+| License rule | Not compared here, so check the CycloneDX schema | One hasConcludedLicense and one hasDeclaredLicense per AIPackage |
 
-
-Not every SPDX property is mapped here to its closest CycloneDX field. For the CycloneDX side, see [CycloneDX ML-BOM fields](https://lowob.com/research/cyclonedx-ml-bom-fields/). **lowob**'s own [AI BOM generator](https://lowob.com/research/ai-bom-generator/) outputs CycloneDX 1.6.
+For the CycloneDX side, see [CycloneDX ML-BOM fields](https://lowob.com/research/cyclonedx-ml-bom-fields/). **lowob**'s own [AI BOM generator](https://lowob.com/research/ai-bom-generator/) outputs CycloneDX 1.6.
 
 ## Step 3: Which tool should generate it?
 
-Pick a generator that matches your language and format, then check its output. Here is what **lowob** has confirmed.
+Pick a generator that matches your language and format, then check its output. Here's what **lowob** has confirmed about each one.
 
 | Tool | What **lowob** confirmed |
-|---|---|
-| Cisco aibom | Scans codebases, container images and cloud environments; CycloneDX 1.6 is one of 10 output formats; analyze needs an LLM model and provider extra ([PyPI](https://pypi.org/project/cisco-aibom/)) |
-| cdxgen | Defaults to CycloneDX 1.7, also supports 1.6 and 2.0, has an AI-BOM mode ([GitHub](https://github.com/CycloneDX/cdxgen)) |
+| --- | --- |
+| Cisco aibom | Scans codebases, container images and cloud environments; CycloneDX 1.6 and SPDX 3.0 are two of its 10 output formats; analyze needs an LLM model and provider extra ([PyPI](https://pypi.org/project/cisco-aibom/)) |
+| cdxgen | Defaults to CycloneDX 1.7 and also lists 1.6 and 2.0 as targets, has an AI-BOM mode ([GitHub](https://github.com/CycloneDX/cdxgen)). CycloneDX's own site still gives 1.7 as the current version, so stay on 1.7 unless a customer asks for something else |
 | Snyk | `snyk aibom` outputs CycloneDX v1.6 JSON for Python, Java, JavaScript and Go ([Snyk docs](https://docs.snyk.io/)) |
 | Wiz | Lists AI-BOM capabilities in its AI-SPM product ([Wiz](https://www.wiz.io/solutions/ai-spm)) |
-| OWASP AIBOM Generator | Not confirmed; **lowob** couldn't read its repository |
-| Manifest | Not read |
+| OWASP AIBOM Generator | Builds CycloneDX 1.6 JSON from Hugging Face model IDs and adds a completeness score (see [AI BOM tools](https://lowob.com/research/ai-bom-tools/)) |
+| Manifest | Commercial platform that generates, ingests and analyzes AIBOMs and SBOMs (see [AI BOM tools](https://lowob.com/research/ai-bom-tools/)) |
 
-No tool is "best" here. **lowob** hasn't tested them against each other. The [AI BOM tools](https://lowob.com/research/ai-bom-tools/) page goes deeper.
+No tool here is "best", and **lowob** hasn't tested them against each other. The [AI BOM tools](https://lowob.com/research/ai-bom-tools/) page goes deeper.
 
 ## Step 4: What do you have to add by hand (versions, licenses, limitations)?
 
-Everything a scanner can't see. That means exact model versions, the license for each model and dataset, where the training data came from, and known limits and intended uses. In CycloneDX these go in the modelCard (fields include modelParameters, quantitativeAnalysis and considerations). In SPDX they map to properties like limitation, informationAboutTraining and safetyRiskAssessment. Check key names against the schema before you write them.
+You add everything a scanner can't see, which means exact model versions, the license for each model and dataset, where the training data came from, and known limits and intended uses. In CycloneDX these go in the modelCard (fields include modelParameters, quantitativeAnalysis and considerations), and in SPDX they map to properties like limitation, informationAboutTraining and safetyRiskAssessment. Check key names against the schema before you write them.
 
 ## Step 5: How do you validate it?
 
-Run a validator against the schema, then read the file as a reviewer would. For CycloneDX, `cyclonedx-cli validate` checks a file against the spec. Then ask: are all models pinned? Does every model and dataset have a license? Is anything marked unknown? Signing isn't covered on this page.
+Run a validator against the schema, then read the file as a reviewer would. For CycloneDX, `cyclonedx-cli validate` checks a file against the spec. Then ask whether all your models are pinned, whether every model and dataset has a license, and whether anything is marked unknown. Signing isn't covered on this page.
 
 ## Step 6: Where do you store it and when do you regenerate it?
 
-Store it with the release, in version control or your artifact store, and regenerate it whenever a model, dataset or dependency changes. Treat it like an SBOM: one file per release. Re-check the spec versions at least when CycloneDX or SPDX publishes a new one.
+Store it with the release, in version control or your artifact store, and regenerate it whenever a model, dataset or dependency changes. Treat it like an SBOM, with one file per release. Re-check the spec versions at least when CycloneDX or SPDX publishes a new one.
 
 ## What does a finished AI BOM look like?
 
-Here is a minimal, invented example in CycloneDX JSON. It's illustrative and not complete. Check every field name against the schema.
+Here's a minimal, invented example in CycloneDX JSON. It's only an illustration and isn't complete, so check every field name against the schema.
 
-```json
+As you read it, look for the gaps Step 5 is meant to catch. The dataset has no license and nothing about where it came from, all three modelCard sections are empty, and there are no libraries or services in the list. So all it really tells a buyer is that one model and one dataset exist, and the parts a reviewer asks about are the parts you'd still have to add by hand. It's also written as CycloneDX 1.6, which is what most of the generators above produce. If your customer wants 1.7, generate the file again with a tool that writes it, such as cdxgen, because changing the version number in the file doesn't check anything against the newer spec.
+
+```
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
@@ -120,7 +117,7 @@ Here is a minimal, invented example in CycloneDX JSON. It's illustrative and not
 }
 ```
 
-## What we'd do
+## What lowob would do
 
 1. List every model, dataset, library and service in one AI system this week.
 2. Choose CycloneDX or SPDX using the rule above.
@@ -135,23 +132,29 @@ To have **lowob** set this up for your team, book **lowob** SYNAPSE at [lowob.co
 
 ### What is the difference between an AIBOM and an SBOM?
 
-An SBOM lists software components. An AI BOM adds models, datasets and their configurations. See [AI SBOM vs AIBOM vs ML-BOM](https://lowob.com/research/ai-sbom-vs-aibom-vs-ml-bom/).
+An SBOM lists software components, and an AI BOM adds models, datasets and their configurations. See [AI SBOM vs AIBOM vs ML-BOM](https://lowob.com/research/ai-sbom-vs-aibom-vs-ml-bom/).
 
 ### Is an AI BOM required by law?
 
-**lowob** hasn't found a regulator requirement it can cite, so it can't say it is. Check the regulator's own pages and take advice. General information, not legal advice.
+**lowob** hasn't found a law or regulator that requires an AI BOM by that name. CISA says the minimum elements it published with G7 partners in May 2026 aren't mandatory, and Annex IV of the EU AI Act asks for technical documentation that covers several of the same things without using the term ([what is an AI bill of materials](https://lowob.com/research/what-is-an-ai-bill-of-materials/)). Check the regulator's own pages and take advice, and treat this as general information, not legal advice.
 
 ### Can I generate an AI BOM automatically?
 
-Partly. Tools such as Cisco aibom, cdxgen and Snyk generate files from code. You still add versions, licenses and limits by hand.
+Partly. Tools such as Cisco aibom, cdxgen and Snyk generate files from code, but you still add versions, licenses and limits by hand.
 
 ### AIBOM vs CBOM?
 
-They're different bills of materials with different contents. An AI BOM lists models and datasets. CBOMs weren't researched for this page, so **lowob** doesn't define them here.
+They're different bills of materials with different contents. An AI BOM lists models and datasets, while a CBOM, or cryptography bill of materials, lists the cryptography a system uses. CycloneDX has supported the CBOM since version 1.6.
 
 ### Which format do customers prefer?
 
-It depends on the customer. Ask. CycloneDX suits scanner pipelines, and SPDX suits buyers who ask for it by name.
+It depends on the customer, so ask. CycloneDX suits scanner pipelines, and SPDX suits buyers who ask for it by name.
+
+## Next move
+
+Pick one AI system you've already shipped, write the list from Step 1 by hand, then run one generator against the same code. Whatever is on your list and missing from the file is what someone has to keep up to date, so decide who that is before the next release.
+
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=p5-how-to-produce-an-ai-bom) Starts with a free one-hour consultation.
 
 ## Sources
 
@@ -166,18 +169,18 @@ It depends on the customer. Ask. CycloneDX suits scanner pipelines, and SPDX sui
 - [Wiz AI-SPM](https://www.wiz.io/solutions/ai-spm)
 - [Linux Foundation: Implementing AI BOM with SPDX 3.0](https://www.linuxfoundation.org/hubfs/LF%20Research/lfr_spdx_aibom_102524a.pdf)
 
-*Checked December 20, 2026. By the **lowob** SYNAPSE.*
+*Checked December 20, 2026. By* ***lowob*** *SYNAPSE.*
+
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** SYNAPSE (2026). How to produce an AI BOM, step by step. **lowob**. Published December 20, 2026, updated December 23, 2026. [https://lowob.com/research/how-to-produce-an-ai-bom/](https://lowob.com/research/how-to-produce-an-ai-bom/)
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** SYNAPSE" and link to this page.
 
 ## Changelog
 
+- December 23, 2026: Added what the sample file is missing and which generator also writes SPDX.
+- December 23, 2026: Explained which CycloneDX version to pick in cdxgen and added what CISA and the EU AI Act say.
 - December 20, 2026: First published.
-
-## Related research
-
-- [AI Bill of Materials Tools: How to Generate an AIBOM](https://lowob.com/research/ai-bom-tools/)
-- [AI BOM Generator](https://lowob.com/research/ai-bom-generator/)
-- [AI SBOM vs AIBOM vs ML-BOM: What Each Name Means, Who Uses It, and Which Format to Ask For](https://lowob.com/research/ai-sbom-vs-aibom-vs-ml-bom/)
-- [CycloneDX 1.6 Machine Learning BOM Fields: The Model Card and Dataset Reference](https://lowob.com/research/cyclonedx-ml-bom-fields/)
-- [AI Governance Framework Template for Mid-Size Financial Firms](https://lowob.com/research/ai-governance-framework-template/)
-- [Top 5 AI Governance and Audit-Trail Tools](https://lowob.com/research/top-5-ai-governance-and-audit-trail-tools/)
-- [The Best AI Security and Governance Tools for 2027](https://lowob.com/synapse/stack/ai-security-identity-and-governance/)

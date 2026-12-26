@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-26-step-dubai-2027-master-pass-price-rises@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Step Dubai 2027: Master Pass price rises
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-26-step-du
+ bai-2027-master-pass-price-rises
+DESCRIPTION:The Master Pass goes from AED 1\,559 to AED 1\,833 on January 2
+ 6\, 2027\, so January 25 is the last day at the lower price.
+END:VEVENT
+END:VCALENDAR

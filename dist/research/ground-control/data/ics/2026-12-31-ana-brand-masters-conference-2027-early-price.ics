@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-31-ana-brand-masters-conference-2027-early-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:ANA Brand Masters Conference 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2026-12-31-ana-bra
+ nd-masters-conference-2027-early-price
+DESCRIPTION:In person through December 31\, 2026: client-side members USD 0
+ \, Platinum USD 1\,299\, Gold USD 1\,499\, Silver USD 1\,599\, nonmembers 
+ USD 1\,999. The rates after that aren't shown.
+END:VEVENT
+END:VCALENDAR

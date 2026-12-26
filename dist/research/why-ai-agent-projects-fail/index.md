@@ -9,15 +9,20 @@ Function: Strategy
 
 > Summary: Gartner expects over 40% of agentic AI projects to be canceled by the end of 2027. The causes, the evidence and the fixes that keep agent projects alive.
 
-*[The Build Order](https://lowob.com/research/#the-build-order) · Agents*
-
-<section id="answer">
-
-AI agent projects fail mainly because of escalating costs, unclear business value and agents given long, vague tasks they cannot complete reliably; Gartner expects over 40% of agentic AI projects to be canceled by the end of 2027. Poor data and weak controls make each cause worse. Projects that survive start with short, checkable work, redesign the workflow around it and measure the result.
-
-</section>
+AI agent projects fail mainly because costs escalate, nobody measured the value, or the agent was handed a long, vague task it cannot finish reliably. Gartner expects over 40% of agentic AI projects to be canceled by the end of 2027, citing cost, unclear value and weak risk controls ([Gartner](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027)). Projects that survive start with short, checkable work, redesign the workflow around it and measure the result.
 
 Agent projects fail for reasons that are visible before the contract is signed. This guide sets out the evidence and the checks that catch each cause early. It builds on the hub piece, [What Is an AI Agent?](https://lowob.com/research/what-is-an-ai-agent/), and on the limits described in [What AI Agents Still Cannot Do](https://lowob.com/research/what-ai-agents-still-cannot-do/).
+
+**Six things to show before launch.** A project missing one of these already carries a cause of failure. The [full table](#what-do-successful-ai-agent-projects-do-differently) says what each gap leads to.
+
+- A written goal and a stop condition.
+- The baseline figure the agent should move.
+- A spend cap, and the person who owns it.
+- The records it reads, and who keeps them accurate.
+- Its identity, its permissions and its approval gate.
+- One replayed run: what it saw, what it did and who approved.
+
+Companies selling an agent can write the same six lines into the pilot terms. The [bounded pilot guide](https://lowob.com/research/selling-ai-agents-pilot-purgatory/) sets the shape: one queue, two to four weeks, a person approving every output, one success measure and a decision meeting booked before the start.
 
 ## How many AI agent projects fail?
 
@@ -27,17 +32,17 @@ S&P Global's 451 Research found the share of companies abandoning most AI initia
 
 ## Why do AI agent projects fail?
 
-Seven causes recur across the evidence. Most projects that fail show more than one.
+Seven causes recur across the evidence. One project can show several.
 
-| Cause | Evidence | Warning sign | Prevention |
-|---|---|---|---|
-| Task too long or vague for current reliability | METR: 80% horizons roughly five times shorter than 50% horizons; CRMArena-Pro: about 35% multi-turn success on business tasks (May 2025) | The demo is one impressive end-to-end run | Break the work into short steps a person can check |
-| No workflow redesign | McKinsey 2026: nearly three-quarters of high performers redesigned workflows, against one-quarter of others | The agent is added to the old process unchanged | Redraw the process, including who approves what |
-| Value never measured | McKinsey 2026: 37% attribute any EBIT impact to AI; KPMG Q3 2026: 12% consistently assess value against cost | No baseline was recorded before launch | Record the before figure and one outcome metric |
-| Running costs escalate | Gartner 2025 cites escalating costs; McKinsey 2026: about 20% say AI operating costs, including tokens, constrained use | Usage pricing with no cap or budget owner | Set token or spend budgets per agent |
-| Poor data and missing context | Validity 2025: 37% lost revenue to poor CRM data; 76% say less than half of CRM data is accurate and complete | The agent reads records nobody trusts | Clean the records it reads first; mark stale facts |
-| Weak controls and excessive agency | OWASP LLM06:2025; KPMG Q3 2026: building controls into agents fell to 30% from 43% two quarters earlier | The agent runs on a person's login or an admin key | Least privilege, approval gates, logs of every action |
-| Agent washing | Gartner 2025: only about 130 of thousands of agentic vendors are real | The vendor cannot say what the product decides | Ask what it decides for itself before you buy |
+| Cause                                          | Evidence                                                                                                                                 | Warning sign                                       | Prevention                                            |
+|------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------|-------------------------------------------------------|
+| Task too long or vague for current reliability | METR: 80% horizons roughly five times shorter than 50% horizons; CRMArena-Pro: about 35% multi-turn success on business tasks (May 2025) | The demo is one impressive end-to-end run          | Break the work into short steps a person can check    |
+| No workflow redesign                           | McKinsey 2026: nearly three-quarters of high performers redesigned workflows, against one-quarter of others                              | The agent is added to the old process unchanged    | Redraw the process, including who approves what       |
+| Value never measured                           | McKinsey 2026: 37% attribute any EBIT impact to AI; KPMG Q3 2026: 12% consistently assess value against cost                             | No baseline was recorded before launch             | Record the before figure and one outcome metric       |
+| Running costs escalate                         | Gartner 2025 cites escalating costs; McKinsey 2026: about 20% say AI operating costs, including tokens, constrained use                  | Usage pricing with no cap or budget owner          | Set token or spend budgets per agent                  |
+| Poor data and missing context                  | Validity 2025: 37% lost revenue to poor CRM data; 76% say less than half of CRM data is accurate and complete                            | The agent reads records nobody trusts              | Clean the records it reads first; mark stale facts    |
+| Weak controls and excessive agency             | OWASP LLM06:2025; KPMG Q3 2026: building controls into agents fell to 30% from 43% two quarters earlier                                  | The agent runs on a person's login or an admin key | Least privilege, approval gates, logs of every action |
+| Agent washing                                  | Gartner 2025: only about 130 of thousands of agentic vendors are real                                                                    | The vendor cannot say what the product decides     | Ask what it decides for itself before you buy         |
 
 ### Tasks too long for current reliability
 
@@ -57,14 +62,14 @@ They start small, redesign the work and measure it. Zapier's September 2026 vend
 
 The **lowob** view, set out in [The First AI Agent Should Be Boring](https://lowob.com/research/the-first-ai-agent-should-be-boring/), is that the first agent should be frequent, checkable, low in risk and doing work people dislike. On the commercial line that usually means meeting preparation, CRM hygiene or follow-up drafts held in a queue. Start at autonomy level 1 (draft) and move to level 2 (act with approval) only on evidence from logged runs.
 
-| Before launch, can you show | If not |
-|---|---|
-| A written goal and stop condition | The task is too vague; narrow it |
-| The baseline figure the agent should move | You will not be able to prove value |
-| A spend cap and the person who owns it | Costs will surprise you |
-| The records it reads, and who keeps them accurate | It will repeat your data problems at speed |
-| Its permissions, its identity and its approval gate | A wrong step becomes a wrong action |
-| One replayed run: what it saw, what it did and who approved | You cannot debug or defend it |
+| Before launch, can you show                                 | If not                                     |
+|-------------------------------------------------------------|--------------------------------------------|
+| A written goal and stop condition                           | The task is too vague; narrow it           |
+| The baseline figure the agent should move                   | You will not be able to prove value        |
+| A spend cap and the person who owns it                      | Costs will surprise you                    |
+| The records it reads, and who keeps them accurate           | It will repeat your data problems at speed |
+| Its permissions, its identity and its approval gate         | A wrong step becomes a wrong action        |
+| One replayed run: what it saw, what it did and who approved | You cannot debug or defend it              |
 
 ## What **lowob** would do
 
@@ -79,7 +84,7 @@ Score your own company in three minutes with the free [AI readiness scorecard](h
 
 ### Why do AI agent projects fail?
 
-The main causes are escalating costs, unclear business value, tasks too long or vague for current agent reliability, poor data and weak controls. Gartner cites costs and unclear value in its forecast that over 40% of agentic AI projects will be canceled by the end of 2027. Most failed projects show several causes at once, often starting with a goal nobody wrote down.
+The main causes are escalating costs, unclear business value, tasks too long or vague for current agent reliability, poor data and weak controls. Gartner cites costs, unclear value and weak risk controls in its forecast that over 40% of agentic AI projects will be canceled by the end of 2027. One project can show several of these at once.
 
 ### What percentage of AI agent projects fail?
 
@@ -95,10 +100,10 @@ Often. An agent acts on what it reads, so inaccurate records become inaccurate a
 
 ## In the news
 
-- November 9, 2026 · Zapier [Zapier Survey: How 513 US Leaders Use AI Agents](https://lowob.com/news/zapier-ai-agents-survey-2026/) Zapier's 2026 survey of 513 US enterprise leaders: 71% run AI agents in production, but only 30% say agents finish most tasks alone. What it means for GTM.
-- September 24, 2026 · KPMG [KPMG Q3 2026 AI Pulse survey](https://lowob.com/news/#2026-09-24-kpmg-q3-2026-ai-pulse-survey) Large-company leaders on agent deployment. Useful as a benchmark for how far peers have actually got.
+- November 9, 2026 · Zapier[Zapier Survey: How 513 US Leaders Use AI Agents](https://lowob.com/news/zapier-ai-agents-survey-2026/) Zapier's 2026 survey of 513 US enterprise leaders: 71% run AI agents in production, but only 30% say agents finish most tasks alone. What it means for GTM.
+- September 24, 2026 · KPMG[KPMG Q3 2026 AI Pulse survey](https://lowob.com/news/#2026-09-24-kpmg-q3-2026-ai-pulse-survey) Large-company leaders on agent deployment. Useful as a benchmark for how far peers have actually got.
 
-Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
+Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/) .
 
 ## Sources and notes
 
@@ -114,9 +119,28 @@ Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 - [OWASP, LLM06:2025 Excessive Agency](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/). Community security standard.
 - [Zapier, AI agents survey](https://zapier.com/blog/ai-agents-survey/), updated November 9, 2026. Vendor survey of 513 US leaders, September 2026.
 
-## Changelog
+## How to cite this
 
-- Nov 16, 2026: First published.
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** RESEARCH (2026). Why AI Agent Projects Fail: The Evidence and How to Avoid It. **lowob**. Published November 16, 2026, updated November 16, 2026. <https://lowob.com/research/why-ai-agent-projects-fail/>
+
+BibTeX
+
+    @online{lowob2026whyaiagentprojectsfail,
+      author  = {{lowob RESEARCH}},
+      title   = {Why AI Agent Projects Fail: The Evidence and How to Avoid It},
+      organization = {lowob},
+      date    = {2026-11-16},
+      urldate = {2026-11-16},
+      url     = {https://lowob.com/research/why-ai-agent-projects-fail/}
+    }
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
+
+Changelog
+
+Nov 16, 2026: First published.
 
 ## Related research
 
@@ -125,11 +149,3 @@ Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 - [The First AI Agent Should Be Boring](https://lowob.com/research/the-first-ai-agent-should-be-boring/)
 - [AI Agent Statistics for 2027 Planning: Adoption, Spend, Reliability and Failure Rates](https://lowob.com/research/ai-agent-statistics-2026/)
 - [AI in 2027: The Money Moves From Building to Proving](https://lowob.com/research/ai-budgets-2027/)
-
-## Next move
-
-Take the agent project closest to launch and fill in the six-line pre-launch table above. Any line you cannot answer is the most likely reason it will fail; fix that line first.
-
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

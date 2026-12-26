@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-03-e-commerce-berlin-expo-2027-early-price-non-retailers@lowob.
+ com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:E-commerce Berlin Expo 2027: early price for non-retailers ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-03-e-comme
+ rce-berlin-expo-2027-early-price-non-retailers
+DESCRIPTION:Visitors who aren't retailers pay EUR 49 plus 19% VAT until Jan
+ uary 3\, 2027\, EUR 79 from January 4 to 31 and EUR 129 from February 1.
+END:VEVENT
+END:VCALENDAR

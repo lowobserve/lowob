@@ -4,22 +4,19 @@ Source: https://lowob.com/research/enterprise-ai-agent-platforms-compared/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-12-13
+Updated: 2026-12-23
 Function: Strategy
 
 > Summary: Ten enterprise AI agent platforms compared on December 13, 2026: seat, credit and outcome prices, published governance controls, model lock-in and exit terms.
 
-<section id="answer">
+**An enterprise AI agent platform is software a company uses to build, run and govern AI agents across its own systems, sold under contract with admin controls. Ten of them, checked December 13 and 14, 2026, price agents five different ways: per user, per credit, per outcome, per hour of runtime and per capacity tier. Seat prices run from $5 to $550 a user a month, ServiceNow and OpenAI Frontier publish no price at all, and none of the ten publishes an export format for agents, logs or memory on the pages read.**
 
-**An enterprise AI agent platform is software a company uses to build, run and govern AI agents across its own systems, sold under contract with admin controls. Ten of them, checked December 13, 2026, price agents five different ways: per user, per credit, per outcome, per hour of runtime and per capacity tier. Seat prices run from $5 to $550 a user a month, ServiceNow and OpenAI Frontier publish no price at all, and none of the ten publishes an export format for agents, logs or memory on the pages read.**
-
-</section>
-
-**IN SHORT:** Pick the platform that sits on the system holding your records, then price it in its own unit at your real volume. Read the controls list for the three things that matter most in production: who the agent acts as, whether you can cap spend, and whether every action lands in a log. Then negotiate the exit before you sign, because no vendor here prints it. The full list of 16 platforms, with what each is for, is in the **lowob** SYNAPSE directory of [enterprise agent platforms](https://lowob.com/synapse/stack/enterprise-agent-platforms/). This page adds the prices, the controls and the lock-in signals the directory doesn't carry.
+**IN SHORT:** Pick the platform that sits on the system holding your records, then price it in its own unit at your real volume. In the controls list, look for the three things that matter most in production, which are who the agent acts as, whether you can cap spend, and whether every action lands in a log. Then negotiate the exit before you sign, because no vendor here prints it. The full list of 16 platforms, with what each is for, is in the **lowob** SYNAPSE directory of [enterprise agent platforms](https://lowob.com/synapse/stack/enterprise-agent-platforms/), and this page adds the prices, controls and lock-in signals the directory doesn't carry.
 
 ## Key facts
 
 | Fact | Detail |
-|---|---|
+| --- | --- |
 | Salesforce Agentforce | Flex Credits $500 per 100,000 ($0.005 each), standard action 20 credits; or $2 per conversation; add-ons $150 per user per month ([Salesforce](https://www.salesforce.com/agentforce/pricing/), checked Dec 13, 2026) |
 | Microsoft Copilot Studio | $200 a month for 25,000 Copilot Credits, tenant-wide ([Microsoft](https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/copilot-studio), page copy dated Sep 24, 2026) |
 | Microsoft Agent 365 | $15 per user per month, paid yearly, priced per user; included in Microsoft 365 E7 at $99 ([Microsoft](https://www.microsoft.com/en-us/microsoft-agent-365), checked Dec 13, 2026) |
@@ -27,55 +24,55 @@ Function: Strategy
 | Amazon Bedrock AgentCore | Metered per component; runtime from $0.1276 per vCPU-hour on arm ([AWS](https://aws.amazon.com/bedrock/agentcore/pricing/), page copy dated Dec 12, 2026) |
 | HubSpot agents | $0.50 per resolved conversation, $1.00 per recommended lead, from April 14, 2026 ([HubSpot](https://www.hubspot.com/company-news/hubspots-customer-agent-and-prospecting-agent-now-you-pay-when-the-task-is-complete)) |
 | IBM watsonx Orchestrate | Essentials from $578 a month, Standard from $6,930 ([IBM](https://www.ibm.com/products/watsonx-orchestrate/pricing), checked Dec 13, 2026) |
-| No published price | ServiceNow AI Agents, OpenAI Frontier, UiPath Standard and Enterprise (contact sales) |
+| No published price | ServiceNow AI Agents, OpenAI Frontier, UiPath Standard and Enterprise, IBM watsonx Orchestrate Premium (contact sales) |
 | Exit terms | No platform page read publishes an export format for agent definitions, logs or memory, or a data-return period at termination |
 
 ## What counts as an enterprise AI agent platform?
 
 An **AI agent** is a model working in a loop toward a goal, taking actions through tools within limits. An **enterprise agent platform** is the software that supplies those tools and limits at company scale: connectors to business systems, the runtime that executes the loop, identity and permissions, approval steps, logs and a bill. The checklist in [how to choose an AI agent platform](https://lowob.com/research/how-to-choose-an-ai-agent-platform/) covers what to test. This page compares what ten vendors actually publish.
 
-The ten fall into three groups, and a price comparison across groups compares different products.
+The ten fall into three groups, and if you compare prices across groups you're comparing different products.
 
 - **Agents on a system of record.** Salesforce Agentforce, ServiceNow AI Agents, HubSpot's agents, and Microsoft Copilot Studio inside Microsoft 365. The agent works on data the platform already holds.
 - **Agent control planes.** Microsoft Agent 365, OpenAI Frontier, IBM watsonx Orchestrate, Google Gemini Enterprise and UiPath. These pitch themselves as the place to run and govern many agents, sometimes including other vendors' agents.
-- **Developer runtimes.** Amazon Bedrock AgentCore and Claude Managed Agents. Engineers build the agent; the platform hosts it and meters the hours.
+- **Developer runtimes.** Amazon Bedrock AgentCore and Claude Managed Agents. (Microsoft appears in the first two groups but counts once, which makes ten.) Engineers build the agent; the platform hosts it and meters the hours.
 
-"AI agent workforce platform" is another search phrase for the same category. Salesforce's price list, for example, includes an Agentforce Coworker User License at $50 per user per month. The label changes nothing about how to evaluate the product. If you want to build agents without code, the [no-code agent builders](https://lowob.com/synapse/stack/no-code-agent-builders/) list is the better starting point, and if you haven't decided whether to buy at all, read [build vs buy AI agents](https://lowob.com/research/build-vs-buy-ai-agents/) first. Workday and SAP sell agents too; they weren't researched for this page, so they stay in the directory.
+You might also be searching for an "AI agent workforce platform", which is another phrase for the same category. Salesforce's price list, for example, includes an Agentforce Coworker User License at $50 per user per month. The label doesn't change how you'd evaluate the product. If you want to build agents without code, the [no-code agent builders](https://lowob.com/synapse/stack/no-code-agent-builders/) list is the better place to start, and if you haven't decided whether to buy at all, read [build vs buy AI agents](https://lowob.com/research/build-vs-buy-ai-agents/) first. Workday and SAP sell agents too, but they weren't researched for this page, so they stay in the directory, and Claude Enterprise, a staff assistant with agents and admin controls, comes up under which platform fits.
 
 ## How do the ten platforms price agents?
 
 Five pricing models are in use, and several vendors sell more than one. Prices below were checked December 13, 2026, except where a page copy date is given.
 
 | Platform | Price model | Published price | Source note |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Salesforce Agentforce | Credits, per conversation, or per user | $0.005 per Flex Credit; $2 per conversation; $5 User License plus credits; $50 Coworker; $150 add-ons; Industries add-ons $175; Max Edition from $550 with 2.75M credits per org per year | Salesforce says prices are for information and may change |
 | Microsoft Copilot Studio | Credits | $200 per pack of 25,000 credits a month; prepaid commit "save up to 20%"; pay-as-you-go $0.01 per credit in Microsoft's [Copilot Credits Guide](https://www.microsoft.com/licensing/guidance/CopilotCreditsGuide), not on the pricing page | Page copy dated Sep 24, 2026 |
 | Microsoft 365 Copilot | Per user | $30 per user per month, paid yearly; includes building internal agents in Copilot Studio at no extra cost | Same Sep 24 copy |
 | Microsoft Agent 365 | Per user | $15 per user per month, annual commitment; in E7 at $99 ($90.45 without Teams) | Page says "Now generally available," no date |
 | Google Gemini Enterprise | Per seat | Enterprise $30 yearly ($35 monthly); Team Standard $20, Team Premium $100 | Prices on Google's Gemini subscriptions page, checked Dec 14, 2026; Plus has a 30-day trial |
 | Amazon Bedrock AgentCore | Consumption, per component | Runtime $0.1276 per vCPU-hour and $0.0169 per GB-hour (arm); Gateway $0.005 per 1,000 calls; Policy $0.000025 per authorization request; up to $200 Free Tier credits for new customers | Page copy dated Dec 12, 2026 |
-| ServiceNow AI Agents | Not published | Demo, value calculator and sales contact only | |
-| OpenAI Frontier | Not published | "Contact sales" | |
+| ServiceNow AI Agents | Not published | Demo, value calculator and sales contact only |  |
+| OpenAI Frontier | Not published | "Contact sales" |  |
 | IBM watsonx Orchestrate | Capacity tier | Essentials from $578 a month (4,000 monthly active users, 200,000 messages); Standard from $6,930 (40,000 users, 2,000,000 messages); Premium contact sales | IBM calls prices indicative; overage not stated |
 | UiPath | Tiers | Community free; Basic from $25 a month with "Limited" agent calls; Standard and Enterprise contact sales | "Basic is evolving" |
 | Claude Managed Agents | Runtime hours plus tokens | Standard Claude token rates plus $0.08 per session-hour of active runtime | Public beta at the Oct 4, 2026 page copy |
 | HubSpot agents | Per outcome, in credits | $0.50 per resolved conversation (50 credits), $1.00 per recommended lead (100 credits) | Pro and Enterprise; 28-day trial |
 
-Seat prices are the easiest to compare, and they spread widely.
+Seat prices are the easiest ones to compare, and there's a wide spread.
 
-![Agentforce Max, from $550 a user, tops the published seat prices. Bar chart of per-user monthly list prices, from the $5 Agentforce User License to the $550 Agentforce Max Edition, with Gemini prices shown dashed as press-reported.](https://lowob.com/assets/research/batch-d/enterprise-ai-agent-platforms-compared-1.svg)
+![Bar chart of monthly list prices per user, from $5 for the Agentforce User License to $550 for Agentforce Max Edition. Google's Gemini Enterprise is $30, with Team Standard at $20 and Team Premium at $100.](https://lowob.com/assets/research/batch-d/enterprise-ai-agent-platforms-compared-1.svg)
 
-*Chart: **lowob** RESEARCH. Source: Salesforce Agentforce pricing, Microsoft Agent 365 and Copilot Studio pages (Dec 13, 2026; Copilot Studio copy Sep 24, 2026), TechCrunch (Gemini, reported)* [Link to this chart](#figure-1)
+*Chart:* ***lowob*** *RESEARCH. Source: Salesforce Agentforce pricing, Microsoft Agent 365 and Copilot Studio pages (Dec 13, 2026; Copilot Studio copy Sep 24, 2026), and Google's Gemini subscriptions page (Dec 14, 2026)*
 
-The low end of that chart is misleading on its own. The $5 Agentforce User License needs Flex Credits to do anything, and Agent 365 at $15 is a registry and governance layer for agents built elsewhere. The $550 Max Edition looks expensive until you count the 2.75 million Flex Credits it includes, which are worth $13,750 a year at list ($0.005 × 2,750,000). For Microsoft and Agentforce detail, see [Microsoft Copilot pricing](https://lowob.com/research/microsoft-copilot-pricing-2026/) and [Agentforce pricing](https://lowob.com/research/salesforce-agentforce-pricing/). For Google, see [Google Workspace Gemini pricing](https://lowob.com/research/google-workspace-gemini-pricing-2027/).
+Don't read much into the low end of that chart on its own. The $5 Agentforce User License needs Flex Credits to do anything, and Agent 365 at $15 is a registry and governance layer for agents built elsewhere. Max Edition from $550 per user a month includes 2.75 million Flex Credits per org per year, worth $13,750 at list ($0.005 × 2,750,000), but the whole org shares them, so they offset less as you add users. For Microsoft and Agentforce detail, see [Microsoft Copilot pricing](https://lowob.com/research/microsoft-copilot-pricing-2026/) and [Agentforce pricing](https://lowob.com/research/salesforce-agentforce-pricing/). For Google, see [Google Workspace Gemini pricing](https://lowob.com/research/google-workspace-gemini-pricing-2027/).
 
 ## Seats, credits or outcomes: which model is cheaper at your volume?
 
-It depends on how many steps one task takes, and you won't know that until a pilot runs. Unit prices only make sense once converted to the cost of one finished task.
+It depends on how many steps one task takes, and you won't know that until a pilot runs. Unit prices only make sense once you've converted them into what one finished task costs.
 
 ![One Agentforce conversation costs the same as 20 standard actions. Bar chart of list price per billing unit, from a $0.005 Flex Credit to $3.47 per 1,000 watsonx Standard messages, units not like for like.](https://lowob.com/assets/research/batch-d/enterprise-ai-agent-platforms-compared-2.svg)
 
-*Chart: **lowob** RESEARCH. Source: Salesforce, Microsoft (copy Sep 24, 2026), Anthropic (copy Oct 4, 2026), AWS, HubSpot and IBM pricing pages; derived figures are **lowob** arithmetic from those rates (Dec 13, 2026)* [Link to this chart](#figure-2)
+*Chart:* ***lowob*** *RESEARCH. Source: Salesforce, Microsoft (copy Sep 24, 2026), Anthropic (copy Oct 4, 2026), AWS, HubSpot and IBM pricing pages; derived figures are* ***lowob*** *arithmetic from those rates (Dec 13, 2026)*
 
 **Worked example (illustrative volumes).** A support team handles 10,000 customer conversations a month, and each needs 4 standard actions on Agentforce.
 
@@ -84,22 +81,22 @@ It depends on how many steps one task takes, and you won't know that until a pil
 - If each conversation took 25 actions instead: 10,000 × 25 × 20 = 5,000,000 credits, or $25,000, now above the $20,000 flat price.
 - Break-even: $2 ÷ $0.10 per action = 20 actions per conversation.
 
-HubSpot bills only the conversations its agent resolves. With the same 10,000 conversations and an assumed 60% resolution rate, 6,000 × $0.50 = $3,000. The other 4,000 still need people, and that cost sits outside the vendor's bill.
+HubSpot only bills the conversations its agent resolves. Take the same 10,000 conversations and assume 60% get resolved, and it's 6,000 × $0.50 = $3,000. People still have to handle the other 4,000, and that cost doesn't show up on the vendor's bill.
 
-The per-user model wins for heavy internal users. On Agentforce, the $150 add-on includes unmetered employee usage, while the $5 User License pays $0.10 per standard action. The illustrative break-even is ($150 minus $5) ÷ $0.10 = 1,450 actions per user per month. Below that, the license plus credits is cheaper.
+If your internal users are heavy users, the per-user model wins. On Agentforce, the $150 add-on includes unmetered employee usage, while the $5 User License pays $0.10 per standard action. The illustrative break-even is ($150 minus $5) ÷ $0.10 = 1,450 actions per user per month, and below that the license plus credits is cheaper.
 
-Runtime pricing is a different animal. Claude Managed Agents charges $0.08 per session-hour of active runtime on top of tokens. On AgentCore, one hour of a 1 vCPU, 2 GB arm runtime is $0.1276 + (2 × $0.0169) = about $0.16, before gateway, memory and other components. Neither figure says anything about the cost of a task until you know how long a task runs and how many tokens it burns. [How to track the cost of each AI agent run](https://lowob.com/research/ai-agent-cost-per-run/) covers the tagging that answers that.
+Runtime pricing works differently. Claude Managed Agents charges $0.08 per session-hour of active runtime on top of tokens. On AgentCore, one hour of a 1 vCPU, 2 GB arm runtime is $0.1276 + (2 × $0.0169) = about $0.16, before gateway, memory and other components. Neither figure tells you what a task costs until you know how long it runs and how many tokens it burns, and [How to track the cost of each AI agent run](https://lowob.com/research/ai-agent-cost-per-run/) covers the tagging that answers that.
 
-Capacity tiers reward filling them. watsonx Essentials works out to $2.89 per 1,000 messages at its 200,000-message cap ($578 ÷ 200), and Standard to $3.47 per 1,000 at its 2,000,000 cap ($6,930 ÷ 2,000). Standard costs more per message at full use; what it buys is ten times the monthly active users. IBM doesn't state an overage rate.
+With capacity tiers, you get the most out of them by filling them. watsonx Essentials works out to $2.89 per 1,000 messages at its 200,000-message cap ($578 ÷ 200), and Standard to $3.47 per 1,000 at its 2,000,000 cap ($6,930 ÷ 2,000). Standard costs more per message at full use, and what you get for it is ten times the monthly active users. IBM doesn't state an overage rate.
 
-For anyone searching "enterprise AI with no per-seat pricing": Flex Credits, Copilot Studio credit packs, HubSpot's outcome pricing, AgentCore, Claude Managed Agents and watsonx tiers all price by credit, outcome, runtime or capacity instead of by seat. Whether a seat license is also needed for your use is a question for the vendor. Credits have their own traps, covered in [AI credits explained](https://lowob.com/research/ai-credits-explained/).
+If you're searching for "enterprise AI with no per-seat pricing", Flex Credits, Copilot Studio credit packs, HubSpot's outcome pricing, AgentCore, Claude Managed Agents and watsonx tiers all price by credit, outcome, runtime or capacity instead of by seat. Ask the vendor whether your use also needs a seat license. Credits have their own traps, which [AI credits explained](https://lowob.com/research/ai-credits-explained/) covers.
 
 ## Which governance controls does each platform publish?
 
 Most publish a control list. The lists differ more in specifics than in headings, so the table quotes what each page names.
 
 | Platform | Controls named on the pages read |
-|---|---|
+| --- | --- |
 | Salesforce Agentforce | Command Center for health, latency, escalation and error-rate analytics with alerts; agent signals in OpenTelemetry, with Datadog, Splunk and Wayfound integrations; Digital Wallet usage tracking and threshold alerts |
 | Microsoft Copilot Studio | Agent management in the Power Platform admin center; usage and cost oversight; ROI analytics in Purview and the Power Platform admin center |
 | Microsoft Agent 365 | Registry for Microsoft and non-Microsoft agents; access control through Entra; threat protection through Defender; data security through Purview; cost management |
@@ -112,30 +109,30 @@ Most publish a control list. The lists differ more in specifics than in headings
 | Claude Managed Agents | Scoped permissions, identity management, execution tracing, credentials stored in a vault |
 | HubSpot agents | None listed on the announcement read |
 
-The control that matters most in production is identity: whether the agent acts as itself, as the signed-in user, or as an admin key. Gemini Enterprise says agents run under each user's existing permissions. OpenAI Frontier and Claude Managed Agents describe agent-level identities. [What is agent identity](https://lowob.com/research/what-is-agent-identity/) explains why the difference changes what a log can prove.
+The control that matters most in production is identity, meaning whether the agent acts as itself, as the signed-in user, or as an admin key. Gemini Enterprise says agents run under each user's existing permissions, while OpenAI Frontier and Claude Managed Agents describe agent-level identities. [What is agent identity](https://lowob.com/research/what-is-agent-identity/) explains why the difference changes what a log can prove.
 
-Spend caps come second. Gemini Enterprise is the only page read here that describes an agent pausing at a budget. Salesforce offers threshold alerts through Digital Wallet, and AgentCore bills each policy check at $0.000025, which tells you policy enforcement is metered on AWS.
+Spend caps come second. Of the pages read here, only Gemini Enterprise's describes an agent pausing at a budget. Salesforce offers threshold alerts through Digital Wallet, and AgentCore bills each policy check at $0.000025, which tells you policy enforcement is metered on AWS.
 
 ## Can one platform govern agents built on another?
 
 Two vendors say yes plainly on their own pages, and three more point that way.
 
-Microsoft Agent 365 says agents built on other platforms can connect "without changing their code." Its named partners include Adobe, Claude, OpenAI, Salesforce, ServiceNow, Snowflake, UiPath and Workday. The same page says agents outside Microsoft 365 channels "require additional steps," and it doesn't spell those out. Agent 365 is priced per user, so a company with many agents and few users pays the same as one with few agents.
+Microsoft Agent 365 says agents built on other platforms can connect "without changing their code." Its named partners include Adobe, Claude, OpenAI, Salesforce, ServiceNow, Snowflake, UiPath and Workday. The same page says agents outside Microsoft 365 channels "require additional steps," but it doesn't spell those out. Agent 365 is priced per user, so if you have many agents and few users, you pay the same as a company with few agents.
 
 ServiceNow embeds the Agent2Agent (A2A) protocol, an open standard for agents from different vendors to talk to each other, in its Action Fabric for ServiceNow and third-party agents, and it has an MCP client for external tools and data. MCP, the [Model Context Protocol](https://lowob.com/research/what-is-the-model-context-protocol/), is the open standard for connecting an agent to tools and data. OpenAI Frontier's product diagram lists third-party agents, and IBM lists third-party agent add-ons for watsonx Orchestrate. Gemini Enterprise lets Standard, Plus, Pay-as-you-go and Frontline customers bring their own full-code agents.
 
 Salesforce's Agentforce 3 announcement of June 23, 2025 lists MuleSoft support for MCP and A2A and says "Agentforce will include a native MCP client." Whether that client is generally available now wasn't confirmed for this page. The difference between the two protocols is in [MCP vs A2A](https://lowob.com/research/mcp-vs-a2a/) and [what is the Agent2Agent protocol](https://lowob.com/research/what-is-the-agent2agent-protocol/).
 
-A registry that lists another vendor's agent is a long way from controlling what that agent does. Ask each control plane which controls apply to foreign agents (logging, access, kill switch) and which apply only to its own.
+Listing another vendor's agent in a registry is a long way from controlling what it does. So ask each control plane which controls apply to foreign agents (logging, access, kill switch) and which apply only to its own.
 
 ## Which platforms lock you to one model or one system of record?
 
 ![None of 10 platform pages read publishes an export format. Matrix of ten agent platforms by model choice, governance of other vendors' agents, open protocols, published price and export terms, read December 13, 2026.](https://lowob.com/assets/research/batch-d/enterprise-ai-agent-platforms-compared-3.svg)
 
-*Chart: **lowob** RESEARCH. Source: each platform's own pages, read Dec 13, 2026 (Copilot Studio, Google product and Anthropic pages as of Sep to Oct 2026)* [Link to this chart](#figure-3)
+*Chart:* ***lowob*** *RESEARCH. Source: each platform's own pages, read Dec 13, 2026 (Copilot Studio, Google product and Anthropic pages as of Sep to Oct 2026)*
 
 | Platform | Model choice stated | Governs other vendors' agents | Open protocols named |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Salesforce Agentforce | Claude Sonnet via Amazon Bedrock, inside Salesforce's trust boundary; latency-based failover between model providers (2025 announcement) | Not stated | MCP client (announced), MuleSoft MCP and A2A, OpenTelemetry |
 | Copilot Studio and Agent 365 | Not stated | Yes, registry | Not stated |
 | Gemini Enterprise | Third-party models in early access | Bring-your-own full-code agents | Not stated |
@@ -147,46 +144,47 @@ A registry that lists another vendor's agent is a long way from controlling what
 | Claude Managed Agents | "Purpose-built for Claude" | Not stated | Not stated in the launch post |
 | HubSpot agents | Not stated | Not stated | Not stated |
 
-"Not stated" means the pages read are silent. It is a question for the sales call, and a feature may exist without being on the page.
+"Not stated" means the pages read are silent. A feature may exist without being on the page, so put it to the vendor on the sales call.
 
-Model lock-in is clearest at the developer runtimes. AgentCore says it works with any framework and any model. Anthropic's launch post calls Claude Managed Agents "purpose-built for Claude"; the **lowob** directory lists it as Claude models only. Neither is wrong for the right buyer. A team committed to one model family loses little on a single-model runtime and gets a simpler product.
+You see model lock-in most clearly at the developer runtimes. AgentCore says it works with any framework and any model. Anthropic's launch post calls Claude Managed Agents "purpose-built for Claude", and the **lowob** directory lists it as Claude models only. Either can be right for the right buyer, and if your team is committed to one model family, you lose little on a single-model runtime and get a simpler product.
 
-System-of-record lock-in is quieter and costs more. An Agentforce agent works on Salesforce data, a ServiceNow agent on ServiceNow workflows, a HubSpot agent on HubSpot CRM records. The agent is rarely the hard part to move. The data it reads, the permissions it inherits and the workflows it triggers are. Salesforce adds a pricing constraint: Flex Credits and Conversations can't be used in the same org, so each org runs on one of the two pricing models.
+System-of-record lock-in is quieter and costs more. An Agentforce agent works on Salesforce data, a ServiceNow agent on ServiceNow workflows and a HubSpot agent on HubSpot CRM records. The agent is rarely the hard part to move, but the data it reads, the permissions it inherits and the workflows it triggers are. Salesforce adds a pricing constraint, which is that Flex Credits and Conversations can't be used in the same org, so each org runs on one of the two pricing models.
 
 ## What does it cost to leave?
 
-No platform page read publishes an export format for agent definitions, logs or memory, or a period for returning your data after termination. That is the finding. The cost of leaving is in the contract, and you have to write it in.
+On the pages read, no platform publishes an export format for agent definitions, logs or memory, or a period for returning your data after termination. That means the cost of leaving comes down to your contract, and you have to write it in.
 
 Some exit costs can be read off the price pages:
 
-- **Stranded prepaid usage.** Unused Agentforce Flex Credits don't roll over. Illustrative: prepay 1,000,000 credits ($5,000), use 600,000, and the 400,000 left are worth $2,000 at list when the term ends.
-- **Annual commitments.** Agent 365 is an annual commitment, Microsoft 365 Copilot is paid yearly, and the reported Gemini Business price is annual.
-- **Rebuild.** Agent definitions, prompts, tool connections and memory have no published export, so plan to rebuild them on the new platform.
-- **Evidence.** Logs that prove what an agent did may be needed after you leave. Agentforce agent signals use OpenTelemetry and integrate with Datadog, Splunk and Wayfound, and AgentCore observability is billed at CloudWatch rates. Those are the closest things on this list to a published way of keeping evidence outside the agent product.
+- **Stranded prepaid usage.** Unused Agentforce Flex Credits don't roll over. As an illustration, if you prepay 1,000,000 credits ($5,000) and use 600,000, the 400,000 left are worth $2,000 at list when the term ends.
+- **Annual commitments.** Agent 365 is an annual commitment, Microsoft 365 Copilot is paid yearly, and the lower Gemini seat prices are billed yearly.
+- **Rebuild.** None of your agent definitions, prompts, tool connections or memory has a published export, so plan to rebuild them on the new platform.
+- **Evidence.** You may still need logs that prove what an agent did after you leave. Agentforce agent signals use OpenTelemetry and integrate with Datadog, Splunk and Wayfound, and AgentCore observability is billed at CloudWatch rates. Those are the closest things on this list to a published way of keeping evidence outside the agent product.
 
 [Vendor exit day](https://lowob.com/research/vendor-exit-day-could-you-leave-your-ai-stack/) walks through a restore drill, and [the procurement meeting where nobody asks about the exit](https://lowob.com/research/the-ai-procurement-meeting-where-nobody-asks-about-the-exit/) covers when to raise it in the buying process.
 
 ## Which platform fits which company?
 
-Start with where the records live. The platform attached to that system already has the permissions model and the data, which is most of the integration work.
+Start with where your records live. The platform attached to that system already has the permissions model and the data, which is most of the integration work.
 
 - **Most work happens in Microsoft 365.** Copilot Studio fits, because Microsoft 365 Copilot users can build internal agents in it at no extra cost. Agent 365 fits if you need one registry across vendors. Neither fits customer-facing agents on external channels without a standalone Copilot Studio license. Review: [Copilot Studio and Agent 365](https://lowob.com/synapse/tools/copilot-studio-and-agent-365/).
-- **Most work happens in Google Workspace.** Gemini Enterprise fits, for the per-project budget cap and the per-user permissions. Business edition caps at 500 users and lacks enterprise-grade security and compliance, so regulated teams should look at Standard or Plus. Review: [Gemini Enterprise](https://lowob.com/synapse/tools/gemini-enterprise/).
+- **Most work happens in Google Workspace.** Gemini Enterprise fits, for the per-project budget cap and the per-user permissions. Team plans cap at 200 seats, so if you're larger or regulated, price Enterprise. If you want third-party models, ask first, because Google's subscriptions page (read December 23, 2026) says those only come with Team Standard and Premium bought online. Review: [Gemini Enterprise](https://lowob.com/synapse/tools/gemini-enterprise/).
 - **Sales and service run on Salesforce.** Agentforce fits, with the choice between Flex Credits and $2 conversations driven by actions per conversation.
 - **IT and HR run on ServiceNow.** ServiceNow AI Agents fits, for A2A in Action Fabric. Budget for a sales cycle, since there's no public price.
 - **Support on HubSpot, with uneven volume.** HubSpot's per-resolution price fits, because unresolved conversations don't bill.
 - **An engineering team building its own agents.** AgentCore fits a multi-model plan; Claude Managed Agents fits a team already set on Claude that wants a hosted runtime. Neither is for a business team without engineers.
 - **Regulated, high-volume internal assistants.** watsonx Orchestrate fits, for published capacity tiers and Premium's data isolation.
 - **Existing RPA estate.** UiPath fits teams extending bots, though only Basic has a public price.
+- **Mostly documents, analysis and code, with no single system of record.** Look past these ten to [Claude Enterprise](https://lowob.com/synapse/tools/claude-enterprise/), which is **lowob**'s pick for knowledge work. It's a seat for each person with admin controls, at $20 a month on annual billing with a 20-seat minimum, so $400 a month before tax, and all usage is billed on top at API rates. The [2027 price comparison](https://lowob.com/research/enterprise-ai-agent-platforms-compared-2027/) puts it next to the platforms here.
 
-A small team with nobody assigned to govern agents doesn't need any of these yet. The governance features are a large part of what these platforms charge for, and they're wasted without an owner. Check every vendor's claims against [what is agent washing](https://lowob.com/research/what-is-agent-washing/) before the demo.
+If you're a small team with nobody assigned to govern agents, you don't need any of these yet. A large part of what these platforms charge for is the governance features, and without an owner that money is wasted. Before the demo, check every vendor's claims against [what is agent washing](https://lowob.com/research/what-is-agent-washing/).
 
 ## What to get in writing before you sign
 
-These terms aren't on the public pages, or are on them with a caveat.
+You won't find these terms on the public pages, or you'll find them with a caveat.
 
 | Term | What to ask for | Why |
-|---|---|---|
+| --- | --- | --- |
 | Export | Agent definitions, prompts, logs and memory in a documented format | No platform page read publishes one |
 | Data return | A fixed period after termination to retrieve data, then confirmed deletion | Not published on any page read |
 | Price changes | Notice before burn rates or list prices change | Salesforce says its prices are for information and may change; IBM calls its prices indicative |
@@ -199,9 +197,9 @@ These terms aren't on the public pages, or are on them with a caveat.
 
 For how vendors structure these deals more broadly, see the [AI agent pricing teardown](https://lowob.com/research/ai-agent-pricing-teardown-2026/).
 
-## What **lowob** would do
+## What lowob would do
 
-1. Pick one workflow with a named owner and find the system that holds its records. Shortlist the platform on that system plus one alternative.
+1. Pick one workflow with a named owner and find the system that holds its records. Then shortlist the platform on that system plus one alternative.
 2. Run a four-week pilot on each with usage alerts on, and pull actions or runtime hours per task from the logs.
 3. Price your volume in each vendor's own unit, and compare cost per finished task.
 4. Confirm in the pilot that an agent sees only what the signed-in user may see, and that every action lands in a log an admin can read.
@@ -215,11 +213,11 @@ Software for putting AI agents to work across a company's systems under company 
 
 ### What are enterprise AI agents?
 
-AI agents that act on company data and systems under company controls, such as a support agent that updates cases in a CRM or an IT agent that resets access. They differ from chat assistants in that they take actions through tools.
+They're AI agents that act on company data and systems under company controls, such as a support agent that updates cases in a CRM or an IT agent that resets access. Unlike chat assistants, they take actions through tools.
 
 ### What is an AI agent workforce platform?
 
-A marketing phrase for the same category, stressing agents that work alongside staff. Salesforce, for example, sells an Agentforce Coworker User License at $50 per user per month.
+It's a marketing phrase for the same category, stressing agents that work alongside staff. Salesforce, for example, sells an Agentforce Coworker User License at $50 per user per month.
 
 ### How much does Gemini Enterprise cost?
 
@@ -235,11 +233,11 @@ No. Agent 365 is $15 per user per month, paid yearly, and is included in Microso
 
 ### Which enterprise agent platforms publish their prices?
 
-Salesforce, Microsoft, AWS, IBM (Essentials and Standard), Anthropic for Claude Managed Agents and HubSpot publish list prices. UiPath publishes Basic only. ServiceNow and OpenAI Frontier say contact sales.
+Salesforce, Microsoft, Google, AWS, IBM (Essentials and Standard), Anthropic for Claude Managed Agents and HubSpot publish list prices. UiPath publishes Basic only. ServiceNow and OpenAI Frontier say contact sales.
 
 ### Can I use any AI model on an enterprise agent platform?
 
-Amazon Bedrock AgentCore says any model and any framework. Claude Managed Agents is purpose-built for Claude. Gemini Enterprise has third-party models in early access. Six of the ten pages read don't state model choice.
+Amazon Bedrock AgentCore says any model and any framework. Claude Managed Agents is purpose-built for Claude. Gemini Enterprise has third-party models in early access, and Google's subscriptions page limits them to Team Standard and Premium bought online. Six of the ten pages read don't state model choice.
 
 ### Can I export my agents if I switch platforms?
 
@@ -251,13 +249,11 @@ No. Several no-code builders sell to smaller teams; see the [no-code agent build
 
 ## Next move
 
-Name the one workflow you'd hand to an agent first and the system that holds its records. Then open the [enterprise agent platforms directory](https://lowob.com/synapse/stack/enterprise-agent-platforms/) and shortlist two.
+Name the one workflow you'd hand to an agent first and the system that holds its records. Then open the [enterprise agent platforms directory](https://lowob.com/synapse/stack/enterprise-agent-platforms/) and shortlist two platforms.
 
-[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batchd-bd-08)
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batchd-bd-08) · [Or book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchd-bd-08)
 
-[Or book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchd-bd-08)
-
-[Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchd-bd-08) to choose and connect the platform, or [Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchd-bd-08) for a one-hour look at the contract terms before you sign. Mapping the rest of your stack? Try the free [stack builder](https://lowob.com/synapse/stack/).
+[Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchd-bd-08) to choose and connect the platform, or [Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchd-bd-08) for an audit that covers the contract terms before you sign. It starts with a free one-hour consultation. Mapping the rest of your stack? Try the free [stack builder](https://lowob.com/synapse/stack/).
 
 Building a tool that belongs here? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review).
 
@@ -279,18 +275,31 @@ Building a tool that belongs here? [Suggest it for review](mailto:chris@lowob.co
 - [Anthropic: Claude Managed Agents (page copy dated October 4, 2026)](https://claude.com/blog/claude-managed-agents)
 - [HubSpot: Customer Agent and Prospecting Agent, pay when the task is complete](https://www.hubspot.com/company-news/hubspots-customer-agent-and-prospecting-agent-now-you-pay-when-the-task-is-complete)
 
-*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
+*Last checked December 13 and 14, 2026. Written by* ***lowob** RESEARCH**.*
+
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** RESEARCH (2026). Enterprise AI Agent Platforms: Price, Controls, Lock-In. **lowob**. Published December 13, 2026, updated December 23, 2026. [https://lowob.com/research/enterprise-ai-agent-platforms-compared/](https://lowob.com/research/enterprise-ai-agent-platforms-compared/)
+
+BibTeX
+
+```
+@online{lowob2026enterpriseaiagentplatformscompared,
+  author  = {{lowob RESEARCH}},
+  title   = {Enterprise AI Agent Platforms: Price, Controls, Lock-In},
+  year    = {2026},
+  publisher = {lowob RESEARCH},
+  url     = {https://lowob.com/research/enterprise-ai-agent-platforms-compared/}
+}
+```
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
 
 ## Changelog
 
+- December 23, 2026: Added when to look at Claude Enterprise instead, and Google's limit on which Gemini plans include third-party models.
+- December 23, 2026: Redrew the seat price chart with Google's published Gemini prices, added Google to the list of vendors that publish prices, and corrected the checked dates to December 13 and 14.
 - December 13, 2026: First published with ten platforms, prices checked December 13, 2026.
 - Dec 14, 2026: Gemini Enterprise prices updated to Google's published seat prices ($30 Enterprise, $20 Team Standard, $100 Team Premium).
-
-## Related research
-
-- [How to choose an AI agent platform](https://lowob.com/research/how-to-choose-an-ai-agent-platform/)
-- [Agentforce pricing explained](https://lowob.com/research/salesforce-agentforce-pricing/)
-- [Microsoft Copilot pricing](https://lowob.com/research/microsoft-copilot-pricing-2026/)
-- [How to track the cost of each AI agent run](https://lowob.com/research/ai-agent-cost-per-run/)
-- [Vendor exit day: could you leave your AI stack?](https://lowob.com/research/vendor-exit-day-could-you-leave-your-ai-stack/)
-- [Per-resolution vs per-seat AI support pricing](https://lowob.com/research/per-resolution-vs-per-seat-ai-support-pricing/)

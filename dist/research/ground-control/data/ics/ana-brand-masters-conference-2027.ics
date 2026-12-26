@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:ANA Brand Masters Conference 2027
 BEGIN:VEVENT
 UID:ana-brand-masters-conference-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270520
 SUMMARY:ANA Brand Masters Conference 2027
 LOCATION:Manchester Grand Hyatt San Diego\, San Diego\, CA\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .ana.net/conference/show/id/BIC-MAY27\nDetails: https://lowob.com/research
- /ground-control/events/ana-brand-masters-conference-2027/
-URL:https://lowob.com/research/ground-control/events/ana-brand-masters-con
- ference-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ ana.net/conference/show/id/BIC-MAY27\nDetails: https://lowob.com/research/
+ ground-control/events/ana-brand-masters-conference-2027/
+URL:https://lowob.com/research/ground-control/events/ana-brand-masters-conf
+ erence-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

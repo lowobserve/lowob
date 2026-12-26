@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:groundcontrol events in Barcelona\, 2027
 BEGIN:VEVENT
 UID:4yfn-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270305
 SUMMARY:4YFN 2027 (at MWC Barcelona)
 LOCATION:Fira Gran Via\, Barcelona\, Spain
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  4yfn.com/\nDetails: https://lowob.com/research/ground-control/events/4yfn-
  2027/
 URL:https://lowob.com/research/ground-control/events/4yfn-2027/
@@ -20,12 +20,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kubecon-cloudnativecon-europe-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270319
 SUMMARY:KubeCon + CloudNativeCon Europe 2027
 LOCATION:Fira Gran Via\, Barcelona\, Spain
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://even
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://even
  ts.linuxfoundation.org/kubecon-cloudnativecon-europe/\nDetails: https://lo
  wob.com/research/ground-control/events/kubecon-cloudnativecon-europe-2027/
 URL:https://lowob.com/research/ground-control/events/kubecon-cloudnativecon
@@ -35,12 +35,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:offf-barcelona-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270509
 SUMMARY:OFFF Barcelona 2027
 LOCATION:Disseny Hub Barcelona\, Barcelona\, Spain
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  offf.barcelona/\nDetails: https://lowob.com/research/ground-control/events
  /offf-barcelona-2027/
 URL:https://lowob.com/research/ground-control/events/offf-barcelona-2027/
@@ -62,12 +62,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gartner-supply-chain-symposium-xpo-emea-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270524
 DTEND;VALUE=DATE:20270527
 SUMMARY:Gartner Supply Chain Symposium/Xpo 2027 (EMEA)
 LOCATION:International Barcelona Convention Center\, Barcelona\, Spain
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  gartner.com/en/conferences/emea/supply-chain-spain\nDetails: https://lowob
  .com/research/ground-control/events/gartner-supply-chain-symposium-xpo-eme
  a-2027/
@@ -78,27 +78,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sap-sapphire-barcelona-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270604
 SUMMARY:SAP Sapphire 2027 (Barcelona)
 LOCATION:Barcelona\, Spain
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .sap.com/events.html\nDetails: https://lowob.com/research/ground-control/e
- vents/sap-sapphire-barcelona-2027/
-URL:https://lowob.com/research/ground-control/events/sap-sapphire-barcelon
- a-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ sap.com/events.html\nDetails: https://lowob.com/research/ground-control/ev
+ ents/sap-sapphire-barcelona-2027/
+URL:https://lowob.com/research/ground-control/events/sap-sapphire-barcelona
+ -2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shoptalk-europe-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270604
 SUMMARY:Shoptalk Europe 2027
 LOCATION:Fira Gran Via\, Barcelona\, Spain
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://euro
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://euro
  pe.shoptalk.com/\nDetails: https://lowob.com/research/ground-control/event
  s/shoptalk-europe-2027/
 URL:https://lowob.com/research/ground-control/events/shoptalk-europe-2027/
@@ -107,12 +107,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gartner-it-symposium-xpo-barcelona-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271108
 DTEND;VALUE=DATE:20271112
 SUMMARY:Gartner IT Symposium/Xpo 2027 (Barcelona)
 LOCATION:International Barcelona Convention Center\, Barcelona\, Spain
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  gartner.com/en/conferences/emea/symposium-spain\nDetails: https://lowob.co
  m/research/ground-control/events/gartner-it-symposium-xpo-barcelona-2027/
 URL:https://lowob.com/research/ground-control/events/gartner-it-symposium-x

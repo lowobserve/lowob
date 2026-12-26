@@ -6,13 +6,13 @@ METHOD:PUBLISH
 X-WR-CALNAME:WebX 2027
 BEGIN:VEVENT
 UID:webx-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270827
 SUMMARY:WebX 2027
 LOCATION:Tokyo Big Sight (Tokyo International Exhibition Center)\, Tokyo\, 
  Japan
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://2027
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://2027
  .webx-asia.com/\nDetails: https://lowob.com/research/ground-control/events
  /webx-2027/
 URL:https://lowob.com/research/ground-control/events/webx-2027/

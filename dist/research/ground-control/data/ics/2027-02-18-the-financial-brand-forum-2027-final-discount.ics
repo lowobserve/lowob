@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-02-18-the-financial-brand-forum-2027-final-discount@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:The Financial Brand Forum 2027: team rate ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-18-the-fin
+ ancial-brand-forum-2027-final-discount
+DESCRIPTION:Bank and credit union teams of three or more pay USD 1\,990 eac
+ h through February 18\, 2027. The full price is USD 2\,995.
+END:VEVENT
+END:VCALENDAR

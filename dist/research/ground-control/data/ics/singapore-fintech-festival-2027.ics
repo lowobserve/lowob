@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:Singapore FinTech Festival 2027
 BEGIN:VEVENT
 UID:singapore-fintech-festival-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271110
 DTEND;VALUE=DATE:20271113
 SUMMARY:Singapore FinTech Festival 2027
 LOCATION:Singapore EXPO\, Singapore
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .fintechfestival.sg/\nDetails: https://lowob.com/research/ground-control/e
- vents/singapore-fintech-festival-2027/
-URL:https://lowob.com/research/ground-control/events/singapore-fintech-fes
- tival-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ fintechfestival.sg/\nDetails: https://lowob.com/research/ground-control/ev
+ ents/singapore-fintech-festival-2027/
+URL:https://lowob.com/research/ground-control/events/singapore-fintech-fest
+ ival-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

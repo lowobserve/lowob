@@ -6,30 +6,30 @@ METHOD:PUBLISH
 X-WR-CALNAME:groundcontrol: Consensus 2027
 BEGIN:VEVENT
 UID:consensus-hong-kong-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270204
 SUMMARY:Consensus Hong Kong 2027
-LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
- g SAR\, China
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://con
- sensus-hongkong.coindesk.com/\nDetails: https://lowob.com/research/ground-
- control/events/consensus-hong-kong-2027/
-URL:https://lowob.com/research/ground-control/events/consensus-hong-kong-2
- 027/
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kong
+  SAR\, China
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://cons
+ ensus-hongkong.coindesk.com/\nDetails: https://lowob.com/research/ground-c
+ ontrol/events/consensus-hong-kong-2027/
+URL:https://lowob.com/research/ground-control/events/consensus-hong-kong-20
+ 27/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:consensus-miami-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270507
 SUMMARY:Consensus Miami 2027
 LOCATION:Miami Beach Convention Center\, Miami Beach\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://con
- sensus.coindesk.com/\nDetails: https://lowob.com/research/ground-control/e
- vents/consensus-miami-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://cons
+ ensus.coindesk.com/\nDetails: https://lowob.com/research/ground-control/ev
+ ents/consensus-miami-2027/
 URL:https://lowob.com/research/ground-control/events/consensus-miami-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

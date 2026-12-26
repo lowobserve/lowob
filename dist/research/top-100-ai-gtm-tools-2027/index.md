@@ -4,25 +4,21 @@ Source: https://lowob.com/research/top-100-ai-gtm-tools-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-14
+Updated: 2026-12-24
 Function: Growth
 
 > Summary: 100 AI tools for sales, marketing and CS teams in 2027, by job, with prices checked December 13, 2026, owners after 2026 deals and picks by team size.
 
-<section id="answer">
+**A good place to start is the AI agents inside the CRM you already have, whether that's Agentforce, HubSpot or Copilot Studio. Then add one data tool such as Clay or Apollo, one call recorder, one support agent priced per outcome and one general assistant such as Claude or ChatGPT. Five or six of the 100 below cover most go-to-market (GTM) teams, meaning sales, marketing, customer success and RevOps, the people who run the systems behind the other three. As of December 13, 2026, Fin charges $0.99 per outcome, HubSpot $0.50 per resolved conversation and Zendesk $1.50 per committed resolution.**
 
-**The AI tools a GTM team (sales, marketing, customer success and RevOps) needs in 2027 start with its CRM's own agents (Agentforce, HubSpot or Copilot Studio), then add one data tool such as Clay or Apollo, one call recorder, one support agent priced per outcome and one general assistant. Five or six of the 100 below cover most teams. As of December 13, 2026, Fin charges $0.99 per outcome, HubSpot $0.50 per resolved conversation and Zendesk $1.50 per committed resolution.**
-
-</section>
-
-**IN SHORT:** The 100 tools sit in 11 groups, from CRM to billing. Each group opens with what the tools do, what changed in 2026, three tests for telling a good one from a bad one, a comparison table and picks for four situations: under 20 people, a Salesforce shop, a regulated business and open source only. Each entry has its job, a dated key figure, when to choose it, when to skip it and when it was last checked. Every entry now carries a source; 74 were rechecked on December 13, 2026. Two shifts drive 2027 budgets: AI billed in credits or outcomes, and consolidation, with Salesforce alone completing Fin and m3ter and agreeing to buy Braze in 2026.
+**IN SHORT:** The 100 tools are split into 11 groups, from CRM to partner programs, and each group gives you three tests for telling a good tool from a bad one, a comparison table, and picks for teams under 20 people, Salesforce shops, regulated businesses and anyone who wants open source only. Every entry covers the job, a dated price or key figure, and when to choose it or skip it. Two things are driving 2027 budgets. More AI is billed in credits or outcomes, and vendors keep getting bought, with nine of the 100 changing owner in 2026 and three of those (Momentum, m3ter and Fin) going to Salesforce.
 
 ## Key facts
 
 | Fact | As of | Source |
-|---|---|---|
+| --- | --- | --- |
 | Salesforce completed its acquisition of Fin (formerly Intercom); Fin reports a 76% average resolution rate across 30,000+ customer companies | September 10, 2026 | [Salesforce](https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/) |
-| Fin charges $0.99 per outcome for a resolution, handoff, disqualification or self-serve routing, and $9.99 per qualification | December 13, 2026 | [Intercom help](https://intercom.com/help/en/articles/8205718-fin-ai-agent-resolutions) |
+| Fin charges $0.99 per outcome for a resolution or a procedure handoff | December 23, 2026 | [Intercom help](https://intercom.com/help/en/articles/8205718-fin-ai-agent-resolutions) |
 | HubSpot's Customer Agent costs $0.50 per resolved conversation, down from $1.00 | April 14, 2026 | [HubSpot](https://www.hubspot.com/company-news/hubspots-customer-agent-and-prospecting-agent-now-you-pay-when-the-task-is-complete) |
 | Salesforce agreed to buy Braze for $5.66B in enterprise value, pending approvals | October 20, 2026 | [Salesforce](https://salesforce.com/news/press-releases/2026/10/20/salesforce-signs-definitive-agreement-to-acquire-braze) |
 | Agentforce Flex Credits cost $500 per 100,000; a conversation costs $2 | December 13, 2026 | [Salesforce](https://www.salesforce.com/agentforce/pricing/) |
@@ -32,158 +28,167 @@ Function: Growth
 
 ## What changed in 2026?
 
-Nine of the 100 changed owner or name on a dated announcement in 2026, two more have deals announced with no close confirmed, and none shut down. Prices moved in both directions: some vendors published plans for the first time while others pulled theirs.
+Eleven of the 100 changed owner or name on a dated announcement in 2026, two more have deals announced with no close confirmed, and none shut down. Prices moved in both directions too, with some vendors publishing plans for the first time while others pulled theirs.
 
 **The year in numbers, for the tools on this list:**
 
-- Changed owner (7): Stripe completed Metronome on January 14; Apollo acquired Pocus on March 19; Adobe completed Semrush on April 28; Sitecore acquired Scrunch on June 3; Salesforce completed m3ter and Adyen completed Orb, both on July 1; Salesforce completed Fin on September 10.
+- Changed owner (9): Stripe completed Metronome on January 14; Salesforce completed [Momentum](https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-momentum/) on March 2; AppDirect acquired [PartnerStack](https://partnerstack.com/articles/partnerstack-is-joining-appdirect) on April 14; Adobe completed Semrush on April 28; Sitecore acquired Scrunch on June 3; Salesforce completed m3ter and Adyen completed Orb, both on July 1; Zoom closed its purchase of [Common Room](https://www.zoom.com/en/blog/zoom-to-acquire-common-room/) in July; Salesforce completed Fin on September 10.
 - Deal announced or reported, close not confirmed (2): Warmly agreed to be acquired by HubSpot (announced June 30, per [Warmly](https://www.warmly.ai/p/blog/warmly-is-joining-hubspot)); Ada and Dialpad (merger announced November 4, per CMSWire). Off the list, Salesforce agreed to buy Braze on October 20.
 - Renamed (3 with a dated announcement): People.ai became Backstory (April 21), Intercom the company became Fin (May 12) and Totango became Odie (September).
-- Repriced (6): Fin moved from resolutions to outcomes (March 12); HubSpot halved its Customer Agent price (April 14); Zendesk introduced resolution tiers, counting only LLM-verified resolutions against the allowance (May 18); Profound retired its self-serve plans (September); Gainsight moved CS to pricing by ARR and customers managed (October 19); Zendesk announced an Outcome AI Platform (November 10, reported).
+- Repriced (6 changes at 5 vendors): Fin moved from resolutions to outcomes (March 12); HubSpot halved its Customer Agent price (April 14); Zendesk introduced resolution tiers, counting only LLM-verified resolutions (ones an AI model has checked) against the allowance (May 18); Profound retired its self-serve plans (September); Gainsight said it will price Gainsight CS by annual recurring revenue (ARR) and customers managed, with no start date given (October 19); Zendesk announced an Outcome AI Platform (November 10, reported).
 - Pricing pages that changed by December 14: ZoomInfo published a floor for the first time (Teams from $3K a year, December 2); Relevance AI dropped its self-serve tiers; Regie.ai added a free plan and self-serve tiers; 11x, UserGems and Common Room now show prices.
 - Shut down: none of the 100.
 
-Dates to put in the 2027 calendar: Microsoft's $18 Copilot Business promotion ends December 31, 2026; Zapier starts charging a task per MCP call on January 5, 2027; Google's 50% Workspace discount for new customers ends February 10, 2027.
+Dates to put in the 2027 calendar: Microsoft's $18 Copilot Business promotion ends December 31, 2026; Zapier starts charging a task per MCP call on January 5, 2027; from February 1, outside AI agents have to go through [Google's own MCP servers or command-line tool](https://lowob.com/research/google-workspace-mcp-rule-feb-2027/) to reach Workspace data; and Google's Workspace discount of up to 50% for new customers ends February 9, 2027.
 
 ## How many of these tools publish a price?
 
-Fewer than you'd hope. Of the 59 vendor pages read on December 13, 16 showed no dollar figure: four in content and assistants, three in support, and two each in data, AI SDRs and conversation intelligence. Voice and billing tools were the most open, with a price on all six pages read in those two groups. Apollo, counted among the 16, lists dollar prices on its page as of December 14, 2026, which takes the count to 15.
+About three in four. Of the 59 vendor pages read on December 13 and 14, 44 showed a dollar price and 15 didn't: four in content and assistants, three in support, two each in AI SDRs and conversation intelligence, and one each in CRM, data, SEO and RevOps. Voice and billing tools were the most open, with a price on all six pages read.
 
 ![15 of 59 vendor pages showed no dollar price once Apollo is counted as priced. Stacked bar chart by list category: CRM 7 with a price and 1 without, data 7 and 1, AI SDRs 3 and 2, conversation 4 and 2, content 5 and 4, SEO 3 and 1, support 4 and 3, voice 3 and 0, billing 3 and 0, RevOps 5 and 1](https://lowob.com/assets/research/batch-e/top-100-ai-gtm-tools-2027-1.svg)
 
-*Chart: **lowob** RESEARCH. Source: vendor pricing pages read December 13, 2026; **lowob** count of this list*. Correction: Apollo lists prices on its own page as of December 14, 2026, so the count is 15 of 59, and the prospecting and data row is 7 with a price and 1 without. The chart image still shows the December 13 count. [Link to this chart](#figure-1)
+*Chart:* ***lowob*** *RESEARCH. Source: vendor pricing pages read December 13, 2026;* ***lowob*** *count of this list*. Updated December 24, 2026: 15 of 59 showed no price, after Apollo listed prices again.
 
-A missing price is a finding. It usually means an annual contract, a sales call before any number, and a quote that depends on your volume. Budget a pilot for those vendors and ask for the rate card in writing.
+A missing price tells you something. It often means an annual contract, a sales call before you see any number, and a quote that depends on your volume, so budget a pilot for those vendors and ask for the rate card in writing.
+
+## What would five of these tools cost a 10-person team?
+
+About $945 a month, or $11,340 a year, at the list prices on this page. That buys Folk as the CRM (10 × $24 = $240), Clay Launch for data ($167, unlimited seats), Granola Business for call notes (10 × $14 = $140), Claude Team (10 × $20 = $200) and Fin handling 200 support outcomes (200 × $0.99 = $198). Folk, Clay and Claude are on their annual-billing rates.
+
+The seats come to $580 and only move when you hire, so the line to watch is support. Fin passes all the seats put together at about 590 outcomes a month, and at 1,000 outcomes it's $990 and the whole stack is $1,737. If you already pay for HubSpot, price its agent first, because 1,000 resolved conversations would be $500 there.
+
+It also shows what one big contract does to a small team. 11x starts at $36,000 a year, which is $3,000 a month, so adding it would take the $945 stack to $3,945. At this size it makes more sense to test a couple of hundred contacts on a tool that charges per lead, and only sign for a year if the meetings are real.
 
 ## How the list was chosen and checked
 
-A tool made the list if a revenue team (sales, marketing, customer success or RevOps) would reasonably shortlist it in 2027 and could buy or download it today.
+A tool made the list if a revenue team (sales, marketing, customer success or RevOps) would reasonably shortlist it in 2027 and could go and buy or download it today.
 
-- Evidence: each entry needs a published price, a 2026 deal or funding round, or vendor documentation that can be pointed to. Every one of the 100 has a dated source.
-- Checking: 75 entries were rechecked on December 13, 2026 against the vendor's own pricing page or a primary release. The other 25 keep the source from the November 30 check and say so. Each key figure carries a tag: CONFIRMED (primary source read), REPORTED (named press), THIRD-PARTY (another company's data, often a rival's) or NOT PUBLISHED.
+- Evidence: each entry needs a published price, a deal or funding round, or vendor documentation that can be pointed to. Every one of the 100 has a dated source.
+- Checking: 76 entries were rechecked on December 13 or 14, 2026 against the vendor's own pricing page or a primary release. The other 24 keep the source from the November 30 check and say so, though a few now carry a price read since then, with its own date. Each key figure carries a tag: CONFIRMED (primary source read), REPORTED (named press), THIRD-PARTY (another company's data, often a rival's) or NOT PUBLISHED.
 - Range: free tools and open source sit next to enterprise suites, because a 10-person team and a 1,000-person team need different answers.
 - Excluded: tools that shut down, agencies, model labs and AI infrastructure, which live in the [Top 100 AI companies](https://lowob.com/research/top-100-ai-companies-2027/) and [agent infrastructure](https://lowob.com/research/top-100-ai-agent-infrastructure-2027/) lists.
 - Order: grouped by job and numbered for reference. Not a ranking.
+- Owner: "Independent" means this check found no other company that has bought it. The company can still be publicly traded or owned by investors.
 
-Prices are list prices, checked December 13, 2026 unless the entry says otherwise. Nobody paid to be included, and inclusion is not an endorsement. Companies **lowob** advises are not listed.
+Prices are list prices, checked December 13, 2026 unless the entry says otherwise. Nobody paid to be included, being on the list isn't an endorsement, and companies **lowob** advises aren't listed.
 
 ## All 100 tools at a glance
 
-Select a column heading to sort. Each name links to its entry. The full dataset, with the "choose it if" and "skip it if" lines, is in the [CSV](https://lowob.com/data/top100/top-100-ai-gtm-tools-2027.csv).
+You can sort the table by selecting a column heading, and each name takes you to its entry. If you want the full dataset, including the "choose it if" and "skip it if" lines, it's in the [CSV](https://lowob.com/data/top100/top-100-ai-gtm-tools-2027.csv).
 
 | # | Tool | Category | Price or key figure | Owner after 2026 deals | Open source | Last checked | Source tag |
-|---|---|---|---|---|---|---|---|
-| 1 | [Salesforce Agentforce](#tool-1) | CRM and AI CRM | $0.005 a credit; $2 a conversation | Salesforce | No | Dec 13, 2026 | CONFIRMED |
-| 2 | [HubSpot (Agent Hub, formerly Breeze agents)](#tool-2) | CRM and AI CRM | $0.50 a resolution; free CRM | HubSpot | No | Dec 13, 2026 | CONFIRMED |
-| 3 | [Microsoft Copilot Studio](#tool-3) | CRM and AI CRM | $200 per 25,000 credits | Microsoft | No | Dec 13, 2026 | CONFIRMED |
-| 4 | [Microsoft 365 Copilot Business](#tool-4) | CRM and AI CRM | $21 a user (annual) | Microsoft | No | Dec 13, 2026 | CONFIRMED |
-| 5 | [Attio](#tool-5) | CRM and AI CRM | Free to 3 seats; Pro $125 | Independent | No | Dec 13, 2026 | CONFIRMED |
-| 6 | [Folk](#tool-6) | CRM and AI CRM | $24 a user (yearly) | Independent | No | Dec 13, 2026 | CONFIRMED |
-| 7 | [Pipedrive](#tool-7) | CRM and AI CRM | $14 to $79 a seat | Independent | No | Dec 13, 2026 | CONFIRMED |
-| 8 | [Zoho CRM](#tool-8) | CRM and AI CRM | Free to 3 users | Independent (Zoho) | No | Dec 13, 2026 | CONFIRMED |
-| 9 | [Clay](#tool-9) | Prospecting, data and signals | Launch $167 a month | Independent | No | Dec 13, 2026 | CONFIRMED (price); REPORTED (round) |
-| 10 | [Apollo.io](#tool-10) | Prospecting, data and signals | Free plan; from $49 a seat, annual | Independent | No | Dec 14, 2026 | CONFIRMED |
-| 11 | [ZoomInfo](#tool-11) | Prospecting, data and signals | From $3K a year, unlimited users | Independent | No | Dec 14, 2026 | CONFIRMED |
-| 12 | [Cognism](#tool-12) | Prospecting, data and signals | Quote only, 5-seat tiers | Independent | No | Dec 13, 2026 | CONFIRMED |
-| 13 | [Lusha](#tool-13) | Prospecting, data and signals | Free 40 credits; $49.90 | Independent | No | Dec 13, 2026 | CONFIRMED |
-| 14 | [Common Room](#tool-14) | Prospecting, data and signals | $30,000 a year | Independent | No | Dec 13, 2026 | CONFIRMED |
-| 15 | [UserGems](#tool-15) | Prospecting, data and signals | $40,000 a year | Independent | No | Dec 13, 2026 | CONFIRMED |
-| 16 | [Warmly](#tool-16) | Prospecting, data and signals | From $10,000 a year | HubSpot (agreement announced June 30, 2026; close not confirmed) | No | Dec 13, 2026 | CONFIRMED (price, agreement) |
-| 17 | [RB2B](#tool-17) | Prospecting, data and signals | Free; Pro from $149 | Independent | No | Dec 13, 2026 | CONFIRMED |
-| 18 | [11x](#tool-18) | AI SDRs and sales agents | From $36,000 a year | Independent | No | Dec 13, 2026 | CONFIRMED |
-| 19 | [Artisan](#tool-19) | AI SDRs and sales agents | Talk to sales | Independent | No | Dec 13, 2026 | NOT PUBLISHED (price) |
-| 20 | [AiSDR](#tool-20) | AI SDRs and sales agents | $1.50 a prospect | Independent | No | Dec 13, 2026 | CONFIRMED |
-| 21 | [Regie.ai](#tool-21) | AI SDRs and sales agents | Free; Pro $49 | Independent | No | Dec 13, 2026 | CONFIRMED |
-| 22 | [Unify](#tool-22) | AI SDRs and sales agents | $1,740 a month (rival's guide) | Independent | No | Nov 30, 2026 | THIRD-PARTY |
-| 23 | [Nooks](#tool-23) | AI SDRs and sales agents | $43M Series B (2024) | Independent | No | Nov 30, 2026 | THIRD-PARTY |
-| 24 | [Landbase](#tool-24) | AI SDRs and sales agents | $42.5M+ raised | Independent | No | Nov 30, 2026 | THIRD-PARTY |
-| 25 | [Relevance AI](#tool-25) | AI SDRs and sales agents | Enterprise only | Independent | No | Dec 13, 2026 | NOT PUBLISHED (price) |
-| 26 | [Lindy](#tool-26) | AI SDRs and sales agents | $29.99 a user | Independent | No | Nov 30, 2026 | CONFIRMED (Nov 30) |
-| 27 | [Actively AI](#tool-27) | AI SDRs and sales agents | $22.5M raised (2025) | Independent | No | Nov 30, 2026 | REPORTED |
-| 28 | [Gong](#tool-28) | Conversation and revenue intelligence | Quote plus platform fee | Independent | No | Dec 13, 2026 | CONFIRMED (model); NOT PUBLISHED (price) |
-| 29 | [Clari and Salesloft](#tool-29) | Conversation and revenue intelligence | Merged Dec 3, 2025 | Clari and Salesloft (merged) | No | Nov 30, 2026 | CONFIRMED (Nov 30) |
-| 30 | [Outreach](#tool-30) | Conversation and revenue intelligence | AI ARR +545% (vendor) | Independent | No | Dec 13, 2026 | CONFIRMED (vendor claim) |
-| 31 | [Avoma](#tool-31) | Conversation and revenue intelligence | $19 to $29 a recorder | Independent | No | Dec 13, 2026 | CONFIRMED |
-| 32 | [Attention](#tool-32) | Conversation and revenue intelligence | No published price | Independent | No | Dec 13, 2026 | CONFIRMED (site); NOT PUBLISHED (price) |
-| 33 | [Backstory (formerly People.ai)](#tool-33) | Conversation and revenue intelligence | Renamed Apr 21, 2026 | Independent | No | Dec 13, 2026 | REPORTED |
-| 34 | [Momentum](#tool-34) | Conversation and revenue intelligence | $69 a user (annual) | Independent | No | Dec 13, 2026 | CONFIRMED |
-| 35 | [Fireflies](#tool-35) | Conversation and revenue intelligence | $10 to $19 a seat (annual) | Independent | No | Dec 13, 2026 | CONFIRMED |
-| 36 | [Granola](#tool-36) | Conversation and revenue intelligence | Free; Business $14 | Independent | No | Dec 13, 2026 | CONFIRMED |
-| 37 | [Claude (Anthropic)](#tool-37) | Content, creative and assistants | Team $25 a seat | Anthropic | No | Dec 13, 2026 | CONFIRMED |
-| 38 | [ChatGPT (OpenAI)](#tool-38) | Content, creative and assistants | Business $25 (reported) | OpenAI | No | Dec 13, 2026 | REPORTED |
-| 39 | [Gemini for Google Workspace](#tool-39) | Content, creative and assistants | $7 to $22 a user | Google | No | Dec 13, 2026 | CONFIRMED (as of Oct 27, 2026) |
-| 40 | [Glean](#tool-40) | Content, creative and assistants | No seat price | Independent | No | Dec 13, 2026 | NOT PUBLISHED (price); CONFIRMED (valuation, Nov 30) |
-| 41 | [Perplexity](#tool-41) | Content, creative and assistants | $21B valuation (third-party) | Independent | No | Nov 30, 2026 | THIRD-PARTY |
-| 42 | [Jasper](#tool-42) | Content, creative and assistants | Pro $69 a seat | Independent | No | Dec 13, 2026 | CONFIRMED |
-| 43 | [Writer](#tool-43) | Content, creative and assistants | No published price | Independent | No | Dec 13, 2026 | CONFIRMED (page); NOT PUBLISHED (price) |
-| 44 | [Copy.ai (Fullcast)](#tool-44) | Content, creative and assistants | Acquired by Fullcast | Fullcast | No | Dec 13, 2026 | CONFIRMED (acquirer); REPORTED (date) |
-| 45 | [Canva](#tool-45) | Content, creative and assistants | Pro $18; Business $25 | Independent | No | Dec 13, 2026 | CONFIRMED |
-| 46 | [Adobe (Firefly, LLM Optimizer, Semrush)](#tool-46) | Content, creative and assistants | Semrush closed Apr 28 | Adobe | No | Nov 30, 2026 | CONFIRMED (Nov 30) |
-| 47 | [Higgsfield AI](#tool-47) | Content, creative and assistants | $5.4B valuation (TNW) | Independent | No | Dec 13, 2026 | REPORTED |
-| 48 | [Typeface](#tool-48) | Content, creative and assistants | No published price | Independent | No | Dec 13, 2026 | CONFIRMED (site) |
-| 49 | [Lovable](#tool-49) | Content, creative and assistants | Pro $25 a month | Independent | No | Dec 13, 2026 | CONFIRMED |
-| 50 | [Profound](#tool-50) | SEO and AI-search visibility | Enterprise only | Independent | No | Dec 13, 2026 | CONFIRMED (plans); THIRD-PARTY (round) |
-| 51 | [Semrush (Adobe)](#tool-51) | SEO and AI-search visibility | Adobe since Apr 28 | Adobe | No | Nov 30, 2026 | CONFIRMED (Nov 30) |
-| 52 | [Peec AI](#tool-52) | SEO and AI-search visibility | Starter $95 a month | Independent | No | Dec 13, 2026 | CONFIRMED |
-| 53 | [Scrunch (Sitecore)](#tool-53) | SEO and AI-search visibility | Core from $250 | Sitecore | No | Dec 13, 2026 | CONFIRMED (site, deal); REPORTED (value) |
-| 54 | [Bluefish](#tool-54) | SEO and AI-search visibility | $68M raised | Independent | No | Nov 30, 2026 | THIRD-PARTY |
-| 55 | [AirOps](#tool-55) | SEO and AI-search visibility | $225M valuation (2025) | Independent | No | Nov 30, 2026 | THIRD-PARTY |
-| 56 | [Brandlight](#tool-56) | SEO and AI-search visibility | $36M raised | Independent | No | Nov 30, 2026 | THIRD-PARTY |
-| 57 | [Evertune](#tool-57) | SEO and AI-search visibility | $15M Series A (2025) | Independent | No | Nov 30, 2026 | THIRD-PARTY |
-| 58 | [Searchable](#tool-58) | SEO and AI-search visibility | $85M valuation | Independent | No | Nov 30, 2026 | THIRD-PARTY |
-| 59 | [Ahrefs](#tool-59) | SEO and AI-search visibility | Lite $129 a month | Independent | No | Dec 13, 2026 | CONFIRMED |
-| 60 | [ChatGPT Ads Manager](#tool-60) | Ads and measurement | $50,000 minimum (reported) | OpenAI | No | Nov 30, 2026 | REPORTED |
-| 61 | [Google AI Max for Search](#tool-61) | Ads and measurement | DSA upgrades from Sep 2026 | Google | No | Nov 30, 2026 | REPORTED |
-| 62 | [Google ads in AI Overviews and AI Mode](#tool-62) | Ads and measurement | 12 markets | Google | No | Nov 30, 2026 | CONFIRMED (markets, Nov 30); THIRD-PARTY (share) |
-| 63 | [Meta Advantage+](#tool-63) | Ads and measurement | Legacy API creation blocked May 19 | Meta | No | Dec 13, 2026 | CONFIRMED (as of Oct 27, 2026) |
-| 64 | [Google Meridian](#tool-64) | Ads and measurement | Free; 1M+ downloads | Google | Yes | Nov 30, 2026 | CONFIRMED (Nov 30) |
-| 65 | [Meta Robyn](#tool-65) | Ads and measurement | Free (MIT) | Meta | Yes | Dec 13, 2026 | CONFIRMED (as of Oct 30, 2026) |
-| 66 | [PyMC-Marketing](#tool-66) | Ads and measurement | Free (Apache-2.0) | PyMC Labs (open source) | Yes | Dec 13, 2026 | CONFIRMED (as of Nov 5, 2026) |
-| 67 | [Haus](#tool-67) | Ads and measurement | 60% trust incrementality (survey) | Independent | No | Nov 30, 2026 | REPORTED |
-| 68 | [Recast](#tool-68) | Ads and measurement | GeoLift from $100 a month | Independent | No | Dec 13, 2026 | CONFIRMED |
-| 69 | [Smartly](#tool-69) | Ads and measurement | No published price | Independent | No | Dec 13, 2026 | CONFIRMED (vendor claim) |
-| 70 | [Fin (Salesforce)](#tool-70) | Support and customer success agents | $0.99 an outcome | Salesforce | No | Dec 13, 2026 | CONFIRMED |
-| 71 | [Sierra](#tool-71) | Support and customer success agents | $400M+ ARR (third-party) | Independent | No | Nov 30, 2026 | THIRD-PARTY |
-| 72 | [Decagon](#tool-72) | Support and customer success agents | $4.5B valuation | Independent | No | Dec 13, 2026 | REPORTED (valuation); THIRD-PARTY (Vendr) |
-| 73 | [Zendesk AI agents](#tool-73) | Support and customer success agents | $1.50 to $2.00 a resolution | Independent | No | Dec 13, 2026 | CONFIRMED (rates); REPORTED (platform launch) |
-| 74 | [Ada](#tool-74) | Support and customer success agents | Dialpad merger announced | Merging with Dialpad (announced) | No | Dec 13, 2026 | REPORTED |
-| 75 | [Gorgias](#tool-75) | Support and customer success agents | Per resolution, rate unlisted | Independent | No | Dec 13, 2026 | CONFIRMED (model); NOT PUBLISHED (rate) |
-| 76 | [Freshworks Freddy AI](#tool-76) | Support and customer success agents | $49 per 100 extra sessions | Independent | No | Dec 13, 2026 | CONFIRMED |
-| 77 | [Gainsight](#tool-77) | Support and customer success agents | Priced by ARR since Oct 19 | Independent | No | Nov 30, 2026 | CONFIRMED (Nov 30) |
-| 78 | [Odie (formerly Totango)](#tool-78) | Support and customer success agents | From $500 a month | Independent | No | Dec 13, 2026 | CONFIRMED |
-| 79 | [ChurnZero](#tool-79) | Support and customer success agents | $44,213 median (Vendr) | Independent | No | Nov 30, 2026 | THIRD-PARTY |
-| 80 | [Vitally](#tool-80) | Support and customer success agents | No public price | Independent | No | Nov 30, 2026 | CONFIRMED (Nov 30) |
-| 81 | [ElevenLabs (ElevenAgents)](#tool-81) | Voice agents | $6 to $990 a month | Independent | No | Dec 13, 2026 | CONFIRMED |
-| 82 | [Vapi](#tool-82) | Voice agents | $0.05 a minute plus providers | Independent | No | Dec 13, 2026 | CONFIRMED |
-| 83 | [Retell AI](#tool-83) | Voice agents | About $0.07 to $0.12 a minute | Independent | No | Dec 14, 2026 | CONFIRMED |
-| 84 | [Stripe Billing and Metronome](#tool-84) | Pricing and billing | 0.7% of volume | Stripe | No | Dec 13, 2026 | CONFIRMED |
-| 85 | [Orb (Adyen)](#tool-85) | Pricing and billing | Adyen since Jul 1 | Adyen | No | Dec 13, 2026 | CONFIRMED (close); REPORTED (price) |
-| 86 | [m3ter (Salesforce)](#tool-86) | Pricing and billing | Salesforce since Jul 1 | Salesforce | No | Dec 13, 2026 | CONFIRMED |
-| 87 | [Chargebee](#tool-87) | Pricing and billing | Gartner MQ Leader (2026) | Independent | No | Dec 13, 2026 | REPORTED |
-| 88 | [Zuora](#tool-88) | Pricing and billing | Private since Feb 2025 | Silver Lake and GIC | No | Dec 13, 2026 | REPORTED |
-| 89 | [Maxio](#tool-89) | Pricing and billing | Price not listed here | Independent | No | Dec 13, 2026 | REPORTED (listing only) |
-| 90 | [Lago](#tool-90) | Pricing and billing | Free self-host; 0.7% | Independent | Yes | Dec 13, 2026 | CONFIRMED |
-| 91 | [Paddle](#tool-91) | Pricing and billing | 5% + 50 cents | Independent | No | Dec 13, 2026 | CONFIRMED |
-| 92 | [PartnerStack](#tool-92) | RevOps, partners and workflow | $19,616 median (Vendr) | Independent | No | Dec 13, 2026 | NOT PUBLISHED (price); REPORTED (Vendr) |
-| 93 | [impact.com](#tool-93) | RevOps, partners and workflow | $30 a month + 2.5% | Independent | No | Dec 13, 2026 | CONFIRMED |
-| 94 | [Crossbeam](#tool-94) | RevOps, partners and workflow | Free; $4,800 a year | Independent | No | Dec 13, 2026 | CONFIRMED |
-| 95 | [Zapier](#tool-95) | RevOps, partners and workflow | From $19.99 a month | Independent | No | Dec 13, 2026 | CONFIRMED |
-| 96 | [n8n](#tool-96) | RevOps, partners and workflow | EUR 20 a month; free self-host | Independent | Self-host | Dec 13, 2026 | CONFIRMED |
-| 97 | [Google Workspace MCP servers](#tool-97) | RevOps, partners and workflow | 9 GA servers | Google | No | Dec 13, 2026 | CONFIRMED |
-| 98 | [Notion MCP](#tool-98) | RevOps, partners and workflow | Streamable HTTP endpoint | Notion | No | Dec 13, 2026 | CONFIRMED (as of Oct 28, 2026) |
-| 99 | [Google Analytics 4 (AI Assistant channel)](#tool-99) | RevOps, partners and workflow | Free; channel since May 13 | Google | No | Nov 30, 2026 | CONFIRMED (Nov 30) |
-| 100 | [Bing Webmaster Tools (AI Performance)](#tool-100) | RevOps, partners and workflow | Free | Microsoft | No | Dec 13, 2026 | CONFIRMED (free, Dec 13); CONFIRMED (report dates, Nov 30) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | Salesforce Agentforce | CRM and AI CRM | $0.005 a credit; $2 a conversation | Salesforce | No | Dec 13, 2026 | CONFIRMED |
+| 2 | HubSpot (Agent Hub, formerly Breeze agents) | CRM and AI CRM | $0.50 a resolution; free CRM | HubSpot | No | Dec 13, 2026 | CONFIRMED |
+| 3 | Microsoft Copilot Studio | CRM and AI CRM | $200 per 25,000 credits | Microsoft | No | Dec 13, 2026 | CONFIRMED |
+| 4 | Microsoft 365 Copilot Business | CRM and AI CRM | $21 a user (annual) | Microsoft | No | Dec 13, 2026 | CONFIRMED |
+| 5 | Attio | CRM and AI CRM | Free to 3 seats; Pro $125 | Independent | No | Dec 13, 2026 | CONFIRMED |
+| 6 | Folk | CRM and AI CRM | $24 a user (yearly) | Independent | No | Dec 13, 2026 | CONFIRMED |
+| 7 | Pipedrive | CRM and AI CRM | $14 to $79 a seat | Independent | No | Dec 13, 2026 | CONFIRMED |
+| 8 | Zoho CRM | CRM and AI CRM | Free to 3 users | Independent (Zoho) | No | Dec 13, 2026 | CONFIRMED |
+| 9 | Clay | Prospecting, data and signals | Launch $185 a month ($167 annual) | Independent | No | Dec 13, 2026 | CONFIRMED (price); REPORTED (round) |
+| 10 | Apollo.io | Prospecting, data and signals | Free plan; from $49 a seat, annual | Independent | No | Dec 14, 2026 | CONFIRMED |
+| 11 | ZoomInfo | Prospecting, data and signals | From $3K a year, unlimited users | Independent | No | Dec 14, 2026 | CONFIRMED |
+| 12 | Cognism | Prospecting, data and signals | Quote only, 5-seat tiers | Independent | No | Dec 13, 2026 | CONFIRMED |
+| 13 | Lusha | Prospecting, data and signals | Free 40 credits; $49.90 | Independent | No | Dec 13, 2026 | CONFIRMED |
+| 14 | Common Room | Prospecting, data and signals | $30,000 a year | Zoom | No | Dec 13, 2026 | CONFIRMED |
+| 15 | UserGems | Prospecting, data and signals | $40,000 a year | Independent | No | Dec 13, 2026 | CONFIRMED |
+| 16 | Warmly | Prospecting, data and signals | From $10,000 a year | HubSpot (agreement announced June 30, 2026; close not confirmed) | No | Dec 13, 2026 | CONFIRMED (price, agreement) |
+| 17 | RB2B | Prospecting, data and signals | Free; Starter $79; Pro from $149 | Independent | No | Dec 23, 2026 | CONFIRMED |
+| 18 | 11x | AI SDRs and sales agents | From $36,000 a year | Independent | No | Dec 13, 2026 | CONFIRMED |
+| 19 | Artisan | AI SDRs and sales agents | Talk to sales | Independent | No | Dec 13, 2026 | NOT PUBLISHED (price) |
+| 20 | AiSDR | AI SDRs and sales agents | $1.50 a prospect | Independent | No | Dec 13, 2026 | CONFIRMED |
+| 21 | Regie.ai | AI SDRs and sales agents | Free; Pro $49 | Independent | No | Dec 13, 2026 | CONFIRMED |
+| 22 | Unify | AI SDRs and sales agents | Free for 3 seats, then $20 a seat | Independent | No | Nov 30, 2026 | CONFIRMED (price, Dec 2026) |
+| 23 | Nooks | AI SDRs and sales agents | $43M Series B (2024) | Independent | No | Nov 30, 2026 | THIRD-PARTY |
+| 24 | Landbase | AI SDRs and sales agents | $42.5M+ raised | Independent | No | Nov 30, 2026 | THIRD-PARTY |
+| 25 | Relevance AI | AI SDRs and sales agents | Enterprise only | Independent | No | Dec 13, 2026 | NOT PUBLISHED (price) |
+| 26 | Lindy | AI SDRs and sales agents | $49.99 a user | Independent | No | Nov 30, 2026 | CONFIRMED (price, Dec 24) |
+| 27 | Actively AI | AI SDRs and sales agents | $22.5M raised (2025) | Independent | No | Nov 30, 2026 | REPORTED |
+| 28 | Gong | Conversation and revenue intelligence | Quote plus platform fee | Independent | No | Dec 13, 2026 | CONFIRMED (model); NOT PUBLISHED (price) |
+| 29 | Clari and Salesloft | Conversation and revenue intelligence | Merged Dec 3, 2025 | Clari and Salesloft (merged) | No | Nov 30, 2026 | CONFIRMED (Nov 30) |
+| 30 | Outreach | Conversation and revenue intelligence | AI ARR +545% (vendor) | Independent | No | Dec 13, 2026 | CONFIRMED (vendor claim) |
+| 31 | Avoma | Conversation and revenue intelligence | $19 to $29 a recorder | Independent | No | Dec 13, 2026 | CONFIRMED |
+| 32 | Attention | Conversation and revenue intelligence | No published price | Independent | No | Dec 13, 2026 | CONFIRMED (site); NOT PUBLISHED (price) |
+| 33 | Backstory (formerly People.ai) | Conversation and revenue intelligence | Renamed Apr 21, 2026 | Independent | No | Dec 13, 2026 | REPORTED |
+| 34 | Momentum | Conversation and revenue intelligence | $69 a user (annual) | Salesforce | No | Dec 13, 2026 | CONFIRMED |
+| 35 | Fireflies | Conversation and revenue intelligence | $10 to $19 a seat (annual) | Independent | No | Dec 13, 2026 | CONFIRMED |
+| 36 | Granola | Conversation and revenue intelligence | Free; Business $14 | Independent | No | Dec 13, 2026 | CONFIRMED |
+| 37 | Claude (Anthropic) | Content, creative and assistants | Team $25 a seat | Anthropic | No | Dec 13, 2026 | CONFIRMED |
+| 38 | ChatGPT (OpenAI) | Content, creative and assistants | Business $25 (reported) | OpenAI | No | Dec 13, 2026 | REPORTED |
+| 39 | Gemini for Google Workspace | Content, creative and assistants | $7 to $22 a user | Google | No | Dec 13, 2026 | CONFIRMED (as of Oct 27, 2026) |
+| 40 | Glean | Content, creative and assistants | No seat price | Independent | No | Dec 13, 2026 | NOT PUBLISHED (price); CONFIRMED (valuation, Nov 30) |
+| 41 | Perplexity | Content, creative and assistants | $21B valuation (third-party) | Independent | No | Nov 30, 2026 | THIRD-PARTY |
+| 42 | Jasper | Content, creative and assistants | Pro $69 a seat | Independent | No | Dec 13, 2026 | CONFIRMED |
+| 43 | Writer | Content, creative and assistants | No published price | Independent | No | Dec 13, 2026 | CONFIRMED (page); NOT PUBLISHED (price) |
+| 44 | Copy.ai (Fullcast) | Content, creative and assistants | Acquired by Fullcast | Fullcast | No | Dec 13, 2026 | CONFIRMED (acquirer); REPORTED (date) |
+| 45 | Canva | Content, creative and assistants | Pro $18; Business $25 | Independent | No | Dec 13, 2026 | CONFIRMED |
+| 46 | Adobe (Firefly, LLM Optimizer, Semrush) | Content, creative and assistants | Semrush closed Apr 28 | Adobe | No | Nov 30, 2026 | CONFIRMED (Nov 30) |
+| 47 | Higgsfield AI | Content, creative and assistants | $5.4B valuation (TNW) | Independent | No | Dec 13, 2026 | REPORTED |
+| 48 | Typeface | Content, creative and assistants | No published price | Independent | No | Dec 13, 2026 | CONFIRMED (site) |
+| 49 | Lovable | Content, creative and assistants | Pro $25 a month | Independent | No | Dec 13, 2026 | CONFIRMED |
+| 50 | Profound | SEO and AI-search visibility | Enterprise only | Independent | No | Dec 13, 2026 | CONFIRMED (plans); THIRD-PARTY (round) |
+| 51 | Semrush (Adobe) | SEO and AI-search visibility | Adobe since Apr 28 | Adobe | No | Nov 30, 2026 | CONFIRMED (Nov 30) |
+| 52 | Peec AI | SEO and AI-search visibility | Starter $95 a month | Independent | No | Dec 13, 2026 | CONFIRMED |
+| 53 | Scrunch (Sitecore) | SEO and AI-search visibility | Core from $250 | Sitecore | No | Dec 13, 2026 | CONFIRMED (site, deal); REPORTED (value) |
+| 54 | Bluefish | SEO and AI-search visibility | $68M raised | Independent | No | Nov 30, 2026 | THIRD-PARTY |
+| 55 | AirOps | SEO and AI-search visibility | $225M valuation (2025) | Independent | No | Nov 30, 2026 | THIRD-PARTY |
+| 56 | Brandlight | SEO and AI-search visibility | $36M raised | Independent | No | Nov 30, 2026 | THIRD-PARTY |
+| 57 | Evertune | SEO and AI-search visibility | $15M Series A (2025) | Independent | No | Nov 30, 2026 | THIRD-PARTY |
+| 58 | Searchable | SEO and AI-search visibility | $85M valuation | Independent | No | Nov 30, 2026 | THIRD-PARTY |
+| 59 | Ahrefs | SEO and AI-search visibility | Lite $129 a month | Independent | No | Dec 13, 2026 | CONFIRMED |
+| 60 | ChatGPT Ads Manager | Ads and measurement | Self-serve, no $50,000 minimum | OpenAI | No | Nov 30, 2026 | REPORTED |
+| 61 | Google AI Max for Search | Ads and measurement | DSA upgrades from Feb 2027 | Google | No | Nov 30, 2026 | CONFIRMED |
+| 62 | Google ads in AI Overviews and AI Mode | Ads and measurement | 12 markets for AI Overviews | Google | No | Nov 30, 2026 | CONFIRMED (markets, Nov 30); THIRD-PARTY (share) |
+| 63 | Meta Advantage+ | Ads and measurement | Legacy API creation blocked May 19 | Meta | No | Dec 13, 2026 | CONFIRMED (as of Oct 27, 2026) |
+| 64 | Google Meridian | Ads and measurement | Free; 1M+ downloads | Google | Yes | Nov 30, 2026 | CONFIRMED (Nov 30) |
+| 65 | Meta Robyn | Ads and measurement | Free (MIT) | Meta | Yes | Dec 13, 2026 | CONFIRMED (as of Oct 30, 2026) |
+| 66 | PyMC-Marketing | Ads and measurement | Free (Apache-2.0) | PyMC Labs (open source) | Yes | Dec 13, 2026 | CONFIRMED (as of Nov 5, 2026) |
+| 67 | Haus | Ads and measurement | 60% trust incrementality (survey) | Independent | No | Nov 30, 2026 | REPORTED |
+| 68 | Recast | Ads and measurement | GeoLift from $100 a month | Independent | No | Dec 13, 2026 | CONFIRMED |
+| 69 | Smartly | Ads and measurement | No published price | Independent | No | Dec 13, 2026 | CONFIRMED (vendor claim) |
+| 70 | Fin (Salesforce) | Support and customer success agents | $0.99 an outcome | Salesforce | No | Dec 23, 2026 | CONFIRMED |
+| 71 | Sierra | Support and customer success agents | $400M+ ARR (third-party) | Independent | No | Nov 30, 2026 | THIRD-PARTY |
+| 72 | Decagon | Support and customer success agents | $4.5B valuation | Independent | No | Dec 13, 2026 | REPORTED (valuation); THIRD-PARTY (Vendr) |
+| 73 | Zendesk AI agents | Support and customer success agents | $1.50 to $2.00 a resolution | Independent | No | Dec 13, 2026 | CONFIRMED (rates); REPORTED (platform launch) |
+| 74 | Ada | Support and customer success agents | Dialpad merger announced | Merging with Dialpad (announced) | No | Dec 13, 2026 | REPORTED |
+| 75 | Gorgias | Support and customer success agents | Per resolution, rate unlisted | Independent | No | Dec 13, 2026 | CONFIRMED (model); NOT PUBLISHED (rate) |
+| 76 | Freshworks Freddy AI | Support and customer success agents | $49 per 100 extra sessions | Independent | No | Dec 13, 2026 | CONFIRMED |
+| 77 | Gainsight | Support and customer success agents | Moving to ARR pricing (announced Oct 19) | Independent | No | Nov 30, 2026 | CONFIRMED (Nov 30) |
+| 78 | Odie (formerly Totango) | Support and customer success agents | From $500 a month | Independent | No | Dec 13, 2026 | CONFIRMED |
+| 79 | ChurnZero | Support and customer success agents | $44,213 median (Vendr) | Independent | No | Nov 30, 2026 | THIRD-PARTY |
+| 80 | Vitally | Support and customer success agents | No public price | Independent | No | Nov 30, 2026 | CONFIRMED (Nov 30) |
+| 81 | ElevenLabs (ElevenAgents) | Voice agents | $6 to $990 a month | Independent | No | Dec 13, 2026 | CONFIRMED |
+| 82 | Vapi | Voice agents | $0.05 a minute plus providers | Independent | No | Dec 13, 2026 | CONFIRMED |
+| 83 | Retell AI | Voice agents | About $0.07 to $0.12 a minute | Independent | No | Dec 14, 2026 | CONFIRMED |
+| 84 | Stripe Billing and Metronome | Pricing and billing | 0.7% of volume | Stripe | No | Dec 13, 2026 | CONFIRMED |
+| 85 | Orb (Adyen) | Pricing and billing | Adyen since Jul 1 | Adyen | No | Dec 13, 2026 | CONFIRMED (close); REPORTED (price) |
+| 86 | m3ter (Salesforce) | Pricing and billing | Salesforce since Jul 1 | Salesforce | No | Dec 13, 2026 | CONFIRMED |
+| 87 | Chargebee | Pricing and billing | Gartner MQ Leader (2026) | Independent | No | Dec 13, 2026 | REPORTED |
+| 88 | Zuora | Pricing and billing | Private since Feb 2025 | Silver Lake and GIC | No | Dec 13, 2026 | REPORTED |
+| 89 | Maxio | Pricing and billing | Grow $599 a month | Independent | No | Dec 13, 2026 | CONFIRMED (price) |
+| 90 | Lago | Pricing and billing | Free self-host; 0.7% | Independent | Yes | Dec 13, 2026 | CONFIRMED |
+| 91 | Paddle | Pricing and billing | 5% + 50 cents | Independent | No | Dec 13, 2026 | CONFIRMED |
+| 92 | PartnerStack | RevOps, partners and workflow | $19,616 median (Vendr) | AppDirect | No | Dec 13, 2026 | NOT PUBLISHED (price); REPORTED (Vendr) |
+| 93 | impact.com | RevOps, partners and workflow | $30 a month + 2.5% | Independent | No | Dec 13, 2026 | CONFIRMED |
+| 94 | Crossbeam | RevOps, partners and workflow | Free; $4,800 a year | Independent | No | Dec 13, 2026 | CONFIRMED |
+| 95 | Zapier | RevOps, partners and workflow | From $19.99 a month | Independent | No | Dec 13, 2026 | CONFIRMED |
+| 96 | n8n | RevOps, partners and workflow | EUR 20 a month; free self-host | Independent | Self-host | Dec 13, 2026 | CONFIRMED |
+| 97 | Google Workspace MCP servers | RevOps, partners and workflow | 9 GA servers | Google | No | Dec 13, 2026 | CONFIRMED |
+| 98 | Notion MCP | RevOps, partners and workflow | Streamable HTTP endpoint | Notion | No | Dec 13, 2026 | CONFIRMED (as of Oct 28, 2026) |
+| 99 | Google Analytics 4 (AI Assistant channel) | RevOps, partners and workflow | Free; channel since May 13 | Google | No | Nov 30, 2026 | CONFIRMED (Nov 30) |
+| 100 | Bing Webmaster Tools (AI Performance) | RevOps, partners and workflow | Free | Microsoft | No | Dec 13, 2026 | CONFIRMED (free, Dec 13); CONFIRMED (report dates, Nov 30) |
 
 ## CRM and AI CRM (1 to 8)
 
-A CRM holds accounts, contacts and deals. The AI layer on top now drafts, summarizes and runs agents on that data, and Salesforce, HubSpot and Microsoft bill those agents in credits. In 2026 HubSpot cut its Customer Agent to $0.50 per resolved conversation (April 14), Salesforce's Agentforce add-ons reached $150 per user a month with a Max Edition from $550, and Microsoft's $18 Copilot Business promotion runs out on December 31 (all checked December 13).
+Your CRM holds accounts, contacts and deals, and the AI layer on top of it now drafts, summarizes and runs agents on that data, with Salesforce, HubSpot and Microsoft billing those agents in credits. In 2026 HubSpot cut its Customer Agent to $0.50 per resolved conversation (April 14), Salesforce's Agentforce add-ons reached $150 per user a month with a Max Edition from $550, and Microsoft's $18 Copilot Business promotion runs out on December 31 (all checked December 13).
 
-Three tests separate a good pick from a bad one. First, what one AI task costs at your volume, in dollars after the burn rate. Second, whether the AI features you want sit in the tier you'd actually buy. Third, whether you can export objects, history and automations if you leave.
+There are three things worth testing before you pick one. Figure out what one AI task costs at your volume, in dollars after the burn rate, and check that the AI features you want sit in the tier you'd actually buy. Then make sure you can export objects, history and automations if you ever leave.
 
 | # | Tool | Price or key figure | Suits (**lowob** view) | Open source | Owner after 2026 deals | Status |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | 1 | Salesforce Agentforce | $0.005 a credit; $2 a conversation | Salesforce customers, 50+ users | No | Salesforce | Rechecked Dec 13, 2026 |
-| 2 | HubSpot (Agent Hub, formerly Breeze agents) | $0.50 a resolution; free CRM | Free for 2 users; 5 to 200 seats | No | HubSpot | Rechecked Dec 13, 2026 |
+| 2 | HubSpot (Agent Hub, formerly Breeze agents) | $0.50 a resolution; free CRM | Teams of 5 to 200; free for 2 users | No | HubSpot | Rechecked Dec 13, 2026 |
 | 3 | Microsoft Copilot Studio | $200 per 25,000 credits | Microsoft 365 shops, any size | No | Microsoft | Rechecked Dec 13, 2026 |
 | 4 | Microsoft 365 Copilot Business | $21 a user (annual) | Microsoft 365 Business customers | No | Microsoft | Rechecked Dec 13, 2026 |
 | 5 | Attio | Free to 3 seats; Pro $125 | Startups, 3 to 50 people | No | Independent | Rechecked Dec 13, 2026 |
@@ -210,7 +215,7 @@ Three tests separate a good pick from a bad one. First, what one AI task costs a
 ### 2. HubSpot (Agent Hub, formerly Breeze agents)
 
 - Job: CRM with AI agents paid in HubSpot Credits.
-- Key figure: Customer Agent $0.50 per resolved conversation since April 14, 2026; Sales Hub Professional $90 to $100 per seat a month (as of December 13, 2026; [source](https://www.hubspot.com/pricing/sales), CONFIRMED)
+- Key figure: Customer Agent $0.50 per resolved conversation since April 14, 2026; Sales Hub Professional $100 per seat a month at list, or $90 for new customers (as of December 13, 2026; [source](https://www.hubspot.com/pricing/sales), CONFIRMED)
 - Choose it if you want marketing, sales and service in one system and a free CRM to start on.
 - Skip it if you can't commit for a year. Professional requires an annual commitment and a $1,500 onboarding fee, and credits don't roll over.
 - Status: checked December 13, 2026. Owner: HubSpot. In depth: [**lowob** SYNAPSE review](https://lowob.com/synapse/tools/hubspot/).
@@ -234,7 +239,7 @@ Three tests separate a good pick from a bad one. First, what one AI task costs a
 ### 5. Attio
 
 - Job: AI-native CRM built on custom objects and automations.
-- Key figure: Free for up to 3 seats; Pro $125 a month with 1 seat, extra seats $99 ($79 annual) (as of December 13, 2026; [source](https://attio.com/pricing), CONFIRMED)
+- Key figure: Free for up to 3 seats; Plus $50 and Pro $125 a month, each with 1 seat; extra Pro seats $99 ($79 annual) (as of December 13, 2026; [source](https://attio.com/pricing), CONFIRMED)
 - Choose it if you change your sales motion often and want custom objects without hiring an admin.
 - Skip it if you need quoting and service desks inside the CRM. Attio sells extra records and credit packs as add-ons, so price those too.
 - Status: checked December 13, 2026. Owner: Independent. In depth: [**lowob** SYNAPSE review](https://lowob.com/synapse/tools/attio/).
@@ -244,7 +249,7 @@ Three tests separate a good pick from a bad one. First, what one AI task costs a
 - Job: Relationship CRM with enrichment, AI assistants and outreach built in.
 - Key figure: Standard $24, Premium $48 per user a month billed yearly; Enterprise from $80 (as of December 13, 2026; [source](https://www.folk.app/pricing), CONFIRMED)
 - Choose it if your CRM is a contact book with follow-ups, and you want enrichment (500 email finds a month on Standard) included.
-- Skip it if you need multi-team pipeline reporting. **lowob** reads Folk as a relationship tool first.
+- Skip it if you need pipeline reporting across several teams, as **lowob** sees Folk as a relationship tool before anything else.
 - Status: checked December 13, 2026. Owner: Independent.
 
 ### 7. Pipedrive
@@ -258,33 +263,33 @@ Three tests separate a good pick from a bad one. First, what one AI task costs a
 ### 8. Zoho CRM
 
 - Job: CRM inside a broad business suite, with the Zia assistant.
-- Key figure: Free for 3 users; CRM Plus from $20 per user a month; edition prices sit in a calculator (as of December 13, 2026; [source](https://www.zoho.com/crm/zohocrm-pricing.html), CONFIRMED)
+- Key figure: Free for 3 users; Standard $14 per user a month on annual billing ($20 monthly), per [**lowob**'s Zoho CRM review](https://lowob.com/synapse/tools/zoho-crm/); CRM Plus from $20 (as of December 13, 2026; [source](https://www.zoho.com/crm/zohocrm-pricing.html), CONFIRMED)
 - Choose it if price matters most and you'll use other Zoho apps.
 - Skip it if you want Zia on a low edition. The page lists Zia's extended AI on Enterprise and above, and says team users can't access AI features.
 - Status: checked December 13, 2026. Owner: Independent (Zoho).
 
 ## Prospecting, data and signals (9 to 17)
 
-Prospecting tools find accounts and contacts, enrich them, and flag buying signals such as job changes and site visits. Prices moved both ways in 2026. Clay raised $115M at a $7.1B valuation in September (TNW). Apollo acquired Pocus on March 19 (Apollo) and, by December 13, had taken dollar prices off its pricing page. Warmly agreed on June 30 to be acquired by HubSpot, terms not disclosed (Warmly). UserGems and Common Room now publish annual prices, from $40,000 and $30,000.
+Prospecting tools find accounts and contacts, enrich them, and flag buying signals such as job changes and site visits. Two of the nine have new or pending owners, since Zoom closed its purchase of Common Room in July 2026 (Zoom) and Warmly agreed on June 30 to be acquired by HubSpot, terms not disclosed (Warmly). Clay raised $115M at a $7.1B valuation in September (TNW). Apollo acquired Pocus on March 19 (Apollo), and its pricing page lists Basic at $49 and Professional at $79 a seat a month billed annually. UserGems and Common Room now publish annual prices, from $40,000 and $30,000.
 
-The tests: match and bounce rates on a sample of your own target list; the credit math per seat against per workspace; and the legal basis for each data type, which matters most for person-level tracking and European contacts.
+To test these, take a sample of your own target list and check the match and bounce rates, then work out the credit math per seat against per workspace. You'll also want to know the legal basis for each type of data, which matters most for person-level tracking and European contacts.
 
 | # | Tool | Price or key figure | Suits (**lowob** view) | Open source | Owner after 2026 deals | Status |
-|---|---|---|---|---|---|---|
-| 9 | Clay | Launch $167 a month | Teams with a GTM engineer, any size | No | Independent | Rechecked Dec 13, 2026 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 9 | Clay | Launch $185 a month ($167 annual) | Teams with a GTM engineer, any size | No | Independent | Rechecked Dec 13, 2026 |
 | 10 | Apollo.io | Free plan; from $49 a seat, annual | Startups to mid-market | No | Independent | Rechecked Dec 14, 2026 |
 | 11 | ZoomInfo | From $3K a year, unlimited users | Mid-market and enterprise | No | Independent | Rechecked Dec 14, 2026 |
 | 12 | Cognism | Quote only, 5-seat tiers | Teams of 5+ selling into the UK and EU | No | Independent | Rechecked Dec 13, 2026 |
 | 13 | Lusha | Free 40 credits; $49.90 | Individual reps and small teams | No | Independent | Rechecked Dec 13, 2026 |
-| 14 | Common Room | $30,000 a year | Product-led or community-led teams | No | Independent | Rechecked Dec 13, 2026 |
+| 14 | Common Room | $30,000 a year | Product-led or community-led teams | No | Zoom | Rechecked Dec 13, 2026 |
 | 15 | UserGems | $40,000 a year | Mid-market with years of CRM history | No | Independent | Rechecked Dec 13, 2026 |
 | 16 | Warmly | From $10,000 a year | Teams with steady inbound traffic | No | HubSpot (agreement announced June 30, 2026; close not confirmed) | Rechecked Dec 13, 2026 |
-| 17 | RB2B | Free; Pro from $149 | Small US-selling teams | No | Independent | Rechecked Dec 13, 2026 |
+| 17 | RB2B | Free; Starter $79; Pro from $149 | Small US-selling teams | No | Independent | Rechecked Dec 23, 2026 |
 
 #### Pick by situation
 
-- Under 20 people: Apollo's free plan or Clay Launch ($167 a month, unlimited seats), with RB2B's free tier for US visitors.
-- Salesforce shop: Clay Growth ($446) adds CRM sync up to 250,000 records; UserGems pays off only with years of closed-won history in the CRM.
+- Under 20 people: Apollo's free plan or Clay Launch ($167 a month on annual billing, unlimited seats), with RB2B's free tier to see which companies visit your site.
+- Salesforce shop: Clay Growth ($446 a month on annual billing) adds CRM sync up to 250,000 records; UserGems pays off only with years of closed-won history in the CRM.
 - Regulated: Cognism for UK and EU data, with the GDPR terms read in the contract; skip person-level visitor ID outside the US.
 - Open source only: none here.
 - Read next: [Clay vs Apollo vs ZoomInfo](https://lowob.com/research/clay-vs-apollo-vs-zoominfo/), [top 5 intent data providers](https://lowob.com/research/top-5-intent-data-providers/) and the [prospect data directory](https://lowob.com/synapse/stack/prospect-data-and-enrichment/).
@@ -292,15 +297,15 @@ The tests: match and bounce rates on a sample of your own target list; the credi
 ### 9. Clay
 
 - Job: Chains data providers and AI steps into prospecting workflows.
-- Key figure: Launch $167 a month per workspace, unlimited seats; $115M raised at a $7.1B valuation (Sep 2026, TNW) (as of December 13, 2026; [source](https://www.clay.com/pricing), CONFIRMED (price); REPORTED (round))
+- Key figure: Free plan; Flex $50 a month; Launch $185 a month per workspace, or $167 on annual billing, with unlimited seats; $115M raised at a $7.1B valuation (Sep 2026, TNW) (as of December 13, 2026; [source](https://www.clay.com/pricing), CONFIRMED (price); REPORTED (round))
 - Choose it if someone on the team will build and maintain the workflows.
-- Skip it if reps just need a searchable database. Top-ups cost a 30% premium on Launch and Growth, and Clay's own FAQ quotes $185 and $495 against $167 and $446 on the plan cards.
+- Skip it if reps just need a searchable database. Top-ups cost a 30% premium on Launch and Growth, and the $167 and $446 on the plan cards are annual-billing rates, so month to month you'd pay $185 and $495.
 - Status: checked December 13, 2026. Owner: Independent. In depth: [**lowob** SYNAPSE review](https://lowob.com/synapse/tools/clay/).
 
 ### 10. Apollo.io
 
 - Job: Contact database with sequences and a dialer in one seat.
-- Key figure: Free plan with no time limit; Basic $49, Professional $79 and Organization $119 a user a month, billed annually; acquired Pocus on March 19, 2026, terms not disclosed (as of December 14, 2026; [source](https://www.apollo.io/pricing), [Apollo](https://www.apollo.io/newsroom/announcements/apollo-acquires-pocus-to-advance-its-vision-for-an-ai-native-gtm-operating-system), CONFIRMED)
+- Key figure: Free plan with no time limit; Basic $49 and Professional $79 a user a month, billed annually, and Organization on custom pricing; acquired Pocus on March 19, 2026, terms not disclosed (as of December 14, 2026; [source](https://www.apollo.io/pricing), [Apollo](https://www.apollo.io/newsroom/announcements/apollo-acquires-pocus-to-advance-its-vision-for-an-ai-native-gtm-operating-system), CONFIRMED)
 - Choose it if you want data, sequencing and dialing in one tool and can start on the free plan.
 - Skip it if you need unused credits to carry over. Credits are pooled, reset each cycle and don't roll over.
 - Status: checked December 14, 2026. Owner: Independent. In depth: [**lowob** SYNAPSE review](https://lowob.com/synapse/tools/apollo/).
@@ -309,7 +314,7 @@ The tests: match and bounce rates on a sample of your own target list; the credi
 
 - Job: Large US B2B contact and company database.
 - Key figure: Teams packages from $3K a year with unlimited users; a record is paid for once, then free to update for 12 months (as of December 14, 2026; [source](https://www.zoominfo.com/pricing/), CONFIRMED)
-- Choose it if you sell into the US and want the deepest single contact source.
+- Choose it if you sell into the US and want a large contact database from one vendor.
 - Skip it if you can't negotiate the exit terms. Check the term length in the order form before you sign.
 - Status: checked December 14, 2026. Owner: Independent. In depth: [**lowob** SYNAPSE review](https://lowob.com/synapse/tools/zoominfo/) and [**lowob** RESEARCH: Clay vs Apollo vs ZoomInfo](https://lowob.com/research/clay-vs-apollo-vs-zoominfo/).
 
@@ -332,10 +337,10 @@ The tests: match and bounce rates on a sample of your own target list; the credi
 ### 14. Common Room
 
 - Job: Pulls signals from community, product usage, social and web visits into account lists.
-- Key figure: Essential $2,500 a month billed annually ($30,000 a year) with 5 seats (as of December 13, 2026; [source](https://www.commonroom.io/pricing/), CONFIRMED)
+- Key figure: Essential $2,500 a month billed annually ($30,000 a year) with 5 seats; Zoom agreed to buy it on July 2, 2026 and closed the deal that month, terms not disclosed (as of December 13, 2026; [source](https://www.commonroom.io/pricing/), [Zoom](https://www.zoom.com/en/blog/zoom-to-acquire-common-room/), CONFIRMED)
 - Choose it if your best leads show up in communities or on GitHub before they fill in a form.
-- Skip it if more than five people need seats. Advanced and Enterprise are custom-priced.
-- Status: checked December 13, 2026. Owner: Independent. In depth: [**lowob** SYNAPSE review](https://lowob.com/synapse/tools/common-room/).
+- Skip it if more than five people need seats. Advanced and Enterprise are custom-priced. Ask how Zoom's ownership changes the roadmap before you sign for a year.
+- Status: checked December 13, 2026. Owner: Zoom. In depth: [**lowob** SYNAPSE review](https://lowob.com/synapse/tools/common-room/).
 
 ### 15. UserGems
 
@@ -356,35 +361,35 @@ The tests: match and bounce rates on a sample of your own target list; the credi
 ### 17. RB2B
 
 - Job: Names individual US website visitors and pushes them to Slack or the CRM.
-- Key figure: Free plan, 150 company-level resolutions a month; Pro from $149; person-level ID is US only (as of December 13, 2026; [source](https://www.rb2b.com/pricing), CONFIRMED)
+- Key figure: Free plan, 150 company-level resolutions a month; Starter, at $79 a month for 300, is the cheapest plan that names people (see [**lowob**'s intent guide](https://lowob.com/synapse/stack/intent-and-buying-signals/)); Pro from $149; person-level ID is US only (as of December 23, 2026; [source](https://www.rb2b.com/pricing), CONFIRMED)
 - Choose it if you sell in the US and want named visitors for a low monthly price.
 - Skip it if you sell outside the US, or legal hasn't signed off on person-level tracking.
-- Status: checked December 13, 2026. Owner: Independent.
+- Status: checked December 23, 2026. Owner: Independent.
 
 ## AI SDRs and sales agents (18 to 27)
 
-AI SDRs research prospects, write and send outbound, and book meetings with little human input. By December 13, 2026, 11x listed Growth from $36,000 a year, AiSDR charged $1.50 per person prospected and Regie.ai had added a free plan, while Relevance AI had dropped its self-serve tiers and Artisan still sold only through sales. HubSpot's Prospecting Agent has cost $1.00 per recommended lead since April 14.
+AI SDRs research prospects, write and send outbound, and book meetings with very little human input. Where prices stood on December 13, 2026, 11x listed Growth from $36,000 a year, AiSDR charged $1.50 per person prospected and Regie.ai had added a free plan, while Relevance AI had dropped its self-serve tiers and Artisan still only sold through its sales team. HubSpot's Prospecting Agent has cost $1.00 per recommended lead since April 14.
 
-The tests: a permanent approval queue per campaign; deliverability controls such as daily caps per mailbox; and a price per prospect or meeting you can model before you sign. The [**lowob** AI SDR review](https://lowob.com/research/top-5-ai-sdr-tools/) scores HubSpot's prospecting agent first on tests like these.
+Before you buy one, look for an approval queue that stays on permanently for each campaign, deliverability controls such as daily caps per mailbox, and a price per prospect or meeting that you can model before you sign. The [**lowob** AI SDR review](https://lowob.com/research/top-5-ai-sdr-tools/) scores HubSpot's prospecting agent first on tests like these.
 
 | # | Tool | Price or key figure | Suits (**lowob** view) | Open source | Owner after 2026 deals | Status |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | 18 | 11x | From $36,000 a year | Funded teams with proven outbound | No | Independent | Rechecked Dec 13, 2026 |
 | 19 | Artisan | Talk to sales | Teams that will review drafts | No | Independent | Rechecked Dec 13, 2026 |
 | 20 | AiSDR | $1.50 a prospect | Teams under 20 | No | Independent | Rechecked Dec 13, 2026 |
 | 21 | Regie.ai | Free; Pro $49 | Teams of 1 to 50 | No | Independent | Rechecked Dec 13, 2026 |
-| 22 | Unify | $1,740 a month (rival's guide) | Mid-market outbound teams | No | Independent | Checked Nov 30, 2026 |
+| 22 | Unify | Free for 3 seats, then $20 a seat | Mid-market outbound teams | No | Independent | Checked Nov 30, 2026 |
 | 23 | Nooks | $43M Series B (2024) | Phone-heavy sales teams | No | Independent | Checked Nov 30, 2026 |
 | 24 | Landbase | $42.5M+ raised | Teams outsourcing outbound | No | Independent | Checked Nov 30, 2026 |
 | 25 | Relevance AI | Enterprise only | Mid-market and enterprise | No | Independent | Rechecked Dec 13, 2026 |
-| 26 | Lindy | $29.99 a user | Founders and teams under 20 | No | Independent | Checked Nov 30, 2026 |
+| 26 | Lindy | $49.99 a user | Founders and teams under 20 | No | Independent | Checked Nov 30, 2026 |
 | 27 | Actively AI | $22.5M raised (2025) | Enterprise AE teams | No | Independent | Checked Nov 30, 2026 |
 
 #### Pick by situation
 
-- Under 20 people: AiSDR on a 200-contact pilot (about $300) or Lindy for founder-led follow-ups.
+- Under 20 people: if you already pay for HubSpot, its Prospecting Agent, because it's $1.00 a lead and you can approve every email. Otherwise AiSDR on a 200-contact pilot (about $300), or Lindy for founder-led follow-ups.
 - Salesforce shop: Agentforce SDR on Flex Credits, about $0.10 a standard action (entry 1).
-- Regulated: Regie.ai Enterprise lists SOC 2; get an approval queue in writing from any vendor.
+- Regulated: Regie.ai Enterprise lists SOC 2 but documents no approval queue, so get one in writing from any vendor you pick.
 - Open source only: none here.
 - Read next: [AI SDR pricing compared](https://lowob.com/research/ai-sdr-pricing-compared/) and the [AI SDR directory](https://lowob.com/synapse/stack/ai-sdrs-and-sales-agents/).
 
@@ -409,7 +414,7 @@ The tests: a permanent approval queue per campaign; deliverability controls such
 - Job: Self-serve AI SDR aimed at small teams.
 - Key figure: $1.50 per person prospected, charged daily, no monthly fee (as of December 13, 2026; [source](https://aisdr.com/pricing/), CONFIRMED)
 - Choose it if you want to pilot an AI SDR on 200 contacts for about $300.
-- Skip it if you need deep customization. Team plans for 1,000+ contacts a month are priced on a call.
+- Skip it if every opener needs a person's approval, which the **lowob** AI SDR review found documented only on the managed service. Team plans for 1,000+ contacts a month are priced on a call.
 - Status: checked December 13, 2026. Owner: Independent. In depth: [**lowob** RESEARCH: top 5 AI SDR tools](https://lowob.com/research/top-5-ai-sdr-tools/).
 
 ### 21. Regie.ai
@@ -423,9 +428,9 @@ The tests: a permanent approval queue per campaign; deliverability controls such
 ### 22. Unify
 
 - Job: Turns intent and research signals into automated outbound.
-- Key figure: Growth plan from $1,740 a month, per a competitor's guide (Landbase, Apr 2026) (as of April 2026; [source](https://www.landbase.com/blog/best-ai-sales-agents), THIRD-PARTY)
+- Key figure: Free for up to 3 seats with limited credits, then Base at $20 and Pro at $60 a seat a month, with Business on quote (as of December 23, 2026; [source](https://www.unifygtm.com/pricing), CONFIRMED)
 - Choose it if you already buy intent data and want it to trigger sequences.
-- Skip it if you need a confirmed price. The figure comes from a rival.
+- Skip it if nobody on the team has time to design and maintain the plays, meaning the automatic steps that follow a signal.
 - Status: checked November 30, 2026. Owner: Independent.
 
 ### 23. Nooks
@@ -455,7 +460,7 @@ The tests: a permanent approval queue per campaign; deliverability controls such
 ### 26. Lindy
 
 - Job: No-code assistant for email, scheduling, research and follow-ups.
-- Key figure: $29.99 per user a month for 3,000 credits; top-ups $10 per 1,000 (as of November 2026; [source](https://www.lindy.ai/pricing), CONFIRMED (Nov 30))
+- Key figure: Team $49.99 per active user a month for 5,000 credits; top-ups $10 per 1,000 (as of December 24, 2026; [source](https://www.lindy.ai/pricing), CONFIRMED)
 - Choose it if you want a first agent for founder-led sales.
 - Skip it if you can't watch credit use. Actions pause when credits run out unless you top up.
 - Status: checked November 30, 2026. Owner: Independent.
@@ -470,26 +475,26 @@ The tests: a permanent approval queue per campaign; deliverability controls such
 
 ## Conversation and revenue intelligence (28 to 36)
 
-These tools record calls, write notes and push what was said into the CRM, and the larger ones forecast from it. Clari and Salesloft finished merging on December 3, 2025. People.ai renamed itself Backstory on April 21, 2026 (Business Wire), and Outreach reported AI revenue up 545% year over year in Q3 (December 9). Gong still quotes every deal, with a read-only MCP server on every plan.
+These tools record your calls, write the notes and push what was said into the CRM, and the larger ones forecast from it too. Clari and Salesloft finished merging on December 3, 2025, Salesforce completed its purchase of Momentum on March 2, 2026, and People.ai renamed itself Backstory on April 21, 2026 (Business Wire). Outreach reported AI revenue up 545% year over year in Q3 (December 9). Gong still quotes every deal, and every plan includes a read-only MCP server, which is a connection that lets your AI tools look up call data without changing it.
 
-The tests: transcription accuracy on your own accents and jargon; rules for what the tool may write to the CRM without review; and who pays, recorders only or every viewer.
+In a trial, check how accurate the transcription is on your own accents and jargon, and set rules for what the tool may write to the CRM without anyone reviewing it. Also find out who you're paying for, which could be just the recorders or every viewer.
 
 | # | Tool | Price or key figure | Suits (**lowob** view) | Open source | Owner after 2026 deals | Status |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | 28 | Gong | Quote plus platform fee | 20+ reps with active coaching | No | Independent | Rechecked Dec 13, 2026 |
 | 29 | Clari and Salesloft | Merged Dec 3, 2025 | Mid-market and enterprise | No | Clari and Salesloft (merged) | Checked Nov 30, 2026 |
 | 30 | Outreach | AI ARR +545% (vendor) | Enterprise sales teams | No | Independent | Rechecked Dec 13, 2026 |
 | 31 | Avoma | $19 to $29 a recorder | Teams of 5 to 100 | No | Independent | Rechecked Dec 13, 2026 |
 | 32 | Attention | No published price | Teams that want automatic CRM writes | No | Independent | Rechecked Dec 13, 2026 |
 | 33 | Backstory (formerly People.ai) | Renamed Apr 21, 2026 | Enterprise sales orgs | No | Independent | Rechecked Dec 13, 2026 |
-| 34 | Momentum | $69 a user (annual) | Teams of 10 to 200 | No | Independent | Rechecked Dec 13, 2026 |
+| 34 | Momentum | $69 a user (annual) | Teams of 10 to 200 | No | Salesforce | Rechecked Dec 13, 2026 |
 | 35 | Fireflies | $10 to $19 a seat (annual) | Any size | No | Independent | Rechecked Dec 13, 2026 |
 | 36 | Granola | Free; Business $14 | Individuals and teams under 50 | No | Independent | Rechecked Dec 13, 2026 |
 
 #### Pick by situation
 
-- Under 20 people: Granola Business ($14) for notes, or Avoma Startup ($19 a recorder seat on annual) when you need scoring.
-- Salesforce shop: none of these is owned by Salesforce, so test each one's write rules against your Salesforce objects during the trial.
+- Under 20 people: Granola Business ($14) for notes, or, when you need coaching, Avoma Startup ($19 a recorder seat on annual) with the $29 Conversation Intelligence add-on.
+- Salesforce shop: start with Momentum, which Salesforce now owns. For any other tool here, test what it writes to your Salesforce records during the trial.
 - Regulated: Avoma Enterprise (SSO, HIPAA, 10-seat minimum) or Fireflies Enterprise ($39, HIPAA with a BAA).
 - Open source only: none here.
 - Read next: [revenue intelligence platforms compared](https://lowob.com/research/revenue-intelligence-platforms-compared/), [top 5 AI notetakers](https://lowob.com/research/top-5-ai-notetakers-for-decision-capture/) and the [meeting capture directory](https://lowob.com/synapse/stack/meeting-capture-and-notetakers/).
@@ -522,7 +527,7 @@ The tests: transcription accuracy on your own accents and jargon; rules for what
 
 - Job: Meeting recorder, notes and conversation intelligence.
 - Key figure: Startup $29 per recorder seat monthly ($19 annual); viewers free (as of December 13, 2026; [source](https://www.avoma.com/pricing), CONFIRMED)
-- Choose it if you want recording and scoring at a lower entry price than enterprise suites.
+- Choose it if you want recording, with coaching as a paid add-on, for less than an enterprise suite costs.
 - Skip it if you'd need both intelligence add-ons. Each costs $35 a seat monthly.
 - Status: checked December 13, 2026. Owner: Independent. In depth: [**lowob** SYNAPSE review](https://lowob.com/synapse/tools/avoma/).
 
@@ -545,10 +550,10 @@ The tests: transcription accuracy on your own accents and jargon; rules for what
 ### 34. Momentum
 
 - Job: Turns call notes into CRM fields, Slack alerts and deal rooms.
-- Key figure: Business $69, Transformation $99 per user a month, billed annually (as of December 13, 2026; [source](https://www.momentum.io/pricing), CONFIRMED)
+- Key figure: Business $69, Transformation $99 per user a month, billed annually; Salesforce completed its acquisition on March 2, 2026 (as of December 13, 2026; [source](https://www.momentum.io/pricing), [Salesforce](https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-momentum/), CONFIRMED)
 - Choose it if you want deal execution automated around calls. Teams under 10 GTM staff can ask about 50% off.
-- Skip it if you already pay for Gong or Attention. They overlap.
-- Status: checked December 13, 2026. Owner: Independent.
+- Skip it if you already pay for Gong or Attention, because they overlap. If you run HubSpot or another CRM, ask how long Momentum will support it now that Salesforce owns it.
+- Status: checked December 13, 2026. Owner: Salesforce.
 
 ### 35. Fireflies
 
@@ -568,12 +573,12 @@ The tests: transcription accuracy on your own accents and jargon; rules for what
 
 ## Content, creative and assistants (37 to 49)
 
-Assistants write, research and analyze; creative tools make the decks, video and pages. In 2026 Claude published Enterprise at $20 a seat plus usage at API rates, Google cut Workspace prices 50% for new customers from November 10, 2026 to February 10, 2027, Adobe completed Semrush (April 28), and Higgsfield raised $400M at $5.4B (TNW, August 17). Copy.ai now belongs to Fullcast.
+Assistants help you write, research and analyze, while the creative tools make the decks, video and pages. In 2026 Claude published Enterprise at $20 a seat plus usage at API rates, Google cut Workspace prices by up to 50% for new customers from November 9, 2026 to February 9, 2027, Adobe completed Semrush (April 28), and Higgsfield raised $400M at $5.4B (TNW, August 17). Copy.ai now belongs to Fullcast.
 
-The tests: connectors to the systems your team already uses; admin controls such as SSO and data retention; and whether heavy use bills on top of the seat.
+The things worth checking are whether it connects to the systems your team already uses, what admin controls you get, such as SSO and data retention, and whether heavy use bills on top of the seat.
 
 | # | Tool | Price or key figure | Suits (**lowob** view) | Open source | Owner after 2026 deals | Status |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | 37 | Claude (Anthropic) | Team $25 a seat | Teams of 2 to 150 on Team; 20+ on Enterprise | No | Anthropic | Rechecked Dec 13, 2026 |
 | 38 | ChatGPT (OpenAI) | Business $25 (reported) | Any size | No | OpenAI | Rechecked Dec 13, 2026 |
 | 39 | Gemini for Google Workspace | $7 to $22 a user | Workspace customers, any size | No | Google | Rechecked Dec 13, 2026 |
@@ -590,7 +595,7 @@ The tests: connectors to the systems your team already uses; admin controls such
 
 #### Pick by situation
 
-- Under 20 people: Claude Team or ChatGPT Business at about $20 to $25 a seat, plus Canva Pro ($18) and Lovable Pro ($25).
+- Under 20 people: Claude Team or ChatGPT Business at about $20 to $25 a seat, plus Canva Business ($25 a person, because the $18 Pro plan covers one person only) and Lovable Pro ($25 for the whole team).
 - Salesforce shop: no content tool here is owned by Salesforce; pick the assistant whose CRM connector your admins approve.
 - Regulated: Writer Enterprise (SAML SSO, audit logs) or Lovable Enterprise (SCIM, audit logs, EU inference).
 - Open source only: none here.
@@ -606,18 +611,18 @@ The tests: connectors to the systems your team already uses; admin controls such
 
 ### 38. ChatGPT (OpenAI)
 
-- Job: The most-used AI assistant, and since 2026 an ad channel.
+- Job: OpenAI's general AI assistant, with more than 1 billion weekly users [by OpenAI's own count](https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads/), and since 2026 an ad channel.
 - Key figure: Business $25 per seat monthly ($20 annual), per a third-party reading of the price page (Dec 8, 2026) (as of December 8, 2026; [source](https://chatgpt.com/pricing), REPORTED)
 - Choose it if your team already writes in it and buyers research vendors in it.
-- Skip it if you need prices from OpenAI's own page today. They rendered blank in the December 13 check.
+- Skip it if you need a fixed bill without checking plan limits and add-on credits first.
 - Status: checked December 13, 2026. Owner: OpenAI. In depth: [**lowob** CORTEX review](https://lowob.com/cortex/tools/chatgpt/).
 
 ### 39. Gemini for Google Workspace
 
 - Job: Google's assistant in Gmail, Docs, Sheets and Meet.
-- Key figure: Business Starter $7, Standard $14, Plus $22 per user a month; 50% off for new customers to February 10, 2027 (as of December 13, 2026; [source](https://workspace.google.com/pricing), CONFIRMED (as of Oct 27, 2026))
+- Key figure: Business Starter $7, Standard $14, Plus $22 per user a month; up to 50% off for new customers to February 9, 2027 (as of December 13, 2026; [source](https://workspace.google.com/pricing), CONFIRMED (as of Oct 27, 2026))
 - Choose it if you already pay for Workspace and want AI where the team writes.
-- Skip it if you count on the promotion. It covers the first 20 users for 12 months.
+- Skip it if you count on the promotion. It covers the first 20 users, and Google's page gives the length two ways, three months in the banner and 12 in the footnote.
 - Status: checked December 13, 2026. Owner: Google. In depth: [**lowob** RESEARCH: Workspace Gemini pricing](https://lowob.com/research/google-workspace-gemini-pricing-2027/).
 
 ### 40. Glean
@@ -631,7 +636,7 @@ The tests: connectors to the systems your team already uses; admin controls such
 ### 41. Perplexity
 
 - Job: Answer engine with cited research for accounts and markets.
-- Key figure: $21B valuation (officechai, Nov 2026) (as of November 2026; [source](https://officechai.com/ai/most-valuable-ai-startups-nov-2026/), THIRD-PARTY)
+- Key figure: Pro from $17 a month billed yearly and Enterprise Pro $40 a seat, checked December 14, 2026 in [**lowob**'s Perplexity review](https://lowob.com/synapse/tools/perplexity/); $21B valuation (officechai, Nov 2026) (as of November 2026; [source](https://officechai.com/ai/most-valuable-ai-startups-nov-2026/), THIRD-PARTY)
 - Choose it if you want cited answers fast, and to see what buyers see about you.
 - Skip it if nobody checks citations before they reach a deck.
 - Status: checked November 30, 2026. Owner: Independent.
@@ -662,8 +667,8 @@ The tests: connectors to the systems your team already uses; admin controls such
 
 ### 45. Canva
 
-- Job: Design platform with AI generation, where most GTM teams make decks and social assets.
-- Key figure: Pro $18, Business $25 per person a month (as of December 13, 2026; [source](https://www.canva.com/en_us/pricing/), CONFIRMED)
+- Job: Design platform with AI generation for decks and social assets.
+- Key figure: Pro $18 a month for one person; Business $25 per person a month (as of December 13, 2026; [source](https://www.canva.com/en_us/pricing/), CONFIRMED)
 - Choose it if non-designers make most of your sales and social assets.
 - Skip it if you need SSO and SCIM below Enterprise. Canva Teams is closed to new sign-ups.
 - Status: checked December 13, 2026. Owner: Independent. In depth: [**lowob** SYNAPSE review](https://lowob.com/synapse/tools/canva/).
@@ -681,7 +686,7 @@ The tests: connectors to the systems your team already uses; admin controls such
 - Job: AI video and image generation for social and brand teams.
 - Key figure: $400M Series B at a $5.4B valuation (TNW, Aug 17, 2026) (as of August 17, 2026; [source](https://thenextweb.com/news/higgsfield-series-b-400m-5-4bn-valuation-700m-revenue), REPORTED)
 - Choose it if you produce a lot of short-form video and test creative weekly.
-- Skip it if you can't confirm usage rights before assets run in paid media. The pricing page shows no plan text.
+- Skip it if you can't confirm usage rights before assets run in paid media.
 - Status: checked December 13, 2026. Owner: Independent.
 
 ### 48. Typeface
@@ -702,12 +707,12 @@ The tests: connectors to the systems your team already uses; admin controls such
 
 ## SEO and AI-search visibility (50 to 59)
 
-These tools track how a brand appears in AI answers from ChatGPT, Perplexity, Gemini and Google AI Overviews, beside classic SEO data. Adobe completed Semrush on April 28. Sitecore acquired Scrunch on June 3, terms not disclosed (Sitecore). Profound raised $180M at $1.8B in September (Value Add VC) and retired its $399 and $499 plans, while Peec AI lists Starter at $95 a month.
+These tools track how your brand shows up in AI answers from ChatGPT, Perplexity, Gemini and Google AI Overviews, alongside the classic SEO data. Adobe completed Semrush on April 28, and Sitecore acquired Scrunch on June 3, terms not disclosed (Sitecore). Profound raised $180M at $1.8B in September (Value Add VC) and retired its $399 and $499 plans, while Peec AI lists Starter at $95 a month.
 
-The tests: whether you own and can export the prompt set and results; how many models and markets each report covers; and whether you see citations by URL or only mention counts.
+When you're comparing them, ask whether you own the prompt set and results and can export them, how many models and markets each report covers, and whether you can see citations by URL or only mention counts.
 
 | # | Tool | Price or key figure | Suits (**lowob** view) | Open source | Owner after 2026 deals | Status |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | 50 | Profound | Enterprise only | Enterprise brands | No | Independent | Rechecked Dec 13, 2026 |
 | 51 | Semrush (Adobe) | Adobe since Apr 28 | Marketing teams of any size | No | Adobe | Checked Nov 30, 2026 |
 | 52 | Peec AI | Starter $95 a month | Teams of any size | No | Independent | Rechecked Dec 13, 2026 |
@@ -731,14 +736,14 @@ The tests: whether you own and can export the prompt set and results; how many m
 
 - Job: Tracks how brands appear in ChatGPT, Perplexity, Gemini and Google AI Overviews.
 - Key figure: Enterprise only since Starter ($399) and Growth ($499) were retired in September 2026; $180M at $1.8B (Value Add VC) (as of December 13, 2026; [source](https://www.tryprofound.com/pricing), CONFIRMED (plans); THIRD-PARTY (round))
-- Choose it if you need the best-funded tracker and will negotiate an enterprise contract.
+- Choose it if you want the dedicated tracker that has raised the most (about $335M in total, per [Value Add VC](https://valueaddvc.com/blog/ai-search-optimization-startups-2026-geo-aeo-funding-investors)) and will negotiate an enterprise contract.
 - Skip it if you wanted the $399 plan. New subscribers can't buy it.
 - Status: checked December 13, 2026. Owner: Independent. In depth: [**lowob** SYNAPSE review](https://lowob.com/synapse/tools/profound/).
 
 ### 51. Semrush (Adobe)
 
 - Job: SEO suite with an AI-visibility toolkit, now an Adobe company.
-- Key figure: Adobe completed the acquisition April 28, 2026 (as of April 28, 2026; [source](https://news.adobe.com/news/2026/04/adobe-completes-semrush-acquisition), CONFIRMED (Nov 30))
+- Key figure: Paid plans from $139 a month, checked December 14, 2026 in [**lowob**'s Semrush review](https://lowob.com/synapse/tools/semrush/); Adobe completed the acquisition April 28, 2026 (as of April 28, 2026; [source](https://news.adobe.com/news/2026/04/adobe-completes-semrush-acquisition), CONFIRMED (Nov 30))
 - Choose it if your team already lives in Semrush.
 - Skip it if you dislike suite bundles. Adobe plans to combine it with Experience Manager and LLM Optimizer.
 - Status: checked November 30, 2026. Owner: Adobe.
@@ -780,7 +785,7 @@ The tests: whether you own and can export the prompt set and results; how many m
 - Job: Measures and improves brand visibility in AI answers.
 - Key figure: $30M Series A (Feb 2026); $36M raised (as of February 2026; [source](https://valueaddvc.com/blog/ai-search-optimization-startups-2026-geo-aeo-funding-investors), THIRD-PARTY)
 - Choose it if you want a well-funded second opinion beside your main tracker.
-- Skip it if you'd sign more than month-to-month in a young category.
+- Skip it if you can only get it on an annual contract. The category is young, so you'll want to be able to leave.
 - Status: checked November 30, 2026. Owner: Independent.
 
 ### 57. Evertune
@@ -802,22 +807,22 @@ The tests: whether you own and can export the prompt set and results; how many m
 ### 59. Ahrefs
 
 - Job: SEO data suite with AI-search features (Brand Radar AI).
-- Key figure: Lite $129 a month with 1 user; Brand Radar AI from $50 a month; its research put AI at about 0.1% of site traffic (as of December 13, 2026; [source](https://ahrefs.com/pricing), CONFIRMED)
+- Key figure: Starter $29 and Lite $129 a month, Lite with 1 user; custom AI prompt tracking from $50 a month and Brand Radar AI from $199; its [2025 study of about 35,000 sites](https://ahrefs.com/blog/ai-traffic-research/) put AI at about 0.1% of referral traffic (as of December 13, 2026; [source](https://ahrefs.com/pricing), CONFIRMED)
 - Choose it if your content team already uses it and wants AI-search data beside SEO data.
 - Skip it if more than 11 people need access. Self-serve plans cap users, so you'd need Enterprise.
 - Status: checked December 13, 2026. Owner: Independent. In depth: [**lowob** SYNAPSE review](https://lowob.com/synapse/tools/ahrefs/).
 
 ## Ads and measurement (60 to 69)
 
-This group buys media with AI bidding and creative, then measures what the spend caused. ChatGPT Ads Manager opened to all US advertisers in May 2026 (PPC Land). Meta blocked creating legacy Advantage+ shopping and app campaigns through its API from May 19, 2026. Google's DSA campaigns move to AI Max from September 2026 (PPC Land), and Recast's GeoLift now runs free for six months, then from $100 a month.
+This group buys media with AI bidding and creative, and then measures what that spend actually caused. ChatGPT Ads Manager opened to all US advertisers in May 2026 (PPC Land), and by August 31 ChatGPT ads were available in [more than 40 countries](https://lowob.com/research/advertising-2027-ai-answers/). Meta blocked creating legacy Advantage+ shopping and app campaigns through its API from May 19, 2026, and Google's Dynamic Search Ads (DSA) campaigns move to AI Max from February 2027, postponed from September 2026. Recast's GeoLift now runs free for six months, then from $100 a month.
 
-The tests: whether you can hold out a region or audience to measure lift; whether reporting separates AI placements from other inventory; and who sets the model's assumptions about each channel.
+What you want to know is whether you can hold out a region or audience to measure lift, whether reporting separates AI placements from other inventory, and who sets the model's assumptions about each channel.
 
 | # | Tool | Price or key figure | Suits (**lowob** view) | Open source | Owner after 2026 deals | Status |
-|---|---|---|---|---|---|---|
-| 60 | ChatGPT Ads Manager | $50,000 minimum (reported) | Advertisers with $50,000+ to test | No | OpenAI | Checked Nov 30, 2026 |
-| 61 | Google AI Max for Search | DSA upgrades from Sep 2026 | Search advertisers of any size | No | Google | Checked Nov 30, 2026 |
-| 62 | Google ads in AI Overviews and AI Mode | 12 markets | Search advertisers | No | Google | Checked Nov 30, 2026 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 60 | ChatGPT Ads Manager | No minimum spend (reported) | Advertisers in open markets who want to test | No | OpenAI | Checked Nov 30, 2026 |
+| 61 | Google AI Max for Search | DSA upgrades from Feb 2027 | Search advertisers of any size | No | Google | Checked Nov 30, 2026 |
+| 62 | Google ads in AI Overviews and AI Mode | 12 markets for AI Overviews | Search advertisers | No | Google | Checked Nov 30, 2026 |
 | 63 | Meta Advantage+ | Legacy API creation blocked May 19 | Advertisers with clean conversion signals | No | Meta | Rechecked Dec 13, 2026 |
 | 64 | Google Meridian | Free; 1M+ downloads | Teams with a Python analyst | Yes | Google | Checked Nov 30, 2026 |
 | 65 | Meta Robyn | Free (MIT) | Teams with an R analyst | Yes | Meta | Rechecked Dec 13, 2026 |
@@ -837,15 +842,15 @@ The tests: whether you can hold out a region or audience to measure lift; whethe
 ### 60. ChatGPT Ads Manager
 
 - Job: OpenAI's self-serve ad platform, with CPC bidding, a pixel and a Conversions API.
-- Key figure: Opened to all US advertisers in May 2026; launched at $60 CPM; minimum spend fell to $50,000 (PPC Land) (as of May 2026; [source](https://ppc.land/openai-opens-chatgpt-ads-manager-to-all-us-businesses-with-cpc-bidding/), REPORTED)
+- Key figure: Self-serve opened to all US advertisers in May 2026, and ads were available in more than 40 countries by August 31 ([OpenAI](https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads/)); launched at $60 CPM, the price per 1,000 views; the $50,000 minimum was dropped when self-serve opened ([Digiday](https://digiday.com/marketing/openai-opens-up-chatgpt-ads-manager-to-the-u-s-while-promising-third-party-measurement-cpa-bidding/)) (as of August 2026; [source](https://ppc.land/openai-opens-chatgpt-ads-manager-to-all-us-businesses-with-cpc-bidding/), REPORTED)
 - Choose it if your buyers use ChatGPT's Free or Go tiers, where the ads show.
-- Skip it if you need settled benchmarks. Good ones don't exist yet.
+- Skip it if you need settled benchmarks, as there aren't any good ones yet.
 - Status: checked November 30, 2026. Owner: OpenAI. In depth: [**lowob** RESEARCH: ChatGPT ads guide](https://lowob.com/research/chatgpt-ads-guide/).
 
 ### 61. Google AI Max for Search
 
 - Job: Google's AI-driven search campaign type and the main route into ads in AI Overviews and AI Mode.
-- Key figure: DSA campaigns upgrade to AI Max from September 2026 (PPC Land) (as of September 2026; [source](https://ppc.land/google-marketing-live-2026-every-announcement-that-actually-matters), REPORTED)
+- Key figure: Dynamic Search Ads (DSA) campaigns upgrade to AI Max from February 2027; Google postponed the September 2026 date (as of June 2026; [source](https://developers.google.com/ads/blog/posts/2026/06/dynamic-search-ads-dsa-automigration), CONFIRMED)
 - Choose it if you already run search campaigns and want reach into AI surfaces.
 - Skip it if you need AI placements reported apart from other top-of-page ads.
 - Status: checked November 30, 2026. Owner: Google. In depth: [**lowob** RESEARCH: Google AI Mode ads](https://lowob.com/research/google-ai-mode-ads/).
@@ -853,9 +858,9 @@ The tests: whether you can hold out a region or audience to measure lift; whethe
 ### 62. Google ads in AI Overviews and AI Mode
 
 - Job: Ad placements inside Google's AI answers.
-- Key figure: 12 English-language markets; text ads in 29.45% of AI Mode responses across 50,032 US commercial keywords (SE Ranking) (as of November 2026; [source](https://support.google.com/google-ads/answer/16297775?hl=en), CONFIRMED (markets, Nov 30); THIRD-PARTY (share))
+- Key figure: AI Overviews ads run in 12 English-language markets, and AI Mode ads in the US plus 10 more English-language countries from November 9, 2026, per [**lowob**'s guide](https://lowob.com/research/google-ai-mode-ads/); text ads in 29.45% of AI Mode responses across 50,032 US commercial keywords (SE Ranking, July 2026) (as of November 2026; [source](https://support.google.com/google-ads/answer/16297775?hl=en), CONFIRMED (markets, Nov 30); THIRD-PARTY (share))
 - Choose it if your search budget is large enough to watch for creep into AI placements.
-- Skip it if you need to opt out or target these placements directly. You can't.
+- Skip it if you need to opt out of these placements or target them directly, which you can't do.
 - Status: checked November 30, 2026. Owner: Google. In depth: [**lowob** RESEARCH: Google AI Mode ads](https://lowob.com/research/google-ai-mode-ads/).
 
 ### 63. Meta Advantage+
@@ -870,8 +875,8 @@ The tests: whether you can hold out a region or audience to measure lift; whethe
 
 - Job: Google's free, open-source marketing mix model.
 - Key figure: 1M+ downloads; now inside Google Analytics 360 with Meridian Studio and GeoX (as of November 2026; [source](https://business.google.com/us/accelerate/announcements/meridian-updates/), CONFIRMED (Nov 30))
-- Choose it if you have an analyst and want the strongest free MMM option.
-- Skip it if you won't check the priors on Google channels. It's Google's tool.
+- Choose it if you have an analyst who works in Python and want a free MMM.
+- Skip it if you won't check the priors on Google channels, bearing in mind this is Google's own tool.
 - Status: checked November 30, 2026. Owner: Google. In depth: [**lowob** RESEARCH: MMM tools compared](https://lowob.com/research/marketing-mix-modeling-tools-compared/).
 
 ### 65. Meta Robyn
@@ -916,12 +921,12 @@ The tests: whether you can hold out a region or audience to measure lift; whethe
 
 ## Support and customer success agents (70 to 80)
 
-AI support agents answer and resolve customer questions; CS platforms score account health and run renewals. Salesforce completed its Fin deal on September 10, 2026, and Fin bills outcomes, handoffs included, at $0.99. Zendesk lists $1.50 per committed resolution and since May 18 counts only LLM-verified ones against the allowance. Ada and Dialpad announced a merger on November 4 (CMSWire), Gainsight moved to ARR-based pricing on October 19, and Totango became Odie.
+AI support agents answer and resolve customer questions, and CS platforms score account health and run renewals. Salesforce completed its Fin deal on September 10, 2026, and Fin bills outcomes, handoffs included, at $0.99. Zendesk lists $1.50 per committed resolution and since May 18 has only counted LLM-verified ones against the allowance. Ada and Dialpad announced a merger on November 4 (CMSWire), Gainsight said on October 19 that it will move to ARR-based pricing, and Totango became Odie.
 
-The tests: a written definition of a billable outcome; how handoffs and abandoned chats are billed; and the contract term. Odie, for one, starts at a year with no month-to-month option.
+Before you sign, get a written definition of a billable outcome, find out how handoffs and abandoned chats are billed, and check the contract term. Odie, for one, starts at a year with no month-to-month option.
 
 | # | Tool | Price or key figure | Suits (**lowob** view) | Open source | Owner after 2026 deals | Status |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | 70 | Fin (Salesforce) | $0.99 an outcome | Any size with volume | No | Salesforce | Rechecked Dec 13, 2026 |
 | 71 | Sierra | $400M+ ARR (third-party) | Enterprise consumer brands | No | Independent | Checked Nov 30, 2026 |
 | 72 | Decagon | $4.5B valuation | Enterprise support teams | No | Independent | Rechecked Dec 13, 2026 |
@@ -929,14 +934,14 @@ The tests: a written definition of a billable outcome; how handoffs and abandone
 | 74 | Ada | Dialpad merger announced | Consumer brands with high volume | No | Merging with Dialpad (announced) | Rechecked Dec 13, 2026 |
 | 75 | Gorgias | Per resolution, rate unlisted | Shopify and ecommerce brands | No | Independent | Rechecked Dec 13, 2026 |
 | 76 | Freshworks Freddy AI | $49 per 100 extra sessions | Teams of 5 to 200 agents | No | Independent | Rechecked Dec 13, 2026 |
-| 77 | Gainsight | Priced by ARR since Oct 19 | Mid-market and enterprise CS teams | No | Independent | Checked Nov 30, 2026 |
+| 77 | Gainsight | Moving to ARR pricing (announced Oct 19) | Mid-market and enterprise CS teams | No | Independent | Checked Nov 30, 2026 |
 | 78 | Odie (formerly Totango) | From $500 a month | CS teams of 3 to 50 | No | Independent | Rechecked Dec 13, 2026 |
 | 79 | ChurnZero | $44,213 median (Vendr) | Mid-market CS teams | No | Independent | Checked Nov 30, 2026 |
 | 80 | Vitally | No public price | B2B SaaS CS teams | No | Independent | Checked Nov 30, 2026 |
 
 #### Pick by situation
 
-- Under 20 people: Freshdesk Growth ($19 an agent with 500 AI sessions), or Gorgias for an online store.
+- Under 20 people: Freshdesk Growth ($19 an agent, with 500 AI sessions included once), or Gorgias for an online store.
 - Salesforce shop: Fin, now a Salesforce company, or Agentforce at $2 a conversation.
 - Regulated: write the outcome definition, data handling and audit access into the order form; none of these pricing pages settles them.
 - Open source only: none here.
@@ -944,20 +949,20 @@ The tests: a written definition of a billable outcome; how handoffs and abandone
 
 ![List prices for one AI support outcome run from $0.50 to $2.00. Bar chart, December 13, 2026: HubSpot $0.50 per resolved conversation, Fin $0.99 per outcome, Zendesk $1.50 committed and $2.00 pay-as-you-go, Agentforce $2.00 per conversation](https://lowob.com/assets/research/batch-e/top-100-ai-gtm-tools-2027-2.svg)
 
-*Chart: **lowob** RESEARCH. Source: HubSpot, Fin (via Intercom help), Zendesk and Salesforce pricing pages, checked December 13, 2026* [Link to this chart](#figure-2)
+*Chart:* ***lowob*** *RESEARCH. Source: HubSpot, Fin (via Intercom help), Zendesk and Salesforce pricing pages, checked December 13, 2026*
 
 ### 70. Fin (Salesforce)
 
 - Job: AI support agent, formerly Intercom, owned by Salesforce since September 10, 2026.
-- Key figure: $0.99 per outcome (resolution, handoff, disqualification, self-serve routing); $9.99 per qualification; $1.99 per voice outcome (as of December 13, 2026; [source](https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/), CONFIRMED)
-- Choose it if you want a public per-outcome price and the largest customer base (30,000+ companies, per Salesforce).
-- Skip it if you'd model volume on last year's resolution-only definition. Handoffs now cost $0.99 too.
-- Status: checked December 13, 2026. Owner: Salesforce. In depth: [**lowob** RESEARCH: Fin pricing](https://lowob.com/research/fin-ai-agent-pricing/).
+- Key figure: $0.99 per outcome (resolution or procedure handoff); $1.99 per voice outcome (as of December 23, 2026; [source](https://intercom.com/help/en/articles/8205718-fin-ai-agent-resolutions), CONFIRMED)
+- Choose it if you want a public per-outcome price and a large customer base (30,000+ companies, per Salesforce).
+- Skip it if a lot of your volume would be procedures that end with a person, because those handoffs cost $0.99 too.
+- Status: checked December 23, 2026. Owner: Salesforce. In depth: [**lowob** RESEARCH: Fin pricing](https://lowob.com/research/fin-ai-agent-pricing/).
 
 ### 71. Sierra
 
 - Job: Branded customer service agents for large consumer companies.
-- Key figure: More than $400M in annualized revenue, with $150M added in Q3 2026 (FourWeekMBA); $15.8B valuation (as of October 2026; [source](https://fourweekmba.com/ai-sierra-hits-400m-arr-after-adding-150m-in-one-quarter/), THIRD-PARTY)
+- Key figure: More than $400M in annualized revenue, with $150M added in Q3 2026 (FourWeekMBA); $30B valuation after a November 23, 2026 round ([CMSWire](https://www.cmswire.com/contact-center/sierra-hits-30b-valuation-on-175b-series-f/)) (as of November 2026; [source](https://fourweekmba.com/ai-sierra-hits-400m-arr-after-adding-150m-in-one-quarter/), THIRD-PARTY (revenue); REPORTED (valuation))
 - Choose it if you're a large consumer brand and want outcome-based pricing.
 - Skip it if you need to launch fast. Plan for a long implementation.
 - Status: checked November 30, 2026. Owner: Independent. In depth: [**lowob** RESEARCH: top 5 AI customer service agents](https://lowob.com/research/top-5-ai-customer-service-agents-by-pricing-model/).
@@ -981,7 +986,7 @@ The tests: a written definition of a billable outcome; how handoffs and abandone
 ### 74. Ada
 
 - Job: AI customer service agents for consumer brands.
-- Key figure: Merger with Dialpad announced November 4, 2026, terms not disclosed (CMSWire); no published price (as of December 13, 2026; [source](https://www.cmswire.com/contact-center/dialpad-merges-with-ada-to-forge-agentic-cx-platform/), REPORTED)
+- Key figure: Merger with Dialpad announced November 4, 2026, terms not disclosed (CMSWire), with closing expected around November 12 and no confirmation found; no published price (as of December 13, 2026; [source](https://www.cmswire.com/contact-center/dialpad-merges-with-ada-to-forge-agentic-cx-platform/), REPORTED)
 - Choose it if you also want voice and contact center under one vendor after the merger.
 - Skip it if you need a stable roadmap and brand. Ask what changes after the Dialpad deal.
 - Status: checked December 13, 2026. Owner: Merging with Dialpad (announced).
@@ -997,17 +1002,17 @@ The tests: a written definition of a billable outcome; how handoffs and abandone
 ### 76. Freshworks Freddy AI
 
 - Job: Freshdesk's AI agent and copilot.
-- Key figure: 500 AI Agent sessions included on Growth ($19), Pro ($55) and Enterprise ($89) per agent on annual; $49 per 100 extra (as of December 13, 2026; [source](https://www.freshworks.com/freshdesk/pricing/), CONFIRMED)
+- Key figure: 500 AI Agent sessions included once, and not every month, on Growth ($19), Pro ($55) and Enterprise ($89) per agent a month on annual billing; $49 per 100 extra (as of December 13, 2026; [source](https://www.freshworks.com/freshdesk/pricing/), CONFIRMED)
 - Choose it if you want a cheaper route than enterprise suites. Copilot is $29 per agent on Pro and Enterprise.
-- Skip it if you'd compare sessions to other vendors' resolutions. They're different units.
+- Skip it if you only want to pay for solved cases. A session is billed whether the agent solves it or not.
 - Status: checked December 13, 2026. Owner: Independent.
 
 ### 77. Gainsight
 
 - Job: Customer success platform for health scores, renewals and playbooks.
-- Key figure: Gainsight CS moved from seat pricing to pricing by ARR and customers managed on October 19, 2026 (as of October 19, 2026; [source](https://www.gainsight.com/blog/retention-is-a-team-sport-new-value-based-pricing-for-gainsight-cs-updated-capabilities-across-the-gainsight-platform/), CONFIRMED (Nov 30))
+- Key figure: Gainsight said on October 19, 2026 that Gainsight CS will be priced by ARR and customers managed, with seats dropped; it gave no rates or start date (as of October 19, 2026; [source](https://www.gainsight.com/blog/retention-is-a-team-sport-new-value-based-pricing-for-gainsight-cs-updated-capabilities-across-the-gainsight-platform/), CONFIRMED (Nov 30))
 - Choose it if you run a CS team with renewal playbooks across many accounts.
-- Skip it if you can't negotiate a cap. The bill rises as your book grows.
+- Skip it if you can't negotiate a cap. Under ARR pricing, the bill rises as your book of business grows. Ask which model your quote uses.
 - Status: checked November 30, 2026. Owner: Independent. In depth: [**lowob** RESEARCH: CS platforms compared](https://lowob.com/research/customer-success-platforms-compared/).
 
 ### 78. Odie (formerly Totango)
@@ -1015,7 +1020,7 @@ The tests: a written definition of a billable outcome; how handoffs and abandone
 - Job: CS platform rebranded from Totango in September 2026.
 - Key figure: Customer Knowledge Engine from $500 a month; Customer Operating System from $1,500; terms start at one year (as of December 13, 2026; [source](https://www.heyodie.ai/pricing), CONFIRMED)
 - Choose it if you want a CS platform with a price on the page.
-- Skip it if you need month-to-month. The page says no.
+- Skip it if you need to pay month-to-month, which the page says you can't.
 - Status: checked December 13, 2026. Owner: Independent. In depth: [**lowob** RESEARCH: CS platforms compared](https://lowob.com/research/customer-success-platforms-compared/).
 
 ### 79. ChurnZero
@@ -1023,7 +1028,7 @@ The tests: a written definition of a billable outcome; how handoffs and abandone
 - Job: Mid-market CS platform with daily health scores.
 - Key figure: Median about $44,213 a year across 102 purchases (Vendr) (as of November 2026; [source](https://www.vendr.com/buyer-guides/churnzero), THIRD-PARTY)
 - Choose it if you want a mid-market CS platform with benchmarks on what others paid.
-- Skip it if your team reads scores the usual way. ChurnZero's 0 to 100 score runs higher for riskier accounts.
+- Skip it if your team is used to a high score meaning a healthy account. ChurnZero's 0 to 100 score works the other way, so a higher number means a riskier one.
 - Status: checked November 30, 2026. Owner: Independent. In depth: [**lowob** RESEARCH: CS platforms compared](https://lowob.com/research/customer-success-platforms-compared/).
 
 ### 80. Vitally
@@ -1036,12 +1041,12 @@ The tests: a written definition of a billable outcome; how handoffs and abandone
 
 ## Voice agents (81 to 83)
 
-Voice agents answer and place phone calls for scheduling, qualification and support. Prices are now published per minute or per plan: Vapi charges a $0.05 platform fee with providers at cost, Retell itemizes from $0.055 a minute for infrastructure, about $0.12 a minute on its own stack (checked December 14), and ElevenLabs' ElevenAgents plans run from $6 to $990 a month (checked December 13). Fin Voice costs $1.99 per voice outcome.
+Voice agents answer and place phone calls for scheduling, qualification and support, and their prices are now published per minute or per plan. Vapi charges a $0.05 platform fee with providers at cost, Retell itemizes from $0.055 a minute for infrastructure and comes to about $0.12 a minute on its own stack (checked December 14), and ElevenLabs' ElevenAgents plans run from $6 to $990 a month (checked December 13). Fin Voice costs $1.99 per voice outcome.
 
-The tests: the all-in cost per minute once speech, model, voice and phone line are added; the concurrency limit and what extra lines cost; and consent and recording rules where your callers live.
+To compare them fairly, work out the all-in cost per minute once speech, model, voice and phone line are added, check the concurrency limit and what extra lines cost, and look into the consent and recording rules where your callers live.
 
 | # | Tool | Price or key figure | Suits (**lowob** view) | Open source | Owner after 2026 deals | Status |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | 81 | ElevenLabs (ElevenAgents) | $6 to $990 a month | Any size | No | Independent | Rechecked Dec 13, 2026 |
 | 82 | Vapi | $0.05 a minute plus providers | Teams with a developer | No | Independent | Rechecked Dec 13, 2026 |
 | 83 | Retell AI | About $0.07 to $0.12 a minute | Small to mid-size call volumes | No | Independent | Rechecked Dec 14, 2026 |
@@ -1050,7 +1055,7 @@ The tests: the all-in cost per minute once speech, model, voice and phone line a
 
 #### Pick by situation
 
-- Under 20 people: Retell (20 concurrent calls free) or ElevenAgents Starter ($6).
+- Under 20 people: Retell (no charge for the first 20 concurrent call slots) or ElevenAgents, which is free for 15 minutes a month and $6 on Starter.
 - Salesforce shop: Agentforce voice actions at 30 credits (about $0.15) each, or Fin Voice.
 - Regulated: ElevenLabs Enterprise offers a HIPAA BAA; Vapi charges $2,000 a month for HIPAA.
 - Open source only: none here.
@@ -1059,9 +1064,9 @@ The tests: the all-in cost per minute once speech, model, voice and phone line a
 ### 81. ElevenLabs (ElevenAgents)
 
 - Job: Voice AI company whose agent plans handle inbound calls, demos and voice content.
-- Key figure: Starter $6 (75 minutes) to Business $990 (12,375 minutes) a month; LLM costs billed separately (as of December 13, 2026; [source](https://elevenlabs.io/pricing/agents), CONFIRMED)
+- Key figure: Free for 15 minutes a month; Starter $6 (75 minutes) to Business $990 (12,375 minutes) a month; LLM costs billed separately (as of December 13, 2026; [source](https://elevenlabs.io/pricing/agents), CONFIRMED)
 - Choose it if you want well-known voices and a plan with included minutes.
-- Skip it if you need a clearly labeled overage rate. The page's per-minute figures couldn't be matched to labels.
+- Skip it if you need a clearly labeled overage rate. Ask ElevenLabs for the overage rate in writing.
 - Status: checked December 13, 2026. Owner: Independent. In depth: [**lowob** SYNAPSE review](https://lowob.com/synapse/tools/elevenlabs-agents/).
 
 ### 82. Vapi
@@ -1082,18 +1087,18 @@ The tests: the all-in cost per minute once speech, model, voice and phone line a
 
 ## Pricing and billing (84 to 91)
 
-Billing tools meter usage, invoice it and collect payment, which matters now that most AI products charge by credit or outcome. Three of the eight changed hands in 2026: Stripe completed Metronome on January 14, and Salesforce completed m3ter and Adyen completed Orb, both on July 1. Lago remains the open-source option, and Paddle sells merchant-of-record service at 5% plus 50 cents.
+Billing tools meter usage, invoice it and collect payment, which matters a lot now that more AI products charge by credit or outcome. Three of the eight changed hands in 2026, with Stripe completing Metronome on January 14, and Salesforce completing m3ter and Adyen completing Orb, both on July 1. Lago is still the open-source option, and Paddle sells merchant-of-record service at 5% plus 50 cents.
 
-The tests: whether the meter keeps up with your event volume at month end; support for prepaid credits and burndown; and neutrality, meaning whether the billing tool now favors one payment processor or CRM.
+The main things to test are whether the meter keeps up with your event volume at month end and whether it supports prepaid credits and burndown. It's also worth asking if the billing tool is still neutral or now favors one payment processor or CRM.
 
 | # | Tool | Price or key figure | Suits (**lowob** view) | Open source | Owner after 2026 deals | Status |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | 84 | Stripe Billing and Metronome | 0.7% of volume | Any size already on Stripe | No | Stripe | Rechecked Dec 13, 2026 |
 | 85 | Orb (Adyen) | Adyen since Jul 1 | Usage-priced software companies | No | Adyen | Rechecked Dec 13, 2026 |
 | 86 | m3ter (Salesforce) | Salesforce since Jul 1 | Salesforce quote-to-cash shops | No | Salesforce | Rechecked Dec 13, 2026 |
 | 87 | Chargebee | Gartner MQ Leader (2026) | Mid-market SaaS | No | Independent | Rechecked Dec 13, 2026 |
 | 88 | Zuora | Private since Feb 2025 | Enterprise finance teams | No | Silver Lake and GIC | Rechecked Dec 13, 2026 |
-| 89 | Maxio | Price not listed here | Finance-led B2B SaaS | No | Independent | Rechecked Dec 13, 2026 |
+| 89 | Maxio | Grow $599 a month | Finance-led B2B SaaS | No | Independent | Rechecked Dec 13, 2026 |
 | 90 | Lago | Free self-host; 0.7% | Engineering-led teams | Yes | Independent | Rechecked Dec 13, 2026 |
 | 91 | Paddle | 5% + 50 cents | Small software sellers worldwide | No | Independent | Rechecked Dec 13, 2026 |
 
@@ -1132,7 +1137,7 @@ The tests: whether the meter keeps up with your event volume at month end; suppo
 ### 87. Chargebee
 
 - Job: Subscription billing for mid-market SaaS, with usage features.
-- Key figure: Named a Leader in the 2026 Gartner Magic Quadrant for Recurring Billing Applications (Aug 2026, press) (as of August 2026; [source](https://techintelpro.com/news/ai/agentic-ai/chargebee-named-a-leader-in-2026-gartner-magic-quadrant-for-recurring-billing-applications), REPORTED)
+- Key figure: Its pricing page shows $0 plus 0.80% or $99 plus 0.65% of monthly invoicing, per [**lowob**'s billing guide](https://lowob.com/research/usage-based-billing-platforms/); named a Leader in the 2026 Gartner Magic Quadrant for Recurring Billing Applications (Aug 2026, press) (as of August 2026; [source](https://techintelpro.com/news/ai/agentic-ai/chargebee-named-a-leader-in-2026-gartner-magic-quadrant-for-recurring-billing-applications), REPORTED)
 - Choose it if your pricing is mostly subscriptions with some usage on top.
 - Skip it if your meters are complex. Test the hardest one first.
 - Status: checked December 13, 2026. Owner: Independent. In depth: [**lowob** RESEARCH: usage-based billing platforms](https://lowob.com/research/usage-based-billing-platforms/).
@@ -1148,7 +1153,7 @@ The tests: whether the meter keeps up with your event volume at month end; suppo
 ### 89. Maxio
 
 - Job: Billing and revenue reporting for finance-led B2B SaaS.
-- Key figure: No price listed here; a March 2026 product release appears in its docs (as of March 2026; [source](https://docs.maxio.com/getting-started/product-releases/march-2026-product-release), REPORTED (listing only))
+- Key figure: Grow $599 a month for up to $100,000 in monthly billings, with larger volumes on a quoted Scale plan (as of December 13, 2026; [source](https://www.maxio.com/pricing), CONFIRMED)
 - Choose it if finance runs billing and wants SaaS metrics in the same tool.
 - Skip it if you bill very high event volumes.
 - Status: checked December 13, 2026. Owner: Independent.
@@ -1171,13 +1176,13 @@ The tests: whether the meter keeps up with your event volume at month end; suppo
 
 ## RevOps, partners and workflow (92 to 100)
 
-This group connects the stack: partner programs, account mapping, automation, and the MCP servers and analytics that agents and reports run on. Zapier MCP calls start costing a task each on January 5, 2027. GA4 added an AI Assistant channel on May 13, 2026, Bing opened its AI Performance report on February 10, 2026, and Google lists nine generally available Workspace MCP servers whose saved approvals expire after 90 days.
+This group is what connects the rest of your stack, so it covers partner programs, account mapping, automation, analytics that agents and reports run on, and the MCP servers (standard connections that let AI agents use your tools). AppDirect acquired PartnerStack on April 14, 2026, and Zapier MCP calls start costing a task each on January 5, 2027. GA4 added an AI Assistant channel on May 13, 2026, Bing opened its AI Performance report on February 10, 2026, and Google lists nine generally available Workspace MCP servers whose saved approvals expire after 90 days.
 
-The tests: the cost per task or execution at real volume; who approves agent access and where the logs go; and whether you can self-host when data can't leave.
+For these, check the cost per task or execution at your real volume, who approves agent access and where the logs go, and whether you can self-host when your data can't leave.
 
 | # | Tool | Price or key figure | Suits (**lowob** view) | Open source | Owner after 2026 deals | Status |
-|---|---|---|---|---|---|---|
-| 92 | PartnerStack | $19,616 median (Vendr) | B2B SaaS partner programs | No | Independent | Rechecked Dec 13, 2026 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 92 | PartnerStack | $19,616 median (Vendr) | B2B SaaS partner programs | No | AppDirect | Rechecked Dec 13, 2026 |
 | 93 | impact.com | $30 a month + 2.5% | Ecommerce and B2B partner programs | No | Independent | Rechecked Dec 13, 2026 |
 | 94 | Crossbeam | Free; $4,800 a year | Teams with active partners | No | Independent | Rechecked Dec 13, 2026 |
 | 95 | Zapier | From $19.99 a month | Any size | No | Independent | Rechecked Dec 13, 2026 |
@@ -1189,7 +1194,7 @@ The tests: the cost per task or execution at real volume; who approves agent acc
 
 #### Pick by situation
 
-- Under 20 people: Zapier Professional ($19.99) and Crossbeam Free (3 seats).
+- Under 20 people: Zapier Professional ($19.99 on annual billing) and Crossbeam Free (3 seats).
 - Salesforce shop: Crossbeam's free tier includes a Copilot preview for Salesforce and HubSpot.
 - Regulated: n8n Business (self-hosted, with SSO) and Crossbeam Supernode (SAML SSO, audit logs).
 - Open source only: n8n Community Edition, self-hosted.
@@ -1198,10 +1203,10 @@ The tests: the cost per task or execution at real volume; who approves agent acc
 ### 92. PartnerStack
 
 - Job: Runs affiliate, referral and reseller programs for B2B software.
-- Key figure: No published price; Vendr reports a $19,616 median a year across 62 purchases (as of December 13, 2026; [source](https://partnerstack.com/pricing), NOT PUBLISHED (price); REPORTED (Vendr))
+- Key figure: No published price; Vendr reports a $19,616 median a year across 62 purchases; acquired by AppDirect in April 2026 (as of December 13, 2026; [source](https://partnerstack.com/pricing), [PartnerStack](https://partnerstack.com/articles/partnerstack-is-joining-appdirect), NOT PUBLISHED (price); REPORTED (Vendr))
 - Choose it if you sell software through affiliates, referrers and resellers at once.
 - Skip it if you need a price before a demo. Vendr also reports transaction fees of 1.5% to 3.5% of payouts.
-- Status: checked December 13, 2026. Owner: Independent. In depth: [**lowob** REACH directory](https://lowob.com/reach/directory/affiliate-and-partner-platforms/).
+- Status: checked December 13, 2026. Owner: AppDirect. In depth: [**lowob** REACH directory](https://lowob.com/reach/directory/affiliate-and-partner-platforms/).
 
 ### 93. impact.com
 
@@ -1222,7 +1227,7 @@ The tests: the cost per task or execution at real volume; who approves agent acc
 ### 95. Zapier
 
 - Job: Workflow automation and agents between GTM tools.
-- Key figure: Professional from $19.99 a month (750 tasks); Team from $69 (2,000 tasks, 25 users); MCP calls cost 1 task each after January 5, 2027 (as of December 13, 2026; [source](https://zapier.com/pricing), CONFIRMED)
+- Key figure: Professional from $19.99 a month on annual billing or $29.99 monthly (750 tasks); Team from $69 or $103.50 (2,000 tasks, 25 users); MCP calls cost 1 task each after January 5, 2027 (as of December 13, 2026; [source](https://zapier.com/pricing), CONFIRMED)
 - Choose it if you need glue between many SaaS tools without engineers.
 - Skip it if your agents will call tools through MCP all day. From January 5, 2027 each call costs a task.
 - Status: checked December 13, 2026. Owner: Independent. In depth: [**lowob** SYNAPSE review](https://lowob.com/synapse/tools/zapier/).
@@ -1239,7 +1244,7 @@ The tests: the cost per task or execution at real volume; who approves agent acc
 
 - Job: Official MCP servers that let agents reach Gmail, Drive, Calendar and more.
 - Key figure: 9 generally available servers of 11 listed; saved approvals expire after 90 days (page updated December 12, 2026) (as of December 13, 2026; [source](https://developers.google.com/workspace/guides/configure-mcp-servers), CONFIRMED)
-- Choose it if your agents need Workspace data through an official route.
+- Choose it if your agents need Workspace data through an official route. From February 1, 2027, [outside vendors' agents have to use one](https://lowob.com/research/google-workspace-mcp-rule-feb-2027/).
 - Skip it if you can't re-approve agents every 90 days.
 - Status: checked December 13, 2026. Owner: Google. In depth: [**lowob** RESEARCH: the Workspace MCP rule](https://lowob.com/research/google-workspace-mcp-rule-feb-2027/).
 
@@ -1256,25 +1261,25 @@ The tests: the cost per task or execution at real volume; who approves agent acc
 - Job: Analytics, now with its own channel for AI assistant traffic.
 - Key figure: AI Assistant channel added May 13, 2026; AI Overviews and AI Mode still count as Organic Search (as of May 13, 2026; [source](https://support.google.com/analytics/answer/9756891?hl=en), CONFIRMED (Nov 30))
 - Choose it if you want a free first read on AI referral traffic.
-- Skip it if you'd treat it as complete. It undercounts.
+- Skip it if you'd treat it as the complete picture. It undercounts, partly because AI Overviews and AI Mode visits still land in Organic Search.
 - Status: checked November 30, 2026. Owner: Google. In depth: [**lowob** RESEARCH: measuring AI search visibility](https://lowob.com/research/how-to-measure-ai-search-visibility/).
 
 ### 100. Bing Webmaster Tools (AI Performance)
 
 - Job: Free search analytics with an AI Performance report.
-- Key figure: Free; AI Performance in public preview from February 10, 2026; Citation Share view added June 2026 (as of December 13, 2026; [source](https://www.bing.com/webmasters/about), CONFIRMED (free, Dec 13); CONFIRMED (report dates, Nov 30))
-- Choose it if you want the only known first-party citation-share number.
+- Key figure: Free; AI Performance in public preview from February 10, 2026; [Citation Share view](https://blogs.bing.com/search/June-2026/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare) added June 2026 (as of December 13, 2026; [source](https://www.bing.com/webmasters/about), CONFIRMED (free, Dec 13); CONFIRMED (report dates, Nov 30))
+- Choose it if you want a first-party citation share for Copilot and Bing's AI summaries. Google announced its own version for Search on December 1, 2026, an [AI impression share](https://seroundtable.com/google-search-console-generative-ai-data-42650.html) shown as a range for each group of queries.
 - Skip it if you need data beyond Microsoft surfaces.
 - Status: checked December 13, 2026. Owner: Microsoft. In depth: [**lowob** SYNAPSE review](https://lowob.com/synapse/tools/bing-webmaster-tools/).
 
-## What **lowob** would do
+## What lowob would do
 
 1. Start from the CRM you have. On Salesforce, HubSpot or Microsoft, price the built-in agents first with a month of real traffic; the [AI credit cost calculator](https://lowob.com/research/ai-credit-cost-calculator/) does the arithmetic.
-2. Fix data before you add an AI SDR. An autonomous SDR multiplies whatever your list and message already are, so Clay or Apollo and clean CRM records come first.
-3. Pilot AI SDRs on a few hundred contacts with an approval queue switched on. AiSDR's per-prospect price makes a 200-contact test cost about $300.
-4. Buy support agents on a written outcome definition, and model volume on the vendor's current definition. Fin's now bills handoffs.
-5. Measure AI search monthly with 30 to 50 prompts your buyers would type, logged in a spreadsheet before you pay for a tracker.
-6. Add one usage line to the 2027 budget for credits, outcomes and minutes, with alerts at 75% and 90%.
+2. Fix your data before you add an AI SDR. An autonomous SDR just does more of whatever your list and message already are, so get Clay or Apollo in place and clean up your CRM records first.
+3. Pilot AI SDRs on a few hundred contacts with an approval queue switched on. A 200-contact test is about $200 on HubSpot's Prospecting Agent, which lets you review every email but needs a paid HubSpot plan. On AiSDR it's about $300, and there you approve sample messages before launch rather than each opener.
+4. Buy support agents on a written outcome definition, and model your volume on the definition the vendor uses now. Fin's, for example, now bills handoffs.
+5. Measure AI search once a month with 30 to 50 prompts your buyers would actually type, and log them in a spreadsheet before you pay for a tracker.
+6. Add one usage line to your 2027 budget to cover credits, outcomes and minutes, and set alerts at 75% and 90%.
 
 ## Common questions
 
@@ -1288,39 +1293,39 @@ Published prices on December 13, 2026: AiSDR $1.50 per person prospected, Regie.
 
 ### How do AI CRMs charge for agents?
 
-Mostly in credits. A Salesforce Flex Credit costs $0.005 (about $0.10 per standard action), a HubSpot credit $0.010 (50 per resolved conversation) and a Microsoft Copilot Credit about $0.008 in a $200 pack. See [AI credits explained](https://lowob.com/research/ai-credits-explained/).
+Mostly they charge in credits. A Salesforce Flex Credit costs $0.005 (about $0.10 per standard action), a HubSpot credit costs $0.010 (50 per resolved conversation) and a Microsoft Copilot Credit comes to about $0.008 in a $200 pack. See [AI credits explained](https://lowob.com/research/ai-credits-explained/).
 
 ### What are the top AEO tools for AI search visibility analytics?
 
-Profound is the best funded but now sells Enterprise only. Peec AI publishes Starter at $95 a month, Scrunch lists Core from $250, and Ahrefs adds Brand Radar AI from $50 a month on top of its SEO plans. Bing Webmaster Tools' AI Performance report is free.
+Profound, Peec AI, Scrunch and Ahrefs are four worth comparing. Profound has raised the most of the dedicated trackers (about $335M, per [Value Add VC](https://valueaddvc.com/blog/ai-search-optimization-startups-2026-geo-aeo-funding-investors)) but now sells Enterprise only, Peec AI publishes Starter at $95 a month, Scrunch lists Core from $250, and Ahrefs sells AI prompt tracking from $50 a month and Brand Radar AI from $199, both on top of its SEO plans. Bing Webmaster Tools' AI Performance report is free.
 
 ### Which GTM tools were acquired in 2026?
 
-Stripe completed Metronome (January 14), Apollo acquired Pocus (March 19), Adobe completed Semrush (April 28), Sitecore acquired Scrunch (June 3), Salesforce completed m3ter and Adyen completed Orb (both July 1), and Salesforce completed Fin (September 10). Warmly agreed on June 30 to be acquired by HubSpot, with no completion found by December 13. Salesforce also agreed to buy Braze for $5.66B on October 20, and Ada and Dialpad announced a merger on November 4. The [2026 AI deal log](https://lowob.com/research/ai-deal-log-2026/) has every deal with its dates and sources.
+Nine of the 100: Metronome by Stripe (completed January 14), Momentum by Salesforce (March 2), PartnerStack by AppDirect (April 14), Semrush by Adobe (April 28), Scrunch by Sitecore (June 3), m3ter by Salesforce and Orb by Adyen (both July 1), Common Room by Zoom (July) and Fin by Salesforce (September 10). Two more are pending: Warmly agreed on June 30 to be acquired by HubSpot, with no completion found by December 13, and Ada and Dialpad announced a merger on November 4. Off the list, Apollo acquired Pocus on March 19 and Salesforce agreed to buy Braze for $5.66B on October 20. The [2026 AI deal log](https://lowob.com/research/ai-deal-log-2026/) covers the wider market.
 
 ### How much does an AI customer service agent cost?
 
-Fin charges $0.99 per outcome, HubSpot $0.50 per resolved conversation, Zendesk $1.50 committed or $2.00 pay-as-you-go per resolution, and Agentforce $2 per conversation. Illustrative: at 2,000 billed outcomes a month that is $1,000 on HubSpot, $1,980 on Fin, $3,000 on Zendesk committed and $4,000 on Agentforce conversations, before seats and included allowances.
+Fin charges $0.99 per outcome, HubSpot $0.50 per resolved conversation, Zendesk $1.50 committed or $2.00 pay-as-you-go per resolution, and Agentforce $2 per conversation. As an illustration, 2,000 billed outcomes a month would come to $1,000 on HubSpot, $1,980 on Fin, $3,000 on Zendesk committed and $4,000 on Agentforce conversations, before seats and included allowances.
 
 ### Gainsight vs Totango: what changed?
 
-Totango became Odie in September 2026 and lists plans from $500 a month on terms of a year or more. Gainsight moved Gainsight CS from seats to pricing by ARR and customers managed on October 19, 2026. More in [customer success platforms compared](https://lowob.com/research/customer-success-platforms-compared/).
+Totango became Odie in September 2026 and lists plans from $500 a month on terms of a year or more. Gainsight said on October 19, 2026 that it will price Gainsight CS by ARR and customers managed, with no start date given. More in [Gainsight vs Totango](https://lowob.com/research/totango-vs-gainsight/) and [customer success platforms compared](https://lowob.com/research/customer-success-platforms-compared/).
 
 ### Granola vs Gong: which one fits?
 
-Granola is bot-free note-taking at $14 a user on Business. Gong is quote-only revenue intelligence with per-user licenses and a platform fee. Pick Granola for notes and Gong when managers coach from recorded calls.
+Granola is bot-free note-taking at $14 a user on Business, while Gong is quote-only revenue intelligence with per-user licenses and a platform fee. Go with Granola if you want notes, and with Gong when your managers coach from recorded calls.
 
 ### What is the best usage-based billing platform?
 
-Pick by processor and CRM. Stripe Billing with Metronome suits teams already on Stripe; m3ter now belongs to Salesforce; Orb belongs to Adyen; Lago is open source and free to self-host. See [usage-based billing platforms](https://lowob.com/research/usage-based-billing-platforms/).
+It depends on your payment processor and CRM. Stripe Billing with Metronome suits teams already on Stripe, m3ter now belongs to Salesforce, Orb belongs to Adyen, and Lago is open source and free to self-host. See [usage-based billing platforms](https://lowob.com/research/usage-based-billing-platforms/).
 
 ### Is this list ranked?
 
-No. Tools are grouped by job and numbered for reference.
+No, the tools are grouped by job and the numbers are just for reference.
 
 ## Next move
 
-List what you pay for today against the 11 groups in the free [stack builder](https://lowob.com/synapse/stack/), and cancel one overlap before you add anything new.
+A good place to begin is listing what you pay for today against the 11 groups above. Then run the free [stack builder](https://lowob.com/synapse/stack/) and cancel one overlap before you add anything new.
 
 [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batche-top-100-ai-gtm-tools-2027)
 
@@ -1338,7 +1343,7 @@ List what you pay for today against the 11 groups in the free [stack builder](ht
 - [Zoho CRM: zoho.com](https://www.zoho.com/crm/zohocrm-pricing.html)
 - [Clay: clay.com](https://www.clay.com/pricing)
 - [Apollo.io: apollo.io](https://www.apollo.io/pricing)
-- [ZoomInfo: thenextweb.com](https://thenextweb.com/news/clay-raises-115m-series-d-7-1bn-valuation-wellington)
+- [ZoomInfo: zoominfo.com](https://www.zoominfo.com/pricing/)
 - [Cognism: cognism.com](https://www.cognism.com/pricing)
 - [Lusha: lusha.com](https://www.lusha.com/pricing/)
 - [Common Room: commonroom.io](https://www.commonroom.io/pricing/)
@@ -1350,7 +1355,7 @@ List what you pay for today against the 11 groups in the free [stack builder](ht
 - [Artisan: artisan.co](https://www.artisan.co/pricing)
 - [AiSDR: aisdr.com](https://aisdr.com/pricing/)
 - [Regie.ai: regie.ai](https://regie.ai/pricing)
-- [Unify: landbase.com](https://www.landbase.com/blog/best-ai-sales-agents)
+- [Unify: unifygtm.com](https://www.unifygtm.com/pricing)
 - [Relevance AI: relevanceai.com](https://relevanceai.com/pricing)
 - [Lindy: lindy.ai](https://www.lindy.ai/pricing)
 - [Actively AI: techcrunch.com](https://techcrunch.com/2025/04/02/actively-ai-raises-22-5m-to-offer-sales-superintelligence-says-ai-sdrs-failed)
@@ -1382,7 +1387,7 @@ List what you pay for today against the 11 groups in the free [stack builder](ht
 - [Bluefish: valueaddvc.com](https://valueaddvc.com/blog/ai-search-optimization-startups-2026-geo-aeo-funding-investors)
 - [Ahrefs: ahrefs.com](https://ahrefs.com/pricing)
 - [ChatGPT Ads Manager: ppc.land](https://ppc.land/openai-opens-chatgpt-ads-manager-to-all-us-businesses-with-cpc-bidding/)
-- [Google AI Max for Search: ppc.land](https://ppc.land/google-marketing-live-2026-every-announcement-that-actually-matters)
+- [Google AI Max for Search: Google Ads Developer Blog](https://developers.google.com/ads/blog/posts/2026/06/dynamic-search-ads-dsa-automigration)
 - [Google ads in AI Overviews and AI Mode: support.google.com](https://support.google.com/google-ads/answer/16297775?hl=en)
 - [Meta Advantage+: developers.facebook.com](https://developers.facebook.com/documentation/ads-commerce/marketing-api/marketing-api-changelog/version25.0)
 - [Google Meridian: business.google.com](https://business.google.com/us/accelerate/announcements/meridian-updates/)
@@ -1435,30 +1440,46 @@ List what you pay for today against the 11 groups in the free [stack builder](ht
 - [Adyen: closes Talon.One and Orb acquisitions](https://www.adyen.com/press-and-media/adyen-closes-talonone-and-orb-acquisitions-announces-leadership-updates)
 - [Stripe: completes Metronome acquisition (Jan 2026)](https://stripe.com/newsroom/news/stripe-completes-metronome-acquisition)
 - [Microsoft licensing guidance: Copilot Studio](https://www.microsoft.com/licensing/guidance/microsoft-copilot-studio)
+- [Salesforce: Momentum acquisition, completed March 2, 2026](https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-momentum/)
+- [PartnerStack: joining AppDirect (April 2026)](https://partnerstack.com/articles/partnerstack-is-joining-appdirect)
+- [Zoom: Common Room acquisition, closed July 2026](https://www.zoom.com/en/blog/zoom-to-acquire-common-room/)
+- [TNW: Clay raises $115M at a $7.1B valuation](https://thenextweb.com/news/clay-raises-115m-series-d-7-1bn-valuation-wellington)
+- [OpenAI: ChatGPT ads availability (August 2026)](https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads/)
+- [Digiday: ChatGPT Ads Manager opens to US advertisers](https://digiday.com/marketing/openai-opens-up-chatgpt-ads-manager-to-the-u-s-while-promising-third-party-measurement-cpa-bidding/)
+- [CMSWire: Sierra's $30B valuation](https://www.cmswire.com/contact-center/sierra-hits-30b-valuation-on-175b-series-f/)
 - [Download the full dataset (CSV)](https://lowob.com/data/top100/top-100-ai-gtm-tools-2027.csv)
 
-*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
+*Last checked December 13, 2026. Written by* ***lowob** RESEARCH**.*
+
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** RESEARCH (2026). The Top 100 AI GTM Tools for 2027: Sales, Marketing, CS and RevOps. **lowob**. Published November 30, 2026, updated December 24, 2026. [https://lowob.com/research/top-100-ai-gtm-tools-2027/](https://lowob.com/research/top-100-ai-gtm-tools-2027/)
+
+BibTeX
+
+```
+@online{lowob2026top100aigtmtools2027,
+  author  = {{lowob RESEARCH}},
+  title   = {The Top 100 AI GTM Tools for 2027: Sales, Marketing, CS and RevOps},
+  year    = {2026},
+  publisher = {lowob RESEARCH},
+  url     = {https://lowob.com/research/top-100-ai-gtm-tools-2027/}
+}
+```
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
 
 ## Changelog
 
+- December 24, 2026: Added RB2B's $79 Starter plan, and replaced an old Unify Growth price with its current plans.
+- December 23, 2026: Corrected the prices for Lindy, Ahrefs Brand Radar AI, Unify, Maxio and Zapier's monthly billing, moved the end of Google's Workspace discount to February 9, 2027, compared AI SDR pilots by which ones let you approve every email, and added what a five-tool stack costs a 10-person team.
+- December 23, 2026: Corrected Clay's prices to show monthly and annual rates, pointed Fin's prices to Intercom's own page, dated Apollo's price to December 14, sourced the ChatGPT, Profound and Ahrefs claims, and added Google's AI impression share next to Bing's Citation Share.
 - December 14, 2026: ZoomInfo (Teams from $3K a year), Retell AI (itemized, about $0.07 to $0.12 a minute) and Apollo (from $49 a seat) prices updated; Zendesk Outcome AI Platform date corrected to November 10.
-
 - December 13, 2026 (Warmly): Warmly's June 30, 2026 agreement to be acquired by HubSpot added (Warmly's own post, CONFIRMED; no completion found), so "close not confirmed" is now 2. Owner changed from Independent in the tables, entry and CSV.
 - December 13, 2026 (recheck): Scrunch is Sitecore-owned again (Sitecore's June 3 release) and Apollo's March 19 purchase of Pocus is confirmed (Apollo), so both moved to "Changed owner", now 7, leaving 1 deal with the close not confirmed. Orb rechecked against Adyen's July 1 close release.
 - December 13, 2026: Rebuilt as a buyer's guide. Added a category block to all 11 groups (what the tools do, what changed in 2026, three tests, a comparison table and picks by situation), a "what changed in 2026" section, a sortable table of all 100, two charts and ItemList markup. Rechecked 74 entries, including all 30 that were marked "not rechecked." Every entry now has a job line, a dated key figure, "choose it if" and "skip it if" lines and a status. Removed Content Marketing Institute research (it is a benchmark source) and added Granola, so entries from Claude onward moved down one number. Corrected: 11x now publishes Growth from $36,000 a year; AiSDR charges $1.50 per person prospected; Artisan and Relevance AI show no prices; Apollo no longer shows prices; Profound retired its self-serve plans; Zapier Professional starts at $19.99 for 750 tasks; Fin's $0.99 covers outcomes beyond resolutions; Scrunch's sale to Sitecore and Apollo's purchase of Pocus are confirmed as completed (rechecked December 13); Meta Robyn's Python API is a beta that needs the R package. Dropped three dates that Google's and Notion's own guides, as read December 13, don't state: the February 1 and April 1, 2027 Workspace MCP dates and the Notion SSE retirement date.
 - November 30, 2026: First published.
-- Next review, March 2027: the Braze, Warmly and Ada deals, the 25 entries carried from November 30, AI SDR prices, and Workspace MCP billing.
 
-## Related research
-
-- [The Top 100 AI Companies to Watch in 2027](https://lowob.com/research/top-100-ai-companies-2027/)
-- [How 20 AI companies price their agents going into 2027](https://lowob.com/research/ai-agent-pricing-teardown-2026/)
-- [The best MCP servers for sales and marketing teams](https://lowob.com/research/best-mcp-servers-for-gtm/)
-- [Customer service in 2027: paying per resolution](https://lowob.com/research/ai-customer-service-2027/)
-- [How to measure your visibility in AI search](https://lowob.com/research/how-to-measure-ai-search-visibility/)
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or table from it.
-
-Cite as: **lowob** RESEARCH (2026). The Top 100 AI GTM Tools for 2027: Sales, Marketing, CS and RevOps. **lowob** RESEARCH. Published November 30, 2026, updated December 14, 2026. https://lowob.com/research/top-100-ai-gtm-tools-2027/
+Next review, March 2027: the Braze, Warmly and Ada deals, the 24 entries carried from November 30, AI SDR prices, and Workspace MCP billing.

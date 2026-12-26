@@ -1,16 +1,19 @@
 # Can AI answer your community and support queue?
 
 Source: https://lowob.com/research/company-brain/18-community-queue/
-Publisher: lowob (https://lowob.com)
-Published: 2026-12-02 · Updated: 2026-12-08
+Publisher: lowob (https://lowob.com/)
+Published: 2026-12-02
+Updated: 2026-12-23
 
-> Summary: Community management tools for 2027: one queue across Discord, Telegram and DMs, triage, approved answers, a weekly brief and an incident drill.
+> Summary: AI can sort and draft replies across Discord, Telegram, DMs and reviews, but a person should send them. How to build the queue and run an incident drill.
 
-*Updated 8 December 2026 · Next review: June 2027*
+People now come to you through Discord, Telegram, DMs and app reviews. Here's how to find, sort and answer every message, which is something counting mentions can't do.
+
+*Updated December 23, 2026 · Next review: June 2027*
 
 The 60-second version
 
-In 2027, community management tools need to work the queue. Counting mentions is the easy part. For many companies the busiest front door is now Discord, Telegram, WhatsApp, DMs, app-store reviews and forums, and every message there is a question with a clock on it. Legacy social listening counts those mentions and charts sentiment; it doesn't answer them. The company-brain approach treats them as a queue: **find** every message across every channel, **triage** it (score how much it needs action, summarize, tag, route), **respond** with a draft built from approved answers that a person checks, and **investigate** the patterns so product, marketing and leadership hear what members are actually asking. Prepare for the bad week before it comes, with an approved-answer library and an incident drill.
+AI can find, sort and draft answers for most of your community and support queue, but a person should still send the replies, and anything about lost funds, security or a complaint should stay with a person throughout. Depending on your business, the busiest front door may now be Discord, Telegram, WhatsApp, DMs, app-store reviews or forums, and people expect an answer there. Social listening counts those mentions and charts sentiment, but counting isn't answering, so check which channels your suite can reply on. The company-brain approach treats the messages as a queue. You **find** every message across every channel, **triage** it (score how much it needs action, summarize, tag, route), **respond** with a draft built from approved answers that a person checks, and **investigate** the patterns so product, marketing and leadership hear what members are actually asking. Get ready for the bad week before it comes, with an approved-answer library and an incident drill.
 
 **Do this first:** **List every channel** where people ask you something, with an owner and current response time.
 
@@ -20,42 +23,46 @@ Short on time? Start with [how to build a company brain in 5 steps](https://lowo
 
 | Fact | As of | Source |
 | --- | --- | --- |
-| Sprinklr reported Q2 fiscal 2027 revenue of $213.7M, up 1% year over year | Sep 2026 | Sprinklr earnings release |
-| Sprout Social plans start at $79 per seat a month; listening is sold as a quote-only add-on | 2026 | Sprout Social pricing; 2026 pricing guides |
-| Hootsuite bought Talkwalker (2024) and launched its own agent product (June 2026) | 2024 to 2026 | Hootsuite announcements |
-| After a theft of about $6.3B on 29 October 2026, one large exchange suspended withdrawals for about two days | Nov 2026 | Reuters |
+| Sprinklr's revenue for the quarter to October 31, 2026 was $215.5M, down 2% year over year | Dec 2026 | [Sprinklr](https://www.sprinklr.com/newsroom/sprinklr-announces-third-quarter-fiscal-2027-results/) |
+| Sprout Social plans start at $79 per seat a month on annual billing ($99 monthly), and listening is a quote-only add-on from the Standard plan up | Dec 2026 | [Sprout Social pricing](https://sproutsocial.com/pricing/) |
+| Hootsuite agreed to buy Talkwalker in 2024, then launched its own agent, Wisdom, on June 24, 2026 and renamed Talkwalker as Lumen | 2024 to 2026 | [Hootsuite, 2024](https://www.hootsuite.com/newsroom/press-releases/hootsuite-agrees-to-acquire-talkwalker) and [Hootsuite, 2026](https://www.hootsuite.com/newsroom/press-releases/hootsuite-rebuilds-for-ai-era-introducing-wisdom) |
+| After a theft of about $6.3B on October 29, 2026, one large exchange suspended withdrawals, began reopening them on November 1 and lifted the last hack-related suspensions on November 26 | Nov 2026 | [Cointelegraph](https://cointelegraph.com/news/binance-completes-withdrawal-recovery-four-weeks-after-63b-hack) |
 
-Chart: **lowob** RESEARCH. [Link to this chart](#figure-1)
+![The four jobs of a modern community and support queue: find, triage, respond, investigate.](https://lowob.com/assets/research/company-brain/18-community-queue-1.svg)
+
+Chart: **lowob** RESEARCH.
 
 ## Why does the queue belong in the company brain?
 
-Community and support messages are some of the richest records a company has: what customers want, what confuses them, what's broken, what competitors are offering. In most companies they sit outside every other system, answered from personal phones and moderator accounts, and lost when the conversation scrolls away.
+Community and support messages are some of the richest records a company has, showing what customers want, what confuses them, what's broken and what competitors are offering. In most companies they sit outside every other system, answered from personal phones and moderator accounts, and they're lost once the conversation scrolls away.
 
-Bringing them into the company brain does three things:
+Bringing them into the company brain does three things for you:
 
-* **Members get answered,** quickly and consistently, by whoever is free.
-* **The record improves:** a member's questions and complaints appear on their account ([Chapter 10](https://lowob.com/research/company-brain/10-the-record-layer/)).
-* **The company learns:** patterns roll up into the brief that marketing and product used to get from listening tools, built from real conversations instead of a keyword sample.
+- **Members get answered,** quickly and consistently, by whoever is free.
+- **The record improves:** a member's questions and complaints appear on their account ([Chapter 10](https://lowob.com/research/company-brain/10-the-record-layer/)).
+- **The company learns:** patterns roll up into the brief that marketing and product used to get from listening tools, only it's built from real conversations instead of a keyword sample.
 
 ## Why aren't listening tools enough?
 
-Chart: **lowob** RESEARCH. [Link to this chart](#figure-2)
+![Listening suites compared with what community and support teams need.](https://lowob.com/assets/research/company-brain/18-community-queue-2.svg)
 
-The listening category grew up to count public mentions and chart sentiment for a marketing report. That job still exists, but it's smaller, and it misses most of the work:
+Chart: **lowob** RESEARCH.
+
+The listening category grew up counting public mentions and charting sentiment for a marketing report. That job still exists, but it leaves out most of what a community team does all day:
 
 |  | Listening suite | What the team needs |
 | --- | --- | --- |
 | **Coverage** | Public posts on major networks | Owned and private channels too: Discord, Telegram, WhatsApp, DMs, reviews |
 | **A mention becomes** | A data point | A case: scored, summarized, routed |
-| **The reply** | Written elsewhere | Drafted from approved answers, approved, posted back in place |
+| **The reply** | Often written elsewhere, or in an inbox that may not cover every channel you use | Drafted from approved answers, approved, posted back in place |
 | **In a spike** | An alert that volume is up | One approved answer out on every channel |
 | **Pricing** | Per seat, listening as an add-on | Tied to the work the queue does |
 
-The incumbents are moving too. Sprinklr grew about 1% in its latest reported quarter, and Hootsuite bought Talkwalker and then launched its own agent. We cover the shift in why social listening tools fall behind in 2027 (coming soon on **lowob** RESEARCH).
+The incumbents are under pressure and moving too. Sprinklr's revenue fell 2% in the quarter to October 2026, while Hootsuite bought Talkwalker and then launched its own agent.
 
 ## Job 1: find
 
-Bring every channel where people ask you something into one inbox.
+Pull every channel where people ask you something into one inbox.
 
 | Channel type | Examples | Notes |
 | --- | --- | --- |
@@ -65,7 +72,7 @@ Bring every channel where people ask you something into one inbox.
 | **Reviews** | App stores, Google, review sites | Read by buyers before they ever contact you |
 | **Owned** | Help desk, email, in-app chat | Usually already in a system |
 
-Rules: company accounts only, with personal ones kept out; every channel has an owner; and privacy rules for what's stored, written into the permission table ([Chapter 15](https://lowob.com/research/company-brain/15-the-actions-layer/)).
+A few rules apply here. Use company accounts only and keep personal ones out, give every channel an owner, and write the privacy rules for what's stored into the permission table ([Chapter 15](https://lowob.com/research/company-brain/15-the-actions-layer/)).
 
 ## Job 2: triage
 
@@ -76,21 +83,21 @@ An agent reads every message and does four things:
 3. **Tags** it with your categories from the glossary ([Chapter 11](https://lowob.com/research/company-brain/11-shared-definitions/)): account, billing, bug, feature request, complaint, sales question.
 4. **Routes** it by written rules: billing questions to billing, bugs to the product queue, anything about lost funds or security straight to a named person.
 
-Low-priority, no-action messages can be closed automatically; that changes their status in your queue only, and the platform still shows them.
+You can close low-priority, no-action messages automatically. That only changes their status in your queue, and the platform still shows them.
 
 ## Job 3: respond
 
 For messages that need an answer, the agent drafts one from:
 
-* **The full conversation,** including everything before the last message.
-* **The approved-answer library:** answers support, legal and compliance have signed off, in your voice.
-* **The member's record,** where your permission table allows.
+- **The full conversation,** including everything before the last message.
+- **The approved-answer library:** answers support, legal and compliance have signed off, in your voice.
+- **The member's record,** where your permission table allows.
 
-A person reviews, edits and sends, and the reply posts back to the original channel. Some teams let agents send replies to a narrow set of routine questions (opening hours, where to find docs) after a period of approved drafts with almost no edits. That's a written, row-by-row decision ([Chapter 15](https://lowob.com/research/company-brain/15-the-actions-layer/)), never the default, and never for anything about money, security or a complaint.
+A person reviews, edits and sends, and the reply goes back to the original channel. After a period of approved drafts with almost no edits, some teams let agents send replies to a narrow set of routine questions, like opening hours or where to find docs. That's a written, row-by-row decision ([Chapter 15](https://lowob.com/research/company-brain/15-the-actions-layer/)), never the default, and never for anything about money, security or a complaint.
 
 ### The approved-answer library
 
-This is the single most valuable asset in the queue. Build it from real questions:
+This is the most valuable thing you'll have in the queue, so build it from real questions:
 
 | Field | Example |
 | --- | --- |
@@ -101,11 +108,11 @@ This is the single most valuable asset in the queue. Build it from real question
 | **Never say** | Promises about timing; anything about other users' accounts |
 | **Last reviewed** | Date |
 
-Start with the 30 most common questions from the last quarter. They usually cover most of the volume. They also become scored tasks ([Chapter 21](https://lowob.com/research/company-brain/21-scored-tasks/)).
+A good place to start is the 30 most common questions from last quarter. Check how much of your volume they cover, and use them as scored tasks too ([Chapter 21](https://lowob.com/research/company-brain/21-scored-tasks/)).
 
 ## Job 4: investigate
 
-The queue holds a better picture of what customers think than any listening dashboard, because it's built from real questions. Have an agent turn it into a weekly brief:
+Because it's built from real questions, the queue can tell you things about your customers that a listening dashboard won't. Have an agent turn it into a weekly brief:
 
 | Brief section | Example |
 | --- | --- |
@@ -115,13 +122,13 @@ The queue holds a better picture of what customers think than any listening dash
 | **Unanswered or slow** | Messages that waited longest, and why |
 | **Product and marketing asks** | Feature requests and confusions worth acting on |
 
-People should be able to check any claim in the brief against the conversations behind it.
+Anyone reading the brief should be able to check a claim in it against the conversations behind it.
 
 ## How do you prepare for a bad week?
 
-Every community has one eventually: an outage, a security event, a bad announcement, a market shock. When one large exchange suspended withdrawals for about two days after a theft in October 2026, the pressure landed on community and support channels first. A sentiment chart that week confirms what everyone already knows. What the team needs is one approved answer, posted the same way across every channel and language, within minutes.
+Every community should plan for one, whether it's an outage, a security event, a bad announcement or a market shock. When one large exchange suspended withdrawals after a theft in October 2026, it took about four weeks to lift the last of the suspensions, and that's a long time for members to be asking where their money is. A sentiment chart in a week like that only confirms what everyone already knows, and what your team needs is one approved answer, posted the same way across every channel and language, within minutes.
 
-Prepare three things before you need them:
+There are three things to prepare before you need them:
 
 | Prepare | Contents |
 | --- | --- |
@@ -131,7 +138,9 @@ Prepare three things before you need them:
 
 ### Running the drill
 
-Chart: **lowob** RESEARCH. [Link to this chart](#figure-3)
+![The incident drill steps and what to measure.](https://lowob.com/assets/research/company-brain/18-community-queue-3.svg)
+
+Chart: **lowob** RESEARCH.
 
 | Step | Measure |
 | --- | --- |
@@ -142,7 +151,7 @@ Chart: **lowob** RESEARCH. [Link to this chart](#figure-3)
 | Questions in the queue routed correctly | Share correct |
 | Escalations reached the right people | Yes / no |
 
-The drill's main measure is time to one consistent, approved answer across every channel. Most teams find their first drill takes far longer than they expected, usually because nobody knew who could approve.
+The main thing the drill measures is how long it takes to get one consistent, approved answer onto every channel. A common snag to watch for is that nobody knows who can approve.
 
 ## Metrics for the queue
 
@@ -172,25 +181,25 @@ An illustrative category set for a community-led fintech app:
 
 | Category | Examples | Route to | Gate |
 | --- | --- | --- | --- |
-| **Funds and security** | "Where's my withdrawal?" "Account locked" | Support lead, immediately | Person only |
-| **How-to** | "How do I verify?" | Draft from approved answers | Person approves |
+| **Funds and security** | "My withdrawal is missing" "Account locked" | Support lead, immediately | Person only |
+| **How-to** | "How do I verify?" "Why is my withdrawal pending?" | Draft from approved answers | Person approves |
 | **Bug** | "App crashes on login" | Product queue with device details | Person approves reply |
 | **Feature request** | "Add dark mode" | Product brief, tagged | Optional reply |
 | **Complaint** | "Fees too high" | Owner of pricing comms | Person only |
 | **Sales and partnerships** | "Can we list on your platform?" | BD owner | Person only |
 | **No action** | Thanks, emoji, chatter | Close | None |
 
-Write the categories into the glossary ([Chapter 11](https://lowob.com/research/company-brain/11-shared-definitions/)) so triage, reports and people use the same words.
+An agent can draft the pending-withdrawal reply because there's an approved answer for it and a person still sends it. Once money looks lost or an account is locked, it goes straight to the support lead with no draft at all. Write the categories into the glossary ([Chapter 11](https://lowob.com/research/company-brain/11-shared-definitions/)) so triage, reports and people use the same words.
 
 ## Moderators and the company brain
 
-Many communities rely on volunteer or part-time moderators. Bring them into the system without handing them the keys:
+Many communities rely on volunteer or part-time moderators, and you can bring them into the system without handing them the keys:
 
-* **Moderators work the queue,** with drafts from approved answers.
-* **They don't get admin rights** on community platforms or company tools ([Chapter 6](https://lowob.com/research/company-brain/06-owners-and-permissions/)).
-* **Escalations go to named staff,** with a response-time target.
-* **Their good answers feed the library,** with staff approval.
-* **They're in the incident drill.**
+- **Moderators work the queue,** with drafts from approved answers.
+- **They don't get admin rights** on community platforms or company tools ([Chapter 6](https://lowob.com/research/company-brain/06-owners-and-permissions/)).
+- **Escalations go to named staff,** with a response-time target.
+- **Their good answers feed the library,** with staff approval.
+- **They're in the incident drill.**
 
 ## The weekly brief, example extract
 
@@ -200,11 +209,11 @@ Many communities rely on volunteer or part-time moderators. Bring them into the 
 > **For product:** 31 reports of login errors on one Android version.
 > **For marketing:** the fee announcement wording is being misread; suggested rewording attached.
 
-Every number links to the conversations behind it.
+The numbers here are made up to show the format. In a real brief, every number should link to the conversations behind it.
 
 ## Where does the community queue fit in the company brain?
 
-The queue is where the company brain meets customers most often.
+Of all the places in the company brain, the queue is where you meet customers most often.
 
 | Direction | Chapter | Why |
 | --- | --- | --- |
@@ -217,7 +226,9 @@ The queue is where the company brain meets customers most often.
 
 ## How do you know the community queue is working?
 
-Chart: **lowob** RESEARCH. [Link to this chart](#figure-4)
+![What good looks like for the community queue at 30, 60 and 90 days: Day 30: Channels mapped; Day 60: Approved-answer library of 30; Day 90: First incident drill run.](https://lowob.com/assets/research/company-brain/18-community-queue-4.svg)
+
+Chart: **lowob** RESEARCH.
 
 | By day | You should see | If you don't |
 | --- | --- | --- |
@@ -227,19 +238,19 @@ Chart: **lowob** RESEARCH. [Link to this chart](#figure-4)
 
 ## Why do teams resist one queue?
 
-**"Our community managers answer fine already."** Until the bad week, or until they're off. A shared queue and library keep answers consistent and covered.
+**"Our community managers answer fine already."** They do until the bad week, or until they're off. A shared queue and library keep answers consistent and covered.
 
-**"We can't put Telegram and Discord in one inbox."** Many inbox tools connect both. If yours can't, start with a shared triage view and a library.
+**"We can't put Telegram and Discord in one inbox."** Some inbox tools connect both ([Mava](https://lowob.com/synapse/tools/mava/) is one), and if yours can't, start with a shared triage view and a library.
 
-**"AI replies will annoy members."** Drafts from approved answers, sent by a person, read like your team on a good day.
+**"AI replies will annoy members."** When a person checks and sends drafts built from approved answers, they can read like your team on a good day.
 
-**"We have a listening tool already."** Keep it for brand tracking if it's useful. It doesn't answer members.
+**"We have a listening tool already."** Keep it for brand tracking if it's useful, but know that it doesn't answer members.
 
-**"Incident drills are overkill for us."** Every community has a bad week eventually. A drill takes an hour and finds who can approve.
+**"Incident drills are overkill for us."** Sooner or later you're likely to have a bad week, and a drill takes about an hour and shows you who can approve.
 
 ## What do the first two weeks look like?
 
-This is how a community team brings its channels into one queue.
+Here's how a community team gets its channels into one queue.
 
 | Day | Do | Output |
 | --- | --- | --- |
@@ -259,23 +270,23 @@ This is how a community team brings its channels into one queue.
 | Approach | What you do | Best when | Start here |
 | --- | --- | --- | --- |
 | **On your own** | Follow this chapter's steps and fill in the matching table in the free workbook | You have an owner with a few hours a week and a team of under 20 | [The 2027 Stack Audit workbook](https://lowob.com/downloads/lowob-2027-stack-audit.pdf) |
-| **With the right tools** | Use the tool categories that do this job well, and score each tool before you commit ([Chapter 9](https://lowob.com/research/company-brain/09-tool-scorecard/)) | You know the job and want the tooling right | [Community](https://lowob.com/synapse/stack/#dir-comm), [Support agents](https://lowob.com/synapse/stack/#dir-support), [Social](https://lowob.com/synapse/stack/#dir-social) in the **lowob** SYNAPSE directory, and our [2027 picks](https://lowob.com/research/lowob-top-picks-2027-customer-support/) |
-| **With us** | We run it with you as part of **lowob** SYNAPSE: audit, pilot, build or run | You'd rather move faster, or nobody has the time | [Book a free one-hour consultation](https://lowob.com/contact/?offer=synapse&source=brain-ch18-ways) |
+| **With the right tools** | Use the tool categories that do this job well, and score each tool before you commit ([Chapter 9](https://lowob.com/research/company-brain/09-tool-scorecard/)) | You know the job and want the tooling right | [Community](https://lowob.com/synapse/stack/#dir-comm), [Support agents](https://lowob.com/synapse/stack/#dir-support), [Social](https://lowob.com/synapse/stack/#dir-social) in the **lowob** SYNAPSE directory, and the [2027 picks](https://lowob.com/research/lowob-top-picks-2027-customer-support/) |
+| **With lowob** | Run with you as part of **lowob** SYNAPSE: audit, pilot, build or run | You'd rather move faster, or nobody has the time | [Book a free one-hour consultation](https://lowob.com/contact/?offer=synapse&source=brain-ch18-ways) |
 
-Not sure which tools you need at all? The [2027 stack builder](https://lowob.com/synapse/stack/) asks seven questions and gives you a starting stack by layer.
+If you're not sure which tools you need at all, try the [2027 stack builder](https://lowob.com/synapse/builder/), which asks ten questions and suggests a starting stack by layer.
 
-## More from **lowob** RESEARCH
+## More from lowob RESEARCH
 
-* [Discord and Telegram community strategy](https://lowob.com/research/discord-telegram-community-strategy/)
-* [Give Your Community a Job](https://lowob.com/research/community-is-a-job-not-a-number/)
-* [Community vs social media management](https://lowob.com/research/community-vs-social-media-management/)
-* [40,000 members and nobody does anything](https://lowob.com/research/40-000-members-and-nobody-does-anything/)
+- [Discord and Telegram community strategy](https://lowob.com/research/discord-telegram-community-strategy/)
+- [Give Your Community a Job](https://lowob.com/research/community-is-a-job-not-a-number/)
+- [Community vs social media management](https://lowob.com/research/community-vs-social-media-management/)
+- [40,000 members and nobody does anything](https://lowob.com/research/40-000-members-and-nobody-does-anything/)
 
 ## If you already know this:
 
-The approved-answer library and the incident drill are the two investments that separate teams that cope from teams that don't. Build the library from last quarter's 30 most common questions, get it signed off, and use it as both the agent's source and your scored tasks. Drill twice a year, measured on time to one consistent answer everywhere.
+If you only put work into two things, make them the approved-answer library and the incident drill, because one covers the everyday questions and the other covers the bad week. Build the library from last quarter's 30 most common questions, get it signed off, and use it as both the agent's source and your scored tasks. Then drill twice a year, and measure the time to one consistent answer everywhere.
 
-## What we'd do
+## What lowob would do
 
 1. **List every channel** where people ask you something, with an owner and current response time.
 2. **Bring them into one inbox** under company accounts.
@@ -293,42 +304,37 @@ The approved-answer library and the incident drill are the two investments that 
 
 ## Common questions
 
-**What's the best way to manage Discord and Telegram support?**
-Bring them into one inbox with your other channels, triage every message by need and topic, draft replies from an approved-answer library, and have a person send.
+**What's the best way to manage Discord and Telegram support?** Bring them into one inbox with your other channels, triage every message by need and topic, draft replies from an approved-answer library, and have a person send them.
 
-**Is social listening still useful?**
-For brand tracking and competitor monitoring, yes, as one input. It doesn't answer members or cover private channels, so it can't run the queue.
+**Is social listening still useful?** Yes, as one input for brand tracking and competitor monitoring. It can't run the queue, though, since listening counts public mentions and doesn't answer members or cover most private channels.
 
-**Should AI reply to customers automatically?**
-Let it draft from approved answers and have a person send. Narrow, routine replies can be automated later by written decision, never for money, security or complaints.
+**Should AI reply to customers automatically?** Let it draft from approved answers and have a person send. You can decide in writing to automate narrow, routine replies later, but never for money, security or complaints.
 
-**How do we prepare for a community crisis?**
-Pre-approve incident answer templates, write a runbook naming who approves and posts, and drill twice a year, measured on time to one consistent answer across every channel.
+**How do we prepare for a community crisis?** Pre-approve incident answer templates, write a runbook that names who approves and posts, and drill twice a year, measuring the time to one consistent answer across every channel.
 
 **What should we measure?**
 Time to first reply by channel, share answered from approved answers, edit rate, escalations, unanswered after 24 hours, and satisfaction.
 
 ## Next move
 
-List your channels and their current response times this week. Then read [Chapter 19: signals from outside](https://lowob.com/research/company-brain/19-outside-signals/). See **lowob** picks for support and community tools in our [customer picks](https://lowob.com/research/lowob-top-picks-2027-customer-support/). To set it up with us, [book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=brain-ch18)Starts with a free one-hour consultation..
+List your channels and their current response times this week. Then read [Chapter 19: signals from outside](https://lowob.com/research/company-brain/19-outside-signals/). See **lowob** picks for support and community tools in the [customer picks](https://lowob.com/research/lowob-top-picks-2027-customer-support/). To get help setting it up, [book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=brain-ch18) and start with a free one-hour consultation.
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)Starts with a free one-hour consultation.[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article) Starts with a free one-hour consultation. [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 Previous: [Chapter 17: Meeting notes to CRM](https://lowob.com/research/company-brain/17-meeting-notes-to-crm/) · Next: [Chapter 19: Signals from outside](https://lowob.com/research/company-brain/19-outside-signals/)
 
 ## Sources
 
-* Sprinklr, Q2 fiscal 2027 financial results (September 2026).
-* Sprout Social, pricing page; 2026 third-party pricing guides on listening add-ons.
-* Hootsuite, Talkwalker acquisition announcement (2024) and agent launch (June 2026).
-* Reuters, reporting on the 29 October 2026 exchange theft and withdrawal suspension.
-* **lowob** RESEARCH, Why social listening tools fall behind in 2027 (coming soon).
+- [Sprinklr: third quarter fiscal 2027 results (December 2, 2026)](https://www.sprinklr.com/newsroom/sprinklr-announces-third-quarter-fiscal-2027-results/)
+- [Sprout Social: pricing page (read December 23, 2026)](https://sproutsocial.com/pricing/)
+- [Hootsuite: agreement to acquire Talkwalker (2024)](https://www.hootsuite.com/newsroom/press-releases/hootsuite-agrees-to-acquire-talkwalker) and [launch of Wisdom and Social OS (June 24, 2026)](https://www.hootsuite.com/newsroom/press-releases/hootsuite-rebuilds-for-ai-era-introducing-wisdom)
+- [Cointelegraph: withdrawal recovery completed four weeks after the October 29 theft (November 26, 2026)](https://cointelegraph.com/news/binance-completes-withdrawal-recovery-four-weeks-after-63b-hack)
 
 ## How to cite this
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**Cite as:** **lowob** SYNAPSE (2026). Answering the community and support queue with AI. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/18-community-queue/](https://lowob.com/research/company-brain/18-community-queue/)
+**Cite as:** **lowob** SYNAPSE (2026). Answering the community and support queue with AI. **lowob**. Published December 2, 2026, updated December 23, 2026. [https://lowob.com/research/company-brain/18-community-queue/](https://lowob.com/research/company-brain/18-community-queue/)
 
 BibTeX
 
@@ -345,37 +351,9 @@ BibTeX
 
 Using a chart? Each chart has its own link (for example [https://lowob.com/research/company-brain/18-community-queue/#figure-1](https://lowob.com/research/company-brain/18-community-queue/#figure-1)). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
 
-Changelog
+## Changelog
 
-* 2 Dec 2026: First published.
-
-[All Research](https://lowob.com/research/#all)
-
-## Content List
-
-1. [Key facts](#key-facts)
-2. [Why does the queue belong in the company brain?](#why-does-the-queue-belong-in-the-company-brain)
-3. [Why aren't listening tools enough?](#why-arent-listening-tools-enough)
-4. [Job 1: find](#job-1-find)
-5. [Job 2: triage](#job-2-triage)
-6. [Job 3: respond](#job-3-respond)
-7. [Job 4: investigate](#job-4-investigate)
-8. [How do you prepare for a bad week?](#how-do-you-prepare-for-a-bad-week)
-9. [Metrics for the queue](#metrics-for-the-queue)
-10. [How does the queue differ by type of business?](#how-does-the-queue-differ-by-type-of-business)
-11. [Triage categories, worked example](#triage-categories-worked-example)
-12. [Moderators and the company brain](#moderators-and-the-company-brain)
-13. [The weekly brief, example extract](#the-weekly-brief-example-extract)
-14. [Where does the community queue fit in the company brain?](#where-does-the-community-queue-fit-in-the-company-brain)
-15. [How do you know the community queue is working?](#how-do-you-know-the-community-queue-is-working)
-16. [Why do teams resist one queue?](#why-do-teams-resist-one-queue)
-17. [What do the first two weeks look like?](#what-do-the-first-two-weeks-look-like)
-18. [Three ways to approach the community queue](#three-ways-to-approach-the-community-queue)
-19. [More from lowob RESEARCH](#more-from-lowob-research)
-20. [If you already know this:](#if-you-already-know-this)
-21. [What we'd do](#what-wed-do)
-22. [Worksheet: channel map](#worksheet-channel-map)
-23. [Common questions](#common-questions)
-24. [Next move](#next-move)
-25. [Sources](#sources)
-26. [How to cite this](#cite-this-heading)
+- December 23, 2026: Separated routine withdrawal questions, which an agent can draft from an approved answer, from missing funds and locked accounts, which go straight to a person.
+- December 23, 2026: Corrected the number of questions the stack builder asks, which is ten.
+- December 23, 2026: Updated Sprinklr's latest quarter, Sprout Social's price terms, Hootsuite's 2026 launch and the timeline of the October 2026 exchange theft, and linked each source.
+- Dec 2, 2026: First published.

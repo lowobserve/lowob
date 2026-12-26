@@ -1,20 +1,22 @@
 # Sanity Review (2027)
 
 Source: https://lowob.com/synapse/tools/sanity/
-Publisher: lowob (https://lowob.com)
-Published: 2026-12-08 · Updated: 2026-12-14
+Publisher: lowob (https://lowob.com/)
+Published: 2026-12-08
+Updated: 2026-12-14
 
-> Summary: Sanity is a headless CMS that is free for up to 20 seats and 10,000 documents and costs $15 a seat a month on Growth, on prices checked December 14, 2026.
+> Summary: Sanity is free for up to 20 seats and 10,000 documents; Growth costs $15 a seat a month. Extra datasets cost $999 each. Worked cost, limits and alternatives.
 
-**Verdict:** Buy it if content has to feed more than one front end and a developer is available to model it; skip it if marketers need a page builder they can run without engineering. It is **lowob**'s top pick for headless CMS.
+Sanity is a headless CMS that is free for up to 20 seats and 10,000 documents and costs $15 a seat a month on Growth, on prices checked December 14, 2026.
 
-**lowob take:** The seat price is rarely the surprise. Growth stops at 25,000 documents and 2 datasets, and the next steps are blunt: $299 a month for the increased quota and $999 a month for each extra dataset. Count documents and environments before committing, because one staging dataset can cost more than the whole team's seats.
+**Verdict:** Buy it if content has to feed more than one front end and a developer is available to model it, and skip it if marketers need a page builder they can run without engineering. It is **lowob**'s top pick for headless CMS.
+
+**lowob take:** The seat price is rarely what catches people out. Growth stops at 25,000 documents and 2 datasets, and the next steps up are steep, at $299 a month for the increased quota and $999 a month for each extra dataset. Count your documents and environments before committing, because one staging dataset can cost more than the whole team's seats.
 
 ## Key facts
 
-|   |   |
-| --- | --- |
 | Category | Headless CMS |
+| --- | --- |
 | **lowob** verdict | Top pick for headless CMS |
 | Best for | Teams whose content has to appear in more than one place. |
 | Not for | Marketing teams without developer support. |
@@ -39,59 +41,67 @@ Prices come from [Sanity's pricing page](https://www.sanity.io/pricing), checked
 
 **Free option:** Free forever with up to 20 seats, 10,000 documents and 2 public datasets.
 
-**Worked cost:** Eight editors and developers on Growth pay 8 × $15 = $120 a month. A third dataset for staging adds $999, making $1,119; the increased quota for a 40,000-document site adds $299, making $1,418 a month.
+**Worked cost:** Eight editors and developers on Growth pay 8 × $15 = $120 a month. A third dataset for staging adds $999, making $1,119, and if it's a 40,000-document site the increased quota adds another $299, making $1,418 a month.
 
 **Costs to watch:** Overages on Growth: $1 per 25,000 API requests, $1 per 250,000 CDN requests, $0.30 per GB of bandwidth, $0.50 per GB of assets.
 
 ## Watch-outs from Sanity's own terms
 
-* Growth includes 2 datasets; each extra one is $999 a month, with at most 2 more.
-* Documents stop at 25,000 on Growth; going to 50,000 means the $299 a month increased quota.
-* SAML SSO is listed only under Enterprise.
-* Free-plan datasets are public only, so private content starts at Growth.
-* Usage overages on Growth are charged automatically as they occur.
+- Growth includes 2 datasets, and each extra one is $999 a month, with at most 2 more.
+- Documents stop at 25,000 on Growth, and going to 50,000 means paying for the $299 a month increased quota.
+- SAML SSO is listed only under Enterprise.
+- Free-plan datasets are public only, so private content starts at Growth.
+- Usage overages on Growth are charged automatically as they occur.
 
-The [renewal checker](https://lowob.com/synapse/renewal-checker/) turns these into questions to settle in writing before signing.
+Before you sign with Sanity, run these through the [renewal checker](https://lowob.com/synapse/renewal-checker/), which turns them into questions to settle in writing.
 
 ## What Sanity is
 
 Sanity is a headless CMS that stores content as structured data and serves it through APIs to websites, apps and AI agents, with a customizable editing studio.
 
-In **lowob**'s stack map it sits under [headless CMS](https://lowob.com/synapse/stack/headless-cms/), part of the record layer. Structured content served to sites, apps and agents.
+In **lowob**'s stack map it sits under [headless CMS](https://lowob.com/synapse/stack/headless-cms/), part of the record layer, with the job of serving structured content to sites, apps and agents.
 
-## Where it sits in **lowob**'s picks
+## Where it sits in lowob's picks
 
 It's the top pick for headless CMS in [**lowob** top picks for 2027: site creation](https://lowob.com/research/lowob-top-picks-2027-websites/).
 
 ## Alternatives to Sanity
 
-* [**Webflow**](https://lowob.com/synapse/tools/webflow/): a visual builder with its own CMS, for teams that want marketers to ship pages without a developer.
-* [**Framer**](https://lowob.com/synapse/tools/framer/): fast, polished marketing sites edited without developers.
+- [**Webflow**](https://lowob.com/synapse/tools/webflow/): a visual builder with its own CMS, for teams that want marketers to ship pages without a developer.
+- [**Framer**](https://lowob.com/synapse/tools/framer/): fast, polished marketing sites edited without developers.
 
-Also in the category, without a **lowob** review yet: Contentful, Strapi, Payload, Storyblok and Builder.io.
+Webflow and Framer are website builders, so they're the alternatives if you don't have a developer. If you want another headless CMS, Contentful, Strapi, Payload, Storyblok and Builder.io are in the same category but don't have a **lowob** review yet.
 
 See every option in [headless CMS](https://lowob.com/synapse/stack/headless-cms/).
 
-## Where **lowob** RESEARCH covers Sanity
+## Where lowob RESEARCH covers Sanity
 
-* [**lowob** top picks for 2027: site creation](https://lowob.com/research/lowob-top-picks-2027-websites/)
-* [Headless CMS options in the 2027 stack](https://lowob.com/synapse/stack/headless-cms/)
+- [**lowob** top picks for 2027: site creation](https://lowob.com/research/lowob-top-picks-2027-websites/)
+- [Headless CMS options in the 2027 stack](https://lowob.com/synapse/stack/headless-cms/)
 
 ## Common questions
 
-**What does Sanity cost?** Free for up to 20 seats and 10,000 documents. Growth is $15 a seat a month for up to 50 seats and 25,000 documents, and Enterprise is custom. Prices were checked December 14, 2026.
+**What does Sanity cost?** Sanity is free for up to 20 seats and 10,000 documents. Growth is $15 a seat a month for up to 50 seats and 25,000 documents, and Enterprise is custom. Prices were checked December 14, 2026.
 
-**What makes a Sanity bill jump?** Datasets and documents. An extra dataset is $999 a month and the increased quota that lifts documents to 50,000 is $299 a month, both far above the $15 seat price.
+**What makes a Sanity bill jump?** Extra datasets and documents do. Another dataset is $999 a month and the increased quota that lifts documents to 50,000 is $299 a month, both far above the $15 seat price.
 
-**When is a headless CMS like Sanity worth it?** Once content has to appear in more than one place. Sanity stores content as structured data and serves it through APIs to websites, apps and AI agents.
+**When is a headless CMS like Sanity worth it?** It's worth it once your content has to appear in more than one place. Sanity stores content as structured data and serves it through APIs to websites, apps and AI agents.
 
-**Can a marketing team set up Sanity alone?** No. It needs a developer to set up the schema and the front end.
+**Can a marketing team set up Sanity alone?** No, Sanity needs a developer to set up the schema and the front end.
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-sanity-synapse). Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Sanity).
+Sanity also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-sanity-synapse). Reviews are editorial, and prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Know another CMS **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Sanity).
 
-Connecting Sanity to the rest of the stack is **lowob** SYNAPSE work. The SYNAPSE audit is starting from $1,000, set by scope on a free one-hour consultation. [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-sanity)
+Connecting Sanity to the rest of the stack is **lowob** SYNAPSE work. The SYNAPSE audit starts at $1,000, set by scope on a free one-hour consultation. [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-sanity)
 
 ## Sources
 
-* [Sanity's pricing page](https://www.sanity.io/pricing), checked December 14, 2026
-* [**lowob** top picks for 2027: site creation](https://lowob.com/research/lowob-top-picks-2027-websites/)
+- [Sanity's pricing page](https://www.sanity.io/pricing), checked December 14, 2026
+- [**lowob** top picks for 2027: site creation](https://lowob.com/research/lowob-top-picks-2027-websites/)
+
+**lowob** SYNAPSE · free tool
+
+### Build your 2027 stack.
+
+Ten questions, a starting stack and a 30-day plan, with the tools **lowob** picks for each job. Free, and nothing you type leaves your browser unless you choose to send it to **lowob**.
+
+[Build my stack →](https://lowob.com/synapse/builder/?source=stack-box)

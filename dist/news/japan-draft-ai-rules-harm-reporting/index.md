@@ -1,16 +1,17 @@
 # Japan Drafts AI Rules That Would Require Harm Reporting From Widely Used AI Services
 
 Source: https://lowob.com/news/japan-draft-ai-rules-harm-reporting/
-Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-12-13
+Publisher: lowob (https://lowob.com/)
+Published: 2026-11-29
+Updated: 2026-12-23
 
 > Summary: A Cabinet Office draft would require widely used high-performance AI services in Japan to take safety measures and report serious harm, backed by penalties.
 
-**IN SHORT:** A Cabinet Office working group draft would require providers of high-performance AI services used widely in Japan to take safety measures and report serious harm, with recommendations, orders and penalties behind it.
+**IN SHORT:** A Cabinet Office working group draft published on November 27, 2026 would require providers of high-performance AI services used widely in Japan to take safety measures and report serious harm, with recommendations, orders and penalties behind it.
 
-![Steps: If you run a large model or AI service used in Japan, plan a harm-reporting process for 2027.; If you build on someone else's model, ask your vendor how it intends to comply.](https://lowob.com/assets/news/visuals/japan-draft-ai-rules-harm-reporting-at-a-glance.svg)
+![Steps: If you run a large model or AI service used in Japan, log incidents now and put harm reporting on your 2027 plan.; If you build on someone else's model, ask your vendor how it intends to comply.](https://lowob.com/assets/news/visuals/japan-draft-ai-rules-harm-reporting-at-a-glance.svg)
 
-*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+*Chart:* ***lowob*** *RESEARCH. Source: the steps in this piece.*
 
 ## What happened
 
@@ -18,16 +19,18 @@ On November 27, the Cabinet Office working group reviewing Japan's AI legal fram
 
 ## Why it matters
 
-Japan was the light-touch example in AI regulation. Because coverage turns on use in Japan, where a provider is based may matter less than how many people in Japan use it. That adds one more jurisdiction to the compliance map for any large AI service with Japanese users.
+Japan used to be the example of light-touch AI regulation. Because coverage turns on use in Japan, where a provider is based may matter less than how many people in Japan use it, and that adds one more jurisdiction to the compliance map for any large AI service with Japanese users.
 
-## What **lowob** would do
+You can start on the reporting side before there's a bill, because the draft already names the kinds of harm it cares about. Keep one log with a row for each incident: what happened, whether it was real harm or a concrete risk of it, which of the named groups it falls under (cyberattacks, chemical, biological, radiological, nuclear or explosive threats, or an accident from unexpected AI behavior), how many people in Japan were affected, and who decided whether to report it. Add a count of your users in Japan each quarter, since coverage would depend on how widely the service is used there. What isn't worth doing yet is building a filing process or budgeting for fines, because the threshold, the bill date and the penalty amounts are all still open. If you only build on someone else's model, one question to your vendor covers it for now.
 
-1. If you run a large model or AI service used in Japan, plan a harm-reporting process for 2027.
+## What lowob would do
+
+1. If you run a large model or AI service used in Japan, start the incident log now and put a harm-reporting process on your 2027 plan, so you can build it once there's a bill.
 2. If you build on someone else's model, ask your vendor how it intends to comply.
 
 ## If you already know this
 
-There's no bill text yet, and the compute threshold that would define "high-performance" isn't set. Nikkei reported fines of up to 100 million yen; that figure isn't in the draft, which leaves the penalty level for later study.
+There's no bill text yet, and the compute threshold that would define "high-performance" isn't set. Nikkei reported fines of up to 100 million yen, but that figure isn't in the draft, which leaves the penalty level for later study.
 
 ## Go deeper
 
@@ -39,13 +42,3 @@ There's no bill text yet, and the compute threshold that would define "high-perf
 - [Nikkei, Nov 27, 2026 (Japanese)](https://www.nikkei.com/article/DGXZQOUA278X70X21C26A1000000/)
 
 *Checked December 9, 2026. Sources updated December 9 to the Cabinet Office draft. Written by **lowob** NEWSDESK.*
-
-[All News](https://lowob.com/news/)
-
-## Content List
-
-1. [What happened](#what-happened)
-2. [Why it matters](#why-it-matters)
-3. [What **lowob** would do](#what-wed-do)
-4. [If you already know this](#if-you-already-know-this)
-5. [Sources](#sources)

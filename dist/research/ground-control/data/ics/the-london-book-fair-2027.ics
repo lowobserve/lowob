@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:The London Book Fair 2027
 BEGIN:VEVENT
 UID:the-london-book-fair-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270319
 SUMMARY:The London Book Fair 2027
 LOCATION:ExCeL London\, London\, United Kingdom
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  londonbookfair.co.uk/\nDetails: https://lowob.com/research/ground-control/
  events/the-london-book-fair-2027/
 URL:https://lowob.com/research/ground-control/events/the-london-book-fair-2

@@ -6,17 +6,17 @@ METHOD:PUBLISH
 X-WR-CALNAME:Gartner Marketing Symposium/Xpo 2027 (EMEA)
 BEGIN:VEVENT
 UID:gartner-marketing-symposium-xpo-emea-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270528
 SUMMARY:Gartner Marketing Symposium/Xpo 2027 (EMEA)
-LOCATION:London\, United Kingdom
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .gartner.com/en/conferences/hub/marketing-conferences\nDetails: https://lo
- wob.com/research/ground-control/events/gartner-marketing-symposium-xpo-eme
- a-2027/
-URL:https://lowob.com/research/ground-control/events/gartner-marketing-sym
- posium-xpo-emea-2027/
+LOCATION:InterContinental London\, The O2\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ gartner.com/en/conferences/emea/marketing-symposium-uk\nDetails: https://l
+ owob.com/research/ground-control/events/gartner-marketing-symposium-xpo-em
+ ea-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-marketing-symp
+ osium-xpo-emea-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

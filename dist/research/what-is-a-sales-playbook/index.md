@@ -4,27 +4,21 @@ Source: https://lowob.com/research/what-is-a-sales-playbook/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-13
-Updated: 2026-12-08
+Updated: 2026-12-23
 Function: Revenue
 
 > Summary: A sales playbook is a written guide to how a team sells in set situations: who to target, what to ask, what to say and what to do next. How to make one work.
 
-*[The Build Order](https://lowob.com/research/#the-build-order) · Agents*
-
-<section id="answer">
-
-A sales playbook is a written guide to how a team sells in defined situations: which buyers to pursue, what to ask, what to say, what evidence to share and what to do next at each stage. Its purpose is to make good practice repeatable across sellers. Most playbooks fail because they are long documents kept outside the CRM; the ones that work are short, situation-specific and built into the tools sellers already use.
-
-</section>
+A sales playbook is a written guide to how a team sells in defined situations: which buyers to pursue, what to ask, what to say, what evidence to share and what to do next at each stage. The point is to make good practice repeatable across sellers. In **lowob**'s view, playbooks tend to go unused when they're long documents kept outside the CRM, and short ones, built around specific situations and into the tools sellers use, stand a better chance.
 
 ## What a sales playbook means
 
-A playbook answers the question a seller has at a specific moment: what do I do now, with this kind of buyer, at this stage? It is not a sales methodology, which sets out a general philosophy of selling, and not a training course, which builds skills over time. It is the practical layer between the two.
+A playbook answers the question a seller has at a specific moment, which is what to do now, with this kind of buyer, at this stage. A sales methodology sets out a general philosophy of selling and a training course builds skills over time, while a playbook is the practical guide a seller opens in the middle of a deal.
 
-A useful playbook usually covers a small number of named situations, each with the same structure:
+A useful one usually covers a small number of named situations, and each has the same structure:
 
 | Section | What it contains | Example |
-|---|---|---|
+| --- | --- | --- |
 | Situation | When this play applies | Inbound lead from a regulated firm with 50 to 200 staff |
 | Buyer | Who is involved and what they care about | Operations lead, compliance officer, finance approver |
 | Questions | What to ask to qualify and diagnose | Current process, trigger for change, decision deadline |
@@ -37,50 +31,50 @@ A useful playbook usually covers a small number of named situations, each with t
 
 ### They compete with too much content
 
-Forrester analysts reported in 2022 that the average rep has about 1,400 sales assets to choose from, and that buyer interactions per buying cycle had risen 54% over the previous two years. In that environment, sales playbooks showed low influence and low utilization across every stage of the buyer's journey. By contrast, conversation intelligence tools, which analyze recorded calls, were influential at all stages. The difference is that one sits in the seller's daily workflow and the other sits in a shared drive.
+Forrester analysts reported in 2022 that the average rep has about 1,400 sales assets to choose from, and that buyer interactions per buying cycle had risen 54% over the previous two years. In that environment, sales playbooks showed low influence and low utilization across every stage of the buyer's journey, while conversation intelligence tools, which analyze recorded calls, were influential at all stages. Forrester's post doesn't say why. **lowob**'s reading is that a call tool sits in the seller's daily workflow, and a playbook too often sits in a shared drive.
 
 ### They describe behavior rather than change it
 
-Gartner's 2023 research found 77% of sellers struggle to complete their assigned tasks efficiently, and 82% of 213 sales leaders said enablement content or delivery must change significantly to meet revenue goals. Gartner's recommendation is to move enablement from learning towards behavior change, tie specific behaviors to sales goals, and use just-in-time prompts rather than one-off training. A 40-page playbook delivered at onboarding is the opposite of that.
+Gartner's 2023 research found 77% of sellers struggle to complete their assigned tasks efficiently, and 82% of 213 sales leaders said enablement content or delivery must change significantly to meet revenue goals. Gartner's recommendation is to move enablement from learning towards behavior change, tie specific behaviors to sales goals, and use just-in-time prompts instead of one-off training. Handing someone a 40-page playbook at onboarding is the opposite of that.
 
 ### Buyers need less of the seller's script
 
-Gartner's 2026 buyer survey found 67% of B2B buyers prefer a rep-free experience, and 45% used AI in a recent purchase. Buyers arrive having done more of the research themselves. A playbook that scripts a generic product pitch adds little. One that helps a seller diagnose the buyer's situation and answer the specific questions research has not resolved adds more.
+Gartner's buyer survey, published in March 2026, found 67% of B2B buyers prefer a rep-free experience, and 45% used AI in a recent purchase, so buyers show up having done more of the research themselves. A playbook that scripts a generic product pitch doesn't add much. You get more from one that helps a seller diagnose the buyer's situation and answer the specific questions their research hasn't settled.
 
 ## How to build one that gets used
 
-1. **Start from wins and losses.** Pick the two or three situations that account for most of your revenue, then use win-loss interviews and call recordings to find what the best sellers actually do in them.
-2. **Keep each play to one screen.** Situation, questions, evidence, objections, next step. If it does not fit, it is two plays.
-3. **Put it where sellers work.** HubSpot, for example, shows playbooks as interactive cards on contact, company and deal records; answers can update record properties and are logged to the timeline. Other CRMs and sales engagement tools offer similar features.
-4. **Tie plays to stage exit criteria.** The play for each stage should end with the evidence needed to move the deal forward, so the playbook and the pipeline definitions agree.
-5. **Review quarterly with evidence.** Compare deals where the play was followed with those where it was not. Keep what works; cut what does not.
+1. **Start from wins and losses.** Pick the two or three situations that account for most of your revenue, then use win-loss interviews and call recordings to figure out what your best sellers actually do in them.
+2. **Keep each play to one screen.** That means every section in the table above, from situation to exit criteria, and if it doesn't fit, it's two plays.
+3. **Put it where sellers work.** HubSpot, for example, shows playbooks (on Sales Hub or Service Hub Professional and Enterprise) as interactive cards on contact, company and deal records; answers can update record properties and are logged to the timeline. Other CRMs and sales engagement tools offer similar features.
+4. **Tie plays to stage exit criteria.** End the play for each stage with the evidence needed to move the deal forward, so your playbook and your pipeline definitions agree.
+5. **Review quarterly with evidence.** Compare the deals where the play was followed with the ones where it wasn't. Check whether the people following it were already your best sellers, since the play can end up with credit that belongs to them. Then keep what works and cut what doesn't.
 
-AI changes delivery more than content. An assistant can surface the right play on a deal record or draft follow-up from it. In **lowob**'s terms, that is autonomy level 1, draft: the seller decides what is sent, and nothing sends without a person.
+AI changes how the playbook gets delivered more than what's in it. An assistant can surface the right play on a deal record or draft a follow-up from it. That keeps the AI to drafting, so the seller still decides what's sent and nothing sends without a person.
 
-## What **lowob** would do
+## What lowob would do
 
-- **Write plays for situations.** A seller needs the next move. The full manual is too much.
-- **Keep it in the workflow.** A playbook in a shared drive competes with hundreds of other assets.
-- **Build from evidence.** Win-loss interviews and call reviews show what actually works.
-- **Revise it on a cadence.** A playbook that never changes is describing last year's buyers.
+- **Write plays for situations.** A seller needs to know the next move, and the full manual is too much for that.
+- **Keep it in the workflow.** If your playbook lives in a shared drive, it's competing with the 1,400 or so other assets an average rep has.
+- **Build from evidence.** Win-loss interviews and call reviews show you what actually works.
+- **Revise it on a cadence.** If a playbook never changes, it's describing last year's buyers.
 
 ## Common questions
 
 ### What is a sales playbook?
 
-It is a written guide to how a team handles specific selling situations, covering target buyers, questions, evidence, objections, next steps and stage exit criteria.
+It's a written guide to how a team handles specific selling situations, and it covers target buyers, questions, evidence, objections, next steps and stage exit criteria.
 
 ### What should be included in a sales playbook?
 
-For each situation: when it applies, who the buyers are, what to ask, what to share, common objections and responses, the next step and what must be true to advance.
+For each situation, include when it applies, who the buyers are, what to ask, what to share, common objections and responses, the next step and what must be true to advance.
 
 ### What is the difference between a sales playbook and a sales methodology?
 
-A methodology is a general approach to selling. A playbook applies it to specific situations, with concrete questions, evidence and next steps for each.
+A methodology is a general approach to selling, and a playbook applies it to specific situations, with concrete questions, evidence and next steps for each one.
 
 ### Why don't sales reps use playbooks?
 
-Common reasons are length, location outside the CRM and content that does not match real situations. Forrester found playbooks among the least used sales assets.
+In **lowob**'s view, it's usually because they're long, they sit outside the CRM and the content doesn't match real situations. Forrester's 2022 research found that playbooks had low influence and low use at every stage of the buyer's journey, though its post doesn't give the reasons.
 
 ## Sources and notes
 
@@ -89,21 +83,34 @@ Common reasons are length, location outside the CRM and content that does not ma
 - [Gartner, Gartner Sales Survey Finds 67% of B2B Buyers Prefer a Rep-Free Experience](https://www.gartner.com/en/newsroom/press-releases/2026-03-09-gartner-sales-survey-finds-67-percent-of-b2b-buyers-prefer-a-rep-free-experience), March 2026. Survey of 646 B2B buyers, August to September 2025.
 - [HubSpot Knowledge Base, Use playbooks](https://knowledge.hubspot.com/playbooks/use-playbooks). Vendor product documentation; some question types require Enterprise plans.
 
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** RESEARCH (2026). What Is a Sales Playbook?. **lowob**. Published July 13, 2026, updated December 23, 2026. [https://lowob.com/research/what-is-a-sales-playbook/](https://lowob.com/research/what-is-a-sales-playbook/)
+
+BibTeX
+
+```
+@online{lowob2026whatisasalesplaybook,
+  author  = {{lowob RESEARCH}},
+  title   = {What Is a Sales Playbook?},
+  organization = {lowob},
+  date    = {2026-07-13},
+  urldate = {2026-07-13},
+  url     = {https://lowob.com/research/what-is-a-sales-playbook/}
+}
+```
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
+
 ## Changelog
 
+- December 23, 2026: Separated what Forrester found about playbooks from lowob's own view of why they go unused.
 - Jul 13, 2026: First published.
-
-## Related research
-
-- [What Is Win-Loss Analysis?](https://lowob.com/research/what-is-win-loss-analysis/)
-- [What Is Selling Time, and Why Do Sellers Spend So Little of It Selling?](https://lowob.com/research/what-is-seller-time-to-sell/)
-- [What Are Pipeline Stage Definitions?](https://lowob.com/research/what-are-pipeline-stage-definitions/)
-- [Gateway 1: Nothing Sends Without a Person](https://lowob.com/research/nothing-sends-without-a-person/)
 
 ## Next move
 
-Ask your two best sellers what they do in the first ten minutes of a discovery call with your most common buyer. Write it on one screen and attach it to that deal stage in the CRM.
+Ask your two best sellers what they do in the first ten minutes of a discovery call with your most common buyer. Write it up on one screen and attach it to that deal stage in the CRM.
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article) Starts with a free one-hour consultation. [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

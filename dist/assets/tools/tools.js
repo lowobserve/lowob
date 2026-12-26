@@ -1,4 +1,6 @@
-/* lowob free tools: shared helpers, v5 (21 Dec 2026). Answers are saved in this browser only.
+/* lowob free tools: shared helpers, v6 (23 Dec 2026). Answers are saved in this browser only.
+   v6: example numbers are labeled as examples in everything a visitor copies, exports, links or sends;
+   a cleared tool no longer leaves old advice on screen; blankFirst starts a tool empty.
    v5: the example button works on first visit; results, copy, CSV and send wait for valid answers.
    v4: Start over clears the form (no reload, no example); example rows never mix with your rows;
    number fields refuse values below their minimum; one currency formatter; results are announced;
@@ -223,15 +225,33 @@
     var emptyText = opts.emptyText || "Enter your numbers to see results.";
 
     function setStatus(html) { if (status) status.innerHTML = html; }
+    var CLEAR_BTN = ' <button type="button" class="tool-linkbtn" data-clear-example>Clear the example</button>';
+    var exLeft = null, exFlag = 0; /* exFlag: 0 none, 1 untouched example, 2 partly example */
     function bannerExample() {
-      setStatus(EXAMPLE_TEXT + ' <button type="button" class="tool-linkbtn" data-clear-example>Clear the example</button>');
+      setStatus((exFlag === 2 ? "Some of these answers are still the example's." : EXAMPLE_TEXT) + CLEAR_BTN);
+    }
+    function exampleNote() {
+      return exFlag === 1 ? "Example numbers from the tool, not real answers.\n" : exFlag === 2 ? "Some answers may still be the tool's example numbers.\n" : "";
     }
     function tagExample() {
       root.querySelectorAll("tbody tr").forEach(function (tr) { if (!tr.closest(".tool-results")) tr.setAttribute("data-example", "1"); });
       root.setAttribute("data-example-loaded", "1");
+      exFlag = 1;
+      exLeft = formFields(root).filter(function (e) { return e.type === "checkbox" || e.type === "radio" ? e.checked : String(e.value).trim() !== ""; });
+    }
+    /* Called when the visitor changes an answer: the example label goes once none of its answers are left */
+    function touchExample(el) {
+      if (!exFlag) return;
+      exFlag = 2;
+      if (exLeft) {
+        exLeft = exLeft.filter(function (e) { return e !== el && root.contains(e) && !(el.type === "radio" && e.type === "radio" && e.name === el.name); });
+        if (!exLeft.length) { untagExample(); return; }
+      }
+      bannerExample();
     }
     function untagExample() {
       root.removeAttribute("data-example-loaded");
+      exFlag = 0; exLeft = null;
       root.querySelectorAll("tr[data-example]").forEach(function (tr) { tr.removeAttribute("data-example"); });
       var p = root.querySelector(".tool-keep-example"); if (p) p.remove();
     }
@@ -242,14 +262,17 @@
     var saved = fromLink || store.get(key);
     var seeded = false;
     if (saved && saved.__example && opts.example) { try { opts.example(); seeded = true; } catch (e) {} saved = null; }
-    else if (saved && opts.restore) opts.restore(saved.__state || saved);
-    else if (opts.example && !root.querySelector("#aq-link")) { try { opts.example(); seeded = true; } catch (e) {} }
+    else if (saved && opts.restore) {
+      opts.restore(saved.__state || saved);
+      if (saved.__ex) { root.setAttribute("data-example-loaded", "1"); exFlag = saved.__ex === 1 ? 1 : 2; bannerExample(); }
+    }
+    else if (opts.example && !opts.blankFirst && !root.querySelector("#aq-link")) { try { opts.example(); seeded = true; } catch (e) {} }
     if (seeded) { tagExample(); bannerExample(); }
 
-    function collect() { return opts.collect(); }
+    function collect() { var o = opts.collect(); if (exFlag && o && typeof o === "object" && !Array.isArray(o)) o.__ex = exFlag; return o; }
     function save() {
       var ok = store.set(key, collect());
-      if (status && !root.hasAttribute("data-example-loaded")) status.textContent = ok ? "Saved in this browser" : "";
+      if (status && !exFlag) status.textContent = ok ? "Saved in this browser" : "";
     }
     function empty() { return opts.isEmpty ? opts.isEmpty() : isBlank(root); }
     function paintEmpty(on, why) {
@@ -258,6 +281,7 @@
       if (!p) { p = document.createElement("p"); p.className = "tool-empty"; p.setAttribute("role", "status"); var h = r.querySelector("h2"); if (h) h.insertAdjacentElement("afterend", p); else r.prepend(p); }
       p.textContent = why || (typeof emptyText === "function" ? emptyText() : emptyText);
       r.classList.toggle("is-empty", !!on);
+      if (on) r.querySelectorAll("ol.tool-fixes, ul.tool-fixes").forEach(function (l) { l.innerHTML = ""; }); /* old advice goes with the old answers */
     }
     /* A reason not to show results: a refused value, or an answer the sums can't do without (opts.need) */
     function hold() {
@@ -278,7 +302,7 @@
     }
     /* The enquiry brief: stays under ~1,800 characters, cut at a line, never cut mid-line, link always kept */
     function brief() {
-      var text = opts.brief ? opts.brief() : opts.summary();
+      var text = exampleNote() + (opts.brief ? opts.brief() : opts.summary());
       var l = link(), budget = 1800 - l.length - 40;
       if (text.length > budget) {
         var lines = text.split("\n"), out = [], n = 0, cut = 0;
@@ -355,7 +379,7 @@
       }
     });
 
-    root.addEventListener("input", function (e) { save(); if (opts.live) opts.live(); liveRun(); });
+    root.addEventListener("input", function (e) { if (e.isTrusted && !(e.target.closest && e.target.closest(".tool-results"))) touchExample(e.target); save(); if (opts.live) opts.live(); liveRun(); });
     root.addEventListener("change", function (e) { save(); if (opts.live) opts.live(); liveRun(); });
     var run = root.querySelector("[data-run]");
     if (run) run.addEventListener("click", function () { save(); show(); scrollTo(results()); });
@@ -368,9 +392,9 @@
       opts.example(); tagExample(); store.set(key, { __example: 1 }); bannerExample(); if (opts.live) opts.live(); show();
     });
     var cp = root.querySelector("[data-copy]");
-    if (cp) cp.addEventListener("click", function () { var why = hold(); if (why) { show(); setStatus(why); return; } copy(opts.summary(), cp); });
+    if (cp) cp.addEventListener("click", function () { var why = hold(); if (why) { show(); setStatus(why); return; } copy(exampleNote() + opts.summary(), cp); });
     var dl = root.querySelector("[data-csv]");
-    if (dl && opts.csv) dl.addEventListener("click", function () { var why = hold(); if (why) { show(); setStatus(why); return; } download(opts.csvName || "lowob-tool.csv", csv(opts.csv()), "text/csv"); });
+    if (dl && opts.csv) dl.addEventListener("click", function () { var why = hold(); if (why) { show(); setStatus(why); return; } download(opts.csvName || "lowob-tool.csv", csv((exFlag ? [[exampleNote().trim()]] : []).concat(opts.csv())), "text/csv"); });
     var send = root.querySelector("[data-send]");
     if (send) {
       send.innerHTML = "Send these results to <b>lowob</b> →";

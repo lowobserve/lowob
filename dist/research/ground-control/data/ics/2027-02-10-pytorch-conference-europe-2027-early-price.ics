@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-02-10-pytorch-conference-europe-2027-early-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:PyTorch Conference Europe 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-10-pytorch
+ -conference-europe-2027-early-price
+DESCRIPTION:EUR 449 until February 10\, 2027\, then EUR 549. Prices exclude
+  21% VAT.
+END:VEVENT
+END:VCALENDAR

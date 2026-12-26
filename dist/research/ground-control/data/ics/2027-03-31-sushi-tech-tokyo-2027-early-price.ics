@@ -4,11 +4,14 @@ PRODID:-//lowob//Ground Control//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:2027-03-31-sushi-tech-tokyo-2027-early-price@lowob.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:SusHi Tech Tokyo 2027: early price ends
-URL:https://lowob.com/research/ground-control/deadlines/#2027-03-31-sushi-tech-tokyo-2027-early-price
-DESCRIPTION:Event runs May 20 to 22\, 2027 in Tokyo.
+URL:https://lowob.com/research/ground-control/deadlines/#2027-03-31-sushi-t
+ ech-tokyo-2027-early-price
+DESCRIPTION:Business Pass JPY 12\,000 until March 31\, 2027\, then JPY 25\,
+ 000. Executive JPY 80\,000\, then JPY 100\,000. VIP JPY 300\,000. Students
+  JPY 2\,000. The public day on May 22 is free.
 END:VEVENT
 END:VCALENDAR

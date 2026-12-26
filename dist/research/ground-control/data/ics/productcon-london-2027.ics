@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:ProductCon London 2027
 BEGIN:VEVENT
 UID:productcon-london-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:ProductCon London 2027
 LOCATION:Barbican Centre\, London\, United Kingdom
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://prod
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://prod
  uctschool.com/productcon/london-2027\nDetails: https://lowob.com/research/
  ground-control/events/productcon-london-2027/
 URL:https://lowob.com/research/ground-control/events/productcon-london-2027

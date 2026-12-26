@@ -1,8 +1,9 @@
 # Rocket Money to Pay $27.5 Million to Settle FTC and State Claims Over Savings Ads and Cancellation
 
 Source: https://lowob.com/news/ftc-rocket-money-cancel-flow-settlement/
-Publisher: lowob (https://lowob.com)
-Published: 2026-12-13 · Updated: 2026-12-13
+Publisher: lowob (https://lowob.com/)
+Published: 2026-12-13
+Updated: 2026-12-23
 
 > Summary: Rocket Money will pay $27.5 million to settle FTC and state claims over savings ads and a cancel flow of up to fifteen screens, announced December 10, 2026.
 
@@ -14,9 +15,11 @@ The FTC, joined by Florida, Maryland, North Carolina, Pennsylvania and Utah, fil
 
 ## Why it matters
 
-The order reads like a checklist for any subscription seller. It bars charging without express informed consent and requires clear disclosure of material terms before billing information is collected. The complaint cites ROSCA, the Electronic Fund Transfer Act and Regulation E alongside the FTC Act. The complaint quotes the challenged savings claims from a podcast script, TV and radio spots, emails and a Facebook ad.
+If you sell subscriptions, the order reads like a checklist. It bars charging without express informed consent and requires clear disclosure of material terms before billing information is collected. The complaint cites ROSCA, the Electronic Fund Transfer Act and Regulation E alongside the FTC Act, and it quotes the challenged savings claims from a podcast script, TV and radio spots, emails and a Facebook ad.
 
-## What **lowob** would do
+The gap in the savings claim is the part to test yourself against. The ads promised $630 to $740 a year and the average was under $200, so the claim was more than three times the real average, and only 5.6% saved more than $700. An average can also be true and still mislead if a few big savers pull it up. Before you publish a number like that, look at what the middle customer gets, and at what share of customers reach the figure in the ad. If fewer than half do, use a lower number or say plainly who gets the higher one. Then do the same with cancellation. Ask someone outside your team to sign up and cancel on a phone, count the screens both ways, and fix the longer path before you spend more on ads.
+
+## What lowob would do
 
 1. Pull every savings, ROI or "average customer" claim from ads, sponsor reads and emails, and file the data that backs each one.
 2. Count the screens and clicks to cancel on every surface, then match them to sign-up. The order sets sign-up as the benchmark.
@@ -33,4 +36,4 @@ The order runs for 20 years after entry. The state share includes $863,888.30 fo
 - [FTC complaint, No. 8:26-cv-05156-TDC](https://www.ftc.gov/system/files/ftc_gov/pdf/2323024-Complaint-RM.pdf)
 - [Proposed stipulated order](https://www.ftc.gov/system/files/ftc_gov/pdf/2323024-ProposedOrderConsent-RM.pdf)
 
-*Checked December 13, 2026. Written by **lowob** NEWSDESK.*
+*Checked December 13, 2026. Written by* ***lowob*** *NEWSDESK.*

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-07-invest-europe-investors-forum-2027-early-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Invest Europe Investors' Forum 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-07-invest-
+ europe-investors-forum-2027-early-price
+DESCRIPTION:GP members pay EUR 3\,196 until January 7\, 2027\, then EUR 3\,
+ 760. Placement agent members pay EUR 3\,676\, then EUR 4\,325. All plus 8.
+ 1% Swiss VAT. Free for institutional investors who are members or pass scr
+ eening.
+END:VEVENT
+END:VCALENDAR

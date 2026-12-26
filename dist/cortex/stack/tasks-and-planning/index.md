@@ -1,12 +1,15 @@
 # The Best Task and Planning Apps for 2027
 
 Source: https://lowob.com/cortex/stack/tasks-and-planning/
-Publisher: lowob (https://lowob.com)
-Published: 2026-12-10 · Updated: 2026-12-14
+Publisher: lowob (https://lowob.com/)
+Published: 2026-12-10
+Updated: 2026-12-23
 
-> Summary: The best tasks and planning apps for 2027, from 7 lowob CORTEX reviews: who each pick suits, how it is priced and what to watch out for before you switch.
+> Summary: Todoist for mixed devices (free, or $60 a year for Pro), Things 3 for Apple, TickTick with a calendar at $49.99 a year. 7 picks, and one app to leave.
 
-**Our picks:** Todoist (top pick for cross-platform tasks); TickTick (top pick for tasks with a calendar and habits built in); Things 3 (top pick for personal tasks on Apple devices); Apple Reminders (top pick for free tasks on Apple devices); Sunsama (top pick for a daily planning ritual); Motion (also worth a look for letting AI schedule your day); Akiflow (also worth a look for pulling tasks from many apps into one place).
+Todoist is the pick if your devices are mixed (free, or $60 a year for Pro), Things 3 if everything you own is Apple and you'd rather pay once, and TickTick if you want a calendar and habits built in for $49.99 a year. Pick one list that holds every task, then decide how much of your day you want an app to plan.
+
+**lowob picks:** Todoist (top pick for cross-platform tasks); TickTick (top pick for tasks with a calendar and habits built in); Things 3 (top pick for personal tasks on Apple devices); Apple Reminders (top pick for free tasks on Apple devices); Sunsama (top pick for a daily planning ritual); Motion (also worth a look for letting AI schedule your day); Akiflow (also worth a look for pulling tasks from many apps into one place).
 
 ## At a glance
 
@@ -14,84 +17,125 @@ Published: 2026-12-10 · Updated: 2026-12-14
 | --- | --- | --- | --- |
 | **[Todoist](https://lowob.com/cortex/tools/todoist/)** | Top pick for cross-platform tasks | People who want one task list that works the same on iPhone, Android, Windows, Mac and the web. | Free plan; Pro $60 a year. |
 | **[TickTick](https://lowob.com/cortex/tools/ticktick/)** | Top pick for tasks with a calendar and habits built in | People who want tasks, a calendar view, a habit tracker and a focus timer in one inexpensive app. | Free plan; Premium $49.99 a year. |
-| **[Things 3](https://lowob.com/cortex/tools/things-3/)** | Top pick for personal tasks on Apple devices | Apple users who manage their own tasks and want a calm, well-made app they pay for once. | One-time: $49.99 Mac, $9.99 iPhone. |
+| **[Things 3](https://lowob.com/cortex/tools/things-3/)** | Top pick for personal tasks on Apple devices | Apple users who manage their own tasks and want a calm, well-made app they pay for once. | One-time: $49.99 Mac, $19.99 iPad, $9.99 iPhone. |
 | **[Apple Reminders](https://lowob.com/cortex/tools/apple-reminders/)** | Top pick for free tasks on Apple devices | Apple households who want a free shared list that Siri and the rest of the iPhone already understand. | Free, built in. |
 | **[Sunsama](https://lowob.com/cortex/tools/sunsama/)** | Top pick for a daily planning ritual | People who want a short guided routine each morning to choose a realistic day from tasks spread across many apps. | About $17 a month billed yearly. |
-| **[Motion](https://lowob.com/cortex/tools/motion/)** | Also worth a look for letting AI schedule your day | People with many deadlines who are willing to let an app place tasks on their calendar and keep reshuffling them. | About $29 a month billed yearly. |
-| **[Akiflow](https://lowob.com/cortex/tools/akiflow/)** | Also worth a look for pulling tasks from many apps into one place | People whose tasks arrive from email, Slack, notes and other tools and who want them in one inbox next to their calendar. | Paid only; prices changed in 2026. |
+| **[Motion](https://lowob.com/cortex/tools/motion/)** | Also worth a look for letting AI schedule your day | People with many deadlines who are willing to let an app place tasks on their calendar and keep reshuffling them. | Pro AI is listed at $19 a seat a month. One person pays about $29 billed yearly, per [Lindy's price guide](https://www.lindy.ai/blog/motion-app-pricing), a competitor. |
+| **[Akiflow](https://lowob.com/cortex/tools/akiflow/)** | Also worth a look for pulling tasks from many apps into one place | People whose tasks arrive from email, Slack, notes and other tools and who want them in one inbox next to their calendar. | $19 a month billed yearly, or $34 monthly. |
 | **[Microsoft To Do](https://lowob.com/cortex/tools/microsoft-to-do/)** | Not a pick: Microsoft retires it on June 30, 2027 | Nobody starting today. Current users should plan a move before June 30, 2027. | Free; retiring June 2027. |
 
 Prices checked December 2026. Check the vendor's site before you buy.
 
 ## The picks
 
-### Todoist: top pick for cross-platform tasks
+- Top pick for cross-platform tasks
 
-The safe default if your devices are mixed. Keep it as the one list every task lands in, and let your assistant read it rather than run it.
+  ### [Todoist](https://lowob.com/cortex/tools/todoist/)
 
-**Watch out:** The free plan caps you at 5 projects. People you share a project with need their own Pro plan to use Pro features there. [Read the Todoist review](https://lowob.com/cortex/tools/todoist/).
+  The safe default if your devices are mixed. Keep it as the one list every task lands in, and let your assistant read it rather than run it.
 
-### TickTick: top pick for tasks with a calendar and habits built in
+  - **Best for:** People who want one task list that works the same on iPhone, Android, Windows, Mac and the web.
+  - **Price:** Free plan; Pro $60 a year.
+  - **Watch:** The free plan caps you at 5 projects. People you share a project with need their own Pro plan to use Pro features there.
 
-The most features for the money. Use the calendar and habits if they replace other apps; otherwise a plain list is enough.
+  [Read the Todoist review](https://lowob.com/cortex/tools/todoist/) [Compare: Things 3 vs Todoist](https://lowob.com/cortex/compare/things-3-vs-todoist/) [Compare: Todoist vs TickTick](https://lowob.com/cortex/compare/todoist-vs-ticktick/) [todoist.com](https://www.todoist.com)
+- Top pick for tasks with a calendar and habits built in
 
-**Watch out:** Premium rose from $35.99 to $49.99 a year in 2026. The free plan limits lists and reminders per task. [Read the TickTick review](https://lowob.com/cortex/tools/ticktick/).
+  ### [TickTick](https://lowob.com/cortex/tools/ticktick/)
 
-### Things 3: top pick for personal tasks on Apple devices
+  The most features for the money. Use the calendar and habits if they replace other apps; otherwise a plain list is enough.
 
-The best-made list if you live on Apple devices and work alone. Pick something else if you share tasks with anyone.
+  - **Best for:** People who want tasks, a calendar view, a habit tracker and a focus timer in one inexpensive app.
+  - **Price:** Free plan; Premium $49.99 a year.
+  - **Watch:** Premium rose from $35.99 to $49.99 a year in 2026. The free plan limits lists and reminders per task.
 
-**Watch out:** Apple devices only, with no shared lists or task assignment. A future major version may be a new purchase. [Read the Things 3 review](https://lowob.com/cortex/tools/things-3/).
+  [Read the TickTick review](https://lowob.com/cortex/tools/ticktick/) [Compare: Todoist vs TickTick](https://lowob.com/cortex/compare/todoist-vs-ticktick/) [ticktick.com](https://ticktick.com)
+- Top pick for personal tasks on Apple devices
 
-### Apple Reminders: top pick for free tasks on Apple devices
+  ### [Things 3](https://lowob.com/cortex/tools/things-3/)
 
-Start here on Apple devices. It is free, shared lists work for the household, and you can move to a paid app later if it runs out.
+  The best-made list if you live on Apple devices and work alone. Pick something else if you share tasks with anyone.
 
-**Watch out:** AI features such as auto-sorting lists need iPhone 15 Pro or later. It works poorly for anyone in the house without Apple devices. [Read the Apple Reminders review](https://lowob.com/cortex/tools/apple-reminders/).
+  - **Best for:** Apple users who manage their own tasks and want a calm, well-made app they pay for once.
+  - **Price:** One-time: $49.99 Mac, $19.99 iPad, $9.99 iPhone.
+  - **Watch:** Apple devices only, with no shared lists or task assignment. A future major version may be a new purchase.
 
-### Sunsama: top pick for a daily planning ritual
+  [Read the Things 3 review](https://lowob.com/cortex/tools/things-3/) [Compare: Things 3 vs Todoist](https://lowob.com/cortex/compare/things-3-vs-todoist/) [culturedcode.com](https://culturedcode.com/things/)
+- Top pick for free tasks on Apple devices
 
-The pick if the problem is choosing what to do today, not storing tasks. Keep your task app as the list and use Sunsama to plan from it.
+  ### [Apple Reminders](https://lowob.com/cortex/tools/apple-reminders/)
 
-**Watch out:** No free plan, and the price only pays off if you do the planning routine most days. [Read the Sunsama review](https://lowob.com/cortex/tools/sunsama/).
+  Start here on Apple devices. It is free, shared lists work for the household, and you can move to a paid app later if it runs out.
 
-### Motion: also worth a look for letting AI schedule your day
+  - **Best for:** Apple households who want a free shared list that Siri and the rest of the iPhone already understand.
+  - **Price:** Free, built in.
+  - **Watch:** AI features such as auto-sorting lists need iPhone 15 Pro or later. It works poorly for anyone in the house without Apple devices.
 
-Worth trying only if you want the app to decide when you work on what. Check exactly what it may move, and keep your real events under your control.
+  [Read the Apple Reminders review](https://lowob.com/cortex/tools/apple-reminders/) [support.apple.com](https://support.apple.com/guide/iphone/intro-to-reminders-iph9a1c2e9c4/ios)
+- Top pick for a daily planning ritual
 
-**Watch out:** One of the most expensive planners, and it only works if you hand it your whole calendar and task list. It now bundles docs, notetakers and more you may not need. [Read the Motion review](https://lowob.com/cortex/tools/motion/).
+  ### [Sunsama](https://lowob.com/cortex/tools/sunsama/)
 
-### Akiflow: also worth a look for pulling tasks from many apps into one place
+  The pick if the problem is choosing what to do today, not storing tasks. Keep your task app as the list and use Sunsama to plan from it.
 
-Useful if your tasks really do start in many places. If most live in one app already, a plain list plus your calendar is cheaper.
+  - **Best for:** People who want a short guided routine each morning to choose a realistic day from tasks spread across many apps.
+  - **Price:** About $17 a month billed yearly.
+  - **Watch:** No free plan, and the price only pays off if you do the planning routine most days.
 
-**Watch out:** No free plan, and the price has moved during 2026. Users report the mobile app lags behind the desktop app. [Read the Akiflow review](https://lowob.com/cortex/tools/akiflow/).
+  [Read the Sunsama review](https://lowob.com/cortex/tools/sunsama/) [sunsama.com](https://www.sunsama.com)
+- Also worth a look for letting AI schedule your day
 
-### Microsoft To Do: retiring on June 30, 2027
+  ### [Motion](https://lowob.com/cortex/tools/motion/)
 
-Don't start here. If you use it now, export your lists and move to Todoist, TickTick or Apple Reminders well before June 2027.
+  Worth trying only if you want the app to decide when you work on what. Check exactly what it may move, and keep your real events under your control.
 
-**Watch out:** Microsoft will retire the apps on every platform on June 30, 2027. Personal accounts get no replacement, and an export tool has been promised but not yet detailed. [Read the Microsoft To Do review](https://lowob.com/cortex/tools/microsoft-to-do/).
+  - **Best for:** People with many deadlines who are willing to let an app place tasks on their calendar and keep reshuffling them.
+  - **Price:** Listed at $19 a seat a month. One person pays about $29 billed yearly, per a competitor's price guide.
+  - **Watch:** One of the most expensive planners, and it only works if you hand it your whole calendar and task list. It now bundles docs, notetakers and more you may not need.
+
+  [Read the Motion review](https://lowob.com/cortex/tools/motion/) [usemotion.com](https://www.usemotion.com)
+- Also worth a look for pulling tasks from many apps into one place
+
+  ### [Akiflow](https://lowob.com/cortex/tools/akiflow/)
+
+  Useful if your tasks really do start in many places. If most live in one app already, a plain list plus your calendar is cheaper.
+
+  - **Best for:** People whose tasks arrive from email, Slack, notes and other tools and who want them in one inbox next to their calendar.
+  - **Price:** $19 a month billed yearly, or $34 monthly.
+  - **Watch:** No free plan, and the price has moved during 2026.
+
+  [Read the Akiflow review](https://lowob.com/cortex/tools/akiflow/) [akiflow.com](https://akiflow.com)
+- Retiring on June 30, 2027
+
+  ### [Microsoft To Do](https://lowob.com/cortex/tools/microsoft-to-do/)
+
+  Don't start here. If you use it now, copy your lists out and move to Todoist, TickTick or Apple Reminders well before June 2027.
+
+  - **Best for:** Nobody starting today. Current users should plan a move before June 30, 2027.
+  - **Price:** Free; retiring June 2027.
+  - **Watch:** Microsoft will retire the apps on every platform on June 30, 2027. Personal accounts get no replacement, and an export tool has been promised but not yet detailed.
+
+  [Read the Microsoft To Do review](https://lowob.com/cortex/tools/microsoft-to-do/) [microsoft.com](https://www.microsoft.com/en-us/microsoft-365/microsoft-to-do-list-app)
 
 ## How to choose
 
-Start with where your devices live and how much planning you want help with. A plain list (Reminders, Todoist, TickTick, Things) suits most people. A planner that schedules your day (Sunsama, Motion, Akiflow) is worth paying for only if you will use it every morning. Then check the personal scorecard: can you see what it reads, export your data, keep it from training on your data, and does it act outward only with your approval? The setup steps are in [AI Scheduling Assistant for Calendar, Travel and Errands](https://lowob.com/research/personal-os/15-time-travel-errands/).
+Where your devices live and how much planning you want help with will narrow it down quickly. A plain list (Reminders, Todoist, TickTick, Things) suits most people, and a planner that schedules your day (Sunsama, Motion, Akiflow) is worth paying for only if you will use it every morning. Then check the personal scorecard: can you see what it reads, export your data and keep it from training on your data, and does it act outward only with your approval? The setup steps are in [AI Scheduling Assistant for Calendar, Travel and Errands](https://lowob.com/research/personal-os/15-time-travel-errands/).
 
 ## More of the personal OS stack
 
 [AI email and calendar apps](https://lowob.com/cortex/stack/email-and-calendar/), [Meeting notes and voice recorders](https://lowob.com/cortex/stack/meeting-notes-and-voice/), [AI personal assistants](https://lowob.com/cortex/stack/ai-personal-assistants/), [Budgeting and money apps](https://lowob.com/cortex/stack/budgeting-and-money/), [Notes and document tools](https://lowob.com/cortex/stack/notes-and-documents/), [Password managers and data removal](https://lowob.com/cortex/stack/passwords-and-privacy/), [Personal automation tools](https://lowob.com/cortex/stack/personal-automation/), [Family organizer apps](https://lowob.com/cortex/stack/family-organizers/), [Health hubs and wearables](https://lowob.com/cortex/stack/health-hubs-and-wearables/), [Smart home and maintenance](https://lowob.com/cortex/stack/smart-home-and-maintenance/), [Pet trackers and collars](https://lowob.com/cortex/stack/pet-trackers/). Or answer ten questions in the [Personal OS builder](https://lowob.com/cortex/builder/).
 
-Know a tool we should look at? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Tasks%20and%20planning%20apps). Reviews are editorial. Prices are checked on the vendor's own page and dated.
+Know a tool **lowob** should look at? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Tasks%20and%20planning%20apps). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
 ## Head to head
 
-* [Todoist vs TickTick](https://lowob.com/cortex/compare/todoist-vs-ticktick/)
-* [Things 3 vs Todoist](https://lowob.com/cortex/compare/things-3-vs-todoist/)
-* [Sunsama vs Akiflow](https://lowob.com/cortex/compare/sunsama-vs-akiflow/)
+- [Todoist vs TickTick](https://lowob.com/cortex/compare/todoist-vs-ticktick/)
+- [Things 3 vs Todoist](https://lowob.com/cortex/compare/things-3-vs-todoist/)
+- [Sunsama vs Akiflow](https://lowob.com/cortex/compare/sunsama-vs-akiflow/)
 
 ## Common questions
 
-**How does lowob choose its picks?** Every pick passes the personal scorecard: you can see what it reads, export your data, keep it from training on your data, and it acts outward (send, pay, cancel, share) only with your approval.  [How we review tools](https://lowob.com/how-we-review/).
+**How does lowob choose its picks?** Every pick is checked against the personal scorecard: you can see what it reads, export your data, keep it from training on your data, and it acts outward (send, pay, cancel, share) only with your approval. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 **How often are these picks updated?** Twice a year. The next review is June 2027, and each review page shows when it was last checked.
 
@@ -103,12 +147,10 @@ Ten questions, about two minutes. Get a plan for your own setup: which assistant
 
 [Build your personal OS →](https://lowob.com/cortex/builder/)
 
-[Personal OS stack](https://lowob.com/cortex/stack/)
+Rather not build it yourself?
 
-## Content List
+**lowob** builds your Personal OS with you, starting from $500.
 
-1. [At a glance](#at-a-glance)
-2. [The picks](#the-picks)
-3. [How to choose](#how-to-choose)
-4. [More of the stack](#more)
-5. [Common questions](#common-questions)
+Start with a free one-hour consultation. The build is priced by how many areas of your life it covers.
+
+[Book **lowob** CORTEX →](https://lowob.com/contact/?offer=cortex&source=cortex-stack-tasks-and-planning) · [See pricing](https://lowob.com/cortex/#price-h)

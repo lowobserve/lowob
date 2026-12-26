@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-10-deep-learning-indaba-2027-applications-close@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deep Learning Indaba 2027: applications close
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-10-deep-le
+ arning-indaba-2027-applications-close
+DESCRIPTION:Applications close January 10\, 2027. The organizer gives the d
+ ay without a year\, so confirm it on the form. Event runs July 11 to 16\, 
+ 2027 in Johannesburg.
+END:VEVENT
+END:VCALENDAR

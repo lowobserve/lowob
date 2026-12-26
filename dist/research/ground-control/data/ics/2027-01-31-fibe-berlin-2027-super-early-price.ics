@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-31-fibe-berlin-2027-super-early-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:FIBE Berlin 2027: super early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-31-fibe-be
+ rlin-2027-super-early-price
+DESCRIPTION:The Super Early Bird discount runs until January 31\, 2027. A r
+ egular two-day ticket is EUR 850 until then against a full price of EUR 1\
+ ,150\, VAT included\, and tickets are non-refundable.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-02-05-gdc-festival-of-gaming-2027-regular-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:GDC Festival of Gaming 2027: regular price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-05-gdc-fes
+ tival-of-gaming-2027-regular-price
+DESCRIPTION:Business Hall Only USD 149\, Festival Hall Only USD 199\, Indie
+  or Start-Up USD 349\, Academic USD 349\, Festival USD 649 and Game Change
+ r USD 1\,449 until 11:59 pm PST on February 5\, 2027. The next price isn't
+  shown.
+END:VEVENT
+END:VCALENDAR

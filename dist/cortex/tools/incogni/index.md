@@ -1,35 +1,35 @@
 # Incogni review 2027: is it worth it?
 
 Source: https://lowob.com/cortex/tools/incogni/
-Publisher: lowob (https://lowob.com)
-Published: 2026-12-08 · Updated: 2026-12-14
+Publisher: lowob (https://lowob.com/)
+Published: 2026-12-08
+Updated: 2026-12-23
 
 > Summary: Incogni Standard costs $95.88 a year ($7.99 a month billed annually) or $15.98 monthly, covering 420+ data brokers. Automated removal with a 30-day refund.
 
 Incogni Standard costs $7.99 a month billed annually ($95.88 a year) or $15.98 month to month, and covers more than 420 data brokers, as of December 14, 2026.
 
-**Verdict:** Buy Incogni if you live outside California and want broker removals on autopilot; skip it if California DROP covers you for free, or if you want proof of each removal, which is Optery's strength.
+**Verdict:** Buy Incogni if you live outside California and want broker removals on autopilot. Skip it if California DROP covers you for free, or if you want proof of each removal, which is Optery's strength.
 
-**lowob take:** Broker listings come back, so removal is a subscription, not a one-off. The annual plan is half the monthly price, and the 30-day money-back guarantee makes it low-risk to try. You are handing your details to another company to do this.
+**lowob take:** Broker listings come back, which is why removal is a subscription and not a one-off. The annual plan is half the monthly price, and the 30-day money-back guarantee makes it low-risk to try. Keep in mind that you're handing your details to another company to do this.
 
 ## Incogni with your AI assistant
 
-Nothing in here should ever reach an assistant. Keep passwords, passkeys, recovery codes and broker reports out of every AI tool.
+Incogni sends the requests and re-checks by itself, which leaves nothing for an assistant to do. Keep its removal and broker reports out of every AI tool, and do the same with your passwords, passkeys and recovery codes.
 
-* [Incogni vs 1Password](https://lowob.com/cortex/tools/1password/): choose 1Password for most people and families who want the most polished all-round password manager.
-* [Incogni vs Bitwarden](https://lowob.com/cortex/tools/bitwarden/): choose Bitwarden for people who want a capable password manager for free, or prefer open source.
+- [Incogni vs 1Password](https://lowob.com/cortex/tools/1password/): Incogni works on the details brokers already have about you, and 1Password protects the accounts you use every day. If you or your family still need a password manager, choose 1Password for the most polished all-round one.
+- [Incogni vs Bitwarden](https://lowob.com/cortex/tools/bitwarden/): Bitwarden is a capable password manager that's open source and free for one person, so you can set it up now while you decide whether Incogni is worth paying for.
 
-Read next in the Personal OS guide: [Find Every Account and Subscription You Have](https://lowob.com/research/personal-os/06-accounts-and-digital-trail/). Compare every pick in [this category](https://lowob.com/cortex/stack/passwords-and-privacy/).
+While the removals run, work through [Find Every Account and Subscription You Have](https://lowob.com/research/personal-os/06-accounts-and-digital-trail/) in the Personal OS guide. Every pick in [this category](https://lowob.com/cortex/stack/passwords-and-privacy/) is there to compare too.
 
 **Compare:** [DeleteMe vs Incogni](https://lowob.com/cortex/compare/deleteme-vs-incogni/)
 
 ## Key facts
 
-|  |  |
-| --- | --- |
 | Category | Data broker removal |
+| --- | --- |
 | **lowob** verdict | Top pick for data broker removal |
-| Best for | People outside California, or anyone wanting broader broker coverage on autopilot. |
+| Best for | People outside California, or Californians who want help with people-search sites that DROP doesn't cover. |
 | Pricing | Standard $7.99 a month billed annually ($95.88) or $15.98 monthly; Family (up to 5) $191.88 a year. No free plan. Checked Dec 14, 2026. |
 | Watch out for | You hand your details to another company to do this. Listings come back, so it only works while you subscribe. |
 | Website | [incogni.com](https://incogni.com) |
@@ -46,15 +46,15 @@ Prices below come from [Incogni's pricing page](https://incogni.com/pricing), ch
 | Family | $15.99 per month | Annual ($191.88 a year) | Up to 5 people |
 | Family Unlimited | $22.99 per month | Annual ($275.88 a year) | Up to 5 people, with custom removals |
 
-**Free option:** No free plan. 30-day money-back guarantee.
+**Free option:** There's no free plan, but there is a 30-day money-back guarantee.
 
-**What a year costs:** One person pays $95.88 a year on the annual plan or $191.76 month to month. A family of five pays $191.88 a year, about $38 a person.
+**What a year costs:** One person pays $95.88 a year on the annual plan or $191.76 month to month. A family of five pays $191.88 a year, about $38 a person. Two separate Standard plans come to $191.76, almost the same as one Family plan, so Family is the better deal as soon as a third person needs it.
 
 ## Incogni watch-outs
 
-* **Data use and training:** Incogni's terms of service do not mention AI training. The service works by sending your personal details to brokers on your behalf. Source: [Incogni terms of service](https://incogni.com/terms-of-service). Checked December 14, 2026.
-* **Export:** There is little to export beyond removal reports.
-* **Cancellation:** Incogni's terms of service say subscriptions renew automatically, can be cancelled in your profile or through support, and keep access until the period ends. A refund is available within 30 days of the initial purchase; renewals generally do not qualify. Source: [Incogni terms of service](https://incogni.com/terms-of-service). Checked December 14, 2026.
+- **Data use and training:** Incogni's terms of service do not mention AI training. The service works by sending your personal details to brokers on your behalf. Source: [Incogni terms of service](https://incogni.com/terms-of-service). Checked December 14, 2026.
+- **Export:** There is little to export beyond removal reports.
+- **Cancellation:** Incogni's terms of service say subscriptions renew automatically, can be canceled in your profile or through support, and keep access until the period ends. A refund is available within 30 days of the initial purchase, but renewals generally do not qualify. Source: [Incogni terms of service](https://incogni.com/terms-of-service). Checked December 14, 2026.
 
 This section reports what each vendor's own pages say, as checked on the dates shown. It is not legal, financial or medical advice.
 
@@ -62,34 +62,28 @@ This section reports what each vendor's own pages say, as checked on the dates s
 
 Incogni is an automated data-removal service that sends deletion requests to data brokers and keeps re-checking, with continuous reporting. It works in many countries and is owned by Surfshark.
 
-In a personal OS it belongs with [password managers and data removal](https://lowob.com/cortex/stack/passwords-and-privacy/). Do this before you connect anything to an assistant: one password manager, passkeys, and fewer broker listings about you.
+In a personal OS it belongs with [password managers and data removal](https://lowob.com/cortex/stack/passwords-and-privacy/). Get it running before you connect anything to an assistant, together with one password manager and passkeys. Incogni keeps re-checking after that, so your broker listings are being dealt with while you build the rest.
 
-## Where it sits in **lowob**'s picks
+## Where it sits in lowob's picks
 
-It's the top pick for data broker removal in [**lowob** top picks for 2027: passwords, security and privacy](https://lowob.com/research/lowob-top-picks-2027-security-and-privacy/). It earns the place because it automates recurring removals across the widest broker list at a published price. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
+It's the top pick for data broker removal in [**lowob** top picks for 2027: passwords, security and privacy](https://lowob.com/research/lowob-top-picks-2027-security-and-privacy/). What puts it there is that it automates recurring removals across 420+ brokers and publishes the price. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 ## Alternatives to Incogni
 
-* [**1Password**](https://lowob.com/cortex/tools/1password/): top pick for password manager. Most people and families who want the most polished all-round password manager.
-* [**Bitwarden**](https://lowob.com/cortex/tools/bitwarden/): top pick for free password manager. People who want a capable password manager for free, or prefer open source.
-* [**Apple Passwords**](https://lowob.com/cortex/tools/apple-passwords/): top pick for password manager for all-Apple households. Households where every device is Apple.
-* [**Proton Pass**](https://lowob.com/cortex/tools/proton-pass/): also worth a look for privacy-first password manager. Privacy-first users, especially those already on Proton Mail.
-* [**California DROP**](https://lowob.com/cortex/tools/california-drop/): top pick for data broker deletion for California residents. California residents who want their data removed from broker sites at no cost.
-* [**Optery**](https://lowob.com/cortex/tools/optery/): top pick for data broker removal with proof. People who want to see what's out there first and want proof that removals happened.
-* [**DeleteMe**](https://lowob.com/cortex/tools/deleteme/): top pick for human-assisted data broker removal. People who want human help with stubborn listings.
+- [**California DROP**](https://lowob.com/cortex/tools/california-drop/): if you're a California resident, do this before you pay for Incogni, because it's free and registered brokers are legally bound by it. A paid service can still help afterward with people-search sites outside the registry.
+- [**Optery**](https://lowob.com/cortex/tools/optery/): the better choice if you want to see what's out there first and get screenshot proof of removals. Its cheapest paid plan covers fewer sites than Incogni. Surfshark, which owns Incogni, also has a majority stake in Optery.
+- [**DeleteMe**](https://lowob.com/cortex/tools/deleteme/): worth asking about when a stubborn listing survives Incogni's automated requests, since DeleteMe has people working on it too. It's for US residents only and its plans page showed no prices, though [Gizmodo](https://gizmodo.com/best-data-removal-service) put it at $129 a year for one person in October 2026, so confirm the figure before you pay.
 
 Compare them all in [Best Password Managers and Data Removal Services](https://lowob.com/cortex/stack/passwords-and-privacy/).
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-incogni-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should look at? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Incogni). Reviews are editorial. Prices are checked on the vendor's own page and dated.
-
-Want this set up as part of a personal OS you own? **lowob** CORTEX is priced starting from $500 and begins with a free one-hour consultation. [Book **lowob** CORTEX →](https://lowob.com/contact/?offer=cortex&source=tool-incogni)
+Incogni is in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-incogni-cortex) too. If **lowob** should look at another tool, [send it over for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Incogni). Reviews are editorial, and prices are checked on the vendor's own page and dated.
 
 ## Sources
 
-* [Incogni official site](https://incogni.com)
-* [Incogni's pricing page](https://incogni.com/pricing) (checked December 14, 2026)
-* [**lowob** top picks for 2027: passwords, security and privacy](https://lowob.com/research/lowob-top-picks-2027-security-and-privacy/) (with its own sources)
-* [Incogni terms of service](https://incogni.com/terms-of-service) (checked December 14, 2026)
+- [Incogni official site](https://incogni.com)
+- [Incogni's pricing page](https://incogni.com/pricing) (checked December 14, 2026)
+- [**lowob** top picks for 2027: passwords, security and privacy](https://lowob.com/research/lowob-top-picks-2027-security-and-privacy/) (with its own sources)
+- [Incogni terms of service](https://incogni.com/terms-of-service) (checked December 14, 2026)
 
 **lowob** CORTEX · Personal OS builder
 
@@ -97,13 +91,10 @@ Ten questions, about two minutes. Get a plan for your own setup: which assistant
 
 [Build your personal OS →](https://lowob.com/cortex/builder/)
 
-[All CORTEX reviews](https://lowob.com/cortex/tools/)
+Rather not build it yourself?
 
-## Content List
+**lowob** builds your Personal OS with you, starting from $500.
 
-1. [Key facts](#key-facts)
-2. [Pricing](#pricing)
-3. [Watch-outs](#watch-outs)
-4. [What Incogni is](#what-it-is)
-5. [Where it sits in **lowob**'s picks](#our-take)
-6. [Alternatives](#alternatives)
+Start with a free one-hour consultation. The build is priced by how many areas of your life it covers.
+
+[Book **lowob** CORTEX →](https://lowob.com/contact/?offer=cortex&source=cortex-tools-incogni) · [See pricing](https://lowob.com/cortex/#price-h)

@@ -4,12 +4,12 @@ Source: https://lowob.com/research/investors/variant/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-12-15
-Updated: 2026-12-15
+Updated: 2026-12-23
 Function: Strategy
 
 > Summary: Variant, a New York crypto fund, leads at the earliest stage and follows on at growth. Variant 4 is $222M, announced June 2026. Thesis, deals and sources.
 
-**IN SHORT:** Variant is a New York crypto venture fund that backs pre-seed and seed companies and follows on at growth, with its fourth fund, $222 million, announced in June 2026. Its thesis is that AI agents and open financial rails shift power from platforms to users. Its 2026 writing covers Gamow Labs, Prism and Hello Clever. Its portfolio centers on wallets, DeFi markets and security infrastructure.
+**IN SHORT:** Variant is a New York crypto venture fund that backs pre-seed and seed companies and follows on at growth, and it announced its fourth fund, $222 million, in June 2026. Its thesis is that AI agents and open financial rails shift power from platforms to users. The portfolio centers on wallets, DeFi markets and security infrastructure, and its 2026 writing covers Gamow Labs, Prism and Hello Clever.
 
 *This page reports what Variant publishes about itself and its investments, checked on the dates shown. It is not investment advice and does not rate the firm.*
 
@@ -23,18 +23,18 @@ Function: Strategy
 | Stages it backs | Pre-seed, seed and growth |
 | Check size | Not published |
 | Latest fund | $222M, Variant 4, June 2026 ([source](https://variant.fund/articles/variant-4-autonomy/)) |
-| Markets in the lowob universe | Web3 and crypto · Fintech and payments · Consumer |
+| Markets **lowob** covers | Web3 and crypto · Fintech and payments · Consumer |
 | Portfolio page | [firm portfolio](https://variant.fund/portfolio/) |
 | Checked | December 15, 2026 |
 
 ## The current read
 
-Variant announced Variant 4, $222 million, in June 2026. The fund leads at the earliest stage and invests in liquid and growth projects as they mature. Its writing in 2026 covers Gamow Labs in December, Prism in October and Hello Clever in September.
+Variant's newest money is Variant 4, $222 million, announced in June 2026, which is about half of the $450 million it raised across two funds in 2022. The fund leads at the earliest stage, then invests in liquid and growth projects as they mature. In its 2026 writing you'll find Gamow Labs in December, Prism in October and Hello Clever in September. [**lowob**'s funding tracker](https://lowob.com/research/ground-control/funding/) describes Gamow as an AI diagnostic agent for clinicians and Prism as an AI recruiting agent, so if you're building with AI agents, don't rule Variant out because it's known as a crypto fund.
 
 ## History
 
 - **2020:** The team page dates the firm's focus on digital ownership to 2020 ([team page](https://variant.fund/team)).
-- **July 2022:** Raised $450 million across two new venture funds ([The Block](https://www.theblock.co/news/deals/2022-07-28-variant-raises-450-million-for-two-new-venture-funds-160041)).
+- **July 2022:** Raised $450 million across two new venture funds, a $300 million opportunity fund and a $150 million fund for earlier-stage projects ([The Block](https://www.theblock.co/news/deals/2022-07-28-variant-raises-450-million-for-two-new-venture-funds-160041)).
 - **June 2026:** Announced Variant 4, $222 million, built on a thesis of technology that expands autonomy ([post](https://variant.fund/articles/variant-4-autonomy/)).
 
 ## Leadership
@@ -52,15 +52,15 @@ Titles as listed on the firm's own page: [team page](https://variant.fund/team).
 
 ## What it invests in
 
-Variant says it invests in markets, infrastructure and applications that increase user agency. The Variant 4 post expects AI agents and open financial rails to move power from platforms to users. Stated areas include blockchains, developer infrastructure, financial marketplaces and consumer products.
+Variant says it invests in markets, infrastructure and applications that increase user agency, and the Variant 4 post expects AI agents and open financial rails to move power from platforms to users. Its stated areas include blockchains, developer infrastructure, financial marketplaces and consumer products.
 
-The portfolio fits that frame. Uniswap and Morpho are decentralized markets, Phantom and Turnkey are wallet infrastructure, and Blockaid works on security. OpenFX is the firm's named payments company. The firm's 2026 articles on Gamow Labs, Prism and Hello Clever do not give round sizes.
+The portfolio fits that idea, with Uniswap and Morpho as decentralized markets, Phantom and Turnkey as wallet infrastructure, and Blockaid working on security. On the payments side, it names OpenFX. The 2026 articles on Gamow Labs, Prism and Hello Clever don't give round sizes, though Gamow's was [reported at $13.5 million](https://lowob.com/research/ground-control/funding/#gamow-labs).
 
 ## Recent investments
 
 | Company | Round | When | Source |
 | --- | --- | --- | --- |
-| Gamow Labs | Not published | December 2026 | [Variant](https://variant.fund/articles/investing-gamow-labs/) |
+| Gamow Labs | Pre-seed, reported at $13.5 million, led by Gradient Ventures | December 2026 | [Variant](https://variant.fund/articles/investing-gamow-labs/), [round record](https://lowob.com/research/ground-control/funding/#gamow-labs) |
 | Prism | Not published | October 2026 | [Variant](https://variant.fund/articles/investing-in-prism/) |
 | Hello Clever | Not published | September 2026 | [Variant](https://variant.fund/articles/investing-hello-clever/) |
 
@@ -70,7 +70,7 @@ From the firm's own pages ([Variant 4 post](https://variant.fund/articles/varian
 
 **Web3 and crypto**
 
-- Uniswap: named a new financial marketplace
+- Uniswap: new financial marketplace
 - Phantom: named a consumer product
 - Morpho: named a new financial marketplace
 - Blockaid: named developer infrastructure
@@ -82,7 +82,7 @@ From the firm's own pages ([Variant 4 post](https://variant.fund/articles/varian
 
 ## How it says it works with founders
 
-The firm says it leads at the earliest stage, follows on in liquid or growth rounds. It works with founders on incentive design, governance, security and policy. Its team page lists in-house legal roles, which fits the policy and governance claim.
+The firm says it leads at the earliest stage and follows on in liquid or growth rounds, and it works with founders on incentive design, governance, security and policy. Its team page lists in-house legal roles, which fits what it says about policy and governance.
 
 ## What it publishes
 
@@ -90,7 +90,7 @@ The firm says it leads at the earliest stage, follows on in liquid or growth rou
 
 ## Where it overlaps the lowob universe
 
-Variant's wallet, DeFi and consumer crypto holdings overlap **lowob** web3 pages on positioning and the stack. Its agent thesis connects to the AI agent payment pages.
+Variant holds wallets, DeFi and consumer crypto, and that's where the **lowob** web3 pages on positioning and the stack overlap with it. Its agent thesis also connects to the AI agent payment pages.
 
 - [Crypto Positioning: Put the User Before the Token](https://lowob.com/research/the-user-story-before-the-token-story/): why the user story comes before the token story, close to Variant's user-agency framing
 - [Web3 Stack 2027: 10 Tools and a First Pilot](https://lowob.com/synapse/industries/web3/): a web3 stack and first pilot
@@ -109,15 +109,15 @@ Variant's wallet, DeFi and consumer crypto holdings overlap **lowob** web3 pages
 
 **Does Variant invest at seed?**
 
-Yes. Its stated stages are pre-seed and seed, plus growth, and it says it leads at the earliest stage.
+Yes, its stated stages are pre-seed and seed, plus growth, and it says it leads at the earliest stage.
 
 **Does Variant publish a check size?**
 
-No. The firm publishes no check size, and its 2026 articles give no round amounts.
+No, the firm doesn't publish one, and its 2026 articles don't give round amounts either.
 
 **What does 'user agency' mean for a pitch?**
 
-In the firm's own writing it means users controlling their assets, identity and data instead of a platform. The Variant 4 post ties it to AI agents and open financial rails.
+The way the firm writes about it, user agency means users controlling their assets, identity and data instead of a platform doing it. The Variant 4 post ties that to AI agents and open financial rails.
 
 ## Next move
 
@@ -134,3 +134,11 @@ Raising a round? Start with a free one-hour consultation. [Book **lowob** READ �
 - [The Block: Variant raises $450 million (2022)](https://www.theblock.co/news/deals/2022-07-28-variant-raises-450-million-for-two-new-venture-funds-160041)
 
 *Last checked December 15, 2026. Written by **lowob** RESEARCH.*
+
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** RESEARCH (2026). Variant: What It Invests In, Its Thesis and How It Works, 2027. **lowob**. Published December 15, 2026, updated December 23, 2026. [https://lowob.com/research/investors/variant/](https://lowob.com/research/investors/variant/)
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.

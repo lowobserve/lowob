@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-22-0100-amsterdam-2027-early-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:0100 Amsterdam 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-22-0100-am
+ sterdam-2027-early-price
+DESCRIPTION:GPs pay EUR 1\,000 and service providers EUR 1\,400\, plus VAT\
+ , until January 22\, 2027\, then EUR 400 more each. Free for LPs and famil
+ y offices after verification.
+END:VEVENT
+END:VCALENDAR

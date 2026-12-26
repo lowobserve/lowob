@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-02-01-sigmod-2027-future-topics-workshop-proposals-due@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:SIGMOD/PODS 2027: Future Topics workshop proposals due
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-01-sigmod-
+ 2027-future-topics-workshop-proposals-due
+DESCRIPTION:Proposals for the Future Topics workshop track are due by 11:59
+  pm anywhere on Earth on February 1\, 2027. Regular workshop and tutorial 
+ proposals have closed.
+END:VEVENT
+END:VCALENDAR

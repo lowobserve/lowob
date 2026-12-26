@@ -6,13 +6,13 @@ METHOD:PUBLISH
 X-WR-CALNAME:MAICON 2027 (Marketing AI Conference)
 BEGIN:VEVENT
 UID:maicon-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271004
 DTEND;VALUE=DATE:20271008
 SUMMARY:MAICON 2027 (Marketing AI Conference)
 LOCATION:Huntington Convention Center of Cleveland\, Cleveland\, OH\, Unite
  d States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  marketingaiinstitute.com/events/marketing-artificial-intelligence-conferen
  ce\nDetails: https://lowob.com/research/ground-control/events/maicon-2027/
 URL:https://lowob.com/research/ground-control/events/maicon-2027/

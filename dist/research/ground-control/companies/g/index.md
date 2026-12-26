@@ -1,139 +1,33 @@
-# Directory: G
+# G
 
-- [G2 Buyer Intent](https://lowob.com/research/top-5-intent-data-providers/): Signals from software category research.
-- [Gaia GPS](https://lowob.com/cortex/stack/outdoor-recreation/): Provides maps for hiking and other outdoor trips.
-- [Gainsight](https://lowob.com/synapse/tools/gainsight/): The full customer success suite, now priced by revenue.
-- [Galaxy Interactive](https://lowob.com/research/investors/): An early-stage venture platform, part of Galaxy Ventures.
-- [Galaxy Ventures](https://lowob.com/research/investors/): The venture arm of Galaxy backs early-stage companies building payments, stablecoins, onchain markets and blockchain infrastructure.
-- [Gallup](https://lowob.com/research/enterprise-ai-adoption-statistics-2026/)
-- [Galxe](https://lowob.com/synapse/tools/galxe/): Tool
-- [Gamma](https://lowob.com/synapse/tools/gamma/): Decks, docs and simple sites drafted from a prompt.
-- [Gamow Labs](https://lowob.com/research/investors/variant/)
-- [GAO](https://lowob.com/research/a-reviewer-who-does-not-verify-is-not-a-control/): Public body
-- [Garmin](https://lowob.com/cortex/tools/garmin/): Garmin is a company that makes GPS watches, fitness trackers and navigation devices for sports, outdoor, marine, automotive and aviation use.
-- [Gartner](https://lowob.com/research/b2b-marketing-budget-benchmarks-2027/)
-- [Gate](https://lowob.com/research/what-is-an-approval-gate/)
-- [GazeWire](https://lowob.com/news/monday-brief/2026-12-14/)
-- [GBTA](https://lowob.com/research/conference-trip-budget/)
-- [Geekflare](https://lowob.com/research/the-financial-data-providers-your-agents-can-call-today/)
-- [GeekWire](https://lowob.com/news/microsoft-frontier-ai-safety-law-proposal/)
-- [Gemini](https://lowob.com/cortex/tools/gemini/): Google's assistant, for one person or a whole Workspace.
-- [Gemini CLI](https://lowob.com/research/learn/ai/connectors-and-mcp/): Google's terminal coding agent, now served only to enterprise and paid API key users.
-- [Gemini Enterprise](https://lowob.com/synapse/tools/gemini-enterprise/): Gemini Enterprise is Google Cloud's AI agent product for businesses, working across email, documents, code, data and business apps.
-- [Gemini Enterprise Agent Platform](https://lowob.com/research/what-is-zero-data-retention/): Vertex AI, renamed at Cloud Next 2026.
-- [Gemini in Google Meet](https://lowob.com/synapse/stack/meeting-capture-and-notetakers/): "Take notes for me" in Workspace.
-- [Gemini Notebook](https://lowob.com/cortex/tools/notebooklm/): Tool
-- [Gend](https://lowob.com/research/agentic-company-diligence/)
-- [General Atlantic](https://lowob.com/research/ground-control/events/bitcoin-2027/): Investor
-- [General Catalyst](https://lowob.com/research/investors/general-catalyst/): Calls itself an investment and transformation company focused on applied AI and resilience.
-- [The Generalist](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
-- [Genius Scan](https://lowob.com/cortex/stack/document-scanning/): Turns mobile camera captures into PDFs and recognizes text.
-- [Genspark](https://lowob.com/synapse/stack/no-code-agent-builders/): Super agent for research, slides and calls.
-- [GeoGebra](https://lowob.com/cortex/stack/math-learning/): Provides interactive tools for geometry and other math topics.
-- [Georgetown](https://lowob.com/research/top-100-ai-voices-2027/)
-- [GetResponse](https://lowob.com/reach/guides/digital-course-enrollment-stack/): Email marketing with automation, landing pages, webinars and a course builder.
-- [Ghost](https://lowob.com/research/publisher-paid-newsletter-paywall-access-stack/): Open-source publishing and memberships.
-- [Gibson Dunn](https://lowob.com/research/fria-vs-dpia/)
-- [GIC](https://lowob.com/research/ground-control/funding/)
-- [Gigascale Capital](https://lowob.com/research/ground-control/funding/)
-- [Gilbane](https://lowob.com/research/crm-vs-cdp-vs-data-warehouse/)
-- [GITEX](https://lowob.com/research/top-100-conferences-2027/): Event or organizer
-- [GitHub](https://lowob.com/synapse/tools/github-copilot/)
-- [GitHub Copilot](https://lowob.com/synapse/tools/github-copilot/): Completions, chat and a cloud agent inside the place the code already lives.
-- [GitHub Pages](https://lowob.com/synapse/stack/hosting-and-deploy/): Free static hosting.
-- [GitLab](https://lowob.com/research/what-is-customer-health-scoring/)
-- [Give InKind](https://lowob.com/cortex/stack/care-coordination/): Organizes volunteer tasks and gift support on one calendar.
-- [Gizmodo](https://lowob.com/research/how-much-ai-usage-do-you-get/)
-- [Glean](https://lowob.com/synapse/tools/glean/): Glean is an enterprise AI platform that connects to a company's internal apps and data so staff can search, create and automate work.
-- [Gleap](https://lowob.com/research/renewal-season/08-ai-support-agents/)
-- [Glide](https://lowob.com/synapse/stack/ai-app-builders/): Apps from spreadsheets.
-- [Glitchwire](https://lowob.com/research/stripe-openrouter-model-routing/)
-- [Global Competition Review](https://lowob.com/research/nvidia-hugging-face-acquisition/)
-- [Global Finance](https://lowob.com/research/ground-control/events/point-zero-forum-2027/): Event or organizer
-- [Global Fintech Fest](https://lowob.com/research/ground-control/events/global-fintech-fest-2027/)
-- [Global Relay](https://lowob.com/research/regulators-want-the-chain-not-the-model/)
-- [The Globe](https://lowob.com/news/binance-withdrawal-recovery-treasury/)
-- [GlobeNewswire](https://lowob.com/news/zapier-ai-agents-survey-2026/)
-- [Gmail with AI Inbox](https://lowob.com/cortex/tools/gmail-with-ai-inbox/): Tool
-- [Go Fractional](https://lowob.com/research/how-much-does-a-fractional-cmo-cost/)
-- [Goldman Sachs](https://lowob.com/research/physical-ai-2027/)
-- [Goldman Sachs Alternatives](https://lowob.com/research/ground-control/funding/)
-- [Gong](https://lowob.com/synapse/tools/gong/): Gong is a revenue intelligence platform that records and analyzes sales calls, emails and meetings for deal insight, forecasting and coaching.
-- [Goodie](https://lowob.com/synapse/stack/ai-search-visibility-aeo-geo/): AEO tracking and content.
-- [Goodwater Capital](https://lowob.com/research/investors/): Invests only in consumer technology, backing products that solve everyday problems in money, health, food, housing, education and entertainment.
-- [Goodwin](https://lowob.com/research/dora-and-ai/)
-- [Google](https://lowob.com/cortex/compare/fantastical-vs-google-calendar/)
-- [Google Ad Manager](https://lowob.com/reach/guides/ad-servers-and-publisher-infrastructure/): Google's publisher ad server and exchange.
-- [Google ADK](https://lowob.com/synapse/stack/agent-frameworks-sdks-and-standards/): Agent Development Kit for multi-agent systems.
-- [Google Ads](https://lowob.com/research/restricted-category-ad-rules-by-platform-2027/): Search, YouTube and Performance Max.
-- [Google Agent Development Kit](https://lowob.com/research/claude-agent-sdk-review/)
-- [Google AI Plus](https://lowob.com/cortex/tools/google-ai-plus/): Tool
-- [Google AI Studio](https://lowob.com/research/lowob-top-picks-2027-content/): Build small apps on Gemini from a prompt.
-- [Google Analytics](https://lowob.com/synapse/tools/google-analytics-4/): Google's free web and app analytics, with native links to Google Ads.
-- [Google Analytics 4](https://lowob.com/synapse/tools/google-analytics-4/): The free baseline, if someone sets it up properly.
-- [Google Antigravity](https://lowob.com/synapse/stack/coding-agents-and-ai-ides/): Agent-first IDE.
-- [Google Authenticator](https://lowob.com/cortex/stack/authenticator-apps/): Generates one-time codes for compatible apps and websites.
-- [Google Chrome](https://lowob.com/cortex/stack/web-browsers/): Supports labeled tab groups and memory-saving controls.
-- [Google Cloud](https://lowob.com/research/ground-control/events/google-cloud-next-2027/)
-- [Google Display & Video 360](https://lowob.com/reach/vendors/google-display-and-video-360/): Google's enterprise DSP for display, video, YouTube, audio and connected TV, linked to the rest of Google Marketing Platform.
-- [Google Drive](https://lowob.com/cortex/compare/tiller-vs-ynab/): Stores and shares documents and folders online.
-- [Google Family calendar](https://lowob.com/cortex/tools/google-family-calendar/): Google's family calendar is a shared calendar named Family that Google Calendar creates automatically for a Google family group.
-- [Google Gemini API](https://lowob.com/synapse/stack/model-providers/): Gemini models with long context.
-- [Google Home](https://lowob.com/cortex/tools/google-home/): Google Home is Google's smart home app and platform for connecting, managing and automating home devices, with Gemini for voice control.
-- [Google Knowledge Catalog](https://lowob.com/synapse/stack/enterprise-search-and-brain-products/): Shared business definitions for Gemini agents (Oct 2026).
-- [Google Maps](https://lowob.com/cortex/stack/navigation/): Helps people find places, explore recommendations and plan how to get there.
-- [Google Meet with Gemini notes](https://lowob.com/research/top-5-ai-notetakers-for-decision-capture/)
-- [Google Photos](https://lowob.com/cortex/stack/photography/): Backs up, organizes and searches photo collections and offers editing tools.
-- [Google Search Ads](https://lowob.com/reach/guides/): Text and shopping ads on Google search results, bought by keyword through Google Ads.
-- [Google Search Console](https://lowob.com/synapse/tools/google-search-console/): Google Search Console is Google's free set of tools and reports that shows website owners how their sites perform in Google Search.
-- [Google Tag Manager](https://lowob.com/reach/guides/mobile-acquisition-measurement/): A free tag manager for adding and updating tracking code without a developer release, with a server-side option.
-- [Google Vids](https://lowob.com/research/google-workspace-gemini-pricing-2027/): Video creation in Workspace.
-- [Gorgias](https://lowob.com/synapse/compare/zendesk-alternatives/): Ecommerce help desk with an AI agent.
-- [Gourmet](https://lowob.com/research/self-serve-dsps-compared/)
-- [GOV.UK](https://lowob.com/research/decision-record-template/): Public body
-- [Government of Canada](https://lowob.com/research/ai-fintech-crypto-deadlines-calendar-2027/)
-- [Government of Karnataka](https://lowob.com/research/ground-control/events/bengaluru-tech-summit-2027/): Public body
-- [GovExec](https://lowob.com/research/conference-trip-budget/)
-- [GovWare](https://lowob.com/research/ground-control/events/govware-2027/): Event or organizer
-- [Grab](https://lowob.com/research/ground-control/directory/): Grab is a Southeast Asian consumer app company offering ride-hailing, deliveries and digital financial services.
-- [Gradient Ventures](https://lowob.com/research/ground-control/funding/): Seed fund that invests only in AI companies and has done so since 2017.
-- [Gramado Summit](https://lowob.com/research/ground-control/events/gramado-summit-2027/)
-- [Gramado Summit Eventos de Inovação Ltda](https://lowob.com/research/ground-control/events/gramado-summit-2027/): Event or organizer
-- [Grammarly](https://lowob.com/research/lowob-top-picks-2027-personal-email-calendar/): Writing assistant (company now Superhuman).
-- [Granola](https://lowob.com/cortex/tools/granola/): Granola is an AI notepad that writes meeting notes from a computer's audio without a bot joining the call.
-- [Graphite](https://lowob.com/research/chatgpt-ads-guide/)
-- [Graphiti](https://lowob.com/research/the-5-agent-memory-layers-worth-testing-and-how-to-test-them/): Zep's open-source temporal graph.
-- [Grass](https://lowob.com/research/investors/)
-- [Grayscale](https://lowob.com/research/crypto-etfs-2026/)
-- [Greenfield Capital](https://lowob.com/research/investors/): A European crypto investor backing early developer teams that build open, decentralized infrastructure, DeFi and NFT technology.
-- [Greenlight](https://lowob.com/research/lowob-top-picks-2027-family/)
-- [Greenoaks](https://lowob.com/research/ground-control/funding/)
-- [Greycroft](https://lowob.com/research/investors/greycroft/): Investor
-- [Greylock](https://lowob.com/research/investors/): Invests early in AI-native companies, on the view that many of the defining AI companies have not been founded yet.
-- [Griffin Gaming Partners](https://lowob.com/research/investors/): A venture fund that invests only in gaming, from pre-seed to pre-IPO.
-- [GRIN](https://lowob.com/reach/guides/creator-sourcing-and-paid-partnerships/): Creator management software for e-commerce: discovery, outreach, product seeding, content rights and payments.
-- [Groceryshop](https://lowob.com/research/ground-control/events/groceryshop-2027/)
-- [Grocy](https://lowob.com/cortex/stack/home-inventory/): Tracks grocery stock and minimum quantities in a self-hosted household app.
-- [Grok](https://lowob.com/research/grok-plans-explained/): SpaceXSI's assistant (formerly xAI) with live X data.
-- [Grok Build](https://lowob.com/synapse/tools/cursor/): Grok Build, formerly named Cursor, is an AI coding platform where developers and autonomous agents plan, write, review and ship software.
-- [Groq](https://lowob.com/synapse/tools/groq/): Open models served very fast, priced per token.
-- [Grow](https://lowob.com/synapse/tools/shopify/)
-- [Growth Memo](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
-- [Growth Unhinged](https://lowob.com/research/ai-pricing-2027/)
-- [Growthspree](https://lowob.com/research/b2b-connected-tv-advertising/)
-- [GS1](https://lowob.com/research/pim-vs-edi-retail-readiness/): Standard or open project
-- [GSA](https://lowob.com/research/conference-trip-budget/): Public body
-- [GSMA](https://lowob.com/research/ground-control/events/m360-asean-2027/)
-- [GTC](https://lowob.com/research/ground-control/events/nvidia-gtc-2027/)
-- [GTMnow](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
-- [The Guardian](https://lowob.com/news/etsy-ai-training-terms-dec-16/)
-- [Guardian Advertising](https://lowob.com/reach/guides/boutique-hotels/): Direct advertising with the Guardian across its site, app, newsletters and podcasts, plus branded content from its in-house studio.
-- [Guardrails AI](https://lowob.com/research/llm-guardrails-tools/): Open-source output validation.
-- [Guava](https://lowob.com/research/ground-control/funding/)
-- [Guild.xyz](https://lowob.com/synapse/stack/quests-attention-and-onchain-marketing/): Token-gated roles and access.
-- [Gulf News](https://lowob.com/research/lowob-top-picks-2027-personal-money/)
-- [GumGum](https://lowob.com/reach/directory/): Contextual advertising that reads the page, image and video content to place high-impact formats beside relevant material.
-- [Gumloop](https://lowob.com/synapse/stack/no-code-agent-builders/): Visual AI workflows.
-- [Guru](https://lowob.com/synapse/compare/glean-alternatives/): Verified knowledge cards.
-- [GV](https://lowob.com/research/investors/): Investor
-- [GymBook](https://lowob.com/cortex/stack/exercise-logs/): Combines strength workout planning, logging and performance analysis.
+Source: https://lowob.com/research/ground-control/companies/g/
+Publisher: lowob (https://lowob.com/)
+Updated: 2026-12-23
+
+> Summary: 137 names that start with G, and 26 of them are Google products. Start with Search Console, Gong, Granola, General Catalyst or NVIDIA GTC.
+
+Google accounts for 26 of the 137 names under G, from Google Ad Manager to Google Vids. The rest is a mix, with AI tools, investors and about ten events.
+
+Every site should have [Google Search Console](https://lowob.com/synapse/tools/google-search-console/), because it's free and it's the only record of your search performance that comes from Google itself. [Gong](https://lowob.com/synapse/tools/gong/) is worth the money when managers coach from calls and forecast from them, and **lowob** tells small sales teams to skip it. [Granola](https://lowob.com/cortex/tools/granola/) suits people who take their own notes and don't want a bot joining the call. If you're raising, [General Catalyst](https://lowob.com/research/investors/general-catalyst/) backs companies from pre-seed to growth and also owns a health system. [GTC](https://lowob.com/research/ground-control/events/nvidia-gtc-2027/) is in San Jose on March 15 to 18, 2027, with early-bird pricing until January 15.
+
+## Browse A to Z
+
+Looking for one name? Use the search at the top of the page.
+
+[G2 Buyer Intent Signals from software category research.](https://lowob.com/research/top-5-intent-data-providers/) [Gaia GPS Provides maps for hiking and other outdoor trips.](https://lowob.com/cortex/stack/outdoor-recreation/) [Gainsight The full customer success suite, now priced by revenue.](https://lowob.com/synapse/tools/gainsight/) [Galaxy Interactive An early-stage venture platform, part of Galaxy Ventures.](https://lowob.com/research/investors/) [Galaxy Ventures The venture arm of Galaxy backs early-stage companies building payments, stablecoins, onchain markets and blockchain infrastructure.](https://lowob.com/research/investors/) [Gallup](https://lowob.com/research/enterprise-ai-adoption-statistics-2026/) [Galxe Tool](https://lowob.com/synapse/tools/galxe/) [Gamma Decks, docs and simple sites drafted from a prompt.](https://lowob.com/synapse/tools/gamma/) [Gamow Labs](https://lowob.com/research/investors/variant/) [GAO Public body](https://lowob.com/research/a-reviewer-who-does-not-verify-is-not-a-control/) [Garmin Garmin is a company that makes GPS watches, fitness trackers and navigation devices for sports, outdoor, marine, automotive and aviation use.](https://lowob.com/cortex/tools/garmin/) [Gartner](https://lowob.com/research/b2b-marketing-budget-benchmarks-2027/) [Gate](https://lowob.com/research/top-100-crypto-projects-2027/) [GazeWire](https://lowob.com/news/monday-brief/2026-12-14/) [GBTA](https://lowob.com/research/conference-trip-budget/) [Geekflare](https://lowob.com/research/the-financial-data-providers-your-agents-can-call-today/) [GeekWire](https://lowob.com/news/microsoft-frontier-ai-safety-law-proposal/) [Gemini Google's assistant, for one person or a whole Workspace.](https://lowob.com/cortex/tools/gemini/) [Gemini CLI Google's terminal coding agent, now served only to enterprise and paid API key users.](https://lowob.com/research/learn/ai/connectors-and-mcp/) [Gemini Enterprise Gemini Enterprise is Google Cloud's AI agent product for businesses, working across email, documents, code, data and business apps.](https://lowob.com/synapse/tools/gemini-enterprise/) [Gemini Enterprise Agent Platform Vertex AI, renamed at Cloud Next 2026.](https://lowob.com/research/what-is-zero-data-retention/) [Gemini in Google Meet"Take notes for me" in Workspace.](https://lowob.com/synapse/stack/meeting-capture-and-notetakers/) [Gemini Notebook Tool](https://lowob.com/cortex/tools/notebooklm/) [Gend](https://lowob.com/research/agentic-company-diligence/) [General Atlantic Investor](https://lowob.com/research/investors/) [General Catalyst Calls itself an investment and transformation company focused on applied AI and resilience.](https://lowob.com/research/investors/general-catalyst/) [The Generalist](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/) [Genius Scan Turns mobile camera captures into PDFs and recognizes text.](https://lowob.com/cortex/stack/document-scanning/) [Genspark Super agent for research, slides and calls.](https://lowob.com/synapse/stack/no-code-agent-builders/) [GeoGebra Provides interactive tools for geometry and other math topics.](https://lowob.com/cortex/stack/math-learning/) [Georgetown](https://lowob.com/research/top-100-ai-voices-2027/) [GetResponse Email marketing with automation, landing pages, webinars and a course builder.](https://lowob.com/reach/guides/digital-course-enrollment-stack/) [Ghost Open-source publishing and memberships.](https://lowob.com/research/publisher-paid-newsletter-paywall-access-stack/) [Gibson Dunn](https://lowob.com/research/fria-vs-dpia/) [GIC](https://lowob.com/research/ground-control/funding/) [Gigascale Capital](https://lowob.com/research/ground-control/funding/) [Gilbane](https://lowob.com/research/crm-vs-cdp-vs-data-warehouse/) [GITEX Event or organizer](https://lowob.com/research/top-100-conferences-2027/) [GitHub](https://lowob.com/synapse/tools/github-copilot/) [GitHub Copilot Completions, chat and a cloud agent inside the place the code already lives.](https://lowob.com/synapse/tools/github-copilot/) [GitHub Pages Free static hosting.](https://lowob.com/synapse/stack/hosting-and-deploy/) [GitLab](https://lowob.com/research/what-is-customer-health-scoring/) [Give InKind Organizes volunteer tasks and gift support on one calendar.](https://lowob.com/cortex/stack/care-coordination/) [Gizmodo](https://lowob.com/research/how-much-ai-usage-do-you-get/) [Glean Glean is an enterprise AI platform that connects to a company's internal apps and data so staff can search, create and automate work.](https://lowob.com/synapse/tools/glean/) [Gleap](https://lowob.com/research/renewal-season/08-ai-support-agents/) [Glide Apps from spreadsheets.](https://lowob.com/synapse/stack/ai-app-builders/) [Glitchwire](https://lowob.com/research/stripe-openrouter-model-routing/) [Global Competition Review](https://lowob.com/research/nvidia-hugging-face-acquisition/) [Global Finance Event or organizer](https://lowob.com/research/ground-control/events/point-zero-forum-2027/) [Global Fintech Fest](https://lowob.com/research/ground-control/events/global-fintech-fest-2027/) [Global Relay](https://lowob.com/research/regulators-want-the-chain-not-the-model/) [The Globe](https://lowob.com/news/binance-withdrawal-recovery-treasury/) [GlobeNewswire](https://lowob.com/news/zapier-ai-agents-survey-2026/) [Gmail with AI Inbox Tool](https://lowob.com/cortex/tools/gmail-with-ai-inbox/) [Go Fractional](https://lowob.com/research/how-much-does-a-fractional-cmo-cost/) [Goldman Sachs](https://lowob.com/research/physical-ai-2027/) [Goldman Sachs Alternatives](https://lowob.com/research/ground-control/funding/) [Gong Gong is a revenue intelligence platform that records and analyzes sales calls, emails and meetings for deal insight, forecasting and coaching.](https://lowob.com/synapse/tools/gong/) [Goodie AEO tracking and content.](https://lowob.com/synapse/stack/ai-search-visibility-aeo-geo/) [Goodwater Capital Invests only in consumer technology, backing products that solve everyday problems in money, health, food, housing, education and entertainment.](https://lowob.com/research/investors/) [Goodwin](https://lowob.com/research/dora-and-ai/) [Google](https://lowob.com/cortex/compare/fantastical-vs-google-calendar/) [Google Ad Manager Google's publisher ad server and exchange.](https://lowob.com/reach/guides/ad-servers-and-publisher-infrastructure/) [Google ADK Agent Development Kit for multi-agent systems.](https://lowob.com/synapse/stack/agent-frameworks-sdks-and-standards/) [Google Ads Search, YouTube and Performance Max.](https://lowob.com/research/restricted-category-ad-rules-by-platform-2027/) [Google Agent Development Kit](https://lowob.com/research/claude-agent-sdk-review/) [Google AI Plus Tool](https://lowob.com/cortex/tools/google-ai-plus/) [Google AI Studio Build small apps on Gemini from a prompt.](https://lowob.com/research/lowob-top-picks-2027-content/) [Google Analytics Google's free web and app analytics, with native links to Google Ads.](https://lowob.com/synapse/tools/google-analytics-4/) [Google Analytics 4 The free baseline, if someone sets it up properly.](https://lowob.com/synapse/tools/google-analytics-4/) [Google Antigravity Agent-first IDE.](https://lowob.com/synapse/stack/coding-agents-and-ai-ides/) [Google Authenticator Generates one-time codes for compatible apps and websites.](https://lowob.com/cortex/stack/authenticator-apps/) [Google Chrome Supports labeled tab groups and memory-saving controls.](https://lowob.com/cortex/stack/web-browsers/) [Google Cloud](https://lowob.com/research/ground-control/events/google-cloud-next-2027/) [Google Display & Video 360 Google's enterprise DSP for display, video, YouTube, audio and connected TV, linked to the rest of Google Marketing Platform.](https://lowob.com/reach/vendors/google-display-and-video-360/) [Google Drive Stores and shares documents and folders online.](https://lowob.com/cortex/compare/tiller-vs-ynab/) [Google Family calendar Google's family calendar is a shared calendar named Family that Google Calendar creates automatically for a Google family group.](https://lowob.com/cortex/tools/google-family-calendar/) [Google Gemini API Gemini models with long context.](https://lowob.com/synapse/stack/model-providers/) [Google Home Google Home is Google's smart home app and platform for connecting, managing and automating home devices, with Gemini for voice control.](https://lowob.com/cortex/tools/google-home/) [Google Knowledge Catalog Shared business definitions for Gemini agents (Oct 2026).](https://lowob.com/synapse/stack/enterprise-search-and-brain-products/) [Google Maps Helps people find places, explore recommendations and plan how to get there.](https://lowob.com/cortex/stack/navigation/) [Google Meet with Gemini notes](https://lowob.com/research/top-5-ai-notetakers-for-decision-capture/) [Google Photos Backs up, organizes and searches photo collections and offers editing tools.](https://lowob.com/cortex/stack/photography/) [Google Search Ads Text and shopping ads on Google search results, bought by keyword through Google Ads.](https://lowob.com/reach/guides/) [Google Search Console Google Search Console is Google's free set of tools and reports that shows website owners how their sites perform in Google Search.](https://lowob.com/synapse/tools/google-search-console/) [Google Tag Manager A free tag manager for adding and updating tracking code without a developer release, with a server-side option.](https://lowob.com/reach/guides/mobile-acquisition-measurement/) [Google Vids Video creation in Workspace.](https://lowob.com/research/google-workspace-gemini-pricing-2027/) [Gorgias Ecommerce help desk with an AI agent.](https://lowob.com/synapse/compare/zendesk-alternatives/) [Gourmet](https://lowob.com/research/self-serve-dsps-compared/) [GOV.UK Public body](https://lowob.com/research/decision-record-template/) [Government of Canada](https://lowob.com/research/ai-fintech-crypto-deadlines-calendar-2027/) [Government of Karnataka Public body](https://lowob.com/research/ground-control/events/bengaluru-tech-summit-2027/) [GovExec](https://lowob.com/research/conference-trip-budget/) [GovWare Event or organizer](https://lowob.com/research/ground-control/events/govware-2027/) [Grab Grab is a Southeast Asian consumer app company offering ride-hailing, deliveries and digital financial services.](https://lowob.com/research/ground-control/directory/) [Gradient Ventures Seed fund that invests only in AI companies and has done so since 2017.](https://lowob.com/research/ground-control/funding/) [Gramado Summit](https://lowob.com/research/ground-control/events/gramado-summit-2027/) [Gramado Summit Eventos de Inovação Ltda Event or organizer](https://lowob.com/research/ground-control/events/gramado-summit-2027/) [Grammarly Writing assistant (company now Superhuman).](https://lowob.com/research/lowob-top-picks-2027-personal-email-calendar/) [Granola Granola is an AI notepad that writes meeting notes from a computer's audio without a bot joining the call.](https://lowob.com/cortex/tools/granola/) [Graphite](https://lowob.com/research/chatgpt-ads-guide/) [Graphiti Zep's open-source temporal graph.](https://lowob.com/research/the-5-agent-memory-layers-worth-testing-and-how-to-test-them/) [Grass](https://lowob.com/research/investors/) [Grayscale](https://lowob.com/research/crypto-etfs-2026/) [Greenfield Capital A European crypto investor backing early developer teams that build open, decentralized infrastructure, DeFi and NFT technology.](https://lowob.com/research/investors/) [Greenlight](https://lowob.com/research/lowob-top-picks-2027-family/) [Greenoaks](https://lowob.com/research/ground-control/funding/) [Greycroft Investor](https://lowob.com/research/investors/greycroft/) [Greylock Invests early in AI-native companies, on the view that many of the defining AI companies have not been founded yet.](https://lowob.com/research/investors/) [Griffin Gaming Partners A venture fund that invests only in gaming, from pre-seed to pre-IPO.](https://lowob.com/research/investors/) [GRIN Creator management software for e-commerce: discovery, outreach, product seeding, content rights and payments.](https://lowob.com/reach/guides/creator-sourcing-and-paid-partnerships/) [Groceryshop](https://lowob.com/research/ground-control/events/groceryshop-2027/) [Grocy Tracks grocery stock and minimum quantities in a self-hosted household app.](https://lowob.com/cortex/stack/home-inventory/) [Grok SpaceXSI's assistant (formerly xAI) with live X data.](https://lowob.com/research/grok-plans-explained/) [Grok Build Grok Build, formerly named Cursor, is an AI coding platform where developers and autonomous agents plan, write, review and ship software.](https://lowob.com/synapse/tools/cursor/) [Groq Open models served very fast, priced per token.](https://lowob.com/synapse/tools/groq/) [Grow](https://lowob.com/synapse/tools/shopify/) [Growth Memo](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/) [Growth Unhinged](https://lowob.com/research/ai-pricing-2027/) [Growthspree](https://lowob.com/research/b2b-connected-tv-advertising/) [GS1 Standard or open project](https://lowob.com/research/pim-vs-edi-retail-readiness/) [GSA Public body](https://lowob.com/research/conference-trip-budget/) [GSMA](https://lowob.com/research/ground-control/events/m360-asean-2027/) [GTC](https://lowob.com/research/ground-control/events/nvidia-gtc-2027/) [GTMnow](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/) [The Guardian](https://lowob.com/news/etsy-ai-training-terms-dec-16/) [Guardian Advertising Direct advertising with the Guardian across its site, app, newsletters and podcasts, plus branded content from its in-house studio.](https://lowob.com/reach/guides/boutique-hotels/) [Guardrails AI Open-source output validation.](https://lowob.com/research/llm-guardrails-tools/) [Guava](https://lowob.com/research/ground-control/funding/) [Guild.xyz Token-gated roles and access.](https://lowob.com/synapse/stack/quests-attention-and-onchain-marketing/) [Gulf News](https://lowob.com/research/lowob-top-picks-2027-personal-money/) [GumGum Contextual advertising that reads the page, image and video content to place high-impact formats beside relevant material.](https://lowob.com/reach/directory/) [Gumloop Visual AI workflows.](https://lowob.com/synapse/stack/no-code-agent-builders/) [Guru Verified knowledge cards.](https://lowob.com/synapse/compare/glean-alternatives/) [GV Investor](https://lowob.com/research/investors/) [GymBook Combines strength workout planning, logging and performance analysis.](https://lowob.com/cortex/stack/exercise-logs/)
+
+## Is your company here?
+
+Claim the page to correct a fact or add one. If you’re missing, suggest your tool and **lowob** will check it.
+
+[Claim a page](https://lowob.com/contact/?topic=groundcontrol-claim&source=groundcontrol-claim) [Suggest a tool](https://lowob.com/contact/?topic=tool&source=groundcontrol-v2)
+
+## We just launched in beta. What did we get wrong?
+
+Tell **lowob** about a wrong date, a missing event or something you wish this did. What you send decides what gets built next.
+
+## groundcontrol finds the date. lowob helps you act on it.
+
+The same team connects AI tools for companies and buys media, including around events.
+
+[Start a conversation](https://lowob.com/contact/?source=groundcontrol-v2) [Get dates by email](https://lowob.com/#ground-control-beta)

@@ -4,11 +4,15 @@ PRODID:-//lowob//Ground Control//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:2027-01-15-iapp-global-summit-2027-early-price@lowob.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:IAPP Global Summit 2027: early price ends
-URL:https://lowob.com/research/ground-control/deadlines/#2027-01-15-iapp-global-summit-2027-early-price
-DESCRIPTION:Main conference from USD 1\,545 at the early-bird rate\, which ends January 15\, 2027. Workshops USD 795\; training from USD 645\; certification exams from USD 295. The highest conference rate is not published.
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-15-iapp-gl
+ obal-summit-2027-early-price
+DESCRIPTION:Members pay USD 1\,545 and non-members USD 1\,695 until January
+  15\, 2027\, then USD 1\,645 and USD 1\,795. The last-chance rate from Feb
+ ruary 22 is USD 1\,745 for members and USD 1\,895 for non-members. Worksho
+ ps USD 795\; training from USD 645\; certification exams from USD 295.
 END:VEVENT
 END:VCALENDAR

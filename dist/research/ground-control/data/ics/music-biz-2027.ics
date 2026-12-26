@@ -6,14 +6,14 @@ METHOD:PUBLISH
 X-WR-CALNAME:Music Biz 2027
 BEGIN:VEVENT
 UID:music-biz-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270521
 SUMMARY:Music Biz 2027
 LOCATION:Hilton Bayfront San Diego\, San Diego\, CA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://musi
- cbiz.org/events/\nDetails: https://lowob.com/research/ground-control/event
- s/music-biz-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://even
+ ts.musicbiz.org/event/MusicBiz2027/summary\nDetails: https://lowob.com/res
+ earch/ground-control/events/music-biz-2027/
 URL:https://lowob.com/research/ground-control/events/music-biz-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

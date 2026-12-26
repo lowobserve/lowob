@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-10-cybertech-global-tel-aviv-2027-early-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Cybertech Global Tel Aviv 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-10-cyberte
+ ch-global-tel-aviv-2027-early-price
+DESCRIPTION:Through January 10\, 2027 the exhibition pass is free\, a full 
+ conference pass is USD 650 and VIP is USD 1\,200. From January 11 they're 
+ USD 100\, USD 850 and USD 1\,400. Government\, defense and press passes ar
+ e free.
+END:VEVENT
+END:VCALENDAR

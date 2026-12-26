@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-03-12-nab-show-2027-value-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:NAB Show 2027: value price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-03-12-nab-sho
+ w-2027-value-price
+DESCRIPTION:The Show Floor Pass is USD 149 from February 1 to March 12\, 20
+ 27\, USD 199 to April 2 and USD 299 on site.
+END:VEVENT
+END:VCALENDAR

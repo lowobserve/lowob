@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-03-12-gartner-data-and-analytics-summit-london-2027-early-price@lo
+ wob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Gartner Data & Analytics Summit 2027 (London): early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-03-12-gartner
+ -data-and-analytics-summit-london-2027-early-price
+DESCRIPTION:EUR 3\,900 plus VAT through March 12\, 2027\, then EUR 4\,600 p
+ lus VAT. Public sector EUR 3\,425 plus VAT with proof.
+END:VEVENT
+END:VCALENDAR

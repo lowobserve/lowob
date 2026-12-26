@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-29-microsoft-fabric-community-conference-2027-early-price@lowob
+ .com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:FabCon and SQLCon 2027 (Microsoft Fabric Community Conference): ear
+ ly price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-29-microso
+ ft-fabric-community-conference-2027-early-price
+DESCRIPTION:Passes are USD 1\,495 to USD 3\,195 until January 29\, 2027\, t
+ hen USD 1\,595 to USD 3\,395.
+END:VEVENT
+END:VCALENDAR

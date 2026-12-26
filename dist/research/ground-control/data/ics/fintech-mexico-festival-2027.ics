@@ -6,17 +6,17 @@ METHOD:PUBLISH
 X-WR-CALNAME:Fintech México Festival 2027
 BEGIN:VEVENT
 UID:fintech-mexico-festival-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Fintech México Festival 2027
-LOCATION:Papalote Museo del Niño\, Av. Constituyentes 268\, Bosque de Cha
- pultepec\, Mexico City
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://fin
- techmexicofestival.com/\nDetails: https://lowob.com/research/ground-contro
- l/events/fintech-mexico-festival-2027/
-URL:https://lowob.com/research/ground-control/events/fintech-mexico-festiv
- al-2027/
+LOCATION:Papalote Museo del Niño\, Av. Constituyentes 268\, Bosque de Chap
+ ultepec\, Mexico City\, Mexico
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://fint
+ echmexicofestival.com/\nDetails: https://lowob.com/research/ground-control
+ /events/fintech-mexico-festival-2027/
+URL:https://lowob.com/research/ground-control/events/fintech-mexico-festiva
+ l-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

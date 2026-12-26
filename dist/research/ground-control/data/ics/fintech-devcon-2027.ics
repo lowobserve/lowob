@@ -6,14 +6,14 @@ METHOD:PUBLISH
 X-WR-CALNAME:fintech_devcon 2027
 BEGIN:VEVENT
 UID:fintech-devcon-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270802
 DTEND;VALUE=DATE:20270805
 SUMMARY:fintech_devcon 2027
 LOCATION:Limelight Boulder\, Boulder\, CO\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://fin
- techdevcon.io/\nDetails: https://lowob.com/research/ground-control/events/
- fintech-devcon-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://fint
+ echdevcon.io/\nDetails: https://lowob.com/research/ground-control/events/f
+ intech-devcon-2027/
 URL:https://lowob.com/research/ground-control/events/fintech-devcon-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

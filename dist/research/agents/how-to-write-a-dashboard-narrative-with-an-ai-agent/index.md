@@ -4,23 +4,19 @@ Source: https://lowob.com/research/agents/how-to-write-a-dashboard-narrative-wit
 Publisher: lowob (https://lowob.com/)
 Author: lowob SYNAPSE
 Published: 2026-12-20
-Updated: 2026-12-20
+Updated: 2026-12-23
 Function: Growth
 
-> Summary: Copy a skill that turns two weeks of dashboard numbers into five plain lines: what moved, why it might have, and one action. With a before and after.
+> Summary: Copy a skill that turns two weeks of dashboard numbers into five plain lines: headline, traffic, conversions, main driver and one action. With a sample.
 
-<section id="answer">
-
-**To write the story behind a dashboard with an AI agent, give it this week and last week from the same source and date ranges, and ask for five lines: what moved, what might explain it, what would confirm it, and one thing to do. A person edits the draft and posts it.**
-
-</section>
+**To write the story behind a dashboard with an AI agent, give it this week and last week from the same source and date ranges, and ask for five lines: the headline, traffic, conversions, the main driver and one thing to do. Have it label any reason as possible and not proven. A person edits the draft and posts it.**
 
 **IN SHORT:** A dashboard shows numbers, and people still ask "so what?". The agent reads two matching weeks and drafts a short story. Its reasons are labeled "possible", and a person posts the result.
 
 ## Key facts
 
 | Fact | Detail |
-|---|---|
+| --- | --- |
 | Same ranges, same source | The skill pulls this week and last week from the same source and the same date ranges, writes both ranges at the top, and says so if the last day is partial (the skill text) |
 | The format | A five-line summary, a table of metrics with changes, one action and one question; under 200 words plus the table; one week is never called a trend (the skill text) |
 | Cost of a scheduled run | The Claude Agent SDK result message reports a cost figure (`total_cost_usd`) per run. **lowob** has not measured this skill's runs yet |
@@ -30,9 +26,9 @@ Function: Growth
 
 ## Want this? Copy this skill
 
-A dashboard shows numbers; people ask "so what?". This is the groundcontrol skill "Write a weekly analytics summary", with a section for running it as an agent that pulls two matching weeks and writes five plain lines: what moved, what might explain it, and one thing to do.
+A dashboard shows numbers, but people still ask "so what?". This is the groundcontrol skill "Write a weekly analytics summary", with a section for running it as an agent that pulls two matching weeks and writes five plain lines on the headline, traffic, conversions, the main driver and one thing to do.
 
-```markdown
+```
 ---
 name: weekly-analytics-summary
 description: "Writes a plain-English weekly website or product analytics summary from Google Analytics, PostHog, Plausible or similar exports: computes week-over-week changes for traffic, channels, top pages and key events (sign-ups, purchases), separates what the data shows from possible explanations, flags anomalies and data gaps, and ends with one recommended action and one question. Use for weekly reports, Monday check-ins and stakeholder updates."
@@ -67,13 +63,13 @@ Keep it under 200 words plus the table. Don't call one week a trend.
 
 ## Try it in 5 minutes
 
-1. **Claude (claude.ai or desktop):** paste the whole block into a new chat, then your input. To install it, save it as `SKILL.md` inside a folder named `weekly-analytics-summary`, zip the folder and upload it at Customize > Skills > + > Upload a skill. This needs code execution turned on.
+1. **Claude (claude.ai or desktop):** paste the whole block into a new chat, then your input. To install it, save it as `SKILL.md` inside a folder named `weekly-analytics-summary`, zip the folder and upload it under Plugins (Add, then Upload plugin), or Customize > Skills if your sidebar still shows Customize. This needs code execution turned on.
 2. **Claude Code:** save it to `.claude/skills/weekly-analytics-summary/SKILL.md` in a project, or `~/.claude/skills/weekly-analytics-summary/SKILL.md` for every project. Then type `/weekly-analytics-summary`.
 3. **ChatGPT:** paste the block with your input, or ask "Build me a skill from this" and install it when offered. Whether your ChatGPT plan supports skills is not confirmed as of December 20, 2026.
 
 Then send this as your first message:
 
-```text
+```
 Write the weekly summary.
 
 Metric | This week | Last week
@@ -96,11 +92,11 @@ Top pages (sessions) | This week | Last week
 
 ## What you should see
 
-*Tested by **lowob** on December 20, 2026, in the groundcontrol skills library, using this sample. Your wording will differ; the shape should not.*
+*Tested by* ***lowob*** *on December 20, 2026, in the groundcontrol skills library, using this sample. Your wording will differ; the shape should not.*
 
 **Before (the sample input)**
 
-```text
+```
 Users 4,820 vs 4,100. Sessions 6,300 vs 5,600. Sign-ups 96 vs 112.
 Channels: Organic 3,100 vs 2,500; Direct 1,400 vs 1,450; Social 1,200 vs 900; Email 350 vs 600; Referral 250 vs 150.
 Pages: /blog/crm-guide/ 1,900 vs 1,200; /pricing/ 640 vs 700; /signup/ 410 vs 480.
@@ -108,7 +104,7 @@ Pages: /blog/crm-guide/ 1,900 vs 1,200; /pricing/ 640 vs 700; /signup/ 410 vs 48
 
 **After (the skill's output)**
 
-```text
+```
 Summary
 1. More visitors, fewer sign-ups.
 2. Sessions rose 12.5% to 6,300, led by organic search (+24%), mostly the CRM guide (+58%).
@@ -136,6 +132,7 @@ Channels add up to total sessions both weeks.
 Possible reasons (not confirmed): the new traffic is blog readers who aren't ready to sign up, while email (often a high-intent source) fell. One week isn't a trend.
 
 Action: add a clear next step from the CRM guide to pricing or a free trial.
+(Note from lowob: the skill asks for one action, and this run gave two. Pick one before you send the report.)
 Question: did the weekly email go out, and to the usual list?
 ```
 
@@ -144,15 +141,15 @@ Question: did the weekly email go out, and to the usual list?
 ## Make it yours
 
 - Define your key event and sign-up rate once in the skill (for example "trial starts / sessions").
-- Paste exports from GA4, PostHog or Plausible. A connector or scheduled task can deliver them every Monday.
+- Paste in exports from GA4, PostHog or Plausible, or have a connector or scheduled task deliver them every Monday.
 - Add your thresholds: "Only mention changes over 10% or 50 sessions."
-- Pair it with the metric change skill when something big moves.
+- When something big moves, pair it with the skill that [explains a metric change](https://lowob.com/research/ground-control/skills/explain-a-metric-change/).
 - As an agent, schedule it for Monday morning and have it write to a draft doc that the marketing lead reads first.
 
 ## When it goes wrong
 
 | What you see | What to do |
-|---|---|
+| --- | --- |
 | Percent changes are computed against this week instead of last week. | Step 1 says change divided by last week. Ask it to recheck. |
 | It states a cause as fact. | Ask for causes under "possible reasons" only, with the evidence. |
 | Channels don't add up. | Normal in some tools (unassigned, cross-channel). The skill should say so rather than force it. |
@@ -160,9 +157,13 @@ Question: did the weekly email go out, and to the usual list?
 
 ## Why does a dashboard need a sentence?
 
-Because the dashboard answers "what", and the meeting asks "so what". A grid of 12 numbers makes everyone do the same reading on their own. One short paragraph does it once, and everyone starts from the same place. The agent drafts it, and the person who knows the business edits it. At Quillmoor, **lowob**'s example company of 12 people, the marketing lead sends the Monday numbers to the founders. The agent drafts five lines from the two weeks, and the marketing lead edits and posts. The same habit runs the [Monday morning ad spend meeting](https://lowob.com/research/the-monday-morning-ad-spend-meeting/).
+Because the dashboard answers "what", and the meeting asks "so what". A grid of 12 numbers makes everyone do the same reading on their own, while one short paragraph does it once and starts everyone from the same place. The agent drafts it and the person who knows the business edits it. At Quillmoor, **lowob**'s example company of 12 people, the marketing lead sends the Monday numbers to the founders, so the agent drafts five lines from the two weeks and the lead edits and posts them. The [Monday morning ad spend meeting](https://lowob.com/research/the-monday-morning-ad-spend-meeting/) runs on the same habit.
 
-Visual: From numbers to a five-line story
+![From numbers to a five-line story. Steps: Monday 8:00; This week and last week, same ranges; Find what moved; Write 5 lines; Marketing lead edits and posts; Posted summary.](https://lowob.com/assets/agents/how-to-write-a-dashboard-narrative-with-an-ai-agent-1.svg)
+
+The agent flow.
+
+Text version of this visual
 
 1. Trigger: Monday 8:00
 2. Input: This week and last week, same ranges
@@ -173,34 +174,44 @@ Visual: From numbers to a five-line story
 
 ## Why the same ranges and the same source?
 
-Because most wrong narratives come from mismatched inputs, not bad writing. If this week's sessions come from one tool and last week's from another, or one range is seven days and the other six, every percent in the story is wrong. It writes both date ranges at the top, compares the same weekdays when it can, and never mixes sessions from one tool with conversions from another. If the numbers are wrong, the narrative is wrong, so check the two ranges first. For why one definition per metric matters, see [a shared commercial dictionary](https://lowob.com/research/a-shared-commercial-dictionary-is-more-valuable-than-another-dashboard/) and [three dashboards that claim the same sale](https://lowob.com/research/three-dashboards-claim-the-same-sale/).
+Because mismatched inputs break the story before anyone writes a word of it. If this week's sessions come from one tool and last week's from another, or one range is seven days and the other six, every percent in the story is wrong. The skill writes both date ranges at the top, compares the same weekdays when it can, and never mixes sessions from one tool with conversions from another. If the numbers are wrong, the narrative is wrong too, so check the two ranges first. If you want to know why one definition per metric matters, see [a shared commercial dictionary](https://lowob.com/research/a-shared-commercial-dictionary-is-more-valuable-than-another-dashboard/) and [three dashboards that claim the same sale](https://lowob.com/research/three-dashboards-claim-the-same-sale/).
 
 ## What is the Monday trap with partial days?
 
-Run the summary on a Monday morning and "this week" may include only a few hours of Monday. Compared with a full last week, everything looks down. It says when the last day of a range is partial. Better: summarize the last complete week, Monday to Sunday, and run it after the week closes.
+The trap is that if you run the summary on a Monday morning, "this week" may include only a few hours of Monday, so everything looks down compared with a full last week. The skill says when the last day of a range is partial. It's better to summarize the last complete week, Monday to Sunday, and run it after the week closes.
 
 ## What is the difference between "might explain" and "did explain"?
 
-One is a hypothesis and the other is a fact, and a dashboard rarely gives you the second. Three things get separated. What moved: the three biggest changes that matter. Possible reasons: only ones the data points to, labeled as possible. Anomalies: spikes, drops to zero, tracking gaps. In the sample, "email sessions fell 42%, and email traffic usually converts well" is a possible reason. It also asks about things it can't see, such as whether the weekly email went out.
+"Might explain" is a hypothesis and "did explain" is a fact, and a dashboard rarely gives you the second. The summary keeps three things separate. What moved covers the three biggest changes that matter. Possible reasons are only the ones the data points to, labeled as possible. Anomalies are things like spikes, drops to zero and tracking gaps. The skill's own example of a possible reason is "email sessions fell 42%, and email traffic usually converts well". It also asks about things it can't see, such as whether the weekly email went out.
 
 | Without the rules (illustration) | With the rules |
-|---|---|
+| --- | --- |
 | "Sign-ups fell because the blog traffic is low quality." | "Possible reason (not confirmed): the new traffic is blog readers who aren't ready to sign up, while email fell. Did the weekly email go out?" |
 
-Visual: A dashboard and its story
+You can test a possible reason with the same numbers before you believe it. Email sessions fell by 250 and sign-ups fell by 16, so for email alone to explain the drop, those missing visits would have had to sign up at 6.4% (16 ÷ 250), which is more than three times last week's 2.0% average. That can happen with a good list, so look up your email sign-up rate before you blame the newsletter. The drop is also bigger than it looks, because at last week's rate 6,300 sessions would have brought in 126 sign-ups, so this week came in 30 short and not 16.
+
+![A dashboard and its story. A before and after comparison, with the changes listed.](https://lowob.com/assets/agents/how-to-write-a-dashboard-narrative-with-an-ai-agent-3.svg)
+
+The real test run.
+
+Text version of this visual
 
 1. Before (Dashboard): Sessions 6,300 (+12.5%), sign-ups 96 (-14.3%).
 2. After (Narrative): More visitors, fewer sign-ups: sessions rose 12.5% to 6,300, but the sign-up rate fell from 2.0% to 1.5%.
 
 ## What is the five-line format?
 
-Headline, traffic, conversions, the main driver and the action. In the sample: more visitors, fewer sign-ups; sessions up 12.5% to 6,300, led by organic search; sign-ups down 14.3% to 96, with the sign-up rate falling from 2.0% to 1.5%; email sessions down 42%; and one action, to check whether the CRM guide's readers reach pricing. It stays under 200 words plus a table, and it never calls one week a trend.
+The five lines are headline, traffic, conversions, the main driver and the action. In the sample, the headline is more visitors and fewer sign-ups. Sessions were up 12.5% to 6,300, led by organic search, while sign-ups were down 14.3% to 96, with the sign-up rate falling from 2.0% to 1.5%. Email sessions were down 42%, and the action was to check whether the CRM guide's readers reach pricing and whether the weekly email went out. That run also gave a second action below the table, so pick one before you send it. The skill asks for under 200 words plus a table, and it never calls one week a trend.
 
 ## How do you schedule it for Monday?
 
-Start by hand for a month. Once you trust the shape, a scheduled task can deliver the two exports on Monday and have the agent write to a draft doc. Weekly is enough for most teams. If you build it with the Claude Agent SDK, the result message reports a cost figure per run, so log it. **lowob** has not measured the cost of this skill yet; a weekly run reads two small tables, so the cost is expected to be small. Tools for the data side, like Data Studio, Metabase, GA4 and Plausible, are priced in the table at the top, and the [analytics and attribution stack](https://lowob.com/synapse/stack/analytics-and-attribution/) compares them. The [weekly ecommerce spend report](https://lowob.com/research/weekly-ecommerce-spend-report/) shows what a standing report can look like.
+Start by running it by hand for a month. Once you trust the shape, a scheduled task can deliver the two exports on Monday and have the agent write to a draft doc, and weekly is enough for most teams. If you build it with the Claude Agent SDK, the result message reports a cost figure per run, so log it. **lowob** has not measured the cost of this skill yet, though a weekly run reads two small tables, so the cost is expected to be small. The data tools, like Data Studio, Metabase, GA4 and Plausible, are priced in the table at the top, and you can compare them in the [analytics and attribution stack](https://lowob.com/synapse/stack/analytics-and-attribution/). For a look at what a standing report can be, see the [weekly ecommerce spend report](https://lowob.com/research/weekly-ecommerce-spend-report/).
 
-Visual: This agent's five parts
+![This agent's five parts. The five parts of an agent and which ones are used here.](https://lowob.com/assets/agents/how-to-write-a-dashboard-narrative-with-an-ai-agent-2.svg)
+
+Which parts of the frame this piece uses.
+
+Text version of this visual
 
 1. Model, used. Mid-tier model
 2. Instructions, used. Same ranges; might explain
@@ -210,23 +221,23 @@ Visual: This agent's five parts
 
 ## Who reads it before it is shared?
 
-The marketing lead, always. The agent writes to a draft and does not post to Slack or email. The person fixes anything wrong, deletes any reason they know is false and posts it. Same discipline in **lowob**'s own Monday brief: dated numbers, a stated source and a person publishing.
+The marketing lead, always. The agent writes to a draft and doesn't post to Slack or email, and the person fixes anything wrong, deletes any reason they know is false and then posts it. **lowob**'s own Monday brief works with the same discipline of dated numbers, a stated source and a person publishing.
 
 ## What we'd do this week
 
 1. Choose the five numbers that matter and write down your definitions.
 2. Export last week and the week before, with the same date ranges, from one source.
-3. Run the sample, then your own export, and compare the percent changes with your dashboard.
+3. Run the sample and then your own export, and compare the percent changes with your dashboard.
 4. Edit the draft as the person who knows the business, and delete any reason you know is wrong.
-5. Post it yourself, and do this by hand for four Mondays before you automate it.
+5. Post it yourself, and do it by hand for four Mondays before you automate it.
 
-Want help building your first agent? **lowob** SYNAPSE engagements are starting from a fixed scope. [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse).
+Want help building your first agent? **lowob** SYNAPSE engagements start from a fixed scope. [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse).
 
 ## Common questions
 
 ### Can the agent post the summary to Slack?
 
-It can draft it. A person posts it, or approves the post.
+It can draft it, but a person posts it or approves the post.
 
 ### How often should it run?
 
@@ -234,11 +245,29 @@ Weekly is enough for most teams.
 
 ### What if the numbers are wrong?
 
-Then the narrative is wrong. Check the two date ranges and the source first.
+Then the narrative is wrong too, so check the two date ranges and the source first.
 
 ### Does it find the cause of a drop?
 
-No. It offers possible reasons and a list of what would confirm each one. A person checks.
+No, it offers possible reasons and asks a question about what it can't see, and a person does the checking.
+
+In this series · **lowob** AGENTS · Module 6: Research, data and operations
+
+- [**lowob** AGENTS: build AI agents one job at a time](https://lowob.com/research/agents/) Hub
+- [How to get a market research brief you can trust from an AI agent](https://lowob.com/research/agents/how-to-run-a-market-research-brief-with-an-ai-agent/) Research, data and operations
+- [How to analyze a spreadsheet with an AI agent (and check its math)](https://lowob.com/research/agents/how-to-analyze-a-spreadsheet-with-an-ai-agent/) Research, data and operations
+- [How to sort invoices and expenses with an AI agent (that never pays or posts)](https://lowob.com/research/agents/how-to-sort-invoices-and-expenses-with-an-ai-agent/) Research, data and operations
+- [How to audit your software subscriptions with an AI agent](https://lowob.com/research/agents/how-to-audit-your-software-subscriptions-with-an-ai-agent/) Research, data and operations
+- [How to pull the key terms out of a contract with AI (not legal advice)](https://lowob.com/research/agents/how-to-summarize-contract-key-terms-with-ai/) Research, data and operations
+- [How to track policy and compliance dates with an AI agent (without invented deadlines)](https://lowob.com/research/agents/how-to-track-policy-and-compliance-dates-with-an-agent/) Research, data and operations
+- [How to write a job description and screening notes with AI (without ranking people)](https://lowob.com/research/agents/how-to-write-a-job-description-and-screening-notes-with-ai/) Research, data and operations
+- [How to plan your week from your calendar with an AI agent](https://lowob.com/research/agents/how-to-plan-your-week-from-your-calendar-with-an-ai-agent/) Research, data and operations
+
+## Next move
+
+If there's a job in this piece your tools could handle without you retyping anything, bring that one to a call.
+
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=p5-how-to-write-a-dashboard-narrative-with-) Starts with a free one-hour consultation.
 
 ## Sources
 
@@ -249,16 +278,18 @@ No. It offers possible reasons and a list of what would confirm each one. A pers
 - [Three dashboards claim the same sale](https://lowob.com/research/three-dashboards-claim-the-same-sale/)
 - [Analytics and attribution stack](https://lowob.com/synapse/stack/analytics-and-attribution/)
 
-*Checked December 20, 2026. By the **lowob** SYNAPSE.*
+*Checked December 20, 2026. By* ***lowob*** *SYNAPSE.*
+
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** SYNAPSE (2026). How to write the weekly story behind your dashboard with an AI agent. **lowob**. Published December 20, 2026, updated December 23, 2026. [https://lowob.com/research/agents/how-to-write-a-dashboard-narrative-with-an-ai-agent/](https://lowob.com/research/agents/how-to-write-a-dashboard-narrative-with-an-ai-agent/)
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** SYNAPSE" and link to this page.
 
 ## Changelog
 
+- December 23, 2026: Added a worked check of the sample's possible reason, using its own numbers.
+- December 23, 2026: Made the five-line format match the skill throughout, and updated where to upload a skill in the Claude app.
 - December 20, 2026: First published.
-
-## Related research
-
-- [The Monday Morning Ad Spend Meeting](https://lowob.com/research/the-monday-morning-ad-spend-meeting/)
-- [A Weekly Marketing Report That Ends in a Spend Decision](https://lowob.com/research/weekly-ecommerce-spend-report/)
-- [A Shared Commercial Dictionary Is More Valuable Than Another Dashboard](https://lowob.com/research/a-shared-commercial-dictionary-is-more-valuable-than-another-dashboard/)
-- [Three Dashboards Claim the Same Sale](https://lowob.com/research/three-dashboards-claim-the-same-sale/)
-- [The Best Analytics and Attribution Tools for 2027](https://lowob.com/synapse/stack/analytics-and-attribution/)

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-02-10-iabc-world-conference-2027-first-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:IABC World Conference 2027: first price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-10-iabc-wo
+ rld-conference-2027-first-price
+DESCRIPTION:The full conference is USD 1\,390 for members and USD 1\,761 fo
+ r nonmembers through February 10\, 2027\, rising to USD 1\,853 or USD 2\,3
+ 47 at the door.
+END:VEVENT
+END:VCALENDAR

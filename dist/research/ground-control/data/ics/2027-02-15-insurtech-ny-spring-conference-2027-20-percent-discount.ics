@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-02-15-insurtech-ny-spring-conference-2027-20-percent-discount@lowo
+ b.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:InsurTech NY Spring Conference 2027: 20% discount ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-15-insurte
+ ch-ny-spring-conference-2027-20-percent-discount
+DESCRIPTION:20% off with code WINTER2026 through February 15\, 2027. The ev
+ ent page doesn't give the base price.
+END:VEVENT
+END:VCALENDAR

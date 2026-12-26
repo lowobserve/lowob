@@ -6,14 +6,14 @@ METHOD:PUBLISH
 X-WR-CALNAME:Masters of Digital 2027
 BEGIN:VEVENT
 UID:masters-of-digital-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Masters of Digital 2027
-LOCATION:Brussels\, Belgium
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- digitaleurope.org/events/masters-of-digital-2027/\nDetails: https://lowob.
- com/research/ground-control/events/masters-of-digital-2027/
+LOCATION:Steigenberger Wiltcher's\, Brussels\, Belgium
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://mast
+ ersofdigital.org/\nDetails: https://lowob.com/research/ground-control/even
+ ts/masters-of-digital-2027/
 URL:https://lowob.com/research/ground-control/events/masters-of-digital-202
  7/
 STATUS:CONFIRMED

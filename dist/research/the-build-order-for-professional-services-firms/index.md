@@ -4,29 +4,25 @@ Source: https://lowob.com/research/the-build-order-for-professional-services-fir
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-09
-Updated: 2026-12-08
+Updated: 2026-12-23
 Function: Strategy
 
 > Summary: How law, accounting and consulting firms should sequence an AI build: start at the pitch, wall off client confidences, and record fee decisions first.
 
-<section id="answer">
-
-Law, accounting and consulting firms can run The Build Order almost as written. The commercial line is real and well defined: which work to pitch for, what fee to quote, and which write-offs to accept. What changes is the wiring. The same partners who win the work also deliver it, so their inboxes hold both pitch context and client confidences, and the conflict walls a regulator already expects must be built into the context layer on day one. The evidence says firms are using AI faster than they can measure it. Thomson Reuters' 2026 survey of more than 1,500 professionals found 40% say their organization uses generative AI, while only 18% say it tracks return on investment. Billable utilization fell to 66.4% in 2025 in SPI Research's benchmark, which makes the protected time Gateway 0 requires unusually expensive to give.
-
-</section>
+Law, accounting and consulting firms can run The Build Order almost as written, since the commercial line is real and well defined: which work to pitch for, what fee to quote, and which write-offs to accept. What changes is the wiring. The same partners who win the work also deliver it, so their inboxes hold both pitch context and client confidences, and the conflict walls a regulator already expects must be built into the context layer on day one. The evidence says firms are using AI faster than they can measure it. In Thomson Reuters' 2026 survey of more than 1,500 professionals, 40% say their organization uses generative AI, but only 18% say it tracks return on investment. Billable utilization also fell to 66.4% in 2025 in SPI Research's benchmark, which makes the protected time Gateway 0 requires unusually expensive to give.
 
 The Build Order, end to end. This piece maps the whole route.
 
-This is the first of four industry editions of The Build Order. Each runs the full sequence (Gateway 0, tooling, context, record, reasoning and Gateways 1 to 3) for one sector, using that sector's regulators, surveys and failure modes. In *The RFP nobody can answer yet* the argument was that the order holds in professional services, with one qualification: confidentiality and conflict walls arrive with the context layer. This piece explains what that means in practice.
+This is the first of the industry editions of The Build Order, and each one runs the full sequence (Gateway 0, tooling, context, record, reasoning and Gateways 1 to 3) for one sector, using that sector's regulators, surveys and failure modes. [The RFP nobody can answer yet](https://lowob.com/research/the-rfp-nobody-can-answer-yet/) argued that the order holds in professional services, with one qualification, which is that confidentiality and conflict walls arrive with the context layer. Here's what that means in practice.
 
-Professional services is the sector the series was first drawn from, so it is a useful baseline. Pitches are discrete, the CRM maps reasonably well to how the business runs, and the decisions worth recording are easy to name. The difficulty is not finding the commercial line. It is keeping the commercial line from absorbing everything else a partner knows.
+The series was first drawn from professional services, so it's a useful baseline. Pitches are discrete, the CRM maps reasonably well to how the business runs, and the decisions worth recording are easy to name. The work is in keeping the commercial line from absorbing everything else a partner knows.
 
 ## Where the commercial line sits
 
-In a law firm, an accounting practice or a consultancy, revenue arrives through a small number of repeated decisions. A partner decides whether to pursue a tender or a referral. Someone sets a fee estimate, fixed or hourly, and decides how far to discount it. After the work, someone decides how much of the recorded time to write off. Around those sit panel reviews, cross-selling choices and the conflict check that decides whether the firm can act at all.
+In a law firm, an accounting practice or a consultancy, revenue arrives through a small number of repeated decisions. A partner decides whether to pursue a tender or a referral, someone sets a fee estimate, fixed or hourly, and decides how far to discount it, and after the work someone decides how much of the recorded time to write off. Around those you've also got panel reviews, cross-selling choices and the conflict check that decides whether the firm can act at all.
 
 | Lens | What it looks like in professional services |
-|---|---|
+| --- | --- |
 | Commercial line | Pursue-or-pass on pitches, fee estimates, discounts and write-offs |
 | Store | Practice management system, CRM (often thin), proposal library, partner inboxes |
 | Outcome lag | Weeks for a pitch result; one billing cycle for realization |
@@ -35,26 +31,26 @@ In a law firm, an accounting practice or a consultancy, revenue arrives through 
 | The wall | Client confidences and conflicts: one client's matter must never inform another's pitch |
 | Gateway that bites | Gateway 0: protected time and a CRM partners will keep current |
 
-Those decisions pass the test set out in *Where judgment arrives first*. They are frequent (a mid-size firm makes several pursue-or-pass calls a week), similar to past cases, graded quickly and defended by someone who owns a budget or a practice. They also produce a clean outcome field. A pitch is won or lost. A fee is realized or written down.
+Those decisions pass the test set out in [Where judgment arrives first](https://lowob.com/research/where-judgment-arrives-first/). They're frequent (a mid-size firm makes several pursue-or-pass calls a week), similar to past cases, graded quickly and defended by someone who owns a budget or a practice. They also give you a clean outcome field, because a pitch is won or lost and a fee is realized or written down.
 
-The weak spot is the store. Many firms keep their most valuable relationship data in partner inboxes and the practice management system rather than in a CRM. The CRM, where it exists, records contacts and marketing lists but not the reasoning behind a pitch decision. That is the first thing the build has to fix.
+The weak spot is the store. Many firms keep their most valuable relationship data in partner inboxes and the practice management system rather than in a CRM, and where a CRM does exist, it records contacts and marketing lists but not the reasoning behind a pitch decision. That's the first thing the build has to fix.
 
 ## What the evidence says
 
 The sector's own survey data describes firms that have adopted AI faster than they have learned to govern or measure it.
 
-Thomson Reuters' 2026 AI in Professional Services Report surveyed more than 1,500 professionals across legal, tax, accounting, risk, fraud and government. Of those surveyed, 40% said their organization uses generative AI, up from 22% a year earlier. Only 18% said their organization tracks return on investment, and 40% did not know whether it was measured at all. Agentic AI was reported in use by 15%, with another 53% planning or considering it. Two-thirds of corporate respondents want their outside firms to use AI, but fewer than 20% require it. Clients are signaling interest, not setting terms, which leaves firms to decide what to build first.
+Thomson Reuters' 2026 AI in Professional Services Report surveyed more than 1,500 professionals across legal, tax, accounting, risk, fraud and government. Of those surveyed, 40% said their organization uses generative AI, up from 22% a year earlier. Only 18% said their organization tracks return on investment, and 40% didn't know whether it was measured at all. Agentic AI was reported in use by 15%, with another 53% planning or considering it. Two-thirds of corporate respondents want their outside firms to use AI, but fewer than 20% require it. So clients are showing interest without setting terms yet, which leaves firms to decide what to build first.
 
-The economics add pressure. SPI Research's Professional Services Maturity Benchmark, published with Deltek, put billable utilization at 66.4% in 2025, which it describes as a near two-decade low, down from 73.2% in 2021. EBITDA averaged 9.9% against a benchmark expectation of 15%. Firms are under pressure to find hours, and the temptation is to buy assistant seats for everyone and hope the hours appear. Part 6, *Which AI assistant, which seats*, makes the case for buying seats only for the people in the first workflow.
+The economics add pressure. SPI Research's Professional Services Maturity Benchmark, published with Deltek, put billable utilization at 66.4% in 2025, which it describes as a near two-decade low, down from 73.2% in 2021. EBITDA averaged 9.9% against a benchmark expectation of 15%. Firms are under pressure to find hours, and the temptation is to buy assistant seats for everyone and hope the hours appear. [Part 6, Which AI assistant, which seats](https://lowob.com/research/which-ai-assistant-which-seats/), makes the case for buying seats only for the people in the first workflow.
 
-The regulators have been specific about responsibility. The American Bar Association's Formal Opinion 512, issued in July 2024, applies the duties of competence, communication, fees, confidentiality and supervision to generative AI. It says informed client consent may be required before client information goes into a self-learning tool, and that fees must reflect time actually worked. In England and Wales, the Divisional Court's June 2025 judgment in *Ayinde* and *Al-Haroun* found that 18 of 45 authorities cited in one case did not exist. The court said managing partners and heads of chambers must take practical and effective measures to make sure everyone providing legal services understands their duties when using AI.
+The regulators have been specific about responsibility. The American Bar Association's Formal Opinion 512, issued in July 2024, applies the duties of competence, communication, fees, confidentiality and supervision to generative AI. As [LawNext's summary](https://www.lawnext.com/2024/07/in-first-ethics-ruling-on-gen-ai-aba-says-lawyers-must-have-reasonable-understanding-of-the-technology-but-need-not-become-experts.html) puts it, lawyers should get a client's informed consent in some cases before using a generative AI tool, particularly a self-learning one, and fees must reflect time actually worked. In England and Wales, the Divisional Court's June 2025 judgment in Ayinde and Al-Haroun found that 18 of 45 authorities cited in one case did not exist. The court said managing partners and heads of chambers must take practical and effective measures to make sure everyone providing legal services understands their duties when using AI.
 
-Taken together: clients want AI used, regulators hold leadership accountable for how it is used, and most firms cannot yet say what it returns. A build that starts with recorded commercial decisions answers all three.
+Put that together and you've got clients who want AI used, regulators who hold leadership accountable for how it's used, and most firms still unable to say what it returns. A build that starts with recorded commercial decisions gives you something to show all three.
 
 ## The build order, stage by stage
 
 | Stage | What it means in professional services | Main risk |
-|---|---|---|
+| --- | --- | --- |
 | Gateway 0 | A named owner with protected hours, the suite of record, a CRM partners will update, and a data-access approver (usually the general counsel or risk partner) | The owner is a fee earner whose protected hours are the first to go |
 | Tooling | Assistant seats for business development staff and the partners who pitch most, plus capture of email and meetings into the CRM | Firm-wide seats with no first job |
 | Context | Proposals, credentials, CRM and pitch email connected, with information barriers mirrored from the conflicts system | Partner inboxes connect pitch context and client confidences in one place |
@@ -64,23 +60,23 @@ Taken together: clients want AI used, regulators hold leadership accountable for
 | Gateway 2 | Expected fee recorded at pitch; realized fee written back at final bill | Realization is held in finance and never joined to the pitch |
 | Gateway 3 | The record extends to staffing, delivery and finance, with walls intact | Delivery files flood the commercial context |
 
-**Gateway 0.** The three standing decisions apply: an owner, the suite (Google Workspace or Microsoft 365) and the CRM. Professional services firms should add the fourth decision that regulated firms need: a data-access approver who is not the build owner. In a law firm that is usually the general counsel or risk partner. The harder problem is time. If utilization is the firm's main performance measure, the owner's four protected hours a week will be the first casualty of a busy month. Set the protected time as a non-billable target with a code of its own, so its loss is visible. Part 3, *Gateway 0*, covers the rest.
+**Gateway 0.** The three standing decisions apply here: an owner, the suite (Google Workspace or Microsoft 365) and the CRM. Professional services firms should add the fourth decision that regulated firms need, which is a data-access approver who isn't the build owner, and in a law firm that's usually the general counsel or risk partner. The harder problem is time. If utilization is the firm's main performance measure, the owner's four protected hours a week will be the first casualty of a busy month, so set the protected time as a non-billable target with a code of its own, where you can see it if it goes missing. [Part 3, Gateway 0](https://lowob.com/research/gateway-zero-three-decisions-before-any-ai-tool/), covers the rest.
 
-**Tooling.** Buy seats for the people who pitch and the business development team that supports them. Set up automatic capture of email and meetings into the CRM for those people only, so the store fills without partners typing. A CRM that depends on partner data entry will not survive the first quarter.
+**Tooling.** Buy seats for the people who pitch and the business development team that supports them. For those people only, set up automatic capture of email and meetings into the CRM, so the store fills without partners typing. If the CRM depends on partners entering data, don't expect it to last the first quarter.
 
-**Context.** This is where the sector's qualification bites, and the next section covers it in detail. Connect the proposal library, the credentials database, the CRM and pitch correspondence. Do not connect matter files or engagement workpapers.
+**Context.** This is where the sector's qualification really matters, and the next section covers it in detail. Connect the proposal library, the credentials database, the CRM and pitch correspondence, but leave out matter files and engagement workpapers.
 
-**Record.** The first decision class is pursue-or-pass, recorded with the reason, the owner, the expected fee and a date to check. The second is the fee estimate, with any discount beyond standard and its reason. Part 9, *The ten commercial decisions worth recording*, lists the fields. Record losses as carefully as wins: a firm that records only wins will learn that every pitch was a good idea.
+**Record.** The first decision class is pursue-or-pass, recorded with the reason, the owner, the expected fee and a date to check. The second is the fee estimate, along with any discount beyond standard and why it was given. [Part 9, The ten commercial decisions worth recording](https://lowob.com/research/the-commercial-decisions-worth-recording/), lists the fields. Record losses as carefully as wins, because if a firm only writes down the wins, every pitch will look like it was a good idea.
 
 **Reasoning.** The first agent should be the pitch preparation clerk: it reads the request for proposal, the client's history in the CRM, approved credentials and similar past pitch decisions, then drafts a preparation pack for the partner. It does not draft the proposal itself in the first month.
 
 ## The wall: confidences and conflicts
 
-Every sector has context that must never be connected. In professional services it is the confidential information of one client, used for the benefit of another.
+Every sector has context that must never be connected, and in professional services it's one client's confidential information, used for the benefit of another.
 
-The rule is old. The SRA's guidance on conflicts explains that where a firm holds confidential information for one client that is material to another, it may act only if effective safeguards are in place. Those safeguards include separate fee earners and an established, structural separation within the firm, so that the information cannot pass between the lawyers acting for each client. Where the information cannot be protected, the firm must not act. Accounting and consulting firms work under comparable ethics codes and client contracts.
+The rule is old. Under the [SRA's guidance on conflicts](https://www.sra.org.uk/solicitors/guidance/conflicts-interest/), a firm in England and Wales that relies on one of the exceptions letting it act for clients whose interests conflict needs every client's informed consent in writing, and effective safeguards for their confidential information where that's appropriate. Those safeguards include separate fee earners and an established, structural separation within the firm, so that the information can't pass between the lawyers acting for each client. If there are no effective safeguards, and the clients haven't given informed consent to go without them, the firm must not act. There's a separate rule for confidential information, [paragraph 6.5 of the SRA's code](https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-firms/). If you hold something material from a current or former client, you can't act for someone whose interests are adverse to theirs unless your measures leave no real risk of it getting out, or the client it belongs to has given informed consent in writing. An assistant that can search across both matters makes the first of those very hard to show. Accounting and consulting firms work under their own ethics codes and client contracts.
 
-An assistant connected to a partner's whole inbox breaks that structure invisibly. A query for "our experience in logistics restructuring" may surface a live engagement for a competitor of the prospect, including figures the prospect would pay to see. The permissions on the files may technically allow it, because the partner can read both. The ethics rules do not.
+An assistant connected to a partner's whole inbox breaks that structure, and you can't see it happen. Ask it for "our experience in logistics restructuring" and it may surface a live engagement for a competitor of the prospect, including figures the prospect would pay to see. The file permissions may technically allow that, since the partner can read both, but the ethics rules don't.
 
 Four rules keep the wall in the wiring rather than in a policy document:
 
@@ -89,33 +85,35 @@ Four rules keep the wall in the wiring rather than in a policy document:
 - **Keep the record clean.** A pursue-or-pass record holds the reason in commercial terms ("sector fit, fee below our floor"), never client facts from another engagement.
 - **Follow the vendor terms.** The Law Society's guidance on generative AI, updated in September 2025, advises firms not to put confidential data into free online tools, to check whether a tool trains on firm inputs, and to document inputs and outputs where a tool keeps no history.
 
-> A partner can read both files. That does not mean an agent working for the partner should read them together.
+> Just because a partner can read both files doesn't mean an agent working for that partner should read them together.
 
 ## Where firms get stuck, and what to do about it
 
-In **lowob**'s experience, professional services builds stall in three places, and each has a sector-specific fix.
+A professional services build can stall at any of the four gateways, and each one has a sector-specific fix.
 
-**Gateway 0: the owner's time.** Covered above. The fix is a non-billable code and a named deputy, so the build survives a busy quarter.
+**Gateway 0: the owner's time.** It helps to work this one through with the benchmark figure. On a 40-hour week, 66.4% utilization is about 26.6 billable hours. If the four protected hours come out of those, the owner drops to about 56% and looks like an underperformer on the one number the firm watches. If they come out of the other 13.4 hours, utilization doesn't move, but some internal work has to go. So decide which it will be before you name the owner, lower the target to match if it's the first, and name a deputy so the build survives a busy quarter.
 
-**Gateway 1: approval as signature.** Partners already sign everything that goes to a client, so "nothing sends without a person" feels like an existing rule. The risk is the opposite of the one most sectors face. The approval exists, but it is a signature on a draft the partner did not read closely. *Ayinde* is the cautionary case: the citations were submitted under a professional's name. For AI-assisted pitch material, the approver confirms three things before anything leaves: every credential is approved for external use, every fee figure matches the estimate in the record, and no client is named without permission. The piece *Approval rate measures fatigue too* explains why a near-100% approval rate should prompt a check rather than reassurance.
+**Gateway 1: approval as signature.** Partners already sign everything that goes to a client, so "nothing sends without a person" feels like a rule the firm already has. The risk here runs the opposite way from what most sectors face, because the approval exists, but it's a signature on a draft the partner didn't read closely. Ayinde is the cautionary case, where the citations were submitted under a professional's name. For AI-assisted pitch material, the approver confirms three things before anything leaves: every credential is approved for external use, every fee figure matches the estimate in the record, and no client is named without permission. The piece [Approval rate measures fatigue too](https://lowob.com/research/approval-rate-measures-fatigue-too/) explains why an approval rate near 100% should prompt a check rather than reassurance.
 
-**Gateway 2: the dollar figure.** Professional services firms have an unusually good one: realization. Record the expected fee when the pursue-or-pass decision is made. When the final bill goes out, write back the fee billed and collected. The gap between the two, by pitch type and discount level, is the first number the brain produces that a managing partner will act on. It often shows that some discounts that won work also lost money on it.
+**Gateway 2: the dollar figure.** Professional services firms have an unusually good one in realization. Record the expected fee when the pursue-or-pass decision is made, and when the final bill goes out, write back the fee billed and collected. The gap between the two, by pitch type and discount level, is the first number the brain produces that a managing partner will act on. It can show that some discounts that won work also lost money on it.
 
-**Gateway 3: extending to delivery.** Only when the commercial record is trusted should the build extend to staffing and delivery. Even then, the walls stay. A staffing agent that sees engagement data must respect the same barriers as the pitch agent, and in a firm with active conflicts that may mean separate context layers for separate teams.
+**Gateway 3: extending to delivery.** Extend the build to staffing and delivery only when the commercial record is trusted, and even then, keep the walls. A staffing agent that sees engagement data has to respect the same barriers as the pitch agent, which in a firm with active conflicts may mean separate context layers for separate teams.
 
 Illustrative example: an accounting and advisory firm records its pitch decisions
 
-Illustrative: a composite of a mid-size accounting and advisory firm of around 140 people, built from patterns across engagements.
+- **Decision:** Record every pursue-or-pass decision on tenders above a set fee threshold, with the reason, the owner, the expected fee and a check date at final bill.
+- **Reason and owner:** Partners believed fixed-fee tenders in one sector were profitable; nobody had compared quoted fees with realized fees. Owned by the head of business development, with the risk partner as data-access approver.
+- **What changed:** The first pitch preparation agent reads only the approved credentials library and the record, never engagement files. After two quarters, realization data showed one tender category consistently realizing well below estimate, and the firm raised its floor fee for that category.
 
-## What **lowob** would do
+Illustrative: a made-up accounting and advisory firm of around 140 people, not a client case.
+
+## What lowob would do
 
 - **The order holds, with walls built in early.** Confidentiality and conflict barriers belong in the context layer from day one.
 - **Start at the pitch.** Pursue-or-pass decisions and fee estimates are frequent, gradable and defended by a practice head.
 - **Protect the owner's time explicitly.** In a utilization-driven firm, unprotected build time disappears first.
 - **Use realization as the dollar figure.** Expected fee at pitch, realized fee at final bill, joined in one record.
 - **Treat partner sign-off as a control with real checks.** Approval means checking credentials, figures and names.
-
-Gateway card
 
 ### Before a professional services firm connects its first agent
 
@@ -130,7 +128,7 @@ Gateway card
 
 ### How should a law firm start using AI agents?
 
-On the commercial line, with a record of pursue-or-pass decisions and fee estimates, and a first agent that prepares pitch packs from approved credentials. Information barriers from the conflicts system should be built into the context layer before any agent is connected.
+A law firm should start on the commercial line, with a record of pursue-or-pass decisions and fee estimates, and a first agent that prepares pitch packs from approved credentials. Build the information barriers from the conflicts system into the context layer before you connect any agent.
 
 ### Can AI tools see confidential client information across matters?
 
@@ -138,7 +136,7 @@ They can if they are connected to partner inboxes or document systems without ba
 
 ### Do lawyers need client consent to use generative AI?
 
-ABA Formal Opinion 512 says informed consent may be required before client information is entered into a self-learning tool, depending on the risks. Firms should check engagement terms and regulator guidance in each jurisdiction where they practice.
+Sometimes. ABA Formal Opinion 512, as LawNext summarizes it, says lawyers should get a client's informed consent in some cases before using a generative AI tool, particularly a self-learning tool whose output could end up shared with others. Check your engagement terms and the regulator's guidance in each jurisdiction where you practice.
 
 ### How do professional services firms measure AI ROI?
 
@@ -151,26 +149,39 @@ Join the expected fee recorded at the pitch decision to the fee realized at fina
 - [LawNext on ABA Formal Opinion 512](https://www.lawnext.com/2024/07/in-first-ethics-ruling-on-gen-ai-aba-says-lawyers-must-have-reasonable-understanding-of-the-technology-but-need-not-become-experts.html), July 2024. Secondary summary of the ABA opinion; ABA opinions are advisory, and state rules govern.
 - [High Court, Ayinde v London Borough of Haringey and Al-Haroun v Qatar National Bank, EWHC 1383 (Admin) 2025](https://caselaw.nationalarchives.gov.uk/ewhc/admin/2025/1383), June 6, 2025. Judgment of the Divisional Court; applies to England and Wales.
 - [Solicitors Regulation Authority, Conflicts of interest guidance](https://www.sra.org.uk/solicitors/guidance/conflicts-interest/). Regulator guidance for solicitors in England and Wales; other professions apply their own codes.
+- [Solicitors Regulation Authority, Code of Conduct for Firms](https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-firms/). Paragraph 6.5 is the rule on confidential information and adverse interests.
 - [The Law Society, Generative AI: the essentials](https://www.lawsociety.org.uk/topics/ai-and-lawtech/generative-ai-the-essentials), updated September 2025. Professional body guidance. It isn't legal advice.
-- The accounting and advisory firm is a composite drawn from patterns across **lowob**'s engagements; the stall points describe recurring patterns, with no measured study behind them.
+- The accounting and advisory firm is made up for this page and isn't a client. The stall points are **lowob**'s view, with no measured study behind them.
+
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** RESEARCH (2026). The Build Order for Professional Services Firms. **lowob**. Published September 9, 2026, updated December 23, 2026. [https://lowob.com/research/the-build-order-for-professional-services-firms/](https://lowob.com/research/the-build-order-for-professional-services-firms/)
+
+BibTeX
+
+```
+@online{lowob2026thebuildorderforprofessi,
+  author  = {{lowob RESEARCH}},
+  title   = {The Build Order for Professional Services Firms},
+  organization = {lowob},
+  date    = {2026-09-09},
+  urldate = {2026-09-09},
+  url     = {https://lowob.com/research/the-build-order-for-professional-services-firms/}
+}
+```
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
 
 ## Changelog
 
+- December 23, 2026: Set out the SRA's test for confidential information, corrected the count of places a build can stall, and added a worked example on the build owner's time.
+- December 23, 2026: Corrected how the SRA's conflict guidance treats client consent and what ABA Formal Opinion 512 says about consent, and labeled the example as made up.
 - Sep 9, 2026: First published.
-
-## Related research
-
-- [The RFP Nobody Can Answer Yet](https://lowob.com/research/the-rfp-nobody-can-answer-yet/)
-- [Gateway 0: Three Decisions Before Any AI Tool](https://lowob.com/research/gateway-zero-three-decisions-before-any-ai-tool/)
-- [The Context Layer, Followed Through One Account](https://lowob.com/research/the-context-layer-followed-through-one-account/)
-- [Approval Rate Measures Fatigue Too](https://lowob.com/research/approval-rate-measures-fatigue-too/)
-- [Handovers Are Where Reasoning Pours Out](https://lowob.com/research/handovers-are-where-reasoning-pours-out/)
-- [The Build Order for B2B SaaS](https://lowob.com/research/the-build-order-for-b2b-saas/)
 
 ## Next move
 
 Ask your risk partner one question this week: if an assistant were connected to the busiest partner's inbox tomorrow, which information barrier would it cross first? The answer is the first access rule your context layer needs.
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article) Starts with a free one-hour consultation. [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

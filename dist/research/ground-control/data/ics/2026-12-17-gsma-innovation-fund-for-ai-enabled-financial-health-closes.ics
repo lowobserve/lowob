@@ -3,12 +3,17 @@ VERSION:2.0
 PRODID:-//lowob//Ground Control//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:2026-12-17-gsma-innovation-fund-for-ai-enabled-financial-health-closes@lowob.com
-DTSTAMP:20261130T043550Z
+UID:2026-12-17-gsma-innovation-fund-for-ai-enabled-financial-health-closes@
+ lowob.com
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:GSMA Innovation Fund for AI-enabled financial health closes
-URL:https://lowob.com/research/ground-control/deadlines/#2026-12-17-gsma-innovation-fund-for-ai-enabled-financial-health-closes
-DESCRIPTION:Apply to the Innovation Fund for AI-enabled financial health.
+URL:https://lowob.com/research/ground-control/deadlines/#2026-12-17-gsma-in
+ novation-fund-for-ai-enabled-financial-health-closes
+DESCRIPTION:Apply by December 17\, 2026 at 23:59 UTC. For-profit small and 
+ growing enterprises with AI-enabled products that improve financial health
+  for underserved people in Africa\, South Asia and South-East Asia. Grant 
+ size: Not published on the fund page.
 END:VEVENT
 END:VCALENDAR

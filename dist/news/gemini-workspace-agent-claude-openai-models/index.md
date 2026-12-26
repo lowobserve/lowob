@@ -1,8 +1,9 @@
 # Google's Gemini Agent Reaches Workspace With Claude Models Now and OpenAI Models in Preview This Week
 
 Source: https://lowob.com/news/gemini-workspace-agent-claude-openai-models/
-Publisher: lowob (https://lowob.com)
-Published: 2026-12-13 · Updated: 2026-12-13
+Publisher: lowob (https://lowob.com/)
+Published: 2026-12-13
+Updated: 2026-12-23
 
 > Summary: Google began rolling out the Gemini agent in Workspace on December 9, 2026. Admins can opt in to Claude models now; OpenAI models enter preview next.
 
@@ -16,11 +17,13 @@ Minis are agents built for one function, role or project. Team minis come first,
 
 ## Why it matters
 
-Google lists Business Starter, Standard and Plus at $7, $14 and $22 per user per month. VentureBeat reported that Standard and Plus include the agent "at no separate add-on cost" for new self-service customers, and that the Claude opt-in runs on Google Cloud. An agent with three vendors' models inside an existing seat makes separately priced agent add-ons harder to defend at renewal.
+Google lists Business Starter, Standard and Plus at $7, $14 and $22 per user per month. VentureBeat reported that Standard and Plus include the agent "at no separate add-on cost" for new self-service customers, and that the Claude opt-in runs on Google Cloud. When an agent with three vendors' models comes inside a seat you already have, separately priced agent add-ons get harder to defend at renewal.
 
-It also hands IT a decision most teams have not made: which outside models are allowed, for which groups, and under whose data terms. OpenAI models arrive in preview inside the agent this week.
+It also hands IT a decision most teams have not made: which outside models are allowed, for which groups, and under whose data terms. Google's [December 16 admin post](https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html?m=1) talks about third-party models in general and doesn't name OpenAI or Claude, so check your own console for what's there.
 
-## What **lowob** would do
+What you have to do depends on when you became a customer. That post covers Business plans bought directly from Google. New customers get the agent switched on by default as the rollout reaches them, and it started on December 11. Existing customers get it switched off, and nothing happens until an admin opts in, which became possible from December 16 and keeps expanding through January 2027. The opt-in turns it on for the whole organization first, and you can narrow it by group afterwards. Third-party models and prepaid credits are off by default for everyone. The part to read twice is that Google Vault, Data Regions and self-serve Takeout don't apply to the agent app at launch. If you have legal holds or a promise to keep data in one region, leave it off until that changes.
+
+## What lowob would do
 
 1. Set a model policy now, before OpenAI models appear: which models each group may use, and under which cloud and data terms.
 2. Keep team minis off until each one has a named owner and a review date.
@@ -33,9 +36,10 @@ Pichai's post claims "nearly 90% of the Fortune 100 uses Gemini" and "more than 
 
 ## Sources
 
-- [Google, Sundar Pichai, "Bringing the Gemini agent to businesses everywhere," December 9, 2026](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion). CONFIRMED, read December 13, 2026.
-- [Google Workspace blog, "Introducing the Gemini agent and minis in Google Workspace," December 9, 2026](https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace). CONFIRMED, read December 13, 2026.
+- [Google, Sundar Pichai, "Bringing the Gemini agent to businesses everywhere," December 9, 2026](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion).
+- [Google Workspace blog, "Introducing the Gemini agent and minis in Google Workspace," December 9, 2026](https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace).
+- [Google Workspace Updates, December 16, 2026](https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html?m=1), read December 23, 2026.
 - [Google Workspace pricing page](https://workspace.google.com/pricing). CONFIRMED, read December 13, 2026.
 - [VentureBeat, Carl Franzen, December 9, 2026](https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees). REPORTED (add-on terms, Google Cloud opt-in), read December 13, 2026.
 
-*Checked December 13, 2026. Written by **lowob** NEWSDESK.*
+*Checked December 13, 2026. Written by* ***lowob*** *NEWSDESK.*

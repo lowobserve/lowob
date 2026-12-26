@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-14-mip-talks-2027-early-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:MIP Talks 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-14-mip-tal
+ ks-2027-early-price
+DESCRIPTION:GBP 350 plus VAT\, with the early-bird rate ending January 14\,
+  2027. Includes entry to The London Book Fair.
+END:VEVENT
+END:VCALENDAR

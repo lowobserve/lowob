@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:IAPP UK Intensive + AI Governance Global 2027
 BEGIN:VEVENT
 UID:iapp-uk-intensive-ai-governance-global-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270409
 SUMMARY:IAPP UK Intensive + AI Governance Global 2027
 LOCATION:Hilton London Metropole\, London\, United Kingdom
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://iap
- p.org/conference/iapp-uk-intensive\nDetails: https://lowob.com/research/gr
- ound-control/events/iapp-uk-intensive-ai-governance-global-2027/
-URL:https://lowob.com/research/ground-control/events/iapp-uk-intensive-ai-
- governance-global-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://iapp
+ .org/conference/iapp-uk-intensive\nDetails: https://lowob.com/research/gro
+ und-control/events/iapp-uk-intensive-ai-governance-global-2027/
+URL:https://lowob.com/research/ground-control/events/iapp-uk-intensive-ai-g
+ overnance-global-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

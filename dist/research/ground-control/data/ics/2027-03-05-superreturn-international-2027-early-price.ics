@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-03-05-superreturn-international-2027-early-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:SuperReturn International 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-03-05-superre
+ turn-international-2027-early-price
+DESCRIPTION:The main conference is GBP 3\,999 until March 5\, 2027\, then G
+ BP 4\,999. With summit days it's GBP 5\,598\, then GBP 6\,798. All plus 19
+ % VAT. Free for qualifying LPs.
+END:VEVENT
+END:VCALENDAR

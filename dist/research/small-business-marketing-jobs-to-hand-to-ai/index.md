@@ -4,21 +4,20 @@ Source: https://lowob.com/research/small-business-marketing-jobs-to-hand-to-ai/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-12-14
-Updated: 2026-12-14
 Function: Growth
 
 > Summary: Ten marketing jobs a small business can hand to an AI assistant, each with a copy-ready prompt, what to check before using the output, and what stays by hand.
 
-The ten marketing jobs a small business can hand to an AI assistant today are review replies, the email newsletter, Google Business Profile posts, social posts from existing material, service page rewrites, a customer FAQ, ad copy variations, feedback summaries, a competitor comparison table and a 30-day content calendar. Each is a first draft from material the business already has, checked by a person before it goes out.
+**The ten marketing jobs a small business can hand to an AI assistant today are review replies, the email newsletter, Google Business Profile posts, social posts from existing material, service page rewrites, a customer FAQ, ad copy variations, feedback summaries, a competitor comparison table and a 30-day content calendar. Each one is a first draft built from material the business already has, and a person checks it before it goes out.**
 
-**IN SHORT:** Hand over drafting, reshaping and summarizing. Keep the facts, the offer, the price and the send button. Every prompt below follows the same shape: who the business is, who the reader is, the source material, the format and the length. Fill in the brackets with real details, because the brackets are where the quality comes from.
+**IN SHORT:** Hand over the drafting, reshaping and summarizing, and keep the facts, the offer, the price and the send button for yourself. Every prompt below follows the same shape, which is who the business is, who the reader is, the source material, the format and the length. Fill in the brackets with real details, because that's where the quality comes from.
 
-The prompts apply what [Module 2 of the **lowob** AI course](https://lowob.com/research/learn/ai/good-prompts-vs-bad-prompts/) teaches with ten side-by-side rewrites. All ten are also in one file: [download the prompts as Markdown](https://lowob.com/assets/research/small-business-marketing-jobs-to-hand-to-ai/ten-marketing-prompts.md).
+The prompts put into practice what [Module 2 of the **lowob** AI course](https://lowob.com/research/learn/ai/good-prompts-vs-bad-prompts/) teaches with ten side-by-side rewrites. If you want all ten in one file, you can [download the prompts as Markdown](https://lowob.com/assets/research/small-business-marketing-jobs-to-hand-to-ai/ten-marketing-prompts.md).
 
 ## The ten jobs at a glance
 
 | # | Job | Hand to AI | Check before using | Keep by hand |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | 1 | Review replies | A reply to each real review | Facts; no private customer details | Refunds and apologies that commit to something |
 | 2 | Email newsletter | The draft | Address, opt-out, honest subject line | The offer; the list; pressing send |
 | 3 | Business Profile posts | Post text and description | Hours, address, phone match the website | Photos; category choice |
@@ -60,7 +59,7 @@ The prompts apply what [Module 2 of the **lowob** AI course](https://lowob.com/r
 
 **Check:** every price, date and number against the original.
 
-**By hand:** replying to comments and messages, which is where the customer relationship happens.
+**By hand:** replying to comments and messages, since that's where the customer relationship happens.
 
 ## 5. Rewrite a service or product page
 
@@ -100,7 +99,7 @@ The prompts apply what [Module 2 of the **lowob** AI course](https://lowob.com/r
 
 **Check:** every figure against the page it came from.
 
-**By hand:** what to do about the gap. The table is for the owner's own decisions, not for publishing claims about a competitor.
+**By hand:** what to do about the gap. The table is there to help the owner decide, so don't use it to publish claims about a competitor.
 
 ## 10. Plan a 30-day content calendar
 
@@ -108,7 +107,7 @@ The prompts apply what [Module 2 of the **lowob** AI course](https://lowob.com/r
 
 **Check:** dates and local events.
 
-**By hand:** doing it.
+**By hand:** doing the actual posting, and answering whoever writes back.
 
 ## A filled-in example
 
@@ -116,14 +115,14 @@ The prompts apply what [Module 2 of the **lowob** AI course](https://lowob.com/r
 
 > Write this month's email newsletter for Canal Street Cycles. Readers are existing customers who signed up at the counter. Three short sections: we now open Sundays 10 to 2; a winter service for $85 until January 31, 2027, includes brake and gear adjustment; one tip on storing a bike in a cold garage. Friendly and plain, no exclamation marks, under 200 words. Give me three subject lines that say honestly what is inside. End with our postal address, 14 Canal Street, and the line "Unsubscribe at any time using the link below."
 
-The filled-in version runs to 92 words where a bare "write a newsletter for my bike shop" runs to 7. Those extra 85 words are the hours, the price and the deadline, which the assistant cannot know and would otherwise make up.
+The filled-in version runs to 92 words, while a bare "write a newsletter for my bike shop" runs to 7. Those extra 85 words carry the hours, the price, the deadline and the format, so the assistant doesn't have to guess.
 
 ## What not to hand over
 
 - **Reviews and testimonials.** The FTC's Consumer Reviews and Testimonials Rule, in effect since October 21, 2024, prohibits writing, buying or selling fake reviews and testimonials.
 - **Pages at volume.** Google's guidance says generating many pages without adding value for users may violate its scaled content abuse policy.
-- **Customer data.** Names, emails and order histories stay out of the prompt.
-- **The final word.** Prices, promises and anything a customer could hold the business to.
+- **Customer data.** Keep names, emails and order histories out of the prompt.
+- **The final word.** You keep the say on prices, promises and anything a customer could hold the business to.
 
 This page describes what the FTC's and Google's published guidance says. It is not legal advice.
 
@@ -135,11 +134,21 @@ No. The FTC's Consumer Reviews and Testimonials Rule, in effect since October 21
 
 ### Which AI assistant is best for these prompts?
 
-Any of the main ones. The prompts are plain text and carry their own context, so they work in ChatGPT, Claude, Gemini or Copilot. The difference between tools is smaller than the difference between a prompt with the business's real details in it and one without.
+Any of the main ones will do. The prompts are plain text and carry their own context, so they work in ChatGPT, Claude, Gemini or Copilot. Putting the business's real details in the prompt makes a bigger difference than which of those tools you pick.
 
 ### How long does it take to check AI marketing copy?
 
-Less time than writing it, if the check is a fixed list. Each job above has two or three things to verify: facts and prices against the source, anything a rule covers, and whether it sounds like the business. Google's guidance says AI output needs fact-checking before it is published.
+It should take less time than writing the copy, as long as you check against a fixed list. Each job above comes with its own short check, and most of them come down to facts and prices against the source, anything a rule covers, and whether it sounds like the business. Google's guidance says AI output needs fact-checking before it's published.
+
+## Next move
+
+Pick the one job on the list that got skipped last month, fill in its brackets with real details and run it once this week. Save the filled-in prompt, and next month you'll only need to update the details.
+
+Ten saved prompts are a good start on a personal setup. **lowob** CORTEX builds the rest, connecting the tools you already have to one core you own, with your profile, rules and voice in it. It starts from $500, set by scope on a free one-hour consultation.
+
+[Book **lowob** CORTEX →](https://lowob.com/cortex/)
+
+Starts with a free one-hour consultation.
 
 ## Sources
 
@@ -149,10 +158,10 @@ Less time than writing it, if the check is a fixed list. Each job above has two 
 - [Google Business Profile Help: Tips to improve your local ranking on Google](https://support.google.com/business/answer/7091), accessed December 14, 2026
 - **lowob** RESEARCH course, [Module 2: Good prompts vs bad prompts, side by side](https://lowob.com/research/learn/ai/good-prompts-vs-bad-prompts/)
 
-## Next move
+## How to cite this
 
-Pick the one job on the list that was skipped last month, fill in its brackets with real details and run it once this week. Save the filled-in prompt; next month it takes two minutes.
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-Ten saved prompts are the beginning of a personal setup. **lowob** CORTEX builds the rest: the tools a person already has, connected to one core they own, with their profile, rules and voice in it. **lowob** CORTEX: starting from $500, set by scope on a free one-hour consultation.
+**Cite as:** **lowob** RESEARCH (2026). Ten small-business marketing jobs to hand to AI, with prompts. **lowob**. Published December 14, 2026. [https://lowob.com/research/small-business-marketing-jobs-to-hand-to-ai/](https://lowob.com/research/small-business-marketing-jobs-to-hand-to-ai/)
 
-**[Book lowob CORTEX →](https://lowob.com/cortex/)** Starts with a free one-hour consultation.
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.

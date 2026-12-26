@@ -1,41 +1,41 @@
 # Google Home review 2027: is it worth it?
 
 Source: https://lowob.com/cortex/tools/google-home/
-Publisher: lowob (https://lowob.com)
-Published: 2026-12-08 · Updated: 2026-12-14
+Publisher: lowob (https://lowob.com/)
+Published: 2026-12-08
+Updated: 2026-12-23
 
 > Summary: Google Home is free; Home Premium is $10 a month or $100 a year (Standard) and $20 or $200 (Advanced). Pay only if you have cameras that need video history.
 
-The Google Home app is free, and Google Home Premium costs $10 a month ($100 a year) for Standard or $20 a month ($200 a year) for Advanced, as of December 14, 2026.
+The Google Home app is free, and Google Home Premium costs $10 a month ($100 a year) for Standard or $20 a month ($200 a year) for Advanced, as of December 23, 2026.
 
-**Verdict:** Use Google Home if the household is on Android and wants a simple smart home; pay for Premium only if you own Nest cameras or a doorbell, because video history is what the plan buys.
+**Verdict:** Use Google Home if your household is on Android and wants a simple smart home. Video history is what the Premium plan buys, so only pay for it if you own Nest cameras or a doorbell.
 
-**lowob take:** Without cameras, Premium buys little. With them, Standard keeps 30 days of event video and Advanced adds 10 days of round-the-clock recording. It runs through Google's cloud, so keep locks and alarms out of any assistant's reach.
+**lowob take:** If you don't have cameras, Premium doesn't get you much. If you do, Standard keeps 30 days of event video, while Advanced keeps 60 days and adds 10 days of round-the-clock recording. Google Home runs through Google's cloud, so keep locks and alarms out of reach of any assistant.
 
 ## Google Home with your AI assistant
 
 An assistant can read device status and maintenance dates. Locks, alarms and cameras stay under your direct control.
 
-* [Google Home vs Home Assistant](https://lowob.com/cortex/tools/home-assistant/): choose Home Assistant for people who want an open, local smart-home hub their assistant can reach.
-* [Google Home vs Apple Home](https://lowob.com/cortex/tools/apple-home/): choose Apple Home for all-Apple households that want a simple smart home.
+- [Google Home vs Home Assistant](https://lowob.com/cortex/tools/home-assistant/): choose Home Assistant if an open, local hub that your assistant can reach matters to you.
+- [Google Home vs Apple Home](https://lowob.com/cortex/tools/apple-home/): choose Apple Home if you're an all-Apple household and you'd like a simple smart home.
 
 Read next in the Personal OS guide: [Home and Car with AI: Maintenance and the Smart Home](https://lowob.com/research/personal-os/22-home-and-car/). Compare every pick in [this category](https://lowob.com/cortex/stack/smart-home-and-maintenance/).
 
 ## Key facts
 
-|  |  |
-| --- | --- |
 | Category | Simple smart-home hub |
+| --- | --- |
 | **lowob** verdict | Top pick for simple smart-home hub |
 | Best for | Android and Google households that want a simple smart home. |
-| Pricing | Free app. Home Premium Standard $10 a month or $100 a year; Advanced $20 a month or $200 a year. 30-day trial. Checked Dec 14, 2026. |
-| Watch out for | Runs through Google's cloud. Keep locks and alarms off any assistant's reach. |
+| Pricing | Free app. Home Premium Standard $10 a month or $100 a year; Advanced $20 a month or $200 a year. 30-day trial. Checked Dec 23, 2026. |
+| Watch out for | Runs through Google's cloud. Keep locks and alarms out of any assistant's reach. |
 | Website | [home.google.com](https://home.google.com) |
 | Last reviewed | Dec 14, 2026 |
 
 ## Google Home pricing in 2027
 
-Prices below come from [Google's Home Premium page](https://store.google.com/us/product/google_home_premium), checked December 14, 2026. US prices, before tax.
+Prices below come from [Google's Home Premium page](https://store.google.com/us/product/google_home_premium), checked December 23, 2026. US prices, before tax.
 
 | Plan | Price | Billing | The limit that matters |
 | --- | --- | --- | --- |
@@ -45,32 +45,32 @@ Prices below come from [Google's Home Premium page](https://store.google.com/us/
 
 **Free option:** The app is free. Premium has a 30-day trial for new households.
 
-**What a year costs:** A household with cameras pays $100 a year for Standard on annual billing, which saves $20 against monthly. Advanced is $200 a year.
+**What a year costs:** If you have cameras, Standard is $100 a year billed annually, which saves you $20 against paying monthly. Advanced is $200 a year, and what the extra $100 gets you is 30 more days of event video and the 10 days of round-the-clock recording, so start on Standard unless you know you need those.
 
 ## Google Home watch-outs
 
-* **Data use and training:** Not published on Google's Home Premium page.
-* **Export:** Google says to save important video and sound clips before canceling; history is not kept for you afterward.
-* **Cancellation:** Service continues until the billing cycle ends. Switching between monthly and annual means stopping renewal, waiting out the cycle and subscribing again.
+- **Data use and training:** Google's Home Premium page doesn't publish anything about this.
+- **Export:** Google says to save any important video and sound clips before you cancel. Its Home Premium page doesn't say how long they're kept afterward, so don't count on getting them later.
+- **Cancellation:** Your service carries on until the billing cycle ends. To switch between monthly and annual, you have to stop renewal, wait out the cycle and subscribe again.
 
 This section reports what each vendor's own pages say, as checked on the dates shown. It is not legal, financial or medical advice.
 
 ## What Google Home is
 
-Google Home is Google's smart-home app and platform, supporting Matter devices and Nest hardware, with Gemini for voice control.
+Google Home is Google's smart-home app and platform. It supports Matter devices and Nest hardware, and you get Gemini for voice control.
 
-In a personal OS it belongs with [smart home and maintenance](https://lowob.com/cortex/stack/smart-home-and-maintenance/). One hub, Matter devices, a home file of your own, and no assistant near the locks.
+Think of Google Home as part of the [smart home and maintenance](https://lowob.com/cortex/stack/smart-home-and-maintenance/) side of a personal OS, where the aim is one hub, Matter devices and a home file of your own. No assistant should be near the locks.
 
-## Where it sits in **lowob**'s picks
+## Where it sits in lowob's picks
 
-It's the top pick for simple smart-home hub in [**lowob** top picks for 2027: home, smart home and car](https://lowob.com/research/lowob-top-picks-2027-home-and-car/). It earns the place because it is the simplest hub for Android and Google households. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
+It's a top pick for a simple smart-home hub in [**lowob** top picks for 2027: home, smart home and car](https://lowob.com/research/lowob-top-picks-2027-home-and-car/), where the advice is to match the hub to your phone. For Android and Google households, that's Google Home. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 ## Alternatives to Google Home
 
-* [**Home Assistant**](https://lowob.com/cortex/tools/home-assistant/): top pick for open, local smart-home hub. People who want an open, local smart-home hub their assistant can reach.
-* [**Apple Home**](https://lowob.com/cortex/tools/apple-home/): top pick for simple smart-home hub. All-Apple households that want a simple smart home.
-* [**SmartThings**](https://lowob.com/cortex/tools/smartthings/): top pick for simple smart-home hub. Samsung and Android households that want broad device support without running their own hub software.
-* [**HomeZada**](https://lowob.com/cortex/tools/homezada/): top pick for home maintenance, inventory and projects. Homeowners who want ongoing maintenance reminders and an inventory for insurance.
+- [**Home Assistant**](https://lowob.com/cortex/tools/home-assistant/): top pick if you want your smart-home hub to be open and local, and reachable by your assistant.
+- [**Apple Home**](https://lowob.com/cortex/tools/apple-home/): top pick for a simple hub when the whole household is on Apple.
+- [**SmartThings**](https://lowob.com/cortex/tools/smartthings/): also a top pick for a simple hub, for Samsung and Android households that want lots of devices to work without running hub software themselves.
+- [**HomeZada**](https://lowob.com/cortex/tools/homezada/): top pick for keeping up with home maintenance, inventory and projects, including the inventory you'd want for insurance.
 
 Compare them all in [Best Smart Home Hubs and Home Maintenance Apps](https://lowob.com/cortex/stack/smart-home-and-maintenance/).
 
@@ -80,9 +80,9 @@ Want this set up as part of a personal OS you own? **lowob** CORTEX is priced st
 
 ## Sources
 
-* [Google Home official site](https://home.google.com)
-* [Google's Home Premium page](https://store.google.com/us/product/google_home_premium) (checked December 14, 2026)
-* [**lowob** top picks for 2027: home, smart home and car](https://lowob.com/research/lowob-top-picks-2027-home-and-car/) (with its own sources)
+- [Google Home official site](https://home.google.com)
+- [Google's Home Premium page](https://store.google.com/us/product/google_home_premium) (checked December 23, 2026)
+- [**lowob** top picks for 2027: home, smart home and car](https://lowob.com/research/lowob-top-picks-2027-home-and-car/) (with its own sources)
 
 **lowob** CORTEX · Personal OS builder
 
@@ -90,13 +90,10 @@ Ten questions, about two minutes. Get a plan for your own setup: which assistant
 
 [Build your personal OS →](https://lowob.com/cortex/builder/)
 
-[All CORTEX reviews](https://lowob.com/cortex/tools/)
+Rather not build it yourself?
 
-## Content List
+**lowob** builds your Personal OS with you, starting from $500.
 
-1. [Key facts](#key-facts)
-2. [Pricing](#pricing)
-3. [Watch-outs](#watch-outs)
-4. [What Google Home is](#what-it-is)
-5. [Where it sits in **lowob**'s picks](#our-take)
-6. [Alternatives](#alternatives)
+Start with a free one-hour consultation. The build is priced by how many areas of your life it covers.
+
+[Book **lowob** CORTEX →](https://lowob.com/contact/?offer=cortex&source=cortex-tools-google-home) · [See pricing](https://lowob.com/cortex/#price-h)

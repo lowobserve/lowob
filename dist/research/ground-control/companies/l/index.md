@@ -1,92 +1,33 @@
-# Directory: L
+# L
 
-- [L Catterton](https://lowob.com/research/investors/): A consumer-only private equity firm that invests through buyout, growth, regional, credit and real estate funds.
-- [L.E.K. Consulting](https://lowob.com/research/what-is-committed-vs-consumption-revenue/)
-- [L1D](https://lowob.com/research/investors/): Invests in crypto-native fund managers and founders, giving institutional investors exposure through fund-of-funds, venture and direct vehicles.
-- [La Growth Machine](https://lowob.com/synapse/stack/outreach-and-sequencing/): LinkedIn, email and X sequences.
-- [Lago](https://lowob.com/synapse/tools/lago/): Lago is an open-source billing platform for subscriptions, usage-based pricing and prepaid credits, available as a cloud service or self-hosted.
-- [Lakera](https://lowob.com/synapse/tools/lakera/): Tool
-- [Lakestar](https://lowob.com/research/investors/): Backs founders building critical technology in Europe.
-- [Lamar](https://lowob.com/reach/guides/moving-and-storage/)
-- [Lamar Advertising](https://lowob.com/reach/guides/moving-and-storage/): One of the largest US billboard owners, with deep coverage of highways and smaller markets.
-- [Laminar](https://lowob.com/synapse/stack/observability-and-evals/): Open-source agent observability.
-- [LanceDB](https://lowob.com/synapse/stack/vector-and-search-databases/): Embedded multimodal vector DB.
-- [Landbase](https://lowob.com/research/top-100-ai-gtm-tools-2027/)
-- [LangChain](https://lowob.com/research/langfuse-vs-langsmith/): LangChain makes tools for building and running AI agents, including the LangSmith platform for testing and governing them.
-- [Langflow](https://lowob.com/synapse/stack/no-code-agent-builders/): Open-source visual agent builder.
-- [Langfuse](https://lowob.com/synapse/tools/langfuse/): Langfuse is an open-source platform for tracing, evaluating and improving large language model and AI agent applications.
-- [LangGraph](https://lowob.com/synapse/tools/langgraph/): LangGraph is LangChain's open-source framework and runtime for building and controlling stateful AI agent workflows.
-- [LangMem](https://lowob.com/synapse/stack/agent-memory/): Memory for LangGraph agents.
-- [LangSmith](https://lowob.com/synapse/tools/langsmith/): Tool
-- [Latent Space](https://lowob.com/research/top-100-ai-voices-2027/)
-- [Later](https://lowob.com/synapse/compare/hootsuite-alternatives/): Visual planning and creator tools.
-- [Latitude](https://lowob.com/research/investors/)
-- [Latitude59](https://lowob.com/research/ground-control/events/latitude59-2027/): Event or organizer
-- [Lattice](https://lowob.com/research/investors/): Backs early infrastructure, networks and apps that widen access to money and markets, on the view that open markets and open-source software win.
-- [LAUNCH Accelerator](https://lowob.com/research/ground-control/directory/)
-- [LaunchKC Grants Competition](https://lowob.com/research/ground-control/directory/)
-- [Lavender](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
-- [The Law Society](https://lowob.com/research/the-build-order-for-professional-services-firms/)
-- [LawNext](https://lowob.com/research/the-build-order-for-professional-services-firms/)
-- [Layer3](https://lowob.com/synapse/tools/layer3/): Tool
-- [LeadGenius](https://lowob.com/research/renewal-season/06-gtm-data-orchestration/)
-- [Leadpages](https://lowob.com/reach/guides/landing-pages-and-conversion-testing/): A landing page and popup builder with conversion focused templates.
-- [LeapRate](https://lowob.com/news/hkma-cmu-digital-asset-platform/)
-- [LED Truck Media](https://lowob.com/reach/guides/outdoor-and-location-media-stack/): Mobile billboard trucks with LED screens that drive or park along a route you choose.
-- [lemlist](https://lowob.com/synapse/tools/lemlist/): lemlist is a sales outreach platform, made by lempire, that finds leads and runs sequences across email, LinkedIn and calls.
-- [Lemniscap](https://lowob.com/research/investors/): Invests early in cryptoassets and blockchain startups.
-- [Lenny's Newsletter](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
-- [Leonardo](https://lowob.com/synapse/stack/image-and-design/): Image and video models (Canva).
-- [Lerer Hippeau](https://lowob.com/research/investors/lerer-hippeau/): A New York generalist seed firm that backs pre-seed and seed companies across consumer and enterprise, with AI as a current focus.
-- [Les Echos-Le Parisien)](https://lowob.com/research/ground-control/events/vivatech-2027/): Event or organizer
-- [Letta](https://lowob.com/research/the-5-agent-memory-layers-worth-testing-and-how-to-test-them/): Letta is a San Francisco AI research lab founded by the creators of MemGPT, the open-source agent memory project.
-- [Lewis Silkin](https://lowob.com/research/what-is-conversation-intelligence/)
-- [LexisNexis](https://lowob.com/research/eu-ai-act-fundamental-rights-impact-assessment/)
-- [Libby](https://lowob.com/cortex/stack/reading/): Provides access to ebooks and audiobooks from participating public libraries.
-- [Lido](https://lowob.com/research/community-that-survives-the-airdrop/)
-- [Life360](https://lowob.com/research/how-much-does-native-advertising-cost/)
-- [Lifesight](https://lowob.com/research/marketing-mix-modeling-tools-compared/)
-- [Lightcast](https://lowob.com/research/gtm-teams-2027/)
-- [Lightspeed Faction](https://lowob.com/research/investors/): Backs early crypto projects across the stack, from base layers to applications, without a sector limit, in equity and tokens.
-- [Lightspeed Venture Partners](https://lowob.com/research/ground-control/funding/): Multi-stage firm that backs companies from seed through growth in enterprise, AI, cybersecurity, consumer, fintech and healthcare.
-- [Lindy](https://lowob.com/research/ai-agent-pricing-teardown-2026/): Personal and team assistants with integrations.
-- [Linford & Co](https://lowob.com/research/soc-2-for-ai-vendors/)
-- [LingQ](https://lowob.com/cortex/stack/language-learning/): Pairs reading and listening material with vocabulary practice.
-- [LinkedIn Ads](https://lowob.com/synapse/tools/linkedin-ads/): LinkedIn Ads is LinkedIn's self-service advertising platform for reaching professionals by job title, function, seniority, company and industry.
-- [LinkedIn Sales Navigator](https://lowob.com/synapse/stack/prospect-data-and-enrichment/): Account and lead search on LinkedIn data.
-- [Linklaters](https://lowob.com/research/crypto-market-structure-2027/)
-- [Linux](https://lowob.com/research/ground-control/events/open-source-summit-europe-2027/): Standard or open project
-- [Linux Foundation](https://lowob.com/research/what-is-the-agent2agent-protocol/)
-- [The Linux Foundation](https://lowob.com/research/ground-control/events/open-source-summit-europe-2027/)
-- [Lion Bio](https://lowob.com/research/ground-control/funding/)
-- [LIONS](https://lowob.com/research/ground-control/events/cannes-lions-international-festival-of-creativity-2027/): Event or organizer
-- [LiteLLM](https://lowob.com/synapse/tools/litellm/): LiteLLM is an open-source AI gateway that puts many model providers behind one API, with spend tracking, budgets and routing.
-- [LiveKit](https://lowob.com/synapse/stack/voice-agents/): Open-source real-time voice and video infrastructure.
-- [LiveRamp](https://lowob.com/research/marketing-measurement-2027/): Data connectivity: it matches a company's customer records to the identifiers ad platforms use, and runs clean rooms for sharing data with partners.
-- [LlamaIndex](https://lowob.com/synapse/stack/agent-frameworks-sdks-and-standards/): Agents and RAG over documents.
-- [LlamaParse](https://lowob.com/synapse/stack/parsing-crawling-and-web-data/): Complex PDF and table parsing.
-- [llms.txt](https://lowob.com/research/what-is-llms-txt/): llms.txt is a Markdown file at your site's root that tells AI tools what your site covers and links to clean, text-only versions of your pages.
-- [LM Studio](https://lowob.com/synapse/stack/model-gateways-and-inference/): LM Studio is a desktop app for trying the same idea.
-- [LMSYS](https://lowob.com/research/what-is-model-routing/)
-- [LocalGlobe](https://lowob.com/research/investors/): Generalist seed and Series A fund in London.
-- [Loeb & Loeb](https://lowob.com/research/ai-regulation-tracker/)
-- [Logfire](https://lowob.com/research/pydantic-logfire-pricing/)
-- [London Business School](https://lowob.com/research/what-is-retargeting/)
-- [London Tech Week](https://lowob.com/research/ground-control/events/london-tech-week-2027/)
-- [London Venture Partners](https://lowob.com/research/investors/): Invests only in the games ecosystem worldwide, from angel and pre-seed through growth.
-- [Looka](https://lowob.com/synapse/stack/image-and-design/): Logos and brand kits.
-- [Looker](https://lowob.com/research/semantic-layer-tools-compared/): Governed metrics model.
-- [Loop AI](https://lowob.com/research/investors/nyca-partners/)
-- [Loop Habit Tracker](https://lowob.com/cortex/stack/habit-tracking/): Combines habit reminders and progress charts in an open-source app.
-- [Loops](https://lowob.com/synapse/stack/email-lifecycle-and-newsletters/): Email for software companies.
-- [Lotame](https://lowob.com/reach/directory/audience-data/): A data platform for collecting, enriching and activating audience data, with a marketplace of third-party segments and its own identifier.
-- [Lotsa Helping Hands](https://lowob.com/cortex/stack/care-coordination/): Coordinates meals and practical support through a community page.
-- [Lovable](https://lowob.com/synapse/tools/lovable/): Tool
-- [LSEG](https://lowob.com/research/the-financial-data-providers-your-agents-can-call-today/)
-- [LTP](https://lowob.com/research/ground-control/events/liquidity-2027/): Event or organizer
-- [Luma](https://lowob.com/synapse/tools/luma/): Tool
-- [Luma Agents](https://lowob.com/synapse/stack/video-generation-and-avatars/): Tool
-- [Lumar](https://lowob.com/synapse/stack/seo-platforms-and-crawlers/): Website intelligence and crawling.
-- [Lumikai](https://lowob.com/research/investors/): An India fund for interactive media, digital platforms and games.
-- [Lusha](https://lowob.com/research/what-is-crm-data-hygiene/): Tool
-- [Lux Capital](https://lowob.com/research/investors/): Backs science-driven companies before the market understands them, grouped under security, productivity, and science and knowledge.
+Source: https://lowob.com/research/ground-control/companies/l/
+Publisher: lowob (https://lowob.com/)
+Updated: 2026-12-23
+
+> Summary: 90 names that start with L, with the difference between Langfuse and LangGraph, plus Lovable, LinkedIn Ads and London Tech Week.
+
+90 names start with L, and 11 of them have a full tool review. Six begin with "Lang", which gets confusing, because Langfuse and LangSmith are rivals and LangGraph does a different job.
+
+[Langfuse](https://lowob.com/synapse/tools/langfuse/) records what your AI agents did and scores it, with no charge per seat, so the whole team can use it. [LangGraph](https://lowob.com/synapse/tools/langgraph/) is a free framework for engineers who need control over how an agent moves from step to step. [Lovable](https://lowob.com/synapse/tools/lovable/) lets people who don't code build an internal tool, though an engineer should review anything that touches customer data. [LinkedIn Ads](https://lowob.com/synapse/tools/linkedin-ads/) makes sense if your deals are big enough to carry the cost of reaching named roles at named accounts. [London Tech Week](https://lowob.com/research/ground-control/events/london-tech-week-2027/) runs June 7 to 11, 2027, and **lowob**'s advice is that the fringe dinners matter more than the expo.
+
+## Browse A to Z
+
+Looking for one name? Use the search at the top of the page.
+
+[L Catterton A consumer-only private equity firm that invests through buyout, growth, regional, credit and real estate funds.](https://lowob.com/research/investors/) [L.E.K. Consulting](https://lowob.com/research/what-is-committed-vs-consumption-revenue/) [L1D Invests in crypto-native fund managers and founders, giving institutional investors exposure through fund-of-funds, venture and direct vehicles.](https://lowob.com/research/investors/) [La Growth Machine LinkedIn, email and X sequences.](https://lowob.com/synapse/stack/outreach-and-sequencing/) [Lago Lago is an open-source billing platform for subscriptions, usage-based pricing and prepaid credits, available as a cloud service or self-hosted.](https://lowob.com/synapse/tools/lago/) [Lakera Tool](https://lowob.com/synapse/tools/lakera/) [Lakestar Backs founders building critical technology in Europe.](https://lowob.com/research/investors/) [Lamar](https://lowob.com/reach/guides/moving-and-storage/) [Lamar Advertising One of the largest US billboard owners, with deep coverage of highways and smaller markets.](https://lowob.com/reach/guides/moving-and-storage/) [Laminar Open-source agent observability.](https://lowob.com/synapse/stack/observability-and-evals/) [LanceDB Embedded multimodal vector DB.](https://lowob.com/synapse/stack/vector-and-search-databases/) [Landbase](https://lowob.com/research/top-100-ai-gtm-tools-2027/) [LangChain LangChain makes tools for building and running AI agents, including the LangSmith platform for testing and governing them.](https://lowob.com/research/langfuse-vs-langsmith/) [Langflow Open-source visual agent builder.](https://lowob.com/synapse/stack/no-code-agent-builders/) [Langfuse Langfuse is an open-source platform for tracing, evaluating and improving large language model and AI agent applications.](https://lowob.com/synapse/tools/langfuse/) [LangGraph LangGraph is LangChain's open-source framework and runtime for building and controlling stateful AI agent workflows.](https://lowob.com/synapse/tools/langgraph/) [LangMem Memory for LangGraph agents.](https://lowob.com/synapse/stack/agent-memory/) [LangSmith Tool](https://lowob.com/synapse/tools/langsmith/) [Latent Space](https://lowob.com/research/top-100-ai-voices-2027/) [Later Visual planning and creator tools.](https://lowob.com/synapse/compare/hootsuite-alternatives/) [Latitude](https://lowob.com/research/investors/) [Latitude59 Event or organizer](https://lowob.com/research/ground-control/events/latitude59-2027/) [Lattice Backs early infrastructure, networks and apps that widen access to money and markets, on the view that open markets and open-source software win.](https://lowob.com/research/investors/) [LAUNCH Accelerator](https://lowob.com/research/ground-control/directory/) [LaunchKC Grants Competition](https://lowob.com/research/ground-control/directory/) [Lavender](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/) [The Law Society](https://lowob.com/research/the-build-order-for-professional-services-firms/) [LawNext](https://lowob.com/research/the-build-order-for-professional-services-firms/) [Layer3 Tool](https://lowob.com/synapse/tools/layer3/) [LeadGenius](https://lowob.com/research/renewal-season/06-gtm-data-orchestration/) [Leadpages A landing page and popup builder with conversion focused templates.](https://lowob.com/reach/guides/landing-pages-and-conversion-testing/) [LeapRate](https://lowob.com/news/hkma-cmu-digital-asset-platform/) [LED Truck Media Mobile billboard trucks with LED screens that drive or park along a route you choose.](https://lowob.com/reach/guides/outdoor-and-location-media-stack/) [lemlist lemlist is a sales outreach platform, made by lempire, that finds leads and runs sequences across email, LinkedIn and calls.](https://lowob.com/synapse/tools/lemlist/) [Lemniscap Invests early in cryptoassets and blockchain startups.](https://lowob.com/research/investors/) [Lenny's Newsletter](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/) [Leonardo Image and video models (Canva).](https://lowob.com/synapse/stack/image-and-design/) [Lerer Hippeau A New York generalist seed firm that backs pre-seed and seed companies across consumer and enterprise, with AI as a current focus.](https://lowob.com/research/investors/lerer-hippeau/) [Les Echos-Le Parisien Event or organizer](https://lowob.com/research/ground-control/events/vivatech-2027/) [Letta Letta is a San Francisco AI research lab founded by the creators of MemGPT, the open-source agent memory project.](https://lowob.com/research/the-5-agent-memory-layers-worth-testing-and-how-to-test-them/) [Lewis Silkin](https://lowob.com/research/what-is-conversation-intelligence/) [LexisNexis](https://lowob.com/research/eu-ai-act-fundamental-rights-impact-assessment/) [Libby Provides access to ebooks and audiobooks from participating public libraries.](https://lowob.com/cortex/stack/reading/) [Lido](https://lowob.com/research/community-that-survives-the-airdrop/) [Life360](https://lowob.com/research/how-much-does-native-advertising-cost/) [Lifesight](https://lowob.com/research/marketing-mix-modeling-tools-compared/) [Lightcast](https://lowob.com/research/gtm-teams-2027/) [Lightspeed Faction Backs early crypto projects across the stack, from base layers to applications, without a sector limit, in equity and tokens.](https://lowob.com/research/investors/) [Lightspeed Venture Partners Multi-stage firm that backs companies from seed through growth in enterprise, AI, cybersecurity, consumer, fintech and healthcare.](https://lowob.com/research/ground-control/funding/) [Lindy Personal and team assistants with integrations.](https://lowob.com/research/ai-agent-pricing-teardown-2026/) [Linford & Co](https://lowob.com/research/soc-2-for-ai-vendors/) [LingQ Pairs reading and listening material with vocabulary practice.](https://lowob.com/cortex/stack/language-learning/) [LinkedIn Ads LinkedIn Ads is LinkedIn's self-service advertising platform for reaching professionals by job title, function, seniority, company and industry.](https://lowob.com/synapse/tools/linkedin-ads/) [LinkedIn Sales Navigator Account and lead search on LinkedIn data.](https://lowob.com/synapse/stack/prospect-data-and-enrichment/) [Linklaters](https://lowob.com/research/crypto-market-structure-2027/) [Linux Standard or open project](https://lowob.com/research/ground-control/events/open-source-summit-europe-2027/) [Linux Foundation](https://lowob.com/research/what-is-the-agent2agent-protocol/) [The Linux Foundation](https://lowob.com/research/ground-control/events/open-source-summit-europe-2027/) [Lion Bio](https://lowob.com/research/ground-control/funding/) [LIONS Event or organizer](https://lowob.com/research/ground-control/events/cannes-lions-international-festival-of-creativity-2027/) [LiteLLM LiteLLM is an open-source AI gateway that puts many model providers behind one API, with spend tracking, budgets and routing.](https://lowob.com/synapse/tools/litellm/) [LiveKit Open-source real-time voice and video infrastructure.](https://lowob.com/synapse/stack/voice-agents/) [LiveRamp Data connectivity: it matches a company's customer records to the identifiers ad platforms use, and runs clean rooms for sharing data with partners.](https://lowob.com/research/marketing-measurement-2027/) [LlamaIndex Agents and RAG over documents.](https://lowob.com/synapse/stack/agent-frameworks-sdks-and-standards/) [LlamaParse Complex PDF and table parsing.](https://lowob.com/synapse/stack/parsing-crawling-and-web-data/) [llms.txt llms.txt is a Markdown file at your site's root that tells AI tools what your site covers and links to clean, text-only versions of your pages.](https://lowob.com/research/what-is-llms-txt/) [LM Studio LM Studio is a desktop app for trying the same idea.](https://lowob.com/synapse/stack/model-gateways-and-inference/) [LMSYS](https://lowob.com/research/what-is-model-routing/) [LocalGlobe Generalist seed and Series A fund in London.](https://lowob.com/research/investors/) [Loeb & Loeb](https://lowob.com/research/ai-regulation-tracker/) [Logfire](https://lowob.com/research/pydantic-logfire-pricing/) [London Business School](https://lowob.com/research/what-is-retargeting/) [London Tech Week](https://lowob.com/research/ground-control/events/london-tech-week-2027/) [London Venture Partners Invests only in the games ecosystem worldwide, from angel and pre-seed through growth.](https://lowob.com/research/investors/) [Looka Logos and brand kits.](https://lowob.com/synapse/stack/image-and-design/) [Looker Governed metrics model.](https://lowob.com/research/semantic-layer-tools-compared/) [Loop AI](https://lowob.com/research/investors/nyca-partners/) [Loop Habit Tracker Combines habit reminders and progress charts in an open-source app.](https://lowob.com/cortex/stack/habit-tracking/) [Loops Email for software companies.](https://lowob.com/synapse/stack/email-lifecycle-and-newsletters/) [Lotame A data platform for collecting, enriching and activating audience data, with a marketplace of third-party segments and its own identifier.](https://lowob.com/reach/directory/audience-data/) [Lotsa Helping Hands Coordinates meals and practical support through a community page.](https://lowob.com/cortex/stack/care-coordination/) [Lovable Tool](https://lowob.com/synapse/tools/lovable/) [LSEG](https://lowob.com/research/the-financial-data-providers-your-agents-can-call-today/) [LTP Event or organizer](https://lowob.com/research/ground-control/events/liquidity-2027/) [Luma Tool](https://lowob.com/synapse/tools/luma/) [Luma Agents Tool](https://lowob.com/synapse/stack/video-generation-and-avatars/) [Lumar Website intelligence and crawling.](https://lowob.com/synapse/stack/seo-platforms-and-crawlers/) [Lumikai An India fund for interactive media, digital platforms and games.](https://lowob.com/research/investors/) [Lusha Tool](https://lowob.com/research/what-is-crm-data-hygiene/) [Lux Capital Backs science-driven companies before the market understands them, grouped under security, productivity, and science and knowledge.](https://lowob.com/research/investors/)
+
+## Is your company here?
+
+Claim the page to correct a fact or add one. If you’re missing, suggest your tool and **lowob** will check it.
+
+[Claim a page](https://lowob.com/contact/?topic=groundcontrol-claim&source=groundcontrol-claim) [Suggest a tool](https://lowob.com/contact/?topic=tool&source=groundcontrol-v2)
+
+## We just launched in beta. What did we get wrong?
+
+Tell **lowob** about a wrong date, a missing event or something you wish this did. What you send decides what gets built next.
+
+## groundcontrol finds the date. lowob helps you act on it.
+
+The same team connects AI tools for companies and buys media, including around events.
+
+[Start a conversation](https://lowob.com/contact/?source=groundcontrol-v2) [Get dates by email](https://lowob.com/#ground-control-beta)

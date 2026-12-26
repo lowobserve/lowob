@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-08-servicenow-knowledge-2027-early-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:ServiceNow Knowledge 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-08-service
+ now-knowledge-2027-early-price
+DESCRIPTION:Up to USD 400 off a full-conference pass if you register by Jan
+ uary 8\, 2027. The pass was USD 2\,195 in 2026\, and the 2027 price wasn't
+  on the pricing page lowob read.
+END:VEVENT
+END:VCALENDAR

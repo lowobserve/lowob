@@ -6,27 +6,26 @@ METHOD:PUBLISH
 X-WR-CALNAME:groundcontrol events in San Jose\, 2027
 BEGIN:VEVENT
 UID:nvidia-gtc-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270319
 SUMMARY:NVIDIA GTC 2027
-LOCATION:San Jose McEnery Convention Center\, San Jose\, CA\, United State
- s
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .nvidia.com/gtc/\nDetails: https://lowob.com/research/ground-control/event
- s/nvidia-gtc-2027/
+LOCATION:San Jose McEnery Convention Center\, San Jose\, CA\, United States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ nvidia.com/gtc/\nDetails: https://lowob.com/research/ground-control/events
+ /nvidia-gtc-2027/
 URL:https://lowob.com/research/ground-control/events/nvidia-gtc-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ai-and-big-data-expo-north-america-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270618
 SUMMARY:AI & Big Data Expo North America 2027
 LOCATION:San Jose McEnery Convention Center\, San Jose\, CA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  ai-expo.net/northamerica/\nDetails: https://lowob.com/research/ground-cont
  rol/events/ai-and-big-data-expo-north-america-2027/
 URL:https://lowob.com/research/ground-control/events/ai-and-big-data-expo-n
@@ -36,12 +35,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kdd-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270806
 SUMMARY:KDD 2027
 LOCATION:San Jose McEnery Convention Center\, San Jose\, CA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://kdd2
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://kdd2
  027.kdd.org/\nDetails: https://lowob.com/research/ground-control/events/kd
  d-2027/
 URL:https://lowob.com/research/ground-control/events/kdd-2027/
@@ -50,12 +49,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ai-infra-summit-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270830
 DTEND;VALUE=DATE:20270903
 SUMMARY:AI Infra Summit 2027
 LOCATION:San Jose McEnery Convention Center\, San Jose\, CA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://ai-i
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://ai-i
  nfra-summit.com/\nDetails: https://lowob.com/research/ground-control/event
  s/ai-infra-summit-2027/
 URL:https://lowob.com/research/ground-control/events/ai-infra-summit-2027/
@@ -64,14 +63,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pytorch-conference-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271008
 SUMMARY:PyTorch Conference 2027
 LOCATION:San Jose\, CA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://even
- ts.linuxfoundation.org/pytorch-conference/\nDetails: https://lowob.com/res
- earch/ground-control/events/pytorch-conference-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/pytorch-conference-2027/\nDetails: https://lowob.co
+ m/research/ground-control/events/pytorch-conference-2027/
 URL:https://lowob.com/research/ground-control/events/pytorch-conference-202
  7/
 STATUS:CONFIRMED

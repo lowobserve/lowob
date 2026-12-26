@@ -6,14 +6,15 @@ METHOD:PUBLISH
 X-WR-CALNAME:South Summit Brazil 2027
 BEGIN:VEVENT
 UID:south-summit-brazil-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270417
 SUMMARY:South Summit Brazil 2027
-LOCATION:Porto Alegre\, Brazil
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- southsummit.io/\nDetails: https://lowob.com/research/ground-control/events
- /south-summit-brazil-2027/
+LOCATION:Cais Mauá\, Av. Mauá 1050\, Centro Histórico\, Porto Alegre\, B
+ razil
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ southsummit.io/e/brazil-2027\nDetails: https://lowob.com/research/ground-c
+ ontrol/events/south-summit-brazil-2027/
 URL:https://lowob.com/research/ground-control/events/south-summit-brazil-20
  27/
 STATUS:CONFIRMED

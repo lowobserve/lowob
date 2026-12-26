@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-18-kdd-2027-applied-track-abstracts-due@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:KDD 2027: research and applied track abstracts due
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-18-kdd-202
+ 7-applied-track-abstracts-due
+DESCRIPTION:Research and applied data science track abstracts\, second cycl
+ e\, are due January 18\, 2027\, anywhere on Earth time. Papers follow on J
+ anuary 25.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-03-31-k5-konferenz-2027-early-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:K5 Konferenz 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-03-31-k5-konf
+ erenz-2027-early-price
+DESCRIPTION:Retailers and brands pay EUR 599 and service providers EUR 949 
+ until March 31\, 2027. The retailer ticket is EUR 649 from April 1. All pl
+ us VAT.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-18-digiday-media-buying-summit-2027-early-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Digiday Media Buying Summit (March 2027): early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-18-digiday
+ -media-buying-summit-2027-early-price
+DESCRIPTION:USD 3\,395 (Connect Pass) to USD 4\,945 (Premium Connect Pass) 
+ until January 18\, 2027\, then USD 3\,595 and USD 5\,445. Discounted Media
+  Buyer passes for qualifying buyers.
+END:VEVENT
+END:VCALENDAR

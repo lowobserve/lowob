@@ -3,7 +3,7 @@
   "description": "Every lowob offering in one file: what it is, who it is for, what you get, how long it takes, what it starts from and the first step. The same facts are on each offering page.",
   "publisher": "lowob",
   "url": "https://lowob.com/offers.json",
-  "built": "2026-12-16",
+  "built": "2026-12-24",
   "count": 11,
   "cite_as": "Source: lowob, with a link to the offer url and its updated date",
   "offers": [
@@ -13,7 +13,7 @@
       "type": "product",
       "url": "https://lowob.com/the-read/",
       "markdown_url": "https://lowob.com/the-read/index.md",
-      "summary": "lowob READ is a written, priced audit of how a company finds, wins and keeps customers. It takes 2 to 3 weeks and covers strategy, growth, distribution, revenue and the tools underneath.",
+      "summary": "lowob READ is a written, priced audit of how a company finds, wins and keeps customers. It takes 2 to 3 weeks and covers one function or all four: strategy, growth, distribution and revenue. A full READ also covers the tools underneath.",
       "what_it_is": "A written, priced audit of how your company finds, wins and keeps customers",
       "who_its_for": "Companies with a real problem where the next move isn’t clear",
       "what_you_get": "The written READ, a 90-day plan, a budget view, a fix list and a walk-through call",
@@ -39,7 +39,7 @@
         "https://lowob.com/synapse/",
         "https://lowob.com/system/"
       ],
-      "updated": "2026-12-16"
+      "updated": "2026-12-24"
     },
     {
       "name": "lowob SYNAPSE",
@@ -82,12 +82,12 @@
       "type": "product",
       "url": "https://lowob.com/reach/",
       "markdown_url": "https://lowob.com/reach/index.md",
-      "summary": "lowob REACH runs your ad platforms and media buying against goals you set together. The budget moves each month toward what works.",
+      "summary": "lowob REACH runs your ad platforms and media buying against goals you set together, and the budget moves each month toward what works.",
       "what_it_is": "Your ad platforms and media buying, run for you against agreed goals",
       "who_its_for": "Companies that can’t tell what their ad budget bought",
       "what_you_get": "A goals audit, managed platforms, ad spend strategy, tracking and a monthly report",
       "how_long": "Monthly, with first campaigns live in weeks 3 and 4",
-      "starts_from": "$1,000 a month; ad spend is paid by you, directly",
+      "starts_from": "Quoted after a READ of your ads; ad spend is paid by you, directly",
       "first_step": "A free one-hour consultation",
       "first_step_url": "https://lowob.com/contact/?offer=reach&source=reach-glance",
       "prices_from": [
@@ -96,12 +96,6 @@
           "amount": 0,
           "currency": "USD",
           "per": null
-        },
-        {
-          "name": "lowob REACH",
-          "amount": 1000,
-          "currency": "USD",
-          "per": "month"
         }
       ],
       "related_offers": [
@@ -109,7 +103,7 @@
         "https://lowob.com/distribution/",
         "https://lowob.com/system/"
       ],
-      "updated": "2026-12-16"
+      "updated": "2026-12-24"
     },
     {
       "name": "lowob VOICE",

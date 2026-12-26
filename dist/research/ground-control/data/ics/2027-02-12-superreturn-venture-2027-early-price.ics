@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-02-12-superreturn-venture-2027-early-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:SuperReturn Venture 2027 (formerly SuperVenture): early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-12-superre
+ turn-venture-2027-early-price
+DESCRIPTION:GBP 2\,399 plus 19% VAT if you book by February 12\, 2027\, aga
+ inst GBP 2\,799 at the full rate. LPs can apply to attend free.
+END:VEVENT
+END:VCALENDAR

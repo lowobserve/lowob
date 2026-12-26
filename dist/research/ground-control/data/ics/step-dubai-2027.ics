@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:Step Dubai 2027
 BEGIN:VEVENT
 UID:step-dubai-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270205
 SUMMARY:Step Dubai 2027
-LOCATION:Dubai Internet City\, Dubai\, United Arab Emirates
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://step
+LOCATION:Dubai Internet City Amphitheatre\, Dubai\, United Arab Emirates
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://step
  conference.com/\nDetails: https://lowob.com/research/ground-control/events
  /step-dubai-2027/
 URL:https://lowob.com/research/ground-control/events/step-dubai-2027/

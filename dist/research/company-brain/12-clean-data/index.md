@@ -1,16 +1,19 @@
 # How do you keep CRM data clean?
 
 Source: https://lowob.com/research/company-brain/12-clean-data/
-Publisher: lowob (https://lowob.com)
-Published: 2026-12-02 · Updated: 2026-12-08
+Publisher: lowob (https://lowob.com/)
+Published: 2026-12-02
+Updated: 2026-12-23
 
 > Summary: CRM data hygiene that lasts: match before you create, supersede instead of overwriting, let stale data decay, and a 15-minute weekly routine.
 
-*Updated 8 December 2026 · Next review: June 2027*
+Keep one record per person, flag conflicts for a human, never overwrite anything silently, and run a 15-minute weekly routine.
+
+*Updated December 23, 2026 · Next review: June 2027*
 
 The 60-second version
 
-CRM data hygiene means one record per person and organization, every key field dated and sourced, conflicts flagged for a person, and old data allowed to fade. Most teams treat cleaning as a one-off project and watch the mess come back within a quarter. The fix is three rules and a routine: match before you create, supersede rather than overwrite, and let unconfirmed data decay; then spend 15 minutes a week on the conflict queue. Do a deep clean once, before you connect agents, because an agent reading duplicates will merge two people's histories or miss half of one. In 2026, B2B sellers estimated a third of their CRM records were wrong, incomplete or out of date, and sales teams using agents named manual errors and duplicates as the top data problems hurting them.
+CRM data hygiene means one record per person and organization, every key field dated and sourced, conflicts flagged for a person, and old data allowed to fade. If you treat cleaning as a one-off project the mess comes back, because the forms and syncs that made it are still running. The fix is three rules and a routine: match before you create, supersede rather than overwrite, let unconfirmed data decay, and then spend 15 minutes a week on the conflict queue. Do a deep clean once, before you connect agents, because an agent reading duplicates will merge two people's histories or miss half of one. In 2026, B2B sellers estimated about a third of their CRM records were wrong, incomplete or out of date, and sales teams using agents named manual errors and duplicates as the top data problems hurting them.
 
 **Do this first:** **Back up the CRM** to plain files.
 
@@ -20,15 +23,17 @@ Short on time? Start with [how to build a company brain in 5 steps](https://lowo
 
 | Fact | As of | Source |
 | --- | --- | --- |
-| B2B sellers estimated 32% of CRM contact and account records are inaccurate, incomplete or outdated | Sep 2026 | [PPC Land, on Firmable](https://ppc.land/b2b-sales-teams-estimate-32-of-their-crm-data-is-flawed-firmable-finds/) |
+| 222 B2B sales professionals estimated that 32% of their CRM contact and account records are inaccurate, incomplete or outdated (self-reported, vendor survey) | Sep 2026 | [PPC Land, on Firmable](https://ppc.land/b2b-sales-teams-estimate-32-of-their-crm-data-is-flawed-firmable-finds/) |
 | 46% of sales pros using AI agents said data quality issues were hurting sales; manual errors and duplicate data topped the list | 2026 | [WalkMe, citing Salesforce State of Sales](https://www.walkme.com/blog/crm-adoption-forecast-accuracy/) |
 | 62% of respondents in a 2026 Validity study reported direct revenue loss due to poor CRM data quality | 2026 | [Diginomica, on Validity](https://diginomica.com/how-poor-crm-data-continues-plague-marketings-ai-initiatives-board-may-not-see-it) |
 
-Chart: **lowob** RESEARCH. Sources: Firmable via PPC Land; Salesforce via WalkMe; Validity via Diginomica. [Link to this chart](#figure-1)
+![What goes wrong in CRM data, and what each problem does to an agent reading it.](https://lowob.com/assets/research/company-brain/12-clean-data-1.svg)
+
+Chart: **lowob** RESEARCH. Sources: Firmable via PPC Land; Salesforce via WalkMe; Validity via Diginomica.
 
 ## What does clean data actually mean?
 
-Five properties, each testable:
+Clean data has five properties, and you can test each one:
 
 | Property | Means | Test |
 | --- | --- | --- |
@@ -38,7 +43,7 @@ Five properties, each testable:
 | **Current** | Old information is marked as old | Nothing older than your decay window is shown as current |
 | **Consistent** | Two systems don't disagree about the same fact | CRM and billing show the same customer status |
 
-"Perfect" isn't on the list. Clean enough to act on, and honest about what's uncertain, is the standard.
+"Perfect" isn't on the list. The standard is data that's clean enough to act on and honest about what's uncertain.
 
 ## The five kinds of mess
 
@@ -52,9 +57,11 @@ Five properties, each testable:
 
 ## Rule 1: match before you create
 
-Chart: **lowob** RESEARCH. [Link to this chart](#figure-2)
+![Three rules plus a weekly routine: match before create, supersede never overwrite, let data decay, 15 minutes a week.](https://lowob.com/assets/research/company-brain/12-clean-data-2.svg)
 
-Most duplicates are created by syncs and forms. People cause few of them. Every way a record can enter the system should check for an existing match first.
+Chart: **lowob** RESEARCH.
+
+Most duplicates are created by syncs and forms, though manual entry causes some too. Every way a record can enter the system should check for an existing match first.
 
 **Match rules for people,** in order of strength:
 
@@ -77,7 +84,7 @@ Most duplicates are created by syncs and forms. People cause few of them. Every 
 | Medium (name and company) | Attach, and flag for a person to confirm |
 | Weak (name only) | Create, and flag as a possible duplicate |
 
-Set these rules in every sync: forms, email, notetaker, enrichment tools, imports. One sync without match rules can create hundreds of duplicates in a week.
+Set these rules in every sync, whether it's forms, email, notetaker, enrichment tools or imports, because one sync without match rules can create hundreds of duplicates in a week.
 
 ## Rule 2: supersede, never overwrite
 
@@ -90,7 +97,7 @@ When new information arrives that differs from what's there, don't replace it si
 | Two systems disagree about a fact | The system of record wins ([Chapter 10](https://lowob.com/research/company-brain/10-the-record-layer/)); the other gets corrected |
 | An agent thinks a field is wrong | It proposes a correction; the owner approves ([Chapter 20](https://lowob.com/research/company-brain/20-human-gates/)) |
 
-The reason is trust. People stop trusting a record when values they set change without explanation, and they start keeping their own spreadsheets, which is how the mess began. We cover the principle in detail in [supersede, never overwrite](https://lowob.com/research/supersede-never-overwrite/).
+The reason is trust. People stop trusting a record when values they set change without explanation, and they start keeping their own spreadsheets, which is how the mess began. The principle is covered in detail in [supersede, never overwrite](https://lowob.com/research/supersede-never-overwrite/).
 
 ## Rule 3: let unconfirmed data decay
 
@@ -104,11 +111,11 @@ Information gets old. A job title, a phone number, a buying signal or a "warm" f
 | Relationship strength | 6 to 12 months without contact | Drops a level |
 | Deal stage | Set by your sales cycle | Deals with no activity past the window flagged as stalled |
 
-Decay is how the system stays honest without anyone deleting data. Agents see an "unconfirmed" label and say so, instead of stating an old title as fact.
+Decay keeps the system honest without anyone deleting data, because agents see an "unconfirmed" label and say so instead of stating an old title as fact.
 
 ## How do you do a one-time deep clean?
 
-Do this once, before connecting agents. For a CRM with a few thousand contacts it's two to five days of work.
+You do a deep clean once, before connecting agents, by working through the steps below in order. For a CRM with a few thousand contacts it's two to five days of work.
 
 | Step | What | Tip |
 | --- | --- | --- |
@@ -122,11 +129,11 @@ Do this once, before connecting agents. For a CRM with a few thousand contacts i
 | 8 | **Reconcile with billing** | Customer status matches invoices |
 | 9 | **Turn on match rules** in every sync | So it doesn't come back |
 
-Step 7 matters more than people expect. Archived records stay searchable but drop out of agent context and rankings. An agent that reads 4,000 contacts of which 2,500 are dead spends its attention badly.
+Step 7 matters more than people expect. Archived records stay searchable but drop out of agent context and rankings, and an agent that reads 4,000 contacts of which 2,500 are dead spends its attention badly.
 
 ## The 15-minute weekly routine
 
-Cleaning once doesn't keep data clean. A short routine does. Each record owner, or the system owner for small teams, spends 15 minutes a week on:
+Cleaning once doesn't keep data clean, but a short routine does. Each record owner, or the system owner for small teams, spends 15 minutes a week on:
 
 1. **The conflict queue:** values that differ from what a person set. Accept or reject each.
 2. **Possible duplicates:** weak matches flagged by syncs. Merge or dismiss.
@@ -137,9 +144,11 @@ If the queue regularly takes more than 15 minutes, a sync is misconfigured. Find
 
 ## A worked example
 
-Chart: **lowob** RESEARCH. [Link to this chart](#figure-3)
+![Table of an illustrative 25-person agency before a deep clean, right after it and three months later. Organizations fall from 2,140 to 1,310, and duplicates drop from about 35% to under 2%.](https://lowob.com/assets/research/company-brain/12-clean-data-3.svg)
 
-An illustrative 25-person agency with about 6,000 CRM contacts, drawn from patterns in our 2026 audits; the figures are illustrative.
+Chart: **lowob** RESEARCH.
+
+This is an illustrative 25-person agency with about 6,000 CRM contacts, and the figures are illustrative too.
 
 | Measure | Before | After deep clean | After 3 months of routine |
 | --- | --- | --- | --- |
@@ -150,7 +159,7 @@ An illustrative 25-person agency with about 6,000 CRM contacts, drawn from patte
 | Active records with source and date on key fields | ~20% | 90% | 95% |
 | Weekly conflict queue | None | Started | 25 to 40 items, about 12 minutes |
 
-The biggest single cause of duplicates turned out to be a form integration with no match rule, creating a new company for every submission. Fixing that one setting did more than the whole deep clean to keep the numbers stable.
+In this example, the biggest single cause of duplicates is a form integration with no match rule, which creates a new company for every submission. Fixing that one setting does more than the whole deep clean to keep the numbers stable.
 
 ## How agents should treat data quality
 
@@ -174,7 +183,7 @@ The biggest single cause of duplicates turned out to be a form integration with 
 
 ## What can enrichment tools do, and what can't they?
 
-Enrichment tools fill missing fields (titles, company size, industry) from outside data. Useful, with limits:
+Enrichment tools fill missing fields (titles, company size, industry) from outside data. They're useful, but there are limits:
 
 | Can | Can't |
 | --- | --- |
@@ -186,13 +195,13 @@ Treat enrichment as a sync like any other: match before create, supersede rather
 
 ## The data-quality dashboard
 
-Five numbers, checked monthly:
+There are five numbers to check monthly:
 
 | Number | Target |
 | --- | --- |
-| Duplicate rate (sample of 20) | Under 2% |
+| Duplicates in a random sample of 20 | None, because even one is 5% |
 | Active records with owner | Over 98% |
-| Key fields with source and date | Over 95% |
+| Key fields with source and date | 95% or more |
 | Weekly conflict queue | Cleared in 15 minutes |
 | Records with decayed fields | Falling or stable |
 
@@ -210,7 +219,9 @@ Clean data is what makes every agent's output trustworthy.
 
 ## How do you know the data is staying clean?
 
-Chart: **lowob** RESEARCH. [Link to this chart](#figure-4)
+![What good looks like for clean data at 30, 60 and 90 days: Day 30: Backup taken; Day 60: Deep clean done; Day 90: Dashboard numbers on target for a month.](https://lowob.com/assets/research/company-brain/12-clean-data-4.svg)
+
+Chart: **lowob** RESEARCH.
 
 | By day | You should see | If you don't |
 | --- | --- | --- |
@@ -220,19 +231,19 @@ Chart: **lowob** RESEARCH. [Link to this chart](#figure-4)
 
 ## What do people push back on about a cleanup?
 
-**"We cleaned the CRM last year and it's a mess again."** Cleaning doesn't hold without match rules in every sync and a weekly routine. Find the sync creating duplicates; it's usually a form or an enrichment tool.
+**"We cleaned the CRM last year and it's a mess again."** Cleaning doesn't hold without match rules in every sync and a weekly routine. Find the sync creating duplicates, which is usually a form or an enrichment tool.
 
-**"Merging will lose history."** Merge tools keep history on the surviving record; take a full backup first and review medium-confidence matches by hand.
+**"Merging will lose history."** Merge tools keep history on the surviving record, but take a full backup first and review medium-confidence matches by hand.
 
-**"Decay will hide information we need."** Decayed data stays visible, labeled unconfirmed. It just stops being treated as current or ranked as hot.
+**"Decay will hide information we need."** Decayed data stays visible and labeled unconfirmed. All that changes is that it's no longer treated as current or ranked as hot.
 
-**"Nobody has 15 minutes a week."** Then the queue grows until an agent quotes a wrong title to a client. Fifteen minutes is cheaper than that conversation.
+**"Nobody has 15 minutes a week."** Then the queue grows until an agent quotes a wrong title to a client, and fifteen minutes is cheaper than that conversation.
 
-**"Can't AI just fix it?"** It can find and suggest. It shouldn't merge or overwrite human-set fields without a person.
+**"Can't AI just fix it?"** It can find and suggest, but it shouldn't merge or overwrite human-set fields without a person.
 
 ## What should you do in the first two weeks?
 
-This plan assumes one owner, working part time, on a CRM of a few thousand contacts.
+In the first two weeks, back up the CRM, fix the match rules where duplicates come from, do the clean and start the weekly routine. This plan assumes one owner, working part time, on a CRM of a few thousand contacts.
 
 | Day | Do | Output |
 | --- | --- | --- |
@@ -252,21 +263,21 @@ This plan assumes one owner, working part time, on a CRM of a few thousand conta
 | Approach | What you do | Best when | Start here |
 | --- | --- | --- | --- |
 | **On your own** | Follow this chapter's steps and fill in the matching table in the free workbook | You have an owner with a few hours a week and a team of under 20 | [The 2027 Stack Audit workbook](https://lowob.com/downloads/lowob-2027-stack-audit.pdf) |
-| **With the right tools** | Use the tool categories that do this job well, and score each tool before you commit ([Chapter 9](https://lowob.com/research/company-brain/09-tool-scorecard/)) | You know the job and want the tooling right | [CRM](https://lowob.com/synapse/stack/#dir-crm), [Prospect data](https://lowob.com/synapse/stack/#dir-sdata) in the **lowob** SYNAPSE directory, and our [2027 picks](https://lowob.com/research/lowob-top-picks-2027-sales/) |
-| **With us** | We run it with you as part of **lowob** SYNAPSE: audit, pilot, build or run | You'd rather move faster, or nobody has the time | [Book a free one-hour consultation](https://lowob.com/contact/?offer=synapse&source=brain-ch12-ways) |
+| **With the right tools** | Use the tool categories that do this job well, and score each tool before you commit ([Chapter 9](https://lowob.com/research/company-brain/09-tool-scorecard/)) | You know the job and want the tooling right | [CRM](https://lowob.com/synapse/stack/#dir-crm), [Prospect data](https://lowob.com/synapse/stack/#dir-sdata) in the **lowob** SYNAPSE directory, and the [2027 picks](https://lowob.com/research/lowob-top-picks-2027-sales/) |
+| **Done with you** | Run with you as part of **lowob** SYNAPSE: audit, pilot, build or run | You'd rather move faster, or nobody has the time | [Book a free one-hour consultation](https://lowob.com/contact/?offer=synapse&source=brain-ch12-ways) |
 
-Not sure which tools you need at all? The [2027 stack builder](https://lowob.com/synapse/stack/) asks seven questions and gives you a starting stack by layer.
+Not sure which tools you need at all? The [2027 stack builder](https://lowob.com/synapse/builder/) asks ten questions and gives you a starting stack by layer.
 
-## More from **lowob** RESEARCH
+## More from lowob RESEARCH
 
-* [What is CRM data hygiene?](https://lowob.com/research/what-is-crm-data-hygiene/)
-* [What is data enrichment?](https://lowob.com/research/what-is-data-enrichment/)
+- [What is CRM data hygiene?](https://lowob.com/research/what-is-crm-data-hygiene/)
+- [What is data enrichment?](https://lowob.com/research/what-is-data-enrichment/)
 
 ## If you already know this:
 
 Fix the syncs before cleaning the data, or the clean won't last. Set match rules in every integration, apply supersede-never-overwrite to any field a person set, add decay windows to signals and roles, and keep the weekly conflict queue under 15 minutes. Archive rather than delete, and keep agents reading active records only.
 
-## What we'd do
+## What lowob would do
 
 1. **Back up the CRM** to plain files.
 2. **Find the duplicate source:** usually a form or sync with no match rule. Fix it first.
@@ -290,39 +301,36 @@ Fix the syncs before cleaning the data, or the clean won't last. Set match rules
 ## Common questions
 
 **How do I clean up duplicate records in a CRM?**
-Back up first, normalize domains and names, merge organizations by domain, then people by email and by name plus company, review medium-confidence matches by hand, and turn on match rules in every sync so duplicates don't return. Our [guide to deduplicating CRM records](https://lowob.com/research/how-to-deduplicate-crm-records/) goes step by step.
+Back up first, normalize domains and names, merge organizations by domain, then people by email and by name plus company, review medium-confidence matches by hand, and turn on match rules in every sync so duplicates don't return. The [guide to deduplicating CRM records](https://lowob.com/research/how-to-deduplicate-crm-records/) goes step by step.
 
-**What is data decay?**
-Information becoming out of date over time: roles change, numbers change, signals go cold. Mark old, unconfirmed data as such rather than treating it as current.
+**What is data decay?** Data decay is information becoming out of date over time, as roles change, numbers change and signals go cold. Mark old, unconfirmed data as such rather than treating it as current.
 
-**Should we delete old contacts?**
-Archive them instead. They stay searchable for history but drop out of agent context, rankings and reports.
+**Should we delete old contacts?** Archive them instead, because archived contacts stay searchable for history but drop out of agent context, rankings and reports.
 
 **How often should we clean CRM data?**
 Do a deep clean once, then spend about 15 minutes a week on the conflict queue, possible duplicates and agent-proposed corrections.
 
-**Can AI clean our data for us?**
-It can find likely duplicates, suggest corrections and fill missing fields. A person should approve merges and corrections, especially on fields people set.
+**Can AI clean our data for us?** It can find likely duplicates, suggest corrections and fill missing fields, but a person should approve merges and corrections, especially on fields people set.
 
 ## Next move
 
-Find the sync creating your duplicates this week; it's usually a form. Then read [Chapter 13: capturing reasoning](https://lowob.com/research/company-brain/13-capturing-reasoning/). To clean it with us, [book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=brain-ch12)Starts with a free one-hour consultation..
+This week, find the sync that's creating your duplicates, which is usually a form. Then read [Chapter 13: capturing reasoning](https://lowob.com/research/company-brain/13-capturing-reasoning/). For help cleaning it, [book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=brain-ch12) , starting with a free one-hour consultation.
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)Starts with a free one-hour consultation.[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article) Starts with a free one-hour consultation. [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 Previous: [Chapter 11: Shared definitions](https://lowob.com/research/company-brain/11-shared-definitions/) · Next: [Chapter 13: Capturing reasoning](https://lowob.com/research/company-brain/13-capturing-reasoning/)
 
 ## Sources
 
-* [PPC Land: B2B sales teams estimate 32% of their CRM data is flawed (Firmable, Sep 2026)](https://ppc.land/b2b-sales-teams-estimate-32-of-their-crm-data-is-flawed-firmable-finds/)
-* [WalkMe: The real cost of low CRM adoption (citing Salesforce State of Sales)](https://www.walkme.com/blog/crm-adoption-forecast-accuracy/)
-* [Diginomica: How poor CRM data continues to plague marketing's AI initiatives (Validity)](https://diginomica.com/how-poor-crm-data-continues-plague-marketings-ai-initiatives-board-may-not-see-it)
+- [PPC Land: B2B sales teams estimate 32% of their CRM data is flawed (Firmable, Sep 2026)](https://ppc.land/b2b-sales-teams-estimate-32-of-their-crm-data-is-flawed-firmable-finds/)
+- [WalkMe: The real cost of low CRM adoption (citing Salesforce State of Sales)](https://www.walkme.com/blog/crm-adoption-forecast-accuracy/)
+- [Diginomica: How poor CRM data continues to plague marketing's AI initiatives (Validity)](https://diginomica.com/how-poor-crm-data-continues-plague-marketings-ai-initiatives-board-may-not-see-it)
 
 ## How to cite this
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**Cite as:** **lowob** SYNAPSE (2026). Clean CRM data that stays clean. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/12-clean-data/](https://lowob.com/research/company-brain/12-clean-data/)
+**Cite as:** **lowob** SYNAPSE (2026). Clean CRM data that stays clean. **lowob**. Published December 2, 2026, updated December 23, 2026. [https://lowob.com/research/company-brain/12-clean-data/](https://lowob.com/research/company-brain/12-clean-data/)
 
 BibTeX
 
@@ -339,37 +347,9 @@ BibTeX
 
 Using a chart? Each chart has its own link (for example [https://lowob.com/research/company-brain/12-clean-data/#figure-1](https://lowob.com/research/company-brain/12-clean-data/#figure-1)). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
 
-Changelog
+## Changelog
 
-* 2 Dec 2026: First published.
-
-[All Research](https://lowob.com/research/#all)
-
-## Content List
-
-1. [Key facts](#key-facts)
-2. [What does clean data actually mean?](#what-does-clean-data-actually-mean)
-3. [The five kinds of mess](#the-five-kinds-of-mess)
-4. [Rule 1: match before you create](#rule-1-match-before-you-create)
-5. [Rule 2: supersede, never overwrite](#rule-2-supersede-never-overwrite)
-6. [Rule 3: let unconfirmed data decay](#rule-3-let-unconfirmed-data-decay)
-7. [How do you do a one-time deep clean?](#how-do-you-do-a-one-time-deep-clean)
-8. [The 15-minute weekly routine](#the-15-minute-weekly-routine)
-9. [A worked example](#a-worked-example)
-10. [How agents should treat data quality](#how-agents-should-treat-data-quality)
-11. [How does this change by type of business?](#how-does-this-change-by-type-of-business)
-12. [What can enrichment tools do, and what can't they?](#what-can-enrichment-tools-do-and-what-cant-they)
-13. [The data-quality dashboard](#the-data-quality-dashboard)
-14. [Where does clean data fit in the company brain?](#where-does-clean-data-fit-in-the-company-brain)
-15. [How do you know the data is staying clean?](#how-do-you-know-the-data-is-staying-clean)
-16. [What do people push back on about a cleanup?](#what-do-people-push-back-on-about-a-cleanup)
-17. [What should you do in the first two weeks?](#what-should-you-do-in-the-first-two-weeks)
-18. [Three ways to approach clean data](#three-ways-to-approach-clean-data)
-19. [More from lowob RESEARCH](#more-from-lowob-research)
-20. [If you already know this:](#if-you-already-know-this)
-21. [What we'd do](#what-wed-do)
-22. [Worksheet: data rules](#worksheet-data-rules)
-23. [Common questions](#common-questions)
-24. [Next move](#next-move)
-25. [Sources](#sources)
-26. [How to cite this](#cite-this-heading)
+- December 23, 2026: Corrected the duplicate target, because a sample of 20 can't show a rate under 2%.
+- December 23, 2026: Corrected the number of questions the stack builder asks, which is ten.
+- December 23, 2026: Added who was surveyed for the 32% CRM data figure, and made plain that the 25-person agency example is illustrative.
+- Dec 2, 2026: First published.

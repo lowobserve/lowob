@@ -6,17 +6,17 @@ METHOD:PUBLISH
 X-WR-CALNAME:NiCE World 2027
 BEGIN:VEVENT
 UID:nice-interactions-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270524
 DTEND;VALUE=DATE:20270527
 SUMMARY:NiCE World 2027
-LOCATION:Walt Disney World Swan and Dolphin Resort\, Orlando\, FL\, United
-  States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .nice.com/interactions\nDetails: https://lowob.com/research/ground-control
- /events/nice-interactions-2027/
-URL:https://lowob.com/research/ground-control/events/nice-interactions-202
- 7/
+LOCATION:Walt Disney World Swan and Dolphin Resort\, Orlando\, FL\, United 
+ States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ nice.com/interactions\nDetails: https://lowob.com/research/ground-control/
+ events/nice-interactions-2027/
+URL:https://lowob.com/research/ground-control/events/nice-interactions-2027
+ /
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

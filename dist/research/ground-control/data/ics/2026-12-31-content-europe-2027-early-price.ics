@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-31-content-europe-2027-early-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Content Europe 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2026-12-31-content
+ -europe-2027-early-price
+DESCRIPTION:EUR 499 until December 31\, 2026\, then EUR 599 to January 31\,
+  EUR 699 to February 28\, 2027 and EUR 799 after that. Approved buyers fro
+ m channels and platforms get in free.
+END:VEVENT
+END:VCALENDAR

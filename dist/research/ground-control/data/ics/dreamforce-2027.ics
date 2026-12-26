@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:Dreamforce 2027
 BEGIN:VEVENT
 UID:dreamforce-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270924
 SUMMARY:Dreamforce 2027
 LOCATION:Moscone Center\, San Francisco\, CA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  salesforce.com/dreamforce/\nDetails: https://lowob.com/research/ground-con
  trol/events/dreamforce-2027/
 URL:https://lowob.com/research/ground-control/events/dreamforce-2027/

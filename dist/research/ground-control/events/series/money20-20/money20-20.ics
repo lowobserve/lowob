@@ -6,13 +6,13 @@ METHOD:PUBLISH
 X-WR-CALNAME:groundcontrol: Money20/20 2027
 BEGIN:VEVENT
 UID:money20-20-asia-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270430
 SUMMARY:Money20/20 Asia 2027
 LOCATION:Queen Sirikit National Convention Center (QSNCC)\, Bangkok\, Thail
  and
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://asia
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://asia
  .money2020.com/attend/thailand-bkk\nDetails: https://lowob.com/research/gr
  ound-control/events/money20-20-asia-2027/
 URL:https://lowob.com/research/ground-control/events/money20-20-asia-2027/
@@ -21,28 +21,28 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:money20-20-europe-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270611
 SUMMARY:Money20/20 Europe 2027
 LOCATION:RAI Amsterdam\, Amsterdam\, Netherlands
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://eur
- ope.money2020.com/\nDetails: https://lowob.com/research/ground-control/eve
- nts/money20-20-europe-2027/
-URL:https://lowob.com/research/ground-control/events/money20-20-europe-202
- 7/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://euro
+ pe.money2020.com/\nDetails: https://lowob.com/research/ground-control/even
+ ts/money20-20-europe-2027/
+URL:https://lowob.com/research/ground-control/events/money20-20-europe-2027
+ /
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:money20-20-middle-east-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270917
 SUMMARY:Money20/20 Middle East 2027
 LOCATION:Riyadh Exhibition and Convention Center (RECC)\, Malham\, Riyadh (
  Malham)\, Saudi Arabia
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://mone
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://mone
  y2020middleeast.com/\nDetails: https://lowob.com/research/ground-control/e
  vents/money20-20-middle-east-2027/
 URL:https://lowob.com/research/ground-control/events/money20-20-middle-east
@@ -52,13 +52,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:money20-20-usa-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271019
 DTEND;VALUE=DATE:20271022
 SUMMARY:Money20/20 USA 2027
 LOCATION:Las Vegas Convention Center and Resorts World\, Las Vegas\, NV\, U
  nited States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://us.m
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://us.m
  oney2020.com/\nDetails: https://lowob.com/research/ground-control/events/m
  oney20-20-usa-2027/
 URL:https://lowob.com/research/ground-control/events/money20-20-usa-2027/

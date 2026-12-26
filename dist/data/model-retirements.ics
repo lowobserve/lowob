@@ -5,29 +5,30 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:AI model retirements (lowob)
 BEGIN:VEVENT
 UID:anthropic-claude-sonnet-4-5-2026-11-30@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Anthropic retired claude-sonnet-4-5
-DESCRIPTION:Retired: claude-sonnet-4-5. Replacement: Claude Sonnet 5.5. Sou
+DESCRIPTION:Retired: claude-sonnet-4-5. Replacement: Claude Sonnet 5.6. Sou
  rce: https://platform.claude.com/docs/en/about-claude/model-deprecations
 URL:https://lowob.com/research/ai-model-retirement-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:openai-agent-builder-2026-11-30@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:OpenAI retired Agent Builder\; reusable prompts (/v1/prompts)\; hos
  ted Evals
 DESCRIPTION:Retired: Agent Builder\; reusable prompts (/v1/prompts)\; hoste
- d Evals. Replacement: Promptfoo suggested for evals. Source: https://devel
- opers.openai.com/api/docs/deprecations
+ d Evals. Replacement: Agents SDK or Workspace Agents\; prompts in code\; P
+ romptfoo for evals. Source: https://developers.openai.com/api/docs/depreca
+ tions
 URL:https://lowob.com/research/ai-model-retirement-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:openai-image-models-2026-12-01@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:OpenAI retired gpt-image-1-mini\, gpt-image-1.5\, chatgpt-image-lat
@@ -39,7 +40,7 @@ URL:https://lowob.com/research/ai-model-retirement-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:openai-gpt-5-family-o3-2026-12-11@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:OpenAI retired GPT-5\, GPT-5 mini\, GPT-5 nano\, GPT-5 pro\, o3\, o
@@ -51,21 +52,35 @@ URL:https://lowob.com/research/ai-model-retirement-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:openai-self-serve-fine-tuning-api-2026-12-15@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:OpenAI retires Self-serve fine-tuning API (/v1/fine_tuning) and the
+SUMMARY:OpenAI retired Self-serve fine-tuning API (/v1/fine_tuning) and the
   dashboard Fine-tuning tab\; existing fine-tuned models keep serving until
   their base model retires
-DESCRIPTION:Retires: Self-serve fine-tuning API (/v1/fine_tuning) and the d
+DESCRIPTION:Retired: Self-serve fine-tuning API (/v1/fine_tuning) and the d
  ashboard Fine-tuning tab\; existing fine-tuned models keep serving until t
  heir base model retires. Replacement: not stated. Source: https://develope
  rs.openai.com/api/docs/deprecations
 URL:https://lowob.com/research/ai-model-retirement-calendar/
 END:VEVENT
 BEGIN:VEVENT
+UID:google-gemini-4-argon-2026-12-15@lowob.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Google retired Gemini 4 Argon (requests now route to Gemini 4 Carbo
+ n at $4 / $20\; this covers the Gemini API\, and Google's enterprise agent
+  platform still lists Argon until October 13\, 2027)
+DESCRIPTION:Retired: Gemini 4 Argon (requests now route to Gemini 4 Carbon 
+ at $4 / $20\; this covers the Gemini API\, and Google's enterprise agent p
+ latform still lists Argon until October 13\, 2027). Replacement: Gemini 4 
+ Carbon. Source: https://forest.watch.impress.co.jp/docs/news/2161875.html
+URL:https://lowob.com/research/ai-model-retirement-calendar/
+END:VEVENT
+BEGIN:VEVENT
 UID:inception-mercury-api-2026-12-28@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Inception retires Mercury API and dashboard (whole service)
@@ -74,19 +89,29 @@ DESCRIPTION:Retires: Mercury API and dashboard (whole service). Replacement
 URL:https://lowob.com/research/ai-model-retirement-calendar/
 END:VEVENT
 BEGIN:VEVENT
+UID:mistral-codestral-25-08-2026-12-31@lowob.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Mistral retires Codestral 25.08
+DESCRIPTION:Retires: Codestral 25.08. Replacement: not stated. Source: http
+ s://docs.mistral.ai/getting-started/models/models_overview/
+URL:https://lowob.com/research/ai-model-retirement-calendar/
+END:VEVENT
+BEGIN:VEVENT
 UID:openai-tts-1-tts-1-hd-gpt-4o-mini-tts-2027-01-06@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:OpenAI retires tts-1\, tts-1-hd\, gpt-4o-mini-tts
 DESCRIPTION:Retires: tts-1\, tts-1-hd\, gpt-4o-mini-tts. Replacement: gpt-r
- ealtime-2.1-mini. Source: https://developers.openai.com/api/docs/deprecati
- ons
+ ealtime-2.1-mini (Realtime API only\, not /v1/audio/speech). Source: https
+ ://developers.openai.com/api/docs/deprecations
 URL:https://lowob.com/research/ai-model-retirement-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:openai-gpt-5-2-gpt-5-4-and-gpt-5-4-mini-with-eu-2027-01-11@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:OpenAI retires GPT-5.2\, GPT-5.4 and GPT-5.4 mini with EU residency
@@ -98,17 +123,19 @@ URL:https://lowob.com/research/ai-model-retirement-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:openai-dated-gpt-4o-gpt-4-1-2027-01-14@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-SUMMARY:OpenAI retires Dated GPT-4o and GPT-4.1 versions
-DESCRIPTION:Retires: Dated GPT-4o and GPT-4.1 versions. Replacement: gpt-6-
- luna. Source: https://developers.openai.com/api/docs/deprecations
+SUMMARY:OpenAI retires gpt-4o\, gpt-4o-mini\, gpt-4.1 and gpt-4.1-mini text
+  models\, including dated versions
+DESCRIPTION:Retires: gpt-4o\, gpt-4o-mini\, gpt-4.1 and gpt-4.1-mini text m
+ odels\, including dated versions. Replacement: GPT-6 Luna. Source: https:/
+ /developers.openai.com/api/docs/deprecations
 URL:https://lowob.com/research/ai-model-retirement-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:openai-gpt-realtime-gpt-realtime-mini-gpt-audio-2027-01-20@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:OpenAI retires gpt-realtime\, gpt-realtime-mini\, gpt-audio\, gpt-a
@@ -117,23 +144,24 @@ SUMMARY:OpenAI retires gpt-realtime\, gpt-realtime-mini\, gpt-audio\, gpt-a
 DESCRIPTION:Retires: gpt-realtime\, gpt-realtime-mini\, gpt-audio\, gpt-aud
  io-mini\; gpt-4o realtime and audio versions\; gpt-4o-mini-transcribe-2025
  -03-20. Replacement: gpt-realtime-2.1\, gpt-realtime-2.1-mini\, gpt-audio-
- 1.5\, gpt-4o-mini-transcribe-2025-12-15. Source: https://developers.openai
- .com/api/docs/deprecations
+ 1.5\, gpt-4o-mini-transcribe-2025-12-15 (which itself retires February 26\
+ , 2027). Source: https://developers.openai.com/api/docs/deprecations
 URL:https://lowob.com/research/ai-model-retirement-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:anthropic-claude-opus-4-5-2027-01-22@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Anthropic retires Claude Opus 4.5
-DESCRIPTION:Retires: Claude Opus 4.5. Replacement: Claude Opus 5.5. Source:
-  https://platform.claude.com/docs/en/about-claude/model-deprecations
+DESCRIPTION:Retires: Claude Opus 4.5. Replacement: Claude Opus 5.6 (or 5.5)
+ . Source: https://platform.claude.com/docs/en/about-claude/model-deprecati
+ ons
 URL:https://lowob.com/research/ai-model-retirement-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:openai-gpt-5-5-cyber-preview-2027-02-01@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:OpenAI retires gpt-5.5-cyber-preview
@@ -144,7 +172,7 @@ URL:https://lowob.com/research/ai-model-retirement-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:openai-gpt-image-2-gpt-image-2-2026-04-21-2027-02-10@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:OpenAI retires gpt-image-2\, gpt-image-2-2026-04-21
@@ -155,15 +183,17 @@ URL:https://lowob.com/research/ai-model-retirement-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:openai-whisper-1-gpt-4o-transcribe-gpt-4o-mini-2027-02-26@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:OpenAI retires whisper-1\, gpt-4o-transcribe\, gpt-4o-mini-transcri
- be\, gpt-4o-transcribe-diarize\; /v1/audio/translations
+ be (including the 2025-12-15 version)\, gpt-4o-transcribe-diarize\; /v1/au
+ dio/translations
 DESCRIPTION:Retires: whisper-1\, gpt-4o-transcribe\, gpt-4o-mini-transcribe
- \, gpt-4o-transcribe-diarize\; /v1/audio/translations. Replacement: gpt-li
- ve-transcribe or gpt-transcribe\; /v1/realtime/translations. Source: https
- ://developers.openai.com/api/docs/deprecations
+  (including the 2025-12-15 version)\, gpt-4o-transcribe-diarize\; /v1/audi
+ o/translations. Replacement: gpt-live-transcribe or gpt-transcribe\; /v1/r
+ ealtime/translations. Source: https://developers.openai.com/api/docs/depre
+ cations
 URL:https://lowob.com/research/ai-model-retirement-calendar/
 END:VEVENT
 BEGIN:VEVENT
@@ -180,13 +210,24 @@ URL:https://lowob.com/research/ai-model-retirement-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:openai-gpt-5-1-gpt-5-3-codex-gpt-5-4-nano-2027-04-01@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:OpenAI retires gpt-5.1\, gpt-5.3-codex\, gpt-5.4-nano
 DESCRIPTION:Retires: gpt-5.1\, gpt-5.3-codex\, gpt-5.4-nano. Replacement: g
  pt-6.2-sol (gpt-5.1\, gpt-5.3-codex)\; gpt-6-luna (gpt-5.4-nano). Source: 
  https://developers.openai.com/api/docs/deprecations
+URL:https://lowob.com/research/ai-model-retirement-calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:mistral-medium-3-5-26-04-2027-04-30@lowob.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Mistral retires Mistral Medium 3.5 (26.04)
+DESCRIPTION:Retires: Mistral Medium 3.5 (26.04). Replacement: Mistral Large
+  4. Source: https://docs.mistral.ai/getting-started/models/models_overview
+ /
 URL:https://lowob.com/research/ai-model-retirement-calendar/
 END:VEVENT
 BEGIN:VEVENT
@@ -203,7 +244,7 @@ URL:https://lowob.com/research/ai-model-retirement-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:openai-gpt-realtime-2-gpt-live-1-2027-06-01@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:OpenAI retires gpt-realtime-2\, gpt-live-1

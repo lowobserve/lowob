@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:NexTech Week Tokyo 2027 Autumn
 BEGIN:VEVENT
 UID:nextech-week-tokyo-autumn-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271208
 DTEND;VALUE=DATE:20271211
 SUMMARY:NexTech Week Tokyo 2027 Autumn
 LOCATION:Makuhari Messe\, 2-1 Nakase\, Mihama-ku\, Chiba\, Chiba\, Japan
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  nextech-week.jp/autumn/en-gb.html\nDetails: https://lowob.com/research/gro
  und-control/events/nextech-week-tokyo-autumn-2027/
 URL:https://lowob.com/research/ground-control/events/nextech-week-tokyo-aut

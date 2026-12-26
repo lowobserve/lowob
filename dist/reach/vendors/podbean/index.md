@@ -1,27 +1,24 @@
 # Podbean Ads Marketplace Review (2027)
 
 Source: https://lowob.com/reach/vendors/podbean/
-Publisher: lowob (https://lowob.com)
-Published: 2026-12-14 · Updated: 2026-12-14
+Publisher: lowob (https://lowob.com/)
+Published: 2026-12-14
+Updated: 2026-12-23
 
 > Summary: Podbean Ads Marketplace for 2027: self-serve podcast campaigns from $200, CPM bidding, published impression estimates, targeting and podcaster controls.
 
-A self-serve podcast ad marketplace where the advertiser sets a CPM bid.
+Podbean runs a self-serve podcast ad marketplace where you set a CPM bid. Campaigns start at $200, and by Podbean's own estimates a budget of $750 or more works out to roughly $15 to $19 per thousand impressions.
 
-Vendor review · **lowob** REACH
-By **lowob** REACH · Published Dec 14, 2026
+**Verdict on Podbean Ads Marketplace:** It's the cheapest way to test podcast audio on niche shows, and the only one of the three marketplaces **lowob** compares that publishes impression estimates by budget. What you buy self-serve is pre-recorded spots, so contact Podbean if you want a host-read campaign.
 
-**Verdict on Podbean Ads Marketplace:** The cheapest way to test podcast audio on niche shows, and the only marketplace here that publishes impression estimates by budget. Expect pre-recorded spots, not host-reads.
+**What it is:** Podbean is a podcast host with a two-sided ads marketplace, where advertisers set a budget, an audience and a CPM bid, and Podbean inserts their audio ads into matching episodes across shows on its platform.
 
-**What it is:** a podcast host with a two-sided ads marketplace. Advertisers set a budget, an audience and a CPM bid, and Podbean inserts their audio ads into matching episodes across shows on its platform.
-
-**lowob take:** It has the smallest minimum among the podcast marketplaces here: $200 (Podbean help center, checked December 14, 2026; the article was last modified November 29, 2024). Podbean is also the only one that publishes what a budget buys. Its estimates work out to roughly $15 to $19 per thousand impressions for budgets of $750 and up. What you get is a pre-recorded spot on niche shows, not a host's endorsement.
+**lowob take:** It has the smallest minimum of the [three podcast marketplaces](https://lowob.com/reach/compare/podcast-ad-marketplaces/) compared here, at $200 (Podbean help center, checked December 14, 2026, on an article last modified November 29, 2024). It also publishes what a budget buys, so you have a rough idea of the impressions before you pay. The self-serve marketplace gets you a pre-recorded spot on niche shows, while host-read campaigns go through a separate contact form.
 
 ## Key facts
 
-| | |
-|---|---|
 | Category | Audio and podcast advertising |
+| --- | --- |
 | **lowob** verdict | Cheapest podcast test on niche shows, with published impression estimates |
 | Best for | Small advertisers testing podcast ads on niche shows |
 | Minimum | $200 per campaign. Checked December 14, 2026. |
@@ -33,19 +30,19 @@ By **lowob** REACH · Published Dec 14, 2026
 
 ## Podbean pricing and minimums in 2027
 
-From Podbean's help center (budget article last modified November 29, 2024) and its marketplace tutorial, both checked December 14, 2026.
+The figures are from Podbean's help center (budget article last modified November 29, 2024) and its marketplace tutorial, both checked December 14, 2026.
 
 | Budget | Podbean's estimated ad impressions | Implied cost per 1,000 (**lowob** calculation) |
-|---|---|---|
+| --- | --- | --- |
 | $300 to $750 | About 10K to 40K | About $19 to $30 |
 | $750 to $1,500 | About 40K to 100K | About $15 to $19 |
 | $1,500 to $5,000 | About 100K to 320K | About $15 to $16 |
 | $5,000+ | More than 320K | Under about $16 at $5,000 |
 
-The implied CPMs divide each end of the budget band by its impression estimate. For example, $1,500 ÷ 100K × 1,000 = $15, and $5,000 ÷ 320K × 1,000 ≈ $15.60. Podbean calls these estimates, not prices. Its tutorial says matching and delivery depend on "bidding activity". It gives no fixed CPM.
+To get the implied CPMs, each end of the budget band is divided by its impression estimate. For example, $1,500 ÷ 100K × 1,000 = $15, and $5,000 ÷ 320K × 1,000 ≈ $15.60. The estimates start at $300, so there isn't one for the $200 minimum. Podbean calls these estimates and not prices, and its tutorial says matching and delivery depend on "bidding activity", with no fixed CPM given.
 
 | Rule | Podbean's terms |
-|---|---|
+| --- | --- |
 | Minimum budget | $200 |
 | Schedule | Start and end dates at 12:00 AM UTC; one month by default; pause, extend or add budget any time |
 | Controls | Frequency cap and campaign pacing |
@@ -53,41 +50,43 @@ The implied CPMs divide each end of the budget band by its impression estimate. 
 
 For context, Podbean's advertising guide quotes typical industry CPMs of $15 to $25 for pre-recorded ads and $15 to $30 for host-read.
 
+**Where the saving is.** Podbean is cheaper to start on, but the rate isn't clearly lower. Acast's guide quotes $15 to $30 per thousand for pre-recorded ads ([Acast review](https://lowob.com/reach/vendors/acast/)), and Podbean's estimates imply about the same range. It's the smallest budgets that pay the most, since going from $300 to $750 is 2.5 times the money for about four times the impressions (10K to 40K), and above $750 the implied rate doesn't move much. So if you can stretch to $750, it's worth it, and if you can't, treat a $200 or $300 campaign as a check that the ad and the offer code work.
+
 ## What it is
 
-The Podbean Ads Marketplace matches an advertiser's targeting and budget to ad slots in episodes on Podbean-hosted shows that opt in. Targeting is by listening device, podcast category or specific podcasts. Advertisers don't need to host on Podbean: brands, agencies, businesses, organizations and other podcasts can all buy.
+The Podbean Ads Marketplace matches your targeting and budget to ad slots in episodes on Podbean-hosted shows that opt in. You can target by listening device, podcast category or specific podcasts. You don't need to host on Podbean to buy, and brands, agencies, businesses, organizations and other podcasts all can.
 
 ## Who it's for
 
-Small advertisers and podcasts testing audio on niche shows with a few hundred dollars. It also suits buyers who want to choose specific podcasts without a sales call. Brands that need host-read endorsements on large shows should look at [Acast's](https://lowob.com/reach/vendors/acast/) sales tier or a network.
+It's for small advertisers and podcasts testing audio on niche shows with a few hundred dollars, and it also suits buyers who want to choose specific podcasts without a sales call. If your brand needs host-read endorsements on large shows, look at [Acast's](https://lowob.com/reach/vendors/acast/) sales tier or a network.
 
 ## Self-serve or managed
 
-Self-serve. You set up, pace, extend and report on campaigns on Podbean's campaign management page.
+The marketplace is self-serve, and you set up, pace, extend and report on campaigns on Podbean's campaign management page. Host-read campaigns are separate, and you ask for those through a contact form.
 
 ## Restricted categories
 
-Podbean doesn't publish an advertiser category list. Podcasters set sensitive-category controls and can reject specific advertisers. Ads in sensitive categories will reach fewer shows, so check delivery early. See [what is a restricted category](https://lowob.com/research/what-is-a-restricted-category/).
+Podbean doesn't publish an advertiser category list, but podcasters set sensitive-category controls and can reject specific advertisers. If your ads are in a sensitive category they'll reach fewer shows, so check delivery early. See [what is a restricted category](https://lowob.com/research/what-is-a-restricted-category/).
 
 ## Measurement
 
-Podbean reports impressions by date, podcast, area, source and ad position. It supports conversion pixels and third-party tracking tags; its guide names Spotify Ad Analytics, DoubleClick and Claritas. The directory's check: match qualifying downloads against each episode's publish date. Use a unique code or URL, and measure cost per response over 30 to 60 days.
+Podbean reports impressions by date, podcast, area, source and ad position. It also supports conversion pixels and third-party tracking tags, and its guide names Spotify Ad Analytics, DoubleClick and Claritas. To check delivery, the directory says to match qualifying downloads against each episode's publish date. Use a unique code or URL, and measure cost per response over 30 to 60 days.
 
 ## Watch-outs
 
-- **Inventory ceiling.** Only Podbean-hosted shows that opt in carry the ads, so a narrow target may underdeliver.
-- **Estimates, not guarantees.** The impression tiers are Podbean's estimates. Check actual delivery weekly.
+- **Inventory ceiling.** The ads only run on Podbean-hosted shows that opt in, so a narrow target may underdeliver.
+- **Estimates, not guarantees.** The impression tiers are only Podbean's estimates, so check actual delivery weekly.
 - **Small-budget premium.** Below $750 the implied CPM is higher, around $19 to $30.
-- **Insertion, not endorsement.** Marketplace ads are inserted audio, not a host reading your copy.
+- **Insertion, not endorsement.** What you get from the marketplace is inserted audio, not a host reading your copy.
 
 ## Alternatives to Podbean
 
-- [Acast](https://lowob.com/reach/vendors/acast/): bigger catalog, self-serve from $250 to $500, host-reads through sales.
+- [Acast](https://lowob.com/reach/vendors/acast/): bigger catalog, self-serve from $250 or $500 depending on which Acast page you read, host-reads through sales.
 - [Spotify Advertising](https://lowob.com/reach/vendors/spotify-advertising/): self-serve audio and video reaching music and podcast listeners, from 250 in local currency.
 - [AdsWizz](https://lowob.com/reach/directory/podcast-hosting-and-measurement/#adswizz) for programmatic audio, [Spreaker](https://lowob.com/reach/directory/podcast-hosting-and-measurement/#spreaker) for iHeart-hosted inventory.
 - Compare in [podcast ad marketplaces compared (2027)](https://lowob.com/reach/compare/podcast-ad-marketplaces/).
 
-## Where **lowob** RESEARCH covers Podbean
+## Where lowob RESEARCH covers Podbean
 
 - [What a $1,000 media test can actually tell a small brand](https://lowob.com/research/1000-dollar-media-test/)
 - [The podcast ad with something to say](https://lowob.com/research/the-podcast-ad-with-something-to-say/)
@@ -114,4 +113,10 @@ Podbean reports impressions by date, podcast, area, source and ad position. It s
 
 Reviews are editorial. Prices are checked on the vendor's own page and dated. This page is not legal, financial or medical advice. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
-[Book **lowob** REACH →](https://lowob.com/reach/) Starting from $1,000 a month, set by scope on a free one-hour consultation. Ad spend is paid by the client, directly, on its own accounts.
+Want this planned and run for you?
+
+Start with a free one-hour consultation.
+
+**lowob** REACH is quoted after a **lowob** READ of your ads, and the first hour is free. Ad spend is paid by the client, directly, on its own accounts.
+
+[Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=reach-vendors-podbean) · [See pricing](https://lowob.com/reach/#pricing)

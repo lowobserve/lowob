@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:ISC2 Security Congress 2027
 BEGIN:VEVENT
 UID:isc2-security-congress-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271009
 DTEND;VALUE=DATE:20271014
 SUMMARY:ISC2 Security Congress 2027
-LOCATION:Gaylord National Resort\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+LOCATION:Gaylord National Resort\, National Harbor\, MD\, United States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  isc2.org/congress\nDetails: https://lowob.com/research/ground-control/even
  ts/isc2-security-congress-2027/
 URL:https://lowob.com/research/ground-control/events/isc2-security-congress

@@ -6,17 +6,17 @@ METHOD:PUBLISH
 X-WR-CALNAME:Future Proof Festival 2027
 BEGIN:VEVENT
 UID:future-proof-festival-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270912
 DTEND;VALUE=DATE:20270916
 SUMMARY:Future Proof Festival 2027
-LOCATION:Huntington Beach boardwalk (outdoor festival site)\, Huntington B
- each\, CA\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://fut
- ureproofhq.com/festival/\nDetails: https://lowob.com/research/ground-contr
- ol/events/future-proof-festival-2027/
-URL:https://lowob.com/research/ground-control/events/future-proof-festival
- -2027/
+LOCATION:Huntington Beach boardwalk (outdoor festival site)\, Huntington Be
+ ach\, CA\, United States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://futu
+ reproofhq.com/festival/\nDetails: https://lowob.com/research/ground-contro
+ l/events/future-proof-festival-2027/
+URL:https://lowob.com/research/ground-control/events/future-proof-festival-
+ 2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -19,16 +19,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:open-banking-expo-canada-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Open Banking Expo Canada 2027
 LOCATION:Toronto\, ON\, Canada
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .openbankingexpo.com/\nDetails: https://lowob.com/research/ground-control/
- events/open-banking-expo-canada-2027/
-URL:https://lowob.com/research/ground-control/events/open-banking-expo-can
- ada-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ openbankingexpo.com/\nDetails: https://lowob.com/research/ground-control/e
+ vents/open-banking-expo-canada-2027/
+URL:https://lowob.com/research/ground-control/events/open-banking-expo-cana
+ da-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -73,29 +73,30 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:payments-canada-summit-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270507
 SUMMARY:The Payments Canada SUMMIT 2027
-LOCATION:Toronto\, ON\, Canada
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .payments.ca/summit\nDetails: https://lowob.com/research/ground-control/ev
- ents/payments-canada-summit-2027/
-URL:https://lowob.com/research/ground-control/events/payments-canada-summi
- t-2027/
+LOCATION:Automotive Building\, Toronto\, ON\, Canada
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ thesummit.ca/\nDetails: https://lowob.com/research/ground-control/events/p
+ ayments-canada-summit-2027/
+URL:https://lowob.com/research/ground-control/events/payments-canada-summit
+ -2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sector-2027@lowob.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271026
 DTEND;VALUE=DATE:20271029
 SUMMARY:SecTor 2027
 LOCATION:Metro Toronto Convention Centre (MTCC)\, Toronto\, Canada
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- blackhat.com/upcoming.html
-URL:https://www.blackhat.com/upcoming.html
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ blackhat.com/upcoming.html\nDetails: https://lowob.com/research/ground-con
+ trol/events/sector-2027/
+URL:https://lowob.com/research/ground-control/events/sector-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -1,20 +1,34 @@
 # Write a launch email sequence
 
-groundcontrol by **lowob** BETA · Skills library · Marketing and ads · **lowob** original · Version 1.0 · Checked December 20, 2026
+Source: https://lowob.com/research/ground-control/skills/launch-email-sequence/
+Publisher: lowob (https://lowob.com/)
+Updated: 2026-12-23
+
+> Summary: Drafts a three-email launch sequence (announce, proof, last call) with subject lines and send timing, held as drafts until a person approves the send.
 
 **What it does:** Drafts a three-email launch sequence (announce, proof, last call) with subject lines and send timing, held as drafts until a person approves the send.
 
-**Works in:** Claude apps (web, desktop); Claude Code; Claude API (Agent Skills); ChatGPT (Project or custom GPT instructions); Other agent builders (any tool that takes a system prompt).
+groundcontrol by **lowob** BETA · Skills library · Marketing and ads · **lowob** original · Version 1.0 · Checked December 20, 2026
+
+**Works in:** Claude apps (web, desktop), Claude Code, Claude API (Agent Skills), ChatGPT (Project or custom GPT instructions), Other agent builders (any tool that takes a system prompt).
 
 **A person approves:** A person approves the copy, the audience and the send times before anything is sent or scheduled.
 
+## When does a three-email launch make sense?
+
+It fits a product or a sale where you have something real for the second email, like reviews, a detail about how it's made or an answer to the main objection. The third email depends on a true end date. If there isn't one, the skill turns it into a plain reminder, and that's the right call because people notice when a deadline keeps moving.
+
+Use it for subscribers who already hear from you. The skill can't see your list, so set up the exclusions in your email platform, including anyone who has bought by the second email. For someone who doesn't know you yet, the [cold email skill](https://lowob.com/research/ground-control/skills/cold-email-first-draft/) is a better place to start.
+
 ## Want this? Copy this skill
 
-Which block do I copy? Using Claude apps, Claude Code or the Claude API: copy the SKILL.md block. Using ChatGPT or another chatbot: use the paste-in version further down.
+**Which block do I copy?** Using Claude apps, Claude Code or the Claude API? Copy the SKILL.md block. Using ChatGPT or another chatbot? Use the paste-in version further down.
 
-Copy the whole block. It is a complete skill in the open Agent Skills format: a `SKILL.md` file with a name, a description and the instructions.
+Copy the whole block. It is a complete skill in the open Agent Skills format: a SKILL.md file with a name, a description and the instructions.
 
-```markdown
+SKILL.md
+
+```
 ---
 name: launch-email-sequence
 description: "Writes a short launch or promotion email sequence for a list: announce, proof or detail, and last call, each with subject options, preview text, body and one call to action, plus send timing and who to exclude (recent buyers, unsubscribers). Drafts only; a person approves before anything is sent or scheduled. Use for product launches, sales, events, waitlist openings and ecommerce drops."
@@ -51,7 +65,9 @@ For each: three subject lines (under 50 characters), preview text (under 90), bo
 
 No skills feature? Paste this at the start of a chat, or into a Project or custom GPT's instructions.
 
-```text
+Paste-in version
+
+```
 Use the instructions below for this whole chat. When I send you the material, follow them exactly. If something you need is missing, ask me before you start.
 
 # Write a launch email sequence
@@ -79,9 +95,9 @@ For each: three subject lines (under 50 characters), preview text (under 90), bo
 
 ### Where to put it
 
-- **Claude apps:** paste the SKILL.md text into a chat and ask Claude to turn it into a skill named `launch-email-sequence`; Claude packages it for you to add. Or make a folder named `launch-email-sequence`, save the text inside it as `SKILL.md`, zip the folder and upload it under Plugins (Add, then Upload). Custom skills need code execution turned on in Settings > Capabilities. Menu names move; Anthropic's help pages have the current steps.
-- **Claude Code:** make a folder `~/.claude/skills/launch-email-sequence/` (for you) or `.claude/skills/launch-email-sequence/` (for one project) and save the text as `SKILL.md` inside it. Claude picks it when the task fits, or type `/launch-email-sequence` to call it.
-- **Claude API:** upload the skill folder through the Agent Skills endpoints and attach it to requests; skills in the API need the code execution tool. Skills don't sync between Claude surfaces, so add it to each one you use.
+- **Claude apps:** paste the SKILL.md text into a chat and ask Claude to turn it into a skill named launch-email-sequence; Claude packages it for you to add. Or make a folder named launch-email-sequence, save the text inside it as SKILL.md, zip the folder and upload it under Plugins (Add, then Upload). Custom skills need code execution turned on in Settings > Capabilities. Menu names move; Anthropic's help pages have the current steps.
+- **Claude Code:** make a folder ~/.claude/skills/launch-email-sequence/ (for you) or .claude/skills/launch-email-sequence/ (for one project) and save the text as SKILL.md inside it. Claude picks it when the task fits, or type /launch-email-sequence to call it.
+- **Claude API:** upload the skill folder through the Agent Skills endpoints and attach it to requests. Skills in the API need the code execution tool, and they don't carry over to or from your Claude account. Claude Code can now copy skills from your claude.ai account (version 2.1.273 or later), but Anthropic's developer docs still say to add a skill to each place you use it, so that's the safer plan.
 - **ChatGPT:** if your plan offers skills, ask ChatGPT to build one from the SKILL.md text. Otherwise paste the "any chatbot" version into a Project's instructions or a custom GPT's instructions.
 - **Other agent builders:** paste the "any chatbot" version as the system prompt or agent instructions (for example the n8n AI Agent node, Zapier agents, Copilot Studio or Dify). Tools that read the open Agent Skills format can take the SKILL.md as is.
 
@@ -91,23 +107,31 @@ For each: three subject lines (under 50 characters), preview text (under 90), bo
 2. Start a new chat and send the prompt below. It includes a short sample, so you can see the skill work before you use your own material.
 3. Compare what you get with the result under "What you should see." Then swap in your own material.
 
-```text
+Prompt to send
+
+```
 Write a launch sequence. Product: a new linen bedding set, 3 colors. Offer: 15% off for subscribers through Sunday, Dec 27, midnight. List: 8,000 subscribers. Proof: our existing cotton sheets have 1,900 five-star reviews. Link: example.com/linen
 ```
 
 ## What you should see
 
-*Tested by **lowob** on December 20, 2026. The output below is what came back when the skill was followed strictly on this sample. Your wording will differ; the shape should not.*
+Tested by **lowob** on December 20, 2026.
 
-**Before (the sample input)**
+The output below is what came back when the skill was followed strictly on this sample. Your wording will differ; the shape should not.
 
-```text
+### Before: the sample input
+
+Sample input
+
+```
 Linen bedding, 3 colors. 15% off for subscribers through Sunday, Dec 27, midnight. 8,000 subscribers. Cotton sheets have 1,900 five-star reviews. example.com/linen
 ```
 
-**After (the skill's output)**
+### After: the skill’s output
 
-```text
+Skill output
+
+```
 Email 1: Announce (Monday)
 Segment: all subscribers.
 Subjects: Linen is here / Our new linen set, in 3 colors / 15% off our new linen, this week
@@ -134,47 +158,46 @@ Exclusions: recent linen buyers from email 2 on; unsubscribed and suppressed con
 Drafts only. A person approves copy, audience and send times before anything is sent or scheduled.
 ```
 
-**What changed and why:** Email 2 uses the cotton reviews honestly, as proof for the brand, not as reviews of the new linen.
+**What changed and why:** Email 2 uses the cotton reviews honestly, as proof for the brand, not as reviews of the new linen. One line did slip through, though. "Those customers asked for something lighter" isn't in the sample input, so in your own run you'd cut a line like that unless it's true.
 
 ## Make it yours
 
 - Add your email platform's personalization tags and footer rules.
-- Add a 'plain text' version request if your list prefers it.
-- Run the subject lines through your own past open rates: paste your top five and ask for more like them.
+- Ask for a plain text version if your list prefers it.
+- Paste your five subject lines with the best open rates and ask for more like them.
 
 ## When it goes wrong
 
 | What you see | What to do |
-|---|---|
-| It writes linen reviews that don't exist. | Proof must come from the inputs. Remove anything that isn't. |
-| Email 3 invents a deadline. | The rules forbid fake urgency. Give the real end date or none. |
-| It tries to schedule in your email tool. | Decline. A person approves and schedules. |
+| --- | --- |
+| It writes linen reviews that don't exist. | Proof has to come from what you gave it, so take out anything that didn't. |
+| Email 3 invents a deadline. | The skill isn't allowed to fake urgency. Give it the real end date, or say there isn't one. |
+| It tries to schedule in your email tool. | Say no, because a person approves and schedules. |
 
 ## Tools this skill uses
 
-- **Klaviyo**: [groundcontrol entry](https://lowob.com/synapse/tools/klaviyo/)
-- **HubSpot**: [groundcontrol entry](https://lowob.com/synapse/tools/hubspot/)
-- **Claude**: [groundcontrol entry](https://lowob.com/synapse/tools/claude/)
-- **ChatGPT**: [groundcontrol entry](https://lowob.com/cortex/tools/chatgpt/)
+- **Klaviyo**: [groundcontrol review](https://lowob.com/synapse/tools/klaviyo/); [vendor site](https://klaviyo.com)
+- **HubSpot**: [groundcontrol review](https://lowob.com/synapse/tools/hubspot/); [vendor site](https://hubspot.com)
+- **Claude**: [groundcontrol review](https://lowob.com/synapse/tools/claude/); [vendor site](https://claude.ai)
+- **ChatGPT**: [groundcontrol review](https://lowob.com/cortex/tools/chatgpt/); [vendor site](https://chatgpt.com)
 
 The skill works without any of these: paste exports or text into the chat instead. Connected tools just save the copy and paste.
 
 ## Safety
 
 - This skill has no scripts. It is plain instructions, so there is nothing to run or install beyond the text.
-- It involves email. Before any of that happens, a person approves the copy, the audience and the send times before anything is sent or scheduled.
+- The skill stops at drafts. A person approves the copy, the audience and the send times before anything is sent or scheduled.
 
 ## Related skills
 
-- [Write a one-page campaign plan](/research/ground-control/skills/one-page-campaign-plan/): Turns a goal, budget and deadline into a one-page campaign plan with the audience, message, channel split, timeline and how you'll measure it.
-- [Write ad copy variants that fit the limits](/research/ground-control/skills/ad-copy-variants/): Writes search and social ad copy in sets you can test, inside each platform's character limits, with counts and a quick policy check.
-- [Read weekly ad performance](/research/ground-control/skills/weekly-ad-performance-read/): Turns a campaign export into a one-screen read: what spent, what returned, what to change, with every budget move left for a person to approve.
+- [Write a one-page campaign plan](https://lowob.com/research/ground-control/skills/one-page-campaign-plan/): Turns a goal, budget and deadline into a one-page campaign plan with the audience, message, channel split, timeline and how you'll measure it.
+- [Write ad copy variants that fit the limits](https://lowob.com/research/ground-control/skills/ad-copy-variants/): Writes search and social ad copy in sets you can test, inside each platform's character limits, with counts and a quick policy check.
+- [Read weekly ad performance](https://lowob.com/research/ground-control/skills/weekly-ad-performance-read/): Turns a campaign export into a one-screen read: what spent, what returned, what to change, with every budget move left for a person to approve.
 
 ## Record
 
-| Field | Value |
-|---|---|
 | id | lowob/launch-email-sequence |
+| --- | --- |
 | job | marketing-and-ads |
 | version | 1.0 |
 | source | **lowob** original |
@@ -184,6 +207,10 @@ The skill works without any of these: paste exports or text into the chat instea
 | tested_on | 2026-12-20, by **lowob** |
 | data | [skills.json](https://lowob.com/research/ground-control/data/skills.json), CC BY 4.0 |
 
-Free to copy, change and share under CC BY 4.0. Credit "groundcontrol by **lowob**" with a link to this page.
+Free to copy, change and share under CC BY 4.0. Credit “groundcontrol by **lowob**” with a link to this page. Every page here has a Markdown twin: [this page as Markdown](https://lowob.com/research/ground-control/skills/launch-email-sequence/index.md).
 
-Want a team's skills built, connected and kept up to date? **Book **lowob** SYNAPSE.**
+## Want a team’s skills built, connected and kept up to date?
+
+**lowob** SYNAPSE builds the skills, the connectors, the approval steps and the agents that use them.
+
+[Book **lowob** SYNAPSE](https://lowob.com/contact/?source=groundcontrol-skills)

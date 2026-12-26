@@ -1,16 +1,19 @@
 # How does company AI break, and how do you fix it?
 
 Source: https://lowob.com/research/company-brain/23-failure-modes/
-Publisher: lowob (https://lowob.com)
-Published: 2026-12-02 · Updated: 2026-12-08
+Publisher: lowob (https://lowob.com/)
+Published: 2026-12-02
+Updated: 2026-12-23
 
 > Summary: Nine AI system failure modes, from bad records and invented signals to silent job failures, drift, lock-in and disuse, with a safeguard for each.
 
-*Updated 8 December 2026 · Next review: June 2027*
+Wrong records, silent failures, drift, lock-in, runaway costs and the rest each have a safeguard that's cheap and well known.
+
+*Updated December 23, 2026 · Next review: June 2027*
 
 The 60-second version
 
-AI systems in small companies fail in nine predictable ways, and each failure mode has a cheap, known safeguard. The nine are duplicate or wrong records, invented or stale signals, silent job failures, drift, things going out that shouldn't, lock-in, cost creep, the builder leaving and disuse. The safeguards: match rules and supersede-never-overwrite, a no-source-no-row rule with decay, a log line and alert for every run, scored tasks before every change, nothing sent automatically, weekly exports and a model gateway, caps with alerts, a named owner with a runbook, and a weekly 15-minute triage. Put all nine in place before go-live, keep a one-page risk register, and review it monthly. Most canceled AI projects don't fail on day one. They fail slowly, on the run.
+AI systems in small companies tend to fail in nine predictable ways, and each failure mode has a cheap, known safeguard. The nine are duplicate or wrong records, invented or stale signals, silent job failures, drift, things going out that shouldn't, lock-in, cost creep, the builder leaving and disuse. To cover them you need match rules with supersede-never-overwrite, a no-source-no-row rule with decay, a log line and alert for every run, scored tasks before every change, nothing sent automatically, weekly exports and a model gateway, caps with alerts, a named owner with a runbook, and a weekly 15-minute triage. Put all nine in place before go-live, keep a one-page risk register and review it every month. Many of these problems build slowly once the system is running.
 
 **Do this first:** **Copy the risk register** and fill in what's in place.
 
@@ -21,11 +24,13 @@ Short on time? Start with [how to build a company brain in 5 steps](https://lowo
 | Fact | As of | Source |
 | --- | --- | --- |
 | Gartner predicts over 40% of agentic AI projects will be canceled by the end of 2027, citing escalating costs, unclear value and inadequate risk controls | Jun 2025 | [Gartner](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027) |
-| 46.9% of enterprises reported AI spend over budget in the second half of 2026 | 2026 | [Futurum](https://futurumgroup.com/press-release/46-9-of-enterprises-report-ai-spend-over-budget-in-2h-2026/) |
-| 57% of enterprises traced at least one confident, wrong agent answer in six months to missing or inconsistent business context | 2026 | [VentureBeat](https://venturebeat.com/orchestration/wall-street-is-debating-the-ai-buildout-enterprises-just-answered-86-say-their-gpus-run-at-half-capacity-or-less) |
-| Mintlify moved Helicone into maintenance mode after acquiring it, with no open-source or self-hosting commitment | Mar 2026 | [HackerNoon](https://hackernoon.com/two-acquisitions-deep-two-still-standing-whats-really-happening-to-open-source-llm-observability) |
+| 46.9% of 1,636 technology decision makers said their organization's AI spend was over budget | Sep 2026 | [Futurum](https://futurumgroup.com/press-release/46-9-of-enterprises-report-ai-spend-over-budget-in-2h-2026/) |
+| 57% of enterprises traced at least one confident, wrong agent answer in six months to missing or inconsistent business context (self-selected survey) | Jun 2026 | [VentureBeat](https://venturebeat.com/orchestration/wall-street-is-debating-the-ai-buildout-enterprises-just-answered-86-say-their-gpus-run-at-half-capacity-or-less) |
+| Mintlify moved Helicone into maintenance mode after acquiring it, with no open-source or self-hosting commitment; Helicone was then sold on to Experiential Labs on December 6, 2026 (reported) | Mar and Dec 2026 | [HackerNoon](https://hackernoon.com/two-acquisitions-deep-two-still-standing-whats-really-happening-to-open-source-llm-observability); [Dealroom](https://dealroom.co/news/179168-experiential-labs-acquires-llm-observability-startup-helicone/) |
 
-Chart: **lowob** RESEARCH. [Link to this chart](#figure-1)
+![Nine failures and the safeguard for each.](https://lowob.com/assets/research/company-brain/23-failure-modes-1.svg)
+
+Chart: **lowob** RESEARCH.
 
 ## What are the nine failure modes?
 
@@ -45,7 +50,7 @@ Chart: **lowob** RESEARCH. [Link to this chart](#figure-1)
 
 ### 1. Duplicate or wrong records
 
-Syncs without match rules, manual entry, enrichment overwriting what people set.
+This usually comes from syncs without match rules, manual entry, or enrichment overwriting what people set.
 
 | What warns you early | What prevents it |
 | --- | --- |
@@ -53,7 +58,7 @@ Syncs without match rules, manual entry, enrichment overwriting what people set.
 
 ### 2. Invented or stale signals
 
-An agent fills a gap with a plausible guess; old news resurfaces; a namesake is mistaken for a contact.
+An agent fills a gap with a plausible guess, old news resurfaces, or a namesake gets mistaken for a contact.
 
 | What warns you early | What prevents it |
 | --- | --- |
@@ -61,7 +66,7 @@ An agent fills a gap with a plausible guess; old news resurfaces; a namesake is 
 
 ### 3. A scheduled job fails quietly
 
-An expired credential, an API change, a model retired, a timeout. The job stops and nobody's told.
+It might be an expired credential, an API change, a retired model or a timeout. The job stops, and nobody's told.
 
 | What warns you early | What prevents it |
 | --- | --- |
@@ -69,7 +74,7 @@ An expired credential, an API change, a model retired, a timeout. The job stops 
 
 ### 4. Quality drifts after a change
 
-A prompt edit, a tool update, a vendor's model update, a change in the data. Agents usually get worse slowly, not suddenly ([how to detect model drift](https://lowob.com/research/how-to-detect-model-drift/)).
+The cause could be a prompt edit, a tool update, a vendor's model update or a change in the data. Agents usually get worse slowly, not suddenly ([how to detect model drift](https://lowob.com/research/what-is-model-drift/)).
 
 | What warns you early | What prevents it |
 | --- | --- |
@@ -77,7 +82,7 @@ A prompt edit, a tool update, a vendor's model update, a change in the data. Age
 
 ### 5. Something goes out that shouldn't
 
-An agent with send permissions, an approval that became a rubber stamp, data shared beyond its contract.
+Here you're looking at an agent with send permissions, an approval that's become a rubber stamp, or data shared beyond what its contract allows.
 
 | What warns you early | What prevents it |
 | --- | --- |
@@ -85,7 +90,7 @@ An agent with send permissions, an approval that became a rubber stamp, data sha
 
 ### 6. Lock-in
 
-History in a tool that won't export; prompts written for one model; a vendor acquired. In 2026 at least one acquired observability tool went into maintenance mode soon after the sale.
+Your history ends up in a tool that won't export, your prompts are written for one model, or a vendor gets acquired. In 2026 at least one acquired observability tool went into maintenance mode soon after the sale.
 
 | What warns you early | What prevents it |
 | --- | --- |
@@ -93,7 +98,7 @@ History in a tool that won't export; prompts written for one model; a vendor acq
 
 ### 7. Costs creep
 
-Usage grows with success; prompts grow; retries pile up; a new agent runs on every event. Nearly half of enterprises overshot AI budgets in late 2026.
+Usage grows as things go well, prompts get longer, retries pile up, or a new agent runs on every event. In a September 2026 Futurum Group survey, 46.9% of enterprises said AI spend was over budget.
 
 | What warns you early | What prevents it |
 | --- | --- |
@@ -101,7 +106,7 @@ Usage grows with success; prompts grow; retries pile up; a new agent runs on eve
 
 ### 8. The builder moves on
 
-One person built it, understood it, and left or moved role. In our experience it's the most common reason small-company systems decay.
+One person built it and understood it, then left or moved role, and nobody else can fix it when something changes.
 
 | What warns you early | What prevents it |
 | --- | --- |
@@ -109,7 +114,7 @@ One person built it, understood it, and left or moved role. In our experience it
 
 ### 9. People stop using it
 
-Drafts that need too much editing; a list too long to act on; the habit never formed; the system answers questions nobody asked.
+The drafts need too much editing, the list is too long to act on, the habit never formed, or the system answers questions nobody asked.
 
 | What warns you early | What prevents it |
 | --- | --- |
@@ -117,9 +122,11 @@ Drafts that need too much editing; a list too long to act on; the habit never fo
 
 ## The risk register
 
-Chart: **lowob** RESEARCH. [Link to this chart](#figure-2)
+![Gartner expects over 40% of agentic AI projects to be canceled by the end of 2027. In 2026 surveys, 46.9% of enterprises said AI spend was over budget, and 57% traced a confident, wrong agent answer to missing or inconsistent context.](https://lowob.com/assets/research/company-brain/23-failure-modes-3.svg)
 
-Keep one page. Review it at the monthly check.
+Chart: **lowob** RESEARCH.
+
+Keep it to one page and review it at the monthly check.
 
 | # | Failure | Safeguard in place? | Last tested | Owner | Status |
 | --- | --- | --- | --- | --- | --- |
@@ -133,13 +140,15 @@ Keep one page. Review it at the monthly check.
 | 8 | Builder moves on |  |  |  |  |
 | 9 | Disuse |  |  |  |  |
 
-"Last tested" matters. A safeguard nobody has tested is a hope. Test each one at least twice a year: break a credential on purpose and see if the alert fires; run an export; check the off switch works.
+"Last tested" matters, because until you've tested a safeguard you're only hoping it works. Test each one at least twice a year by breaking a credential on purpose to see if the alert fires, running an export and checking that the off switch works.
 
 ## What do you do when something goes wrong?
 
-Chart: **lowob** RESEARCH. [Link to this chart](#figure-3)
+![Seven-step incident routine.](https://lowob.com/assets/research/company-brain/23-failure-modes-2.svg)
 
-A short incident routine for a small team:
+Chart: **lowob** RESEARCH.
+
+Here's a short incident routine for a small team.
 
 | Step | What |
 | --- | --- |
@@ -151,7 +160,7 @@ A short incident routine for a small team:
 | 6. **Record** | A short decision record of what happened and what changed ([Chapter 13](https://lowob.com/research/company-brain/13-capturing-reasoning/)) |
 | 7. **Restart** | After the scored tasks pass |
 
-Most incidents in small-company systems are minor: a bad draft caught at the gate, a stale signal, a job that stopped. The routine keeps them minor.
+Plenty of incidents in small-company systems are minor, such as a bad draft caught at the gate, a stale signal or a job that stopped, and the routine helps keep them that way.
 
 ## Failure modes by stage
 
@@ -167,7 +176,7 @@ Most incidents in small-company systems are minor: a bad draft caught at the gat
 | Builder moves on | High: one person built it | High without a runbook |
 | Disuse | High in month two | Lower once habits form |
 
-Stage 1 failures are mostly about habits and data. Stage 2 failures are mostly about access, cost and complexity. Plan the safeguards for the stage you're moving into ([Chapter 4](https://lowob.com/research/company-brain/04-stage-1-to-stage-2/)).
+At stage 1 the failures are mostly about habits and data, and by stage 2 they're mostly about access, cost and complexity, so plan your safeguards for the stage you're moving into ([Chapter 4](https://lowob.com/research/company-brain/04-stage-1-to-stage-2/)).
 
 ## How do you test your safeguards?
 
@@ -181,7 +190,7 @@ Stage 1 failures are mostly about habits and data. Stage 2 failures are mostly a
 | Conflict flagging | Change a human-set field through a sync | Goes to the queue, with nothing overwritten |
 | Runbook | Backup runs the weekly triage alone | Done without asking the owner |
 
-Record results in the risk register's "last tested" column.
+Write the results in the "last tested" column of the risk register.
 
 ## Early-warning dashboard
 
@@ -195,11 +204,11 @@ Record results in the risk register's "last tested" column.
 | Acted-on rate falling | Disuse |
 | Signals dismissed as untrue | Invented signals |
 
-Review it at the Friday triage ([Chapter 24](https://lowob.com/research/company-brain/24-running-it/)).
+Look over it at the Friday triage ([Chapter 24](https://lowob.com/research/company-brain/24-running-it/)).
 
 ## What do the safeguards depend on, and what do they feed?
 
-Each failure maps to a safeguard covered in an earlier chapter.
+Each of these failures maps to a safeguard that an earlier chapter covers.
 
 | Direction | Chapter | Why |
 | --- | --- | --- |
@@ -212,7 +221,9 @@ Each failure maps to a safeguard covered in an earlier chapter.
 
 ## How will you know the safeguards are working?
 
-Chart: **lowob** RESEARCH. [Link to this chart](#figure-4)
+![What good looks like for the safeguards at 30, 60 and 90 days: Day 30: Risk register filled; Day 60: Three safeguards tested; Day 90: Early-warning dashboard reviewed weekly.](https://lowob.com/assets/research/company-brain/23-failure-modes-4.svg)
+
+Chart: **lowob** RESEARCH.
 
 | By day | You should see | If you don't |
 | --- | --- | --- |
@@ -222,19 +233,19 @@ Chart: **lowob** RESEARCH. [Link to this chart](#figure-4)
 
 ## What gets in the way of putting safeguards in?
 
-**"We're too small for a risk register."** It's one page and nine rows. Small teams have fewer people to notice when something breaks.
+**"We're too small for a risk register."** It's only one page and nine rows, and a small team has fewer people around to notice when something breaks.
 
-**"Testing safeguards takes time."** An hour twice a year. The first silent failure it catches pays for every hour.
+**"Testing safeguards takes time."** It takes about an hour twice a year, and catching one silent failure early can save you more than that.
 
-**"Our vendor handles monitoring."** Their monitoring tells them their service is up. Yours tells you your sweep produced the rows you need.
+**"Our vendor handles monitoring."** Their monitoring tells them their service is up, but it's yours that tells you your sweep produced the rows you need.
 
-**"Nothing has gone wrong yet."** That's usually because nothing would tell you. Add zero-output alerts and check again.
+**"Nothing has gone wrong yet."** It may be that nothing would tell you if it had. Add zero-output alerts and check again.
 
-**"Incidents will make people distrust the system."** Handled well, with a fix and a new test, they build trust. Hidden ones destroy it.
+**"Incidents will make people distrust the system."** If you handle one well, with a fix and a new test, it builds trust, while a hidden one destroys it.
 
 ## Which safeguards can you put in this month?
 
-Most of the nine safeguards go in within ten working days.
+You can cover failures 3, 5, 6 and 7 within ten working days, and make a start on 8. The other four come from their own chapters: match rules ([Chapter 12](https://lowob.com/research/company-brain/12-clean-data/)), the source link rule ([Chapter 19](https://lowob.com/research/company-brain/19-outside-signals/)), scored tasks ([Chapter 21](https://lowob.com/research/company-brain/21-scored-tasks/)) and the weekly triage ([Chapter 24](https://lowob.com/research/company-brain/24-running-it/)).
 
 | Day | Do | Output |
 | --- | --- | --- |
@@ -251,38 +262,38 @@ Most of the nine safeguards go in within ten working days.
 
 ## A closer look: the invented signal
 
-Of the nine failures, an invented or misattributed signal reaching a draft does the most damage per incident, because it lands on the people you most want to impress. An illustrative sequence:
+Of the nine failures, an invented or misattributed signal reaching a draft is one of the most embarrassing, since it lands on the people you most want to impress. Here's an illustration of how it can go:
 
 1. A sweep finds an article about a person with the same name as a target's executive.
 2. The agent matches on name alone and records a "new role" signal.
 3. The signal scores high and reaches a partner's morning three with a congratulatory draft.
 4. The partner, busy, sends it.
-5. The executive replies, puzzled. The partner looks careless.
+5. The executive writes back, puzzled, and the partner looks careless.
 
-Every safeguard in this series would have stopped it at a different step: match on organization and profile, not name ([Chapter 19](https://lowob.com/research/company-brain/19-outside-signals/)); no source link, no row, and the brief shows the source ([Chapter 16](https://lowob.com/research/company-brain/16-relationship-intelligence/)); the gate checklist's "facts match the evidence" ([Chapter 20](https://lowob.com/research/company-brain/20-human-gates/)); and a scored task built from this exact case afterward ([Chapter 21](https://lowob.com/research/company-brain/21-scored-tasks/)).
+Three safeguards in this series could each have stopped it, at a different step. You could match on organization and profile, not name ([Chapter 19](https://lowob.com/research/company-brain/19-outside-signals/)), or hold to no source link, no row, with the brief showing the source ([Chapter 16](https://lowob.com/research/company-brain/16-relationship-intelligence/)). The gate checklist also asks whether the "facts match the evidence" ([Chapter 20](https://lowob.com/research/company-brain/20-human-gates/)). Afterward, build a scored task from this exact case so it doesn't happen twice ([Chapter 21](https://lowob.com/research/company-brain/21-scored-tasks/)).
 
 ## Which approach fits your team?
 
 | Approach | What you do | Best when | Start here |
 | --- | --- | --- | --- |
 | **On your own** | Follow this chapter's steps and fill in the matching table in the free workbook | You have an owner with a few hours a week and a team of under 20 | [The 2027 Stack Audit workbook](https://lowob.com/downloads/lowob-2027-stack-audit.pdf) |
-| **With the right tools** | Use the tool categories that do this job well, and score each tool before you commit ([Chapter 9](https://lowob.com/research/company-brain/09-tool-scorecard/)) | You know the job and want the tooling right | [Observability and evals](https://lowob.com/synapse/stack/#dir-eval), [Security and governance](https://lowob.com/synapse/stack/#dir-gov) in the **lowob** SYNAPSE directory, and our [2027 picks](https://lowob.com/research/lowob-top-picks-2027-ai-governance/) |
-| **With us** | We run it with you as part of **lowob** SYNAPSE: audit, pilot, build or run | You'd rather move faster, or nobody has the time | [Book a free one-hour consultation](https://lowob.com/contact/?offer=synapse&source=brain-ch23-ways) |
+| **With the right tools** | Use the tool categories that do this job well, and score each tool before you commit ([Chapter 9](https://lowob.com/research/company-brain/09-tool-scorecard/)) | You know the job and want the tooling right | [Observability and evals](https://lowob.com/synapse/stack/#dir-eval), [Security and governance](https://lowob.com/synapse/stack/#dir-gov) in the **lowob** SYNAPSE directory, and the [2027 picks](https://lowob.com/research/lowob-top-picks-2027-ai-governance/) |
+| **With lowob** | Run with you as part of **lowob** SYNAPSE: audit, pilot, build or run | You'd rather move faster, or nobody has the time | [Book a free one-hour consultation](https://lowob.com/contact/?offer=synapse&source=brain-ch23-ways) |
 
-Not sure which tools you need at all? The [2027 stack builder](https://lowob.com/synapse/stack/) asks seven questions and gives you a starting stack by layer.
+If you're still working out which tools you need, the [2027 stack builder](https://lowob.com/synapse/builder/) asks ten questions and gives you a starting stack by layer.
 
-## More from **lowob** RESEARCH
+## More from lowob RESEARCH
 
-* [AI agent monitoring checklist](https://lowob.com/research/ai-agent-monitoring-checklist/)
-* [What is an AI audit trail?](https://lowob.com/research/what-is-an-ai-audit-trail/)
-* [What is model drift?](https://lowob.com/research/what-is-model-drift/)
-* [The false premise is the expensive failure](https://lowob.com/research/the-false-premise-is-the-expensive-failure/)
+- [AI agent monitoring checklist](https://lowob.com/research/ai-agent-monitoring-checklist/)
+- [What is an AI audit trail?](https://lowob.com/research/what-is-an-ai-audit-trail/)
+- [What is model drift?](https://lowob.com/research/what-is-model-drift/)
+- [The false premise is the expensive failure](https://lowob.com/research/the-false-premise-is-the-expensive-failure/)
 
 ## If you already know this:
 
-The cheapest safeguards prevent the most damage: alerts on zero output (failure 3), credentials that can't send (failure 5), and the weekly export (failure 6). Put those in before go-live. Then keep the risk register on one page and actually test each safeguard twice a year.
+You want all nine safeguards in place before go-live, but start with three cheap ones, because they cover failures that are hard to notice or hard to undo: alerts on zero output (failure 3), credentials that can't send (failure 5) and the weekly export (failure 6). After that, keep the risk register on one page and actually test each safeguard twice a year.
 
-## What we'd do
+## What lowob would do
 
 1. **Copy the risk register** and fill in what's in place.
 2. **Add run logs and zero-output alerts** to every scheduled job.
@@ -293,11 +304,9 @@ The cheapest safeguards prevent the most damage: alerts on zero output (failure 
 
 ## Common questions
 
-**Why do AI projects fail?**
-Usually slowly and on the run: bad data, invented signals, silent job failures, drift, rubber-stamp approvals, lock-in, rising costs, the builder leaving, or people stopping using it. Gartner cites costs, unclear value and weak risk controls.
+**Why do AI projects fail?** Often slowly, while the system is running, through bad data, invented signals, silent job failures, drift, rubber-stamp approvals, lock-in, rising costs, the builder leaving, or people no longer using it. Gartner expects over 40% of agentic AI projects to be canceled by the end of 2027, and cites costs, unclear value and weak risk controls.
 
-**What should we monitor in an AI system?**
-That every scheduled job ran and produced output, cost against caps, edit rates on drafts, scored-task results over time, and sample audits of approved items.
+**What should we monitor in an AI system?** Watch that every scheduled job ran and produced output, cost against caps, edit rates on drafts, scored-task results over time, and sample audits of approved items.
 
 **How do we stop an agent doing something it shouldn't?**
 Give it credentials that can't take the action, put a human gate in front of anything that sends, prices or shares, and give every agent an off switch.
@@ -310,24 +319,25 @@ Pause it, contain any customer impact personally, find the cause in the logs, fi
 
 ## Next move
 
-Fill in the risk register today and test one safeguard this week. Then read [Chapter 24: running it](https://lowob.com/research/company-brain/24-running-it/). To review it with us, [book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=brain-ch23)Starts with a free one-hour consultation..
+Fill in the risk register today and test one safeguard this week. Then read [Chapter 24: running it](https://lowob.com/research/company-brain/24-running-it/). To review it together, [book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=brain-ch23) and start with a free one-hour consultation.
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)Starts with a free one-hour consultation.[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article) Starts with a free one-hour consultation. [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 Previous: [Chapter 22: Models behind a gateway](https://lowob.com/research/company-brain/22-model-gateway-and-mcp/) · Next: [Chapter 24: Running it](https://lowob.com/research/company-brain/24-running-it/)
 
 ## Sources
 
-* [Gartner: Over 40% of agentic AI projects will be canceled by end of 2027 (Jun 2025)](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027)
-* [Futurum: 46.9% of enterprises report AI spend over budget in 2H 2026](https://futurumgroup.com/press-release/46-9-of-enterprises-report-ai-spend-over-budget-in-2h-2026/)
-* [VentureBeat: enterprise agent survey (2026)](https://venturebeat.com/orchestration/wall-street-is-debating-the-ai-buildout-enterprises-just-answered-86-say-their-gpus-run-at-half-capacity-or-less)
-* [HackerNoon: Two acquisitions deep, two still standing (2026)](https://hackernoon.com/two-acquisitions-deep-two-still-standing-whats-really-happening-to-open-source-llm-observability)
+- [Gartner: Over 40% of agentic AI projects will be canceled by end of 2027 (Jun 2025)](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027)
+- [Futurum: 46.9% of enterprises report AI spend over budget in 2H 2026](https://futurumgroup.com/press-release/46-9-of-enterprises-report-ai-spend-over-budget-in-2h-2026/)
+- [VentureBeat: enterprise agent survey (2026)](https://venturebeat.com/orchestration/wall-street-is-debating-the-ai-buildout-enterprises-just-answered-86-say-their-gpus-run-at-half-capacity-or-less)
+- [HackerNoon: Two acquisitions deep, two still standing (2026)](https://hackernoon.com/two-acquisitions-deep-two-still-standing-whats-really-happening-to-open-source-llm-observability)
+- [Dealroom: Experiential Labs acquires Helicone (December 6, 2026)](https://dealroom.co/news/179168-experiential-labs-acquires-llm-observability-startup-helicone/)
 
 ## How to cite this
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**Cite as:** **lowob** SYNAPSE (2026). Nine ways company AI breaks, and the fix for each. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/23-failure-modes/](https://lowob.com/research/company-brain/23-failure-modes/)
+**Cite as:** **lowob** SYNAPSE (2026). Nine ways company AI breaks, and the fix for each. **lowob**. Published December 2, 2026, updated December 23, 2026. [https://lowob.com/research/company-brain/23-failure-modes/](https://lowob.com/research/company-brain/23-failure-modes/)
 
 BibTeX
 
@@ -337,39 +347,17 @@ BibTeX
   title   = {What breaks, and the safeguard for each},
   organization = {lowob},
   date    = {2026-12-02},
-  urldate = {2026-12-02},
+  urldate = {2026-12-13},
   url     = {https://lowob.com/research/company-brain/23-failure-modes/}
 }
 ```
 
 Using a chart? Each chart has its own link (for example [https://lowob.com/research/company-brain/23-failure-modes/#figure-1](https://lowob.com/research/company-brain/23-failure-modes/#figure-1)). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
 
-Changelog
+## Changelog
 
-* 2 Dec 2026: First published.
-
-[All Research](https://lowob.com/research/#all)
-
-## Content List
-
-1. [Key facts](#key-facts)
-2. [What are the nine failure modes?](#what-are-the-nine-failure-modes)
-3. [Each failure in more depth](#each-failure-in-more-depth)
-4. [The risk register](#the-risk-register)
-5. [What do you do when something goes wrong?](#what-do-you-do-when-something-goes-wrong)
-6. [Failure modes by stage](#failure-modes-by-stage)
-7. [How do you test your safeguards?](#how-do-you-test-your-safeguards)
-8. [Early-warning dashboard](#early-warning-dashboard)
-9. [What do the safeguards depend on, and what do they feed?](#what-do-the-safeguards-depend-on-and-what-do-they-feed)
-10. [How will you know the safeguards are working?](#how-will-you-know-the-safeguards-are-working)
-11. [What gets in the way of putting safeguards in?](#what-gets-in-the-way-of-putting-safeguards-in)
-12. [Which safeguards can you put in this month?](#which-safeguards-can-you-put-in-this-month)
-13. [A closer look: the invented signal](#a-closer-look-the-invented-signal)
-14. [Which approach fits your team?](#which-approach-fits-your-team)
-15. [More from lowob RESEARCH](#more-from-lowob-research)
-16. [If you already know this:](#if-you-already-know-this)
-17. [What we'd do](#what-wed-do)
-18. [Common questions](#common-questions)
-19. [Next move](#next-move)
-20. [Sources](#sources)
-21. [How to cite this](#cite-this-heading)
+- December 23, 2026: Corrected which of the nine safeguards the ten-day plan covers, and pointed to the chapters that cover the rest.
+- December 23, 2026: Corrected the number of questions the stack builder asks, which is ten.
+- December 23, 2026: Added who was surveyed for the AI budget figure, linked the Helicone sale report, and removed two unsupported rankings of which failures are worst.
+- December 13, 2026: Helicone: added that it was sold on to Experiential Labs on December 6, 2026 (reported by Dealroom) after Mintlify put it in maintenance mode.
+- Dec 2, 2026: First published.

@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:NAB Show New York 2027
 BEGIN:VEVENT
 UID:nab-show-new-york-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270929
 DTEND;VALUE=DATE:20271001
 SUMMARY:NAB Show New York 2027
 LOCATION:Javits Center\, New York\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://nabs
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://nabs
  how.com/\nDetails: https://lowob.com/research/ground-control/events/nab-sh
  ow-new-york-2027/
 URL:https://lowob.com/research/ground-control/events/nab-show-new-york-2027

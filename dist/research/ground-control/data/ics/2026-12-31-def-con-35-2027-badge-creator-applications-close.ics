@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-31-def-con-35-2027-badge-creator-applications-close@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:DEF CON 35: badge creator applications close
+URL:https://lowob.com/research/ground-control/deadlines/#2026-12-31-def-con
+ -35-2027-badge-creator-applications-close
+DESCRIPTION:Applications for badge creators close December 31\, 2026. The p
+ ost is dated December 2\, 2026 and leaves out the year. Event runs August 
+ 5 to 8\, 2027 in Las Vegas.
+END:VEVENT
+END:VCALENDAR

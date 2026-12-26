@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-02-14-bologna-childrens-book-fair-2027-early-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Bologna Children's Book Fair 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-14-bologna
+ -childrens-book-fair-2027-early-price
+DESCRIPTION:EUR 59 a day or EUR 130 for four days until February 14\, 2027\
+ , then EUR 67 and EUR 143.
+END:VEVENT
+END:VCALENDAR

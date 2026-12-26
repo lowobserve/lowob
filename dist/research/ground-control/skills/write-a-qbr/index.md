@@ -1,20 +1,32 @@
 # Write a QBR
 
-groundcontrol by **lowob** BETA · Skills library · Sales and CRM · **lowob** original · Version 1.0 · Checked December 20, 2026
+Source: https://lowob.com/research/ground-control/skills/write-a-qbr/
+Publisher: lowob (https://lowob.com/)
+Updated: 2026-12-23
+
+> Summary: Turns a quarter's numbers, wins and issues into a quarterly business review: an executive summary, results against goals, what's next, and a slide outline.
 
 **What it does:** Turns a quarter's numbers, wins and issues into a quarterly business review: an executive summary, results against goals, what's next, and a slide outline.
 
-**Works in:** Claude apps (web, desktop); Claude Code; Claude API (Agent Skills); ChatGPT (Project or custom GPT instructions); Other agent builders (any tool that takes a system prompt).
+groundcontrol by **lowob** BETA · Skills library · Sales and CRM · **lowob** original · Version 1.0 · Checked December 20, 2026
 
-**A person approves:** None: the skill only reads and drafts.
+**Works in:** Claude apps (web, desktop), Claude Code, Claude API (Agent Skills), ChatGPT (Project or custom GPT instructions), Other agent builders (any tool that takes a system prompt).
+
+**A person approves:** Nothing to approve while it runs, because it only reads and drafts. Read the review yourself before the customer sees it.
+
+## When this skill is worth using
+
+It works best when you and the customer agreed goals at the start of the quarter, because the whole review is built on goals against results. If there weren't any, the skill asks once, and without them what you get is a report. It writes the document and an outline for eight slides, so for the hour itself use the [QBR template](https://lowob.com/research/qbr-template/), which has the 60-minute agenda. That template runs to ten slides, so pick one outline before you start building the deck.
 
 ## Want this? Copy this skill
 
-Which block do I copy? Using Claude apps, Claude Code or the Claude API: copy the SKILL.md block. Using ChatGPT or another chatbot: use the paste-in version further down.
+**Which block do I copy?** Using Claude apps, Claude Code or the Claude API? Copy the SKILL.md block. Using ChatGPT or another chatbot? Use the paste-in version further down.
 
-Copy the whole block. It is a complete skill in the open Agent Skills format: a `SKILL.md` file with a name, a description and the instructions.
+Copy the whole block. It is a complete skill in the open Agent Skills format: a SKILL.md file with a name, a description and the instructions.
 
-```markdown
+SKILL.md
+
+```
 ---
 name: write-a-qbr
 description: "Writes a quarterly business review (QBR) for a customer or internal account: one-paragraph executive summary, goals vs results with changes computed, wins, issues and what was done, value delivered, next quarter's plan with owners and dates, asks, and an eight-slide outline. Uses only the numbers supplied and shows the math. Use for customer success reviews, agency client reviews and account check-ins."
@@ -51,7 +63,9 @@ For each metric: this quarter, last quarter, change (absolute and percent), and 
 
 No skills feature? Paste this at the start of a chat, or into a Project or custom GPT's instructions.
 
-```text
+Paste-in version
+
+```
 Use the instructions below for this whole chat. When I send you the material, follow them exactly. If something you need is missing, ask me before you start.
 
 # Write a QBR
@@ -79,9 +93,9 @@ For each metric: this quarter, last quarter, change (absolute and percent), and 
 
 ### Where to put it
 
-- **Claude apps:** paste the SKILL.md text into a chat and ask Claude to turn it into a skill named `write-a-qbr`; Claude packages it for you to add. Or make a folder named `write-a-qbr`, save the text inside it as `SKILL.md`, zip the folder and upload it under Plugins (Add, then Upload). Custom skills need code execution turned on in Settings > Capabilities. Menu names move; Anthropic's help pages have the current steps.
-- **Claude Code:** make a folder `~/.claude/skills/write-a-qbr/` (for you) or `.claude/skills/write-a-qbr/` (for one project) and save the text as `SKILL.md` inside it. Claude picks it when the task fits, or type `/write-a-qbr` to call it.
-- **Claude API:** upload the skill folder through the Agent Skills endpoints and attach it to requests; skills in the API need the code execution tool. Skills don't sync between Claude surfaces, so add it to each one you use.
+- **Claude apps:** paste the SKILL.md text into a chat and ask Claude to turn it into a skill named write-a-qbr; Claude packages it for you to add. Or make a folder named write-a-qbr, save the text inside it as SKILL.md, zip the folder and upload it under Plugins (Add, then Upload plugin), or under Customize > Skills if your sidebar still shows that. Custom skills need code execution turned on, which is in Settings > Capabilities on a personal plan and in Organization settings on Team and Enterprise. Menu names move; Anthropic's help pages have the current steps.
+- **Claude Code:** make a folder ~/.claude/skills/write-a-qbr/ (for you) or .claude/skills/write-a-qbr/ (for one project) and save the text as SKILL.md inside it. Claude picks it when the task fits, or type /write-a-qbr to call it. If you already added it in the Claude apps, Claude Code 2.1.273 or later can load it when you sign in with the same account.
+- **Claude API:** upload the skill folder through the Agent Skills endpoints and attach it to requests; skills in the API need the code execution tool. A skill you've added in the Claude apps doesn't carry over to the API, so upload it there as well.
 - **ChatGPT:** if your plan offers skills, ask ChatGPT to build one from the SKILL.md text. Otherwise paste the "any chatbot" version into a Project's instructions or a custom GPT's instructions.
 - **Other agent builders:** paste the "any chatbot" version as the system prompt or agent instructions (for example the n8n AI Agent node, Zapier agents, Copilot Studio or Dify). Tools that read the open Agent Skills format can take the SKILL.md as is.
 
@@ -91,7 +105,9 @@ For each metric: this quarter, last quarter, change (absolute and percent), and 
 2. Start a new chat and send the prompt below. It includes a short sample, so you can see the skill work before you use your own material.
 3. Compare what you get with the result under "What you should see." Then swap in your own material.
 
-```text
+Prompt to send
+
+```
 Write a QBR for Q4. Customer: a 30-location fitness chain (anonymize). We run their paid social and email.
 
 Goals Q4: 1,800 new member sign-ups; cost per sign-up under $40; email revenue $90,000.
@@ -104,20 +120,28 @@ Ask: final dates for the new locations.
 
 ## What you should see
 
-*Tested by **lowob** on December 20, 2026. The output below is what came back when the skill was followed strictly on this sample. Your wording will differ; the shape should not.*
+Tested by **lowob** on December 20, 2026.
 
-**Before (the sample input)**
+This is what came back when the skill was run on the sample. Your wording will be different, but you should get the same seven parts in the same order.
 
-```text
+Look at the reasons as closely as the numbers. The changes and percentages all follow from the figures in the sample, but the summary credits the early new-year campaign for most of the gain, and the third win ties the referral email to the $7,000 growth in email revenue. The notes don't say either of those things. If you can't back a line like that with your own data, take it out before the customer asks about it.
+
+### Before: the sample input
+
+Sample input
+
+```
 Goals Q4: 1,800 sign-ups; cost per sign-up under $40; email revenue $90,000.
 Results Q4: 2,050 sign-ups (Q3 1,600); $36 per sign-up (Q3 $44); email revenue $82,000 (Q3 $75,000).
 Wins: new-year campaign Dec 1; referral email in October. Issue: November deliverability dip, fixed by Dec 2.
 Next: 2 new location launches; SMS test; Q1 goal 2,400 sign-ups. Ask: new location dates.
 ```
 
-**After (the skill's output)**
+### After: the skill’s output
 
-```text
+Skill output
+
+```
 Executive summary
 Q4 beat the sign-up goal: 2,050 new members against 1,800, at $36 each against a $40 ceiling. The early new-year campaign and lower cost per sign-up drove most of the gain. Email revenue grew but missed its goal, held back by a November deliverability dip that was fixed by December 2. Q1 focuses on two new-location launches, an SMS test and 2,400 sign-ups.
 
@@ -159,24 +183,24 @@ Slide outline
 
 ## Make it yours
 
-- Add your QBR template's fixed slides and your logo rules.
-- Paste last quarter's QBR so the 'next quarter' commitments get checked against what happened.
-- Run the humanize skill (01) on the summary before it goes to an executive.
+- Add the slides your QBR deck always has, along with your logo rules.
+- Paste in last quarter's QBR so it can check what you said you'd do against what happened.
+- Run the summary through the [humanize skill](https://lowob.com/research/ground-control/skills/humanize-ai-drafts/) before it goes to an executive.
 
 ## When it goes wrong
 
 | What you see | What to do |
-|---|---|
-| Percent changes are wrong. | Ask it to show each calculation (change / last quarter). |
-| It spins a missed goal as a win. | The rules say call it missed. Ask for the plain version. |
-| Next-quarter dates invented. | Dates it doesn't have are marked [check]; fill them in. |
+| --- | --- |
+| Percent changes are wrong. | Ask it to show each calculation, which is the change divided by last quarter's number. |
+| It spins a missed goal as a win. | The rules tell it to call a miss a miss and give the reason, so ask for the plain version. |
+| It makes up dates for next quarter. | Any date it wasn't given should be marked [check]. Fill those in yourself. |
 
 ## Tools this skill uses
 
-- **Claude**: [groundcontrol entry](https://lowob.com/synapse/tools/claude/)
-- **Google Sheets**: listed in the groundcontrol tool directory; [vendor site](https://sheets.google.com)
-- **HubSpot**: [groundcontrol entry](https://lowob.com/synapse/tools/hubspot/)
-- **Notion**: [groundcontrol entry](https://lowob.com/cortex/tools/notion/)
+- **Claude**: [groundcontrol review](https://lowob.com/synapse/tools/claude/); [vendor site](https://claude.ai)
+- **Google Sheets**: [listed in the groundcontrol tool directory](https://lowob.com/research/ground-control/tools/?q=Google%20Sheets); [vendor site](https://sheets.google.com)
+- **HubSpot**: [groundcontrol review](https://lowob.com/synapse/tools/hubspot/); [vendor site](https://hubspot.com)
+- **Notion**: [groundcontrol review](https://lowob.com/cortex/tools/notion/); [vendor site](https://notion.so)
 
 The skill works without any of these: paste exports or text into the chat instead. Connected tools just save the copy and paste.
 
@@ -187,15 +211,14 @@ The skill works without any of these: paste exports or text into the chat instea
 
 ## Related skills
 
-- [Clean CRM records](/research/ground-control/skills/clean-crm-records/): Finds duplicates, inconsistent fields and broken values in a CRM export and produces a change list for a person to approve. It never merges or deletes on its own.
-- [Research a prospect](/research/ground-control/skills/research-a-prospect/): Builds a one-page account brief on a target company, with every fact dated and sourced, likely priorities, fit, and three honest opening angles.
-- [Write a cold email worth replying to](/research/ground-control/skills/cold-email-first-draft/): Writes a short, specific first-touch email from real research, in three variants, held as drafts until a person approves and sends.
+- [Clean CRM records](https://lowob.com/research/ground-control/skills/clean-crm-records/): Finds duplicates, inconsistent fields and broken values in a CRM export and produces a change list for a person to approve. It never merges or deletes on its own.
+- [Research a prospect](https://lowob.com/research/ground-control/skills/research-a-prospect/): Builds a one-page account brief on a target company, with every fact dated and sourced, likely priorities, fit, and three honest opening angles.
+- [Write a cold email worth replying to](https://lowob.com/research/ground-control/skills/cold-email-first-draft/): Writes a short, specific first-touch email from real research, in three variants, held as drafts until a person approves and sends.
 
 ## Record
 
-| Field | Value |
-|---|---|
 | id | lowob/write-a-qbr |
+| --- | --- |
 | job | sales-and-crm |
 | version | 1.0 |
 | source | **lowob** original |
@@ -205,6 +228,10 @@ The skill works without any of these: paste exports or text into the chat instea
 | tested_on | 2026-12-20, by **lowob** |
 | data | [skills.json](https://lowob.com/research/ground-control/data/skills.json), CC BY 4.0 |
 
-Free to copy, change and share under CC BY 4.0. Credit "groundcontrol by **lowob**" with a link to this page.
+Free to copy, change and share under CC BY 4.0. Credit “groundcontrol by **lowob**” with a link to this page. Every page here has a Markdown twin: [this page as Markdown](https://lowob.com/research/ground-control/skills/write-a-qbr/index.md).
 
-Want a team's skills built, connected and kept up to date? **Book **lowob** SYNAPSE.**
+## Want a team’s skills built, connected and kept up to date?
+
+**lowob** SYNAPSE builds the skills, the connectors, the approval steps and the agents that use them.
+
+[Book **lowob** SYNAPSE](https://lowob.com/contact/?source=groundcontrol-skills)

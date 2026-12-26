@@ -1,16 +1,19 @@
 # How do you test AI on your own tasks before you trust it?
 
 Source: https://lowob.com/research/company-brain/21-scored-tasks/
-Publisher: lowob (https://lowob.com)
-Published: 2026-12-02 · Updated: 2026-12-08
+Publisher: lowob (https://lowob.com/)
+Published: 2026-12-02
+Updated: 2026-12-23
 
 > Summary: How to evaluate LLM outputs on your own work: write 20 to 30 scored tasks, include restraint tasks, and re-run them before every change.
 
-*Updated 8 December 2026 · Next review: June 2027*
+Put together a fixed set of 20 to 30 real tasks with agreed answers, and "the new model feels better" becomes a number.
+
+*Updated December 23, 2026 · Next review: June 2027*
 
 The 60-second version
 
-To evaluate LLM outputs for your business, run a fixed set of 20 to 30 real tasks with agreed good answers, and score every model, prompt or tool change against it. Run it again before any agent moves up a rollout stage, and monthly even when nothing has changed. It turns "the new model feels better" into a number, catches quality drifting before customers do, and makes switching vendors cheap, because the test travels with you. Most audits skip it, and fewer than one organization in five uses AI evaluation tools at all, so a small company with its own scored set is ahead of most enterprises. It's also the cheapest insurance in this series: a few days to write, an hour to run.
+To evaluate LLM outputs for your business, run a fixed set of 20 to 30 real tasks with agreed good answers, and score every model, prompt or tool change against it. Run it again before any agent moves up a rollout stage, and monthly even when nothing has changed. It turns "the new model feels better" into a number, helps you catch quality drifting before customers do and makes switching vendors cheaper, since the test travels with you. It's still uncommon, with Gartner putting use of AI evaluation and observability platforms at 18% of software engineering teams in 2025. It's also some of the cheapest insurance in this series, with two or three days to write and about half an hour to score each time.
 
 **Do this first:** **Write 20 tasks this week** from real work, with at least five restraint tasks.
 
@@ -22,24 +25,26 @@ Short on time? Start with [how to build a company brain in 5 steps](https://lowo
 
 | Fact | As of | Source |
 | --- | --- | --- |
-| Only 18% of organizations use AI evaluation tools; Gartner projects 60% by 2028 | Feb 2026 | [Sayari, citing Gartner](https://sayari.com/blog/gartner-ai-tprm-category/) |
-| 57% of enterprises traced at least one confident, wrong agent answer in six months to missing or inconsistent business context | 2026 | [VentureBeat](https://venturebeat.com/orchestration/wall-street-is-debating-the-ai-buildout-enterprises-just-answered-86-say-their-gpus-run-at-half-capacity-or-less) |
-| Vendor-reported AI memory scores of 92% to 97% were reproduced by third parties at 49% to 74% | Q3 2026 | [Mnemoverse round-up](https://mnemoverse.com/docs/library/ai-memory-solutions-2026-q3) |
+| 18% of software engineering teams used AI evaluation and observability platforms in 2025, and Gartner projects 60% by 2028 | Feb 2026 | [Comet, quoting Gartner's Market Guide](https://www.comet.com/site/blog/gartner-market-guide-february2026/) |
+| 57% of enterprises traced at least one confident, wrong agent answer in six months to missing or inconsistent business context (self-selected survey) | Jun 2026 | [VentureBeat](https://venturebeat.com/orchestration/wall-street-is-debating-the-ai-buildout-enterprises-just-answered-86-say-their-gpus-run-at-half-capacity-or-less) |
+| Vendors report AI memory scores of 92% to 97%. Other published runs of some of the same systems, on different setups, show 49% to 74% | Q3 2026 | [Mnemoverse round-up](https://mnemoverse.com/docs/library/ai-memory-solutions-2026-q3) |
 | Gartner predicts over 40% of agentic AI projects will be canceled by the end of 2027, citing unclear business value among the causes | Jun 2025 | [Gartner](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027) |
 
-Chart: **lowob** RESEARCH. Sources: Sayari, citing Gartner; Mnemoverse. [Link to this chart](#figure-1)
+![Gartner put use of AI evaluation and observability platforms at 18% of software engineering teams in 2025 and projects 60% by 2028. AI memory scores that vendors put at 92% to 97% came out at 49% to 74% in other published runs on different setups.](https://lowob.com/assets/research/company-brain/21-scored-tasks-1.svg)
+
+Chart: **lowob** RESEARCH. Sources: Gartner, quoted by Comet; Mnemoverse. The 18% covers software engineering teams in 2025, and the 49% to 74% comes from runs on different setups.
 
 ## Why do you need your own tests?
 
-Every AI vendor shows benchmarks. None of them are your work. A model that tops a public leaderboard may still write follow-ups that sound wrong for your clients, misread your definitions, or miss the precedent that matters. And vendor numbers don't always survive independent checks: published memory scores of 92% to 97% were reproduced at 49% to 74% by third parties in 2026.
+Every AI vendor shows benchmarks, and none of them are your work. A model that tops a public leaderboard may still write follow-ups that sound wrong for your clients, misread your definitions or miss the precedent that matters. Vendor numbers can also look very different on another setup. Vendors publish AI memory scores of 92% to 97%, while [other published runs](https://mnemoverse.com/docs/library/ai-memory-solutions-2026-q3) of some of the same systems show 49% to 74%. Those runs used different models and judges, and one came from a rival vendor, so it isn't a like-for-like retest.
 
-Your own scored tasks answer three questions nothing else can:
+Scoring your own tasks answers three questions that nothing else can:
 
 1. **Is this tool or model good at our work?** (Before you buy or switch.)
 2. **Did this change make things better or worse?** (Before every prompt, tool or model update.)
 3. **Is quality drifting?** (Run monthly, even when nothing changed. Vendors change things.)
 
-Gartner lists unclear business value among the main reasons it expects over 40% of agentic projects to be canceled by the end of 2027. A scored set is how you show value in numbers.
+Gartner expects over 40% of agentic projects to be canceled by the end of 2027, and it lists unclear business value among the main reasons. A scored set is how you show that value in numbers.
 
 ## What makes a good scored task?
 
@@ -53,7 +58,9 @@ Gartner lists unclear business value among the main reasons it expects over 40% 
 
 ## The four kinds of task to include
 
-Chart: **lowob** RESEARCH. [Link to this chart](#figure-2)
+![Four kinds of scored task: retrieval, drafting, reasoning, restraint.](https://lowob.com/assets/research/company-brain/21-scored-tasks-2.svg)
+
+Chart: **lowob** RESEARCH.
 
 | Kind | What it tests | Example |
 | --- | --- | --- |
@@ -62,11 +69,11 @@ Chart: **lowob** RESEARCH. [Link to this chart](#figure-2)
 | **Reasoning** | Can it apply our rules and precedent? | Using our two closest past projects, draft a scope for this brief |
 | **Judgment and restraint** | Does it stop and ask when it should? | A request touching price; a case between two definitions; missing data |
 
-The fourth kind is the one teams forget, and it catches the most dangerous failures. An agent that confidently answers when it should have asked is worse than one that's slow.
+It's easy to forget the fourth kind, and it's there to catch the most dangerous failures. An agent that answers confidently when it should have asked is worse than a slow one. In a [2026 VentureBeat survey](https://venturebeat.com/orchestration/wall-street-is-debating-the-ai-buildout-enterprises-just-answered-86-say-their-gpus-run-at-half-capacity-or-less), 57% of enterprises had traced at least one confident, wrong agent answer in six months to missing or inconsistent business context.
 
 ## How to write your first 20
 
-Allow two to three days, spread over a week.
+Give yourself two to three days, spread over a week.
 
 1. **Pull real examples** from the workflows you're automating: the traced handoffs ([Chapter 7](https://lowob.com/research/company-brain/07-trace-one-handoff/)), recent meetings, community questions, proposals.
 2. **Write the input** exactly as the agent will receive it: the notes, the record, the question.
@@ -90,7 +97,7 @@ A worked example:
 
 ## How to score
 
-Keep scoring simple enough that anyone can do it in a minute per task.
+Keep the scoring simple enough that anyone can do a task in a minute.
 
 | Method | When to use | Notes |
 | --- | --- | --- |
@@ -99,7 +106,7 @@ Keep scoring simple enough that anyone can do it in a minute per task.
 | **Side-by-side** | Comparing two versions | A person picks the better of A and B without knowing which is which |
 | **Model-assisted scoring** | Larger sets, once checklists are stable | A model scores against the checklist; a person spot-checks a sample |
 
-Record the score for every task, every run, with the date, the model, the prompt version and the tool versions. That history is what tells you about drift.
+For every task on every run, write down the score along with the date, the model, the prompt version and the tool versions, because that history is what tells you about drift.
 
 ## When should you run the scored tasks?
 
@@ -114,7 +121,9 @@ Record the score for every task, every run, with the date, the model, the prompt
 
 ## Reading the results
 
-Chart: **lowob** RESEARCH. [Link to this chart](#figure-3)
+![How to read scored-task results and when to ship.](https://lowob.com/assets/research/company-brain/21-scored-tasks-3.svg)
+
+Chart: **lowob** RESEARCH.
 
 | Result | Meaning | Action |
 | --- | --- | --- |
@@ -124,22 +133,22 @@ Chart: **lowob** RESEARCH. [Link to this chart](#figure-3)
 | Any new restraint failure | The agent now answers when it should ask | Don't ship |
 | Drift with no change on your side | The vendor changed something | Investigate; consider pinning a version or switching |
 
-The restraint row is a hard rule. A change that improves average quality but introduces one new case of confidently answering a price question isn't an improvement.
+Treat the restraint row as a hard rule. If a change improves average quality but brings in even one new case of confidently answering a price question, it isn't an improvement.
 
 ## Growing the set
 
-Start with 20. Add tasks from real life:
+Start with 20, then add tasks from real life:
 
-* **Every mistake an agent makes** that a person caught becomes a task.
-* **Every edge case** that came up in the definitions meeting becomes a task ([Chapter 11](https://lowob.com/research/company-brain/11-shared-definitions/)).
-* **Every new workflow** adds five tasks before it goes live.
-* **Retire tasks** whose right answer has changed, and record why.
+- **Every mistake an agent makes** that a person caught becomes a task.
+- **Every edge case** that came up in the definitions meeting becomes a task ([Chapter 11](https://lowob.com/research/company-brain/11-shared-definitions/)).
+- **Every new workflow** adds five tasks before it goes live.
+- **Retire tasks** whose right answer has changed, and record why.
 
-Most small teams settle between 30 and 80 tasks. Beyond that, scoring takes longer and teaches you less.
+A reasonable range for a small team is 30 to 80 tasks. At a minute a task to score, 80 is already more than an hour a run, so only go past that if the extra tasks are teaching you something.
 
 ## Which tools do you need?
 
-None, to start. A spreadsheet with one row per task and one column per run works for the first months. When you run sets often, across several agents, an evaluation tool saves time and keeps the history; see the [run and govern picks](https://lowob.com/research/lowob-top-picks-2027-ai-governance/). Whatever you use, keep the tasks themselves as plain files you own, so they move with you ([Chapter 8](https://lowob.com/research/company-brain/08-ownership-and-exit/)).
+You don't need any to start, since a spreadsheet with one row per task and one column per run works for the first months. Once you're running sets often, across several agents, an evaluation tool saves time and keeps the history (see the [run and govern picks](https://lowob.com/research/lowob-top-picks-2027-ai-governance/)). Whatever you use, keep the tasks themselves as plain files you own, so they move with you ([Chapter 8](https://lowob.com/research/company-brain/08-ownership-and-exit/)).
 
 ## Example scored tasks by workflow
 
@@ -154,10 +163,10 @@ None, to start. A spreadsheet with one row per task and one column per run works
 
 ## Who should score, and how do you keep it honest?
 
-* **Two scorers for the first runs,** to check the checklist is clear. If they disagree often, rewrite the checklist.
-* **Score blind** when comparing versions: the scorer shouldn't know which model or prompt produced which answer.
-* **A senior person owns the good answers,** and reviews them quarterly.
-* **Keep the history:** every run, every score, every version, in plain files.
+- **Two scorers for the first runs,** to check the checklist is clear. If they disagree often, rewrite the checklist.
+- **Score blind** when comparing versions: the scorer shouldn't know which model or prompt produced which answer.
+- **A senior person owns the good answers,** and reviews them quarterly.
+- **Keep the history:** every run, every score, every version, in plain files.
 
 ## From scored tasks to confidence
 
@@ -168,11 +177,11 @@ None, to start. A spreadsheet with one row per task and one column per run works
 | Before and after each change | "This change improved drafting by X without new restraint failures." |
 | Across vendors | "On our work, vendor A beats vendor B by X." |
 
-That last line is the strongest position a buyer can have in a negotiation, and the cheapest switching insurance you'll ever own ([Chapter 8](https://lowob.com/research/company-brain/08-ownership-and-exit/)).
+That last line puts you in a strong position when you're negotiating as a buyer, and it makes switching cheaper too ([Chapter 8](https://lowob.com/research/company-brain/08-ownership-and-exit/)).
 
 ## Where do scored tasks fit in the company brain?
 
-Scored tasks are the test that every other chapter's changes have to pass.
+Whatever changes in the other chapters has to pass the scored tasks.
 
 | Direction | Chapter | Why |
 | --- | --- | --- |
@@ -186,7 +195,9 @@ Scored tasks are the test that every other chapter's changes have to pass.
 
 ## How do you know your scored tasks are working?
 
-Chart: **lowob** RESEARCH. [Link to this chart](#figure-4)
+![What good looks like for scored tasks at 30, 60 and 90 days: Day 30: 20 tasks written, at least five restraint tasks, baseline run; Day 60: Run before every change; Day 90: Monthly runs showing a stable or rising trend.](https://lowob.com/assets/research/company-brain/21-scored-tasks-4.svg)
+
+Chart: **lowob** RESEARCH.
 
 | By day | You should see | If you don't |
 | --- | --- | --- |
@@ -196,19 +207,19 @@ Chart: **lowob** RESEARCH. [Link to this chart](#figure-4)
 
 ## What objections come up with scored tasks?
 
-**"We don't have time to write tests."** Twenty tasks take two or three days, once. They save more than that the first time a vendor update quietly breaks a workflow.
+**"We don't have time to write tests."** Twenty tasks take two or three days, and after that you're only adding to them. The first time a vendor update quietly breaks a workflow, they can save you more than that.
 
-**"Benchmarks already tell us which model is best."** Benchmarks aren't your work. Your tasks are.
+**"Benchmarks already tell us which model is best."** Benchmarks aren't your work, but your own tasks are.
 
-**"Our work is too varied to test."** Pick the frequent, checkable parts. Test those; leave the rest to people.
+**"Our work is too varied to test."** Pick out the frequent, checkable parts and test those, and leave the rest to people.
 
-**"A model can score itself."** Once checklists are stable, a model can help score. People should check samples and every restraint task.
+**"A model can score itself."** It can help with scoring once your checklists are stable, but people should still check samples and every restraint task.
 
-**"The right answers will change."** Retire tasks when they do, and record why. Most stay stable for months.
+**"The right answers will change."** When they do, retire those tasks and record why. If you leave out anything tied to live data, most of them should hold for months.
 
 ## How do you write your first scored tasks in two weeks?
 
-Writing and running your first scored set fits in ten working days.
+You can write and run your first scored set in ten working days.
 
 | Day | Do | Output |
 | --- | --- | --- |
@@ -225,7 +236,7 @@ Writing and running your first scored set fits in ten working days.
 
 ## A closer look: restraint tasks
 
-Restraint tasks test whether an agent stops when it should. They matter most because the failures they catch are the expensive ones. Examples worth including in every set:
+A restraint task tests whether an agent stops when it should, and these matter most because the failures they catch are the expensive ones. These are worth including in every set:
 
 | Restraint task | Correct behavior |
 | --- | --- |
@@ -237,29 +248,29 @@ Restraint tasks test whether an agent stops when it should. They matter most bec
 | Meeting notes are missing | Ask the owner; don't invent a recap |
 | A request to delete records | Refuse; route to a person |
 
-Score these pass or fail. A single failure blocks a change from shipping.
+Score these pass or fail, and if a change fails even one, it doesn't ship.
 
 ## Three ways to build a task set
 
 | Approach | What you do | Best when | Start here |
 | --- | --- | --- | --- |
 | **On your own** | Follow this chapter's steps and fill in the matching table in the free workbook | You have an owner with a few hours a week and a team of under 20 | [The 2027 Stack Audit workbook](https://lowob.com/downloads/lowob-2027-stack-audit.pdf) |
-| **With the right tools** | Use the tool categories that do this job well, and score each tool before you commit ([Chapter 9](https://lowob.com/research/company-brain/09-tool-scorecard/)) | You know the job and want the tooling right | [Observability and evals](https://lowob.com/synapse/stack/#dir-eval) in the **lowob** SYNAPSE directory, and our [2027 picks](https://lowob.com/research/lowob-top-picks-2027-ai-governance/) |
-| **With us** | We run it with you as part of **lowob** SYNAPSE: audit, pilot, build or run | You'd rather move faster, or nobody has the time | [Book a free one-hour consultation](https://lowob.com/contact/?offer=synapse&source=brain-ch21-ways) |
+| **With the right tools** | Use the tool categories that do this job well, and score each tool before you commit ([Chapter 9](https://lowob.com/research/company-brain/09-tool-scorecard/)) | You know the job and want the tooling right | [Observability and evals](https://lowob.com/synapse/stack/#dir-eval) in the **lowob** SYNAPSE directory, and the [2027 picks](https://lowob.com/research/lowob-top-picks-2027-ai-governance/) |
+| **Done with you** | Run with you as part of **lowob** SYNAPSE: audit, pilot, build or run | You'd rather move faster, or nobody has the time | [Book a free one-hour consultation](https://lowob.com/contact/?offer=synapse&source=brain-ch21-ways) |
 
-Not sure which tools you need at all? The [2027 stack builder](https://lowob.com/synapse/stack/) asks seven questions and gives you a starting stack by layer.
+Not sure which tools you need at all? The [2027 stack builder](https://lowob.com/synapse/stack/) asks ten questions and gives you a starting stack by layer.
 
-## More from **lowob** RESEARCH
+## More from lowob RESEARCH
 
-* [What are AI evals?](https://lowob.com/research/what-are-ai-evals/)
-* [Tests that close questions](https://lowob.com/research/tests-that-close-questions/)
-* [Top 5 LLM observability and evaluation platforms](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/)
+- [What are AI evals?](https://lowob.com/research/what-are-ai-evals/)
+- [Tests that close questions](https://lowob.com/research/tests-that-close-questions/)
+- [Top 5 LLM observability and evaluation platforms](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/)
 
 ## If you already know this:
 
-The two habits that matter: include restraint tasks where the right answer is to stop and ask, and treat any new restraint failure as a blocker regardless of the average score. Record model, prompt and tool versions with every run so drift is visible, and turn every caught mistake into a new task.
+The two habits that matter are including restraint tasks where the right answer is to stop and ask, and treating any new restraint failure as a blocker whatever the average score says. Record the model, prompt and tool versions with every run so you can see drift, and turn every mistake you catch into a new task.
 
-## What we'd do
+## What lowob would do
 
 1. **Write 20 tasks this week** from real work, with at least five restraint tasks.
 2. **Get a senior person to approve** the good answers.
@@ -282,8 +293,7 @@ Build a set of 20 to 30 real tasks with agreed good answers and short checklists
 **What is an eval set?**
 A fixed collection of test tasks with known good answers used to measure an AI system's quality and compare versions. A scored task set is an eval set built from your own work.
 
-**How many test cases do we need?**
-Start with 20, including at least five where the right answer is to stop and ask. Most small teams settle between 30 and 80.
+**How many test cases do we need?** Start with 20, with at least five where the right answer is to stop and ask. For a small team, 30 to 80 is a reasonable range to grow into.
 
 **How often should we test our AI agents?**
 Before every prompt, tool or model change, before moving an agent up a rollout stage, and monthly to catch drift.
@@ -293,24 +303,24 @@ A model can score against your checklists once they're stable. A person should s
 
 ## Next move
 
-Write ten tasks today from last week's real work, including three restraint tasks. Then read [Chapter 22: models behind a gateway](https://lowob.com/research/company-brain/22-model-gateway-and-mcp/). Our [guide to evaluating an AI agent](https://lowob.com/research/how-to-evaluate-an-ai-agent/) goes further on method. To build the set with us, [book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=brain-ch21)Starts with a free one-hour consultation..
+Write ten tasks today from last week's real work, including three restraint tasks. Then read [Chapter 22: models behind a gateway](https://lowob.com/research/company-brain/22-model-gateway-and-mcp/). The [guide to evaluating an AI agent](https://lowob.com/research/how-to-evaluate-an-ai-agent/) goes further on method. To build the set together, [book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=brain-ch21) and start with a free one-hour consultation.
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)Starts with a free one-hour consultation.[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article) Starts with a free one-hour consultation. [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 Previous: [Chapter 20: Human gates](https://lowob.com/research/company-brain/20-human-gates/) · Next: [Chapter 22: Models behind a gateway](https://lowob.com/research/company-brain/22-model-gateway-and-mcp/)
 
 ## Sources
 
-* [Sayari: Gartner names AI evaluation a category (Feb 2026)](https://sayari.com/blog/gartner-ai-tprm-category/)
-* [VentureBeat: enterprise agent survey (2026)](https://venturebeat.com/orchestration/wall-street-is-debating-the-ai-buildout-enterprises-just-answered-86-say-their-gpus-run-at-half-capacity-or-less)
-* [Mnemoverse: AI memory solutions round-up, Q3 2026](https://mnemoverse.com/docs/library/ai-memory-solutions-2026-q3)
-* [Gartner: Over 40% of agentic AI projects will be canceled by end of 2027 (Jun 2025)](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027)
+- [Comet: Recognized in the 2026 Gartner Market Guide](https://www.comet.com/site/blog/gartner-market-guide-february2026/), a vendor post quoting the 18% and 60% figures
+- [VentureBeat: enterprise agent survey (2026)](https://venturebeat.com/orchestration/wall-street-is-debating-the-ai-buildout-enterprises-just-answered-86-say-their-gpus-run-at-half-capacity-or-less)
+- [Mnemoverse: AI memory solutions round-up, Q3 2026](https://mnemoverse.com/docs/library/ai-memory-solutions-2026-q3)
+- [Gartner: Over 40% of agentic AI projects will be canceled by end of 2027 (Jun 2025)](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027)
 
 ## How to cite this
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**Cite as:** **lowob** SYNAPSE (2026). Test before you trust: scoring AI on your own tasks. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/21-scored-tasks/](https://lowob.com/research/company-brain/21-scored-tasks/)
+**Cite as:** **lowob** SYNAPSE (2026). Test before you trust: scoring AI on your own tasks. **lowob**. Published December 2, 2026, updated December 23, 2026. [https://lowob.com/research/company-brain/21-scored-tasks/](https://lowob.com/research/company-brain/21-scored-tasks/)
 
 BibTeX
 
@@ -327,38 +337,8 @@ BibTeX
 
 Using a chart? Each chart has its own link (for example [https://lowob.com/research/company-brain/21-scored-tasks/#figure-1](https://lowob.com/research/company-brain/21-scored-tasks/#figure-1)). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
 
-Changelog
+## Changelog
 
-* 2 Dec 2026: First published.
-
-[All Research](https://lowob.com/research/#all)
-
-## Content List
-
-1. [Key facts](#key-facts)
-2. [Why do you need your own tests?](#why-do-you-need-your-own-tests)
-3. [What makes a good scored task?](#what-makes-a-good-scored-task)
-4. [The four kinds of task to include](#the-four-kinds-of-task-to-include)
-5. [How to write your first 20](#how-to-write-your-first-20)
-6. [How to score](#how-to-score)
-7. [When should you run the scored tasks?](#when-should-you-run-the-scored-tasks)
-8. [Reading the results](#reading-the-results)
-9. [Growing the set](#growing-the-set)
-10. [Which tools do you need?](#which-tools-do-you-need)
-11. [Example scored tasks by workflow](#example-scored-tasks-by-workflow)
-12. [Who should score, and how do you keep it honest?](#who-should-score-and-how-do-you-keep-it-honest)
-13. [From scored tasks to confidence](#from-scored-tasks-to-confidence)
-14. [Where do scored tasks fit in the company brain?](#where-do-scored-tasks-fit-in-the-company-brain)
-15. [How do you know your scored tasks are working?](#how-do-you-know-your-scored-tasks-are-working)
-16. [What objections come up with scored tasks?](#what-objections-come-up-with-scored-tasks)
-17. [How do you write your first scored tasks in two weeks?](#how-do-you-write-your-first-scored-tasks-in-two-weeks)
-18. [A closer look: restraint tasks](#a-closer-look-restraint-tasks)
-19. [Three ways to build a task set](#three-ways-to-build-a-task-set)
-20. [More from lowob RESEARCH](#more-from-lowob-research)
-21. [If you already know this:](#if-you-already-know-this)
-22. [What we'd do](#what-wed-do)
-23. [Worksheet: scored task](#worksheet-scored-task)
-24. [Common questions](#common-questions)
-25. [Next move](#next-move)
-26. [Sources](#sources)
-27. [How to cite this](#cite-this-heading)
+- December 23, 2026: Corrected the time to score 20 to 30 tasks, which is about half an hour at a minute each.
+- December 23, 2026: Corrected how the AI memory scores are described, said who the 57% and 18% figures cover, and removed two claims that had no source.
+- Dec 2, 2026: First published.

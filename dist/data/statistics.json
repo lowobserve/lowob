@@ -108,7 +108,7 @@
     {
       "article": "https://lowob.com/research/enterprise-ai-adoption-statistics-2026/",
       "stat": "Attributing any EBIT impact to AI",
-      "value": "37% (essentially unchanged)",
+      "value": "37% (barely changed)",
       "details": "McKinsey, August 2026",
       "source_url": "",
       "checked": "2026-11-28"
@@ -157,7 +157,7 @@
       "article": "https://lowob.com/research/enterprise-ai-adoption-statistics-2026/",
       "stat": "Last checked",
       "value": "November 28, 2026",
-      "details": "Refreshed monthly",
+      "details": "Each figure carries its own date",
       "source_url": "",
       "checked": "2026-11-28"
     },
@@ -167,7 +167,7 @@
       "value": "$242B (80% of $300B)",
       "details": "Q1 2026, data as of Mar 31 | Crunchbase",
       "source_url": "",
-      "checked": "2026-11-28"
+      "checked": "2026-12-23"
     },
     {
       "article": "https://lowob.com/research/ai-funding-statistics-2026/",
@@ -191,7 +191,7 @@
       "value": "$102B (64% of $159B)",
       "details": "Q3 2026, data as of Oct 2 | Crunchbase",
       "source_url": "",
-      "checked": "2026-11-28"
+      "checked": "2026-12-23"
     },
     {
       "article": "https://lowob.com/research/ai-funding-statistics-2026/",
@@ -199,7 +199,7 @@
       "value": "27 companies, a record (16 in Q2, 14 in Q1)",
       "details": "Q3 2026 | Crunchbase",
       "source_url": "",
-      "checked": "2026-11-28"
+      "checked": "2026-12-23"
     },
     {
       "article": "https://lowob.com/research/ai-funding-statistics-2026/",
@@ -215,7 +215,7 @@
       "value": "82.7% ($515.8B total across about 14,199 deals)",
       "details": "Jan to Sep 2026 | PitchBook-NVCA",
       "source_url": "",
-      "checked": "2026-11-28"
+      "checked": "2026-12-23"
     },
     {
       "article": "https://lowob.com/research/ai-funding-statistics-2026/",
@@ -239,7 +239,7 @@
       "value": "2.2x between rounds",
       "details": "2026 through Q3 | PitchBook-NVCA",
       "source_url": "",
-      "checked": "2026-11-28"
+      "checked": "2026-12-23"
     },
     {
       "article": "https://lowob.com/research/ai-search-statistics-2026/",
@@ -293,12 +293,12 @@
       "article": "https://lowob.com/research/ai-search-statistics-2026/",
       "id": "5",
       "section": "Usage",
-      "statistic": "ChatGPT weekly active users, reported",
-      "value": "About 1 billion",
-      "unit": "users (reported, not confirmed by OpenAI)",
-      "date": "Jul 29, 2026",
-      "source": "The Next Web",
-      "source_url": "https://thenextweb.com/news/chatgpt-1-billion-weekly-active-users-openai-target",
+      "statistic": "ChatGPT weekly users, latest from OpenAI",
+      "value": "1.2 billion",
+      "unit": "people",
+      "date": "Oct 2026",
+      "source": "OpenAI",
+      "source_url": "https://openai.com/index/new-chatgpt-ads-format-and-measurement/",
       "checked": "2026-11-28"
     },
     {
@@ -319,7 +319,7 @@
       "section": "Usage",
       "statistic": "Length of AI Mode searches vs traditional searches",
       "value": "3x",
-      "unit": "longer on average",
+      "unit": "as long, on average",
       "date": "Q3 2026 call",
       "source": "Digit",
       "source_url": "https://www.digit.in/news/general/googles-investments-in-ai-are-driving-more-searches-sundar-pichai-reveals-during-q3-2026-earnings-call.html",
@@ -419,7 +419,7 @@
       "date": "2025 to Feb 2026",
       "source": "Seer Interactive",
       "source_url": "https://seerinteractive.com/insights/aio-impact-on-google-ctr-2026-update",
-      "checked": "2026-11-28"
+      "checked": "2026-12-23"
     },
     {
       "article": "https://lowob.com/research/ai-search-statistics-2026/",
@@ -431,7 +431,7 @@
       "date": "2025 to Feb 2026",
       "source": "Seer Interactive",
       "source_url": "https://seerinteractive.com/insights/aio-impact-on-google-ctr-2026-update",
-      "checked": "2026-11-28"
+      "checked": "2026-12-23"
     },
     {
       "article": "https://lowob.com/research/ai-search-statistics-2026/",
@@ -443,7 +443,7 @@
       "date": "2025 to Feb 2026",
       "source": "Seer Interactive",
       "source_url": "https://seerinteractive.com/insights/aio-impact-on-google-ctr-2026-update",
-      "checked": "2026-11-28"
+      "checked": "2026-12-23"
     },
     {
       "article": "https://lowob.com/research/ai-search-statistics-2026/",
@@ -463,11 +463,11 @@
       "section": "Clicks",
       "statistic": "Lower CTR for the top-ranking page when an AI Overview shows",
       "value": "58",
-      "unit": "% reduction",
-      "date": "Dec 2025 vs Dec 2023",
+      "unit": "% reduction vs the rate expected without one",
+      "date": "Dec 2025",
       "source": "Ahrefs",
       "source_url": "https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/",
-      "checked": "2026-11-28"
+      "checked": "2026-12-23"
     },
     {
       "article": "https://lowob.com/research/ai-search-statistics-2026/",
@@ -479,7 +479,7 @@
       "date": "Apr 2025",
       "source": "Ahrefs",
       "source_url": "https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/",
-      "checked": "2026-11-28"
+      "checked": "2026-12-23"
     },
     {
       "article": "https://lowob.com/research/ai-search-statistics-2026/",
@@ -491,7 +491,7 @@
       "date": "Dec 2025",
       "source": "Ahrefs",
       "source_url": "https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/",
-      "checked": "2026-11-28"
+      "checked": "2026-12-23"
     },
     {
       "article": "https://lowob.com/research/ai-search-statistics-2026/",
@@ -539,7 +539,7 @@
       "date": "2026 update",
       "source": "Seer Interactive",
       "source_url": "https://seerinteractive.com/insights/aio-impact-on-google-ctr-2026-update",
-      "checked": "2026-11-28"
+      "checked": "2026-12-23"
     },
     {
       "article": "https://lowob.com/research/ai-search-statistics-2026/",
@@ -551,7 +551,7 @@
       "date": "Feb 2026",
       "source": "Seer Interactive",
       "source_url": "https://seerinteractive.com/insights/aio-impact-on-google-ctr-2026-update",
-      "checked": "2026-11-28"
+      "checked": "2026-12-23"
     },
     {
       "article": "https://lowob.com/research/ai-search-statistics-2026/",
@@ -563,7 +563,7 @@
       "date": "2026 update",
       "source": "Seer Interactive",
       "source_url": "https://seerinteractive.com/insights/aio-impact-on-google-ctr-2026-update",
-      "checked": "2026-11-28"
+      "checked": "2026-12-23"
     },
     {
       "article": "https://lowob.com/research/ai-search-statistics-2026/",
@@ -575,7 +575,7 @@
       "date": "2025",
       "source": "Seer Interactive",
       "source_url": "https://seerinteractive.com/insights/aio-impact-on-google-ctr-2026-update",
-      "checked": "2026-11-28"
+      "checked": "2026-12-23"
     },
     {
       "article": "https://lowob.com/research/ai-search-statistics-2026/",
@@ -587,7 +587,7 @@
       "date": "2025",
       "source": "Seer Interactive",
       "source_url": "https://seerinteractive.com/insights/aio-impact-on-google-ctr-2026-update",
-      "checked": "2026-11-28"
+      "checked": "2026-12-23"
     },
     {
       "article": "https://lowob.com/research/ai-search-statistics-2026/",
@@ -777,7 +777,7 @@
       "value": "78",
       "unit": "% of decision-makers",
       "date": "Sep 2026",
-      "source": "Edelman-LinkedIn via PPC Land",
+      "source": "Edelman-LinkedIn 2026 report",
       "source_url": "https://ppc.land/82-of-b2b-buyers-value-thought-leadership-more-as-ai-spreads-edelman-finds/",
       "checked": "2026-11-28"
     },
@@ -1445,7 +1445,7 @@
       "article": "https://lowob.com/research/b2b-marketing-statistics-2026/",
       "id": "55",
       "section": "Thought leadership",
-      "statistic": "Decision-makers who used AI to summarize thought leadership",
+      "statistic": "B2B decision-makers who used AI to summarize thought leadership during a vendor evaluation",
       "value": "84",
       "unit": "% of decision-makers",
       "date": "Sep 2026",
@@ -1457,9 +1457,9 @@
       "article": "https://lowob.com/research/b2b-marketing-statistics-2026/",
       "id": "56",
       "section": "Thought leadership",
-      "statistic": "Decision-makers who researched a company after AI cited its content",
+      "statistic": "Buyers who saw AI cite a company's thought leadership and then researched it",
       "value": "78",
-      "unit": "% of decision-makers",
+      "unit": "% of those buyers",
       "date": "Sep 2026",
       "source": "Edelman-LinkedIn via PPC Land",
       "source_url": "https://ppc.land/82-of-b2b-buyers-value-thought-leadership-more-as-ai-spreads-edelman-finds/",
@@ -1469,7 +1469,7 @@
       "article": "https://lowob.com/research/b2b-marketing-statistics-2026/",
       "id": "57",
       "section": "Thought leadership",
-      "statistic": "Thought leadership suppliers optimizing for AI answers",
+      "statistic": "Thought leadership suppliers putting a lot of effort into appearing in AI answers",
       "value": "46",
       "unit": "% of suppliers",
       "date": "Sep 2026",
@@ -1886,14 +1886,14 @@
     {
       "article": "https://lowob.com/research/marketing-agency-fees-2026/",
       "stat": "Global brands on fixed fee or output model",
-      "value": "33 (from 20)",
+      "value": "33 (from 20 in 2011)",
       "details": "% of brands | Oct 1, 2026 | VideoWeek on WFA",
       "source_url": "https://videoweek.com/2026/10/01/global-brands-are-ditching-labour-based-agency-fees-finds-wfa/",
       "checked": "2026-11-28"
     },
     {
       "article": "https://lowob.com/research/marketing-agency-fees-2026/",
-      "stat": "Global brands on labour-based model",
+      "stat": "Global brands on labor-based model",
       "value": "19",
       "details": "% of brands | Oct 1, 2026 | VideoWeek on WFA",
       "source_url": "https://videoweek.com/2026/10/01/global-brands-are-ditching-labour-based-agency-fees-finds-wfa/",
@@ -1910,7 +1910,7 @@
     {
       "article": "https://lowob.com/research/marketing-agency-fees-2026/",
       "stat": "Agency fees, share of marketing budgets",
-      "value": "24.5 now, 15 by 2030 (forecast)",
+      "value": "24.5 at the start of the decade, 15 by 2030 (forecast)",
       "details": "% of budget | Nov 16, 2026 | Gartner",
       "source_url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-16-gartner-predicts-that-by-2030-agency-fees-will-represent-15-percent-of-marketing-budgets-down-from-24-point-5-percent-at-the-start-of-the-decade",
       "checked": "2026-11-28"
@@ -1934,10 +1934,10 @@
     {
       "article": "https://lowob.com/research/stablecoin-statistics-2026/",
       "stat": "Total stablecoin supply",
-      "value": "$288.87 billion",
-      "details": "Nov 16, 2026 | DefiLlama via Stablecoin Insider",
+      "value": "$282.86 billion",
+      "details": "Dec 14, 2026 | DefiLlama via Stablecoin Insider",
       "source_url": "",
-      "checked": "2026-11-28"
+      "checked": "2026-12-23"
     },
     {
       "article": "https://lowob.com/research/stablecoin-statistics-2026/",
@@ -1957,19 +1957,27 @@
     },
     {
       "article": "https://lowob.com/research/stablecoin-statistics-2026/",
-      "stat": "USDT share",
-      "value": "60.7%",
-      "details": "Nov 16, 2026 | DefiLlama via Stablecoin Insider",
+      "stat": "Change between the two snapshots",
+      "value": "minus $6.0 billion (2.1%)",
+      "details": "Nov 16 to Dec 14, 2026 | lowob arithmetic on DefiLlama data via Stablecoin Insider",
       "source_url": "",
-      "checked": "2026-11-28"
+      "checked": "2026-12-23"
+    },
+    {
+      "article": "https://lowob.com/research/stablecoin-statistics-2026/",
+      "stat": "USDT share",
+      "value": "60.9%",
+      "details": "Dec 14, 2026 | DefiLlama via Stablecoin Insider",
+      "source_url": "",
+      "checked": "2026-12-23"
     },
     {
       "article": "https://lowob.com/research/stablecoin-statistics-2026/",
       "stat": "USDC share",
-      "value": "24.0%",
-      "details": "Nov 16, 2026 | DefiLlama via Stablecoin Insider",
+      "value": "24.6%",
+      "details": "Dec 14, 2026 | DefiLlama via Stablecoin Insider",
       "source_url": "",
-      "checked": "2026-11-28"
+      "checked": "2026-12-23"
     },
     {
       "article": "https://lowob.com/research/stablecoin-statistics-2026/",
@@ -1993,7 +2001,7 @@
       "value": "Jan 18, 2027",
       "details": "OCC final rule, Oct 21, 2026 | The Block",
       "source_url": "",
-      "checked": "2026-11-28"
+      "checked": "2026-12-23"
     }
   ],
   "regulation": [
@@ -2119,11 +2127,19 @@
     },
     {
       "jurisdiction": "US (Colorado)",
-      "rule": "Colorado Automated Decision-Making Technology in Consequential Decisions Act",
+      "rule": "Colorado Automated Decision-Making Technology in Consequential Decisions Act (Attorney General rules adopted November 19, 2026, effective January 14, 2027)",
       "status": "Scheduled",
       "date": "Jan 1, 2027",
       "scope": "Developers and deployers of automated decision tools in lending, insurance, hiring, housing and other covered areas",
       "source_url": "https://www.gtlaw.com/en/insights/2026/5/colorado-repeals-and-replaces-the-colorado-ai-act"
+    },
+    {
+      "jurisdiction": "US (Colorado)",
+      "rule": "Colorado Chatbot Safety Act (HB 26-1263)",
+      "status": "Scheduled",
+      "date": "Jan 1, 2027",
+      "scope": "Chatbots that people in Colorado use",
+      "source_url": "https://coag.gov/ai/"
     },
     {
       "jurisdiction": "US (New York)",

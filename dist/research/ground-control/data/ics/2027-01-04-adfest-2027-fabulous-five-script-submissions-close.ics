@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-04-adfest-2027-fabulous-five-script-submissions-close@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:ADFEST 2027: Fabulous Five script submissions close
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-04-adfest-
+ 2027-fabulous-five-script-submissions-close
+DESCRIPTION:Scripts for the Fabulous Five film program\, which is for peopl
+ e early in their careers\, are due January 4\, 2027. Event runs March 18 t
+ o 20\, 2027.
+END:VEVENT
+END:VCALENDAR

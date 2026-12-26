@@ -457,14 +457,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:social-media-marketing-world-2027@lowob.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270404
 SUMMARY:Social Media Marketing World 2027
 LOCATION:Anaheim Convention Center\, Anaheim\, CA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- socialmediaexaminer.com/smmworld/
-URL:https://www.socialmediaexaminer.com/smmworld/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ socialmediaexaminer.com/smmworld/\nDetails: https://lowob.com/research/gro
+ und-control/events/social-media-marketing-world-2027/
+URL:https://lowob.com/research/ground-control/events/social-media-marketing
+ -world-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -576,16 +578,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:milken-institute-global-conference-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270506
 SUMMARY:Milken Institute Global Conference 2027
 LOCATION:Los Angeles\, CA\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://mil
- keninstitute.org/events\nDetails: https://lowob.com/research/ground-contro
- l/events/milken-institute-global-conference-2027/
-URL:https://lowob.com/research/ground-control/events/milken-institute-glob
- al-conference-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://milk
+ eninstitute.org/events\nDetails: https://lowob.com/research/ground-control
+ /events/milken-institute-global-conference-2027/
+URL:https://lowob.com/research/ground-control/events/milken-institute-globa
+ l-conference-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -648,15 +650,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pycon-us-2027@lowob.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270517
 SUMMARY:PyCon US 2027
 LOCATION:Long Beach Convention and Entertainment Center\, Long Beach\, CA\,
   United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://us.p
- ycon.org/2027/
-URL:https://us.pycon.org/2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://us.p
+ ycon.org/2027/\nDetails: https://lowob.com/research/ground-control/events/
+ pycon-us-2027/
+URL:https://lowob.com/research/ground-control/events/pycon-us-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -810,14 +813,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sigmod-2027@lowob.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20270619
 SUMMARY:SIGMOD/PODS 2027
-LOCATION:Huntington Beach\, CA\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://2027
- .sigmod.org/
-URL:https://2027.sigmod.org/
+LOCATION:Hyatt Regency Huntington Beach Resort and Spa\, Huntington Beach\,
+  CA\, United States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://2027
+ .sigmod.org/\nDetails: https://lowob.com/research/ground-control/events/si
+ gmod-2027/
+URL:https://lowob.com/research/ground-control/events/sigmod-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -876,15 +881,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:siggraph-2027@lowob.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270808
 DTEND;VALUE=DATE:20270813
 SUMMARY:SIGGRAPH 2027
 LOCATION:Anaheim Convention Center\, 800 West Katella Avenue\, Anaheim\, CA
   92802\, Anaheim\, CA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://s202
- 7.siggraph.org/
-URL:https://s2027.siggraph.org/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://s202
+ 7.siggraph.org/\nDetails: https://lowob.com/research/ground-control/events
+ /siggraph-2027/
+URL:https://lowob.com/research/ground-control/events/siggraph-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -943,17 +949,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:future-proof-festival-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270912
 DTEND;VALUE=DATE:20270916
 SUMMARY:Future Proof Festival 2027
-LOCATION:Huntington Beach boardwalk (outdoor festival site)\, Huntington B
- each\, CA\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://fut
- ureproofhq.com/festival/\nDetails: https://lowob.com/research/ground-contr
- ol/events/future-proof-festival-2027/
-URL:https://lowob.com/research/ground-control/events/future-proof-festival
- -2027/
+LOCATION:Huntington Beach boardwalk (outdoor festival site)\, Huntington Be
+ ach\, CA\, United States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://futu
+ reproofhq.com/festival/\nDetails: https://lowob.com/research/ground-contro
+ l/events/future-proof-festival-2027/
+URL:https://lowob.com/research/ground-control/events/future-proof-festival-
+ 2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1038,14 +1044,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ana-media-conference-2027@lowob.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271006
-DTEND;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271009
 SUMMARY:ANA Media Conference 2027
-LOCATION:Los Angeles\, CA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- ana.net/conference/index
-URL:https://www.ana.net/conference/index
+LOCATION:Fairmont Century Plaza\, Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ ana.net/conference/show/id/MLC-JUN27\nDetails: https://lowob.com/research/
+ ground-control/events/ana-media-conference-2027/
+URL:https://lowob.com/research/ground-control/events/ana-media-conference-2
+ 027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

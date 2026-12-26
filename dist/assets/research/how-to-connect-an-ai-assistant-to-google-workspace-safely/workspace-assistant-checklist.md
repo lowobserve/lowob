@@ -1,7 +1,7 @@
 # Connecting an AI assistant to Google Workspace: a 12-point starting checklist
 
 Source: https://lowob.com/research/how-to-connect-an-ai-assistant-to-google-workspace-safely/
-Publisher: lowob (https://lowob.com/). By Chris Wells. Google documentation read December 14, 2026.
+Publisher: lowob (https://lowob.com/). By Chris Wells. Google documentation first read December 14, 2026, rechecked December 23, 2026.
 
 A starting point for a company's own Workspace administrator or security lead. Not legal or security advice. Google's admin and developer pages govern where they differ from this list.
 
@@ -18,8 +18,8 @@ For the reader's own administrator to adapt. Each line names the Google setting 
 
 - [ ] 5. In the Google Cloud project, create the OAuth client with the option Google labels *Use this client for an AI-powered agent*.
 - [ ] 6. Choose Internal for the consent screen where the account allows it.
-- [ ] 7. Leave all four user review categories at their defaults.
-- [ ] 8. Turn on agent attribution under Agent access management, Settings, External agent access.
+- [ ] 7. Leave external collaboration, internal collaboration and external data access on *Require user approval*. Internal data access ships as *Allow*, which means an agent can read files, messages and events that colleagues have shared without asking the user, so decide whether you're comfortable with that or switch it to *Require user approval*.
+- [ ] 8. Set agent attribution under AI and agents, Agent access controls, View settings, External agent access, so the record shows when an agent acted.
 
 **After connecting**
 
@@ -28,4 +28,4 @@ For the reader's own administrator to adapt. Each line names the Google setting 
 - [ ] 11. Add one write scope at a time, and repeat the test after each.
 - [ ] 12. Put a date in the calendar 90 days out, when saved approvals expire, to review which apps appear under Accessed apps.
 
-Default user review settings for external agents, per Google Workspace Help (last updated December 10, 2026): external collaboration, internal collaboration and external data access require user approval; internal data access is allowed.
+Default user review settings for external agents, per Google Workspace Help (last updated December 18, 2026): external collaboration, internal collaboration and external data access require user approval; internal data access is allowed.

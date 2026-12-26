@@ -4,87 +4,89 @@ Source: https://lowob.com/research/agents/agent-vs-workflow-vs-chatbot-vs-skill/
 Publisher: lowob (https://lowob.com/)
 Author: lowob SYNAPSE
 Published: 2026-12-20
-Updated: 2026-12-20
+Updated: 2026-12-23
 Function: Strategy
 
 > Summary: Four ways to automate a task with AI. A decision tree and 11 worked jobs show when you need an agent, and when a skill or workflow is enough.
 
-<section id="answer">
+**Use a workflow when the steps never change, a chatbot when you only need answers, a skill when you want repeatable know-how that a person triggers, and an agent only when the job needs judgment and several tool steps in a loop. Most first projects should be a skill or a workflow. Of the 11 recurring jobs in lowob's worked example, only three need an agent.**
 
-**Use a workflow when the steps never change, a chatbot when you only need answers, a skill when you want repeatable know-how that a person triggers, and an agent only when the job needs judgment and several tool steps in a loop. Most first projects turn out to be a skill or a workflow. Of the 11 recurring jobs in **lowob**'s worked example, only three need an agent.**
+**IN SHORT:** From simplest to most capable, your four options are a chatbot, a skill, a workflow and an agent. Pick the simplest one that does the job, because each step up takes more setting up and more checking, and an agent usually costs the most to run. Skills are easy to overlook, and they're often the right first move.
 
-</section>
-
-**IN SHORT:** Four options, from simplest to most capable: chatbot, skill, workflow, agent. Pick the simplest one that does the job, because every step up adds cost, risk and review time. Skills are the option most people skip, and they are often the right first move.
+*Lesson 4 of 10 in Agents 101.*
 
 ## Key facts
 
 | Fact | Detail |
-|---|---|
+| --- | --- |
 | What a skill is | A folder with instructions, and optionally scripts and reference files, that loads only when a task matches ([Agent Skills spec](https://agentskills.io/specification)) |
-| Skills are available to non-developers | Skills work across Claude's agent products: the API, Claude Code and claude.ai ([Claude docs](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview)). ChatGPT also has skills, described as reusable workflows ([OpenAI Academy](https://openai.com/academy/skills)); which ChatGPT plans include them is not confirmed as of December 20, 2026 |
+| Skills are available to non-developers | Skills work across Claude's agent products: the API, Claude Code and claude.ai ([Claude docs](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview)). ChatGPT also has skills, described as reusable workflows ([OpenAI Academy](https://openai.com/academy/skills)). That page doesn't say which ChatGPT plans include them, so check OpenAI's [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) |
 | Workflow tools now have agent steps | n8n's AI Agent node connects a chat model and tools and lets the agent choose which to call ([n8n docs](https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/)). Make's AI Agent app is in open beta ([Make Help](https://help.make.com/make-ai-agent-new-app)). Zapier Agents are assistants with a trigger, actions and knowledge sources ([Zapier Help](https://help.zapier.com/hc/en-us/articles/24393442652557)) |
 | Saved prompts | OpenAI stopped supporting saved prompt objects on November 30, 2026; put instructions in code ([OpenAI Agents SDK](https://openai.github.io/openai-agents-python/agents/)) |
-| Prices (groundcontrol) | n8n: €20 a month billed annually, Community Edition free to self-host. Make: $12 a month at 10,000 credits. Zapier: from $19.99 a month billed annually. Claude: $20 a month or $17 on annual billing ($200). ChatGPT: $8 a month, the Go tier ([n8n](https://lowob.com/synapse/tools/n8n/), [Make](https://lowob.com/synapse/tools/make/), [Zapier](https://lowob.com/synapse/tools/zapier/), [Claude](https://lowob.com/synapse/tools/claude/)) |
+| Prices (groundcontrol) | n8n: €20 a month billed annually, Community Edition free to self-host. Make: $12 a month billed annually at 10,000 credits. Zapier: from $19.99 a month billed annually. Claude: $20 a month or $17 on annual billing ($200). ChatGPT: $8 a month, the Go tier ([n8n](https://lowob.com/synapse/tools/n8n/), [Make](https://lowob.com/synapse/tools/make/), [Zapier](https://lowob.com/synapse/tools/zapier/), [Claude](https://lowob.com/synapse/tools/claude/)) |
 
 ## The four options in one table
 
-| | Chatbot | Skill | Workflow | Agent |
-|---|---|---|---|---|
+|  | Chatbot | Skill | Workflow | Agent |
+| --- | --- | --- | --- | --- |
 | Who starts it | A person asks | A person asks | A trigger: schedule, event or button | A trigger or a person |
 | Who decides the steps | The model, in one reply | The skill's written steps | You, in advance | The model, turn by turn |
 | Uses tools | No | Usually no | Yes | Yes |
 | Typical cost per task | One model call | One model call | Few or none | Several model calls |
 | Example | "What's our refund policy?" | Turn meeting notes into actions | Every Friday, pull three sheets and email the report | Read the inbox, decide urgency, label and route |
 
-Cost here is relative and not yet tested by **lowob** run for run. The rule of thumb is workflow below skill below agent, because agents make several model calls per task.
+Cost here is relative, and **lowob** hasn't tested it run for run yet. As a rule of thumb, a workflow costs less than a skill and a skill costs less than an agent, because agents make several model calls per task.
 
-For the two-way comparisons, see [workflow automation vs AI agents](https://lowob.com/research/workflow-automation-vs-ai-agents/), [AI agent vs chatbot](https://lowob.com/research/ai-agent-vs-chatbot/) and [AI copilot vs AI agent](https://lowob.com/research/ai-copilot-vs-ai-agent/). **lowob** won't repeat their tables. The new ground here is the skill.
+If you're comparing just two, see [workflow automation vs AI agents](https://lowob.com/research/workflow-automation-vs-ai-agents/), [AI agent vs chatbot](https://lowob.com/research/ai-agent-vs-chatbot/) and [AI copilot vs AI agent](https://lowob.com/research/ai-copilot-vs-ai-agent/).
 
 ## The decision tree
 
-Ask four questions in order. Do the steps ever change? Does a person start it and read the answer? Does it need to take actions in other apps? Does it need to pick its own next step?
+Ask four questions, in this order. Do the steps ever change? Does a person start it and read the answer? Does it need to take actions in other apps? Does it need to pick its own next step?
 
-
-If the steps never change, it's a workflow. If it only needs a good answer, it's a chatbot or a skill. Only when it needs judgment and several tool actions in a loop does it become an agent.
+If the steps never change, it's a workflow. If a person starts it and reads the answer, and nothing has to happen in another app, it's a chatbot or a skill. If it has to act in other apps but you can set the order in advance, it's still a workflow, and one of its steps can use a model. It only becomes an agent when it also has to pick its own next step, with judgment and several tool actions in a loop.
 
 ## Why is a skill often the right first step?
 
-A skill gives you the judgment of a model with none of the plumbing. You paste or install it, a person triggers it, and a person reads the output before using it. There's no connector to build and no approval step to design, because the person is the approval step.
+A skill gives you a model's judgment without any of the plumbing. You paste or install it, a person triggers it, and a person reads the output before using it, so there's no connector to build and no approval step to design. The person is the approval step.
 
-It also isn't just a saved prompt. A skill is a folder that can carry scripts and reference files, and its body loads only when a task matches its description. That is why one assistant can hold dozens of them. The [first AI agent should be boring](https://lowob.com/research/the-first-ai-agent-should-be-boring/), and a skill is about as boring as it gets.
+It also isn't only a saved prompt. A skill is a folder that can carry scripts and reference files, and its body loads only when a task matches its description, which is why one assistant can hold dozens of them. The [first AI agent should be boring](https://lowob.com/research/the-first-ai-agent-should-be-boring/), and a skill is about as boring as it gets.
 
 ## When does a workflow beat an agent?
 
-When the steps are the same every time. A workflow is fixed steps in a fixed order, and that predictability is the point: it's cheaper, faster to test and easier to explain to an auditor.
+A workflow wins when the steps are the same every time. It's fixed steps in a fixed order, and because it's that predictable, it's cheaper, faster to test and easier to explain to an auditor.
 
-Hybrids are normal. A workflow can hold one agent step in the middle, such as a form entry that triggers a CRM update, then an agent researching the company, then a sales lead approving the draft email.
+Hybrids are normal, and a workflow can hold one agent step in the middle. For example, a form entry triggers a CRM update, then an agent researches the company, then a sales lead approves the draft email.
 
-Visual: A workflow with one agent step inside
+![A workflow with one agent step inside. Steps: New form entry; Add to CRM; Agent: research the company; Sales lead approves; Email draft saved.](https://lowob.com/assets/agents/agent-vs-workflow-vs-chatbot-vs-skill-2.svg)
+
+Hybrids are normal.
+
+Text version of this visual
 
 1. Trigger: New form entry
 2. Tool call: Add to CRM
 3. Agent step: Agent: research the company
 4. Person approves: Sales lead approves
 5. Output: Email draft saved
+
 If you'd rather not code it, compare the [workflow automation tools](https://lowob.com/synapse/stack/workflow-automation/) and [no-code agent builders](https://lowob.com/synapse/stack/no-code-agent-builders/).
 
 ## When do you really need an agent?
 
-When the job needs judgment about its next step and several tool actions, in a loop. Triage is the classic case: each email needs reading, a decision, and an action in the mail tool, and no two emails want the same path.
+You need one when the job takes judgment about its next step and several tool actions, in a loop. Triage is the classic case, since each email needs reading, a decision and an action in the mail tool, and no two emails want the same path.
 
-Before you commit, ask whether you will build or buy ([build vs buy AI agents](https://lowob.com/research/build-vs-buy-ai-agents/) covers it). And remember the price of an agent is more than tokens: it needs tests, logs and someone to approve its work.
+Before you commit, ask whether you'll build or buy ([build vs buy AI agents](https://lowob.com/research/build-vs-buy-ai-agents/) covers it). And remember that an agent costs more than its tokens, because it needs tests, logs and someone to approve its work.
 
 ## Quillmoor's 11 jobs, sorted
 
-Quillmoor is **lowob**'s made-up 12-person company: 2 founders, 3 sales, 2 marketing, 2 client delivery, 1 ops lead, 1 finance and 1 support, using Google Workspace, Slack, HubSpot and a WordPress site. These are its 11 recurring jobs. Minutes a week are illustrative.
+Quillmoor is **lowob**'s made-up company of 12 people, with 2 founders, 3 sales, 2 marketing, 2 client delivery, 1 ops lead, 1 finance and 1 support, using Google Workspace, Slack, HubSpot and a WordPress site. These are its 11 recurring jobs, and the minutes a week are illustrative.
 
 | Job | Minutes a week | Type | Why |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Meeting follow-ups | 90 | Skill | A person pastes notes and sends the draft |
 | Humanizing drafts | 60 | Skill | Rewrites on request, no tools needed |
 | Support inbox triage | 225 | Agent | Judgment on each email, acts through the mail tool |
-| Weekly Search Console digest | 90 | Scheduled agent | Several tool steps, runs on a timer |
+| Weekly Search Console digest | 90 | Scheduled agent | Judgment on grouping queries and what to fix, with several tool steps on a timer |
 | Prospect research before calls | 120 | Agent | Picks its own sources, then a person reviews |
 | Invoice reminders | 40 | Workflow | Same steps every time |
 | Weekly pipeline report to Slack | 45 | Workflow | Fixed query, fixed layout |
@@ -93,22 +95,22 @@ Quillmoor is **lowob**'s made-up 12-person company: 2 founders, 3 sales, 2 marke
 | Contract key-dates summary | 40 | Skill | Judgment on a document a person hands over |
 | Client status updates | 75 | Skill | Drafts from notes, a person sends |
 
-Four skills, three workflows, three agents, one chatbot. That spread is why **lowob** tells people to start boring. The first job Quillmoor builds is meeting follow-ups (lesson 10), as a skill.
+That comes to four skills, three workflows, three agents and one chatbot, and a spread like that is why **lowob** tells people to start boring. The first job Quillmoor builds is meeting follow-ups (lesson 10), as a skill.
 
 ## Moving up a level later
 
-You can climb one rung at a time. A skill that a person triggers every day can get a trigger and a tool, and become an agent. **lowob**'s own news roundup began as a skill, where a person pasted sources, and became a scheduled agent once the steps settled.
+You can climb one rung at a time, so a skill that a person triggers every day can get a trigger and a tool and become an agent. **lowob**'s own news roundup began as a skill, where a person pasted in sources, and became a scheduled agent once the steps settled.
 
-Move up only when the extra step pays for its review time. Workflows and agents that change things need an approval step. Skills don't, because a person reads the output first.
+Only move up when the extra step pays for its review time. Workflows and agents that change things need an approval step, while skills don't, because a person reads the output first.
 
 ## What we'd do
 
-1. List your recurring jobs with minutes a week. Anything under 30 minutes a week is probably not worth automating yet.
+1. List your recurring jobs with the minutes each takes a week. Anything under 30 minutes a week is probably not worth automating yet.
 2. Run each job through the interview skill below. Its last line recommends agent, workflow, skill or "not worth it".
 3. Build the highest-minute skill or workflow first.
-4. Revisit agents once you have a log of failures a skill couldn't fix.
+4. Come back to agents once you have a log of failures that a skill couldn't fix.
 
-````markdown
+````
 ---
 name: agent-job-description
 description: Interviews the user and writes a one-page job description for an AI agent before anything is built - the job, inputs, outputs, tools, limits, approvals and how success is measured. Use when someone says they want to build an agent, automate a task with AI, or asks "should this be an agent".
@@ -155,8 +157,7 @@ Recommendation: agent | workflow | skill | not worth automating - and why in one
 - Under 30 minutes a week of manual time → say it is probably not worth automating yet.
 ````
 
-That's the same skill **lowob** uses in [how to write an agent job description](https://lowob.com/research/agents/how-to-write-an-agent-job-description/).
-
+**lowob** uses that same skill in [how to write an agent job description](https://lowob.com/research/agents/how-to-write-an-agent-job-description/).
 
 Want help building your first agent? [**lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse) engagements start from a fixed scope.
 
@@ -164,15 +165,15 @@ Want help building your first agent? [**lowob** SYNAPSE](https://lowob.com/conta
 
 ### Can a workflow contain an agent?
 
-Yes. n8n, Make and Zapier all let an agent step sit inside a fixed workflow.
+Yes, n8n, Make and Zapier all let you put an agent step inside a fixed workflow.
 
 ### Is a skill just a saved prompt?
 
-No. It's a folder with instructions, and optionally scripts and reference files, that loads only when a task matches.
+No, it's a folder with instructions, and optionally scripts and reference files, that loads only when a task matches.
 
 ### Which is cheapest to run?
 
-Usually the workflow, because it makes fewer model calls. **lowob**'s cost chart for this lesson is a sample until **lowob** counts calls from real runs.
+Usually the workflow, because it makes fewer model calls, though **lowob** hasn't measured this on real runs.
 
 ## Check your understanding
 
@@ -190,6 +191,25 @@ Usually the workflow, because it makes fewer model calls. **lowob**'s cost chart
 
 **Next:** lesson 5, [tools and connectors](https://lowob.com/research/agents/tools-and-connectors-apis-and-mcp/).
 
+In this series · **lowob** AGENTS · Module 0: Agents 101
+
+- [**lowob** AGENTS: build AI agents one job at a time](https://lowob.com/research/agents/) Hub
+- [What an AI agent is, in one page](https://lowob.com/research/agents/what-an-agent-is/) Agents 101
+- [The five parts of an AI agent: model, instructions, skills, tools and memory](https://lowob.com/research/agents/the-five-parts-of-an-agent/) Agents 101
+- [How the agent loop works: one example task traced step by step](https://lowob.com/research/agents/how-the-loop-works/) Agents 101
+- [Tools and connectors: how agents use APIs and MCP](https://lowob.com/research/agents/tools-and-connectors-apis-and-mcp/) Agents 101
+- [Agent memory explained: what an agent remembers, and what it should forget](https://lowob.com/research/agents/memory-explained/) Agents 101
+- [Agent guardrails: permissions, approvals and what to do when it fails](https://lowob.com/research/agents/guardrails-permissions-approvals-and-failure/) Agents 101
+- [How to tell if an agent is working: tests and logs](https://lowob.com/research/agents/how-to-tell-if-an-agent-is-working/) Agents 101
+- [What AI agents cost to run, and why](https://lowob.com/research/agents/what-agents-cost-to-run/) Agents 101
+- [Your first agent build: a one-hour exercise with a template](https://lowob.com/research/agents/your-first-build-in-one-hour/) Agents 101
+
+## Next move
+
+Write down the jobs your team repeats every week with the minutes each one takes, and run the longest one through the four questions above. If you're stuck between a workflow and an agent, that's a good one to talk through on a call.
+
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=p5-agent-vs-workflow-vs-chatbot-vs-skill) Starts with a free one-hour consultation.
+
 ## Sources
 
 - [Agent Skills specification](https://agentskills.io/specification)
@@ -199,18 +219,17 @@ Usually the workflow, because it makes fewer model calls. **lowob**'s cost chart
 - [n8n AI Agent node](https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/), [Make AI Agent app](https://help.make.com/make-ai-agent-new-app), [Zapier Agents](https://help.zapier.com/hc/en-us/articles/24393442652557)
 - groundcontrol by **lowob**, read December 20, 2026: [n8n](https://lowob.com/synapse/tools/n8n/), [Make](https://lowob.com/synapse/tools/make/), [Zapier](https://lowob.com/synapse/tools/zapier/), [Claude](https://lowob.com/synapse/tools/claude/)
 
-*Checked December 20, 2026. By the **lowob** SYNAPSE.*
+*Checked December 20, 2026. By* ***lowob*** *SYNAPSE.*
+
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** SYNAPSE (2026). Agent, workflow, chatbot or skill: how to pick the right one. **lowob**. Published December 20, 2026, updated December 23, 2026. [https://lowob.com/research/agents/agent-vs-workflow-vs-chatbot-vs-skill/](https://lowob.com/research/agents/agent-vs-workflow-vs-chatbot-vs-skill/)
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** SYNAPSE" and link to this page.
 
 ## Changelog
 
+- December 23, 2026: Corrected the summary, which said every step up costs more to run. A workflow usually costs less than a skill or an agent.
 - December 20, 2026: First published.
-
-## Related research
-
-- [Workflow Automation vs AI Agents: Which Do You Need?](https://lowob.com/research/workflow-automation-vs-ai-agents/)
-- [AI Agent vs Chatbot: The Difference That Matters to a Buyer](https://lowob.com/research/ai-agent-vs-chatbot/)
-- [AI Copilot vs AI Agent: What Is the Difference?](https://lowob.com/research/ai-copilot-vs-ai-agent/)
-- [Build vs Buy AI Agents: A Decision Guide for Mid-Size Firms](https://lowob.com/research/build-vs-buy-ai-agents/)
-- [The First AI Agent Should Be Boring](https://lowob.com/research/the-first-ai-agent-should-be-boring/)
-- [The Best Workflow Automation Tools for 2027](https://lowob.com/synapse/stack/workflow-automation/)
-- [The Best No-Code AI Agent Builders for 2027](https://lowob.com/synapse/stack/no-code-agent-builders/)

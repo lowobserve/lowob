@@ -4,7 +4,7 @@
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "how_to_cite": "Source: groundcontrol by lowob, with a link to the record.",
- "generated": "2026-12-16",
+ "generated": "2026-12-24",
  "count": 270,
  "note": "Each record reports what the firm publishes about itself, checked on the date shown. Not investment advice and not a rating of any firm.",
  "items": [
@@ -1105,7 +1105,7 @@
      "source_url": "https://a16z.com/the-machine-age-fund/"
     }
    ],
-   "current_read": "a16z announced more than $15 billion in new funds in January 2026. In August it added The Machine Age Fund, $1.1 billion, aimed at AI chips, networking and robotics. Its site lists a November 2026 seed in Embo and 2026 Series A rounds in Tacit Labs and Formal.",
+   "current_read": "a16z announced more than $15 billion in new funds in January 2026. In May a16z crypto raised $2.2 billion for its fifth fund, per The Block, and in August the firm added The Machine Age Fund, $1.1 billion, aimed at AI chips, networking and robotics. Its site lists a November 2026 seed in Embo and 2026 Series A rounds in Tacit Labs and Formal.",
    "current_read_sources": [
     "https://a16z.com/why-did-we-raise-15b/",
     "https://a16z.com/the-machine-age-fund/",
@@ -2615,7 +2615,7 @@
    ],
    "leadership": [],
    "history": [],
-   "current_read": "Anthemis names Amy Nauiokas and Sean Park as founders and lists a 25-person team. Its portfolio page lists companies such as YuLife, Addition Wealth and Alaffia Health. It names no latest fund, and the sources checked show no dated 2026 deals.",
+   "current_read": "Anthemis names Amy Nauiokas and Sean Park as founders and lists a 25-person team. Its portfolio page lists companies such as YuLife, Addition Wealth and Alaffia Health. It names no latest fund. The last raise found is from December 2021, more than $700 million in total across several funds. The sources checked show no dated 2026 deals.",
    "current_read_sources": [
     "https://www.anthemis.com/about/",
     "https://www.anthemis.com/team/",
@@ -3532,7 +3532,7 @@
     },
     {
      "year": 2026,
-     "event": "The firm reports 423 investments and 89 graduations, including DocuSign, LinkedIn and Flywire.",
+     "event": "The firm reports 423 investments and what it calls 89 graduations, including DocuSign, LinkedIn and Flywire.",
      "source_url": "https://www.baincapitalventures.com/about/"
     }
    ],
@@ -7106,7 +7106,7 @@
      "source_url": "https://www.coatue.com/blog/press/our-partnership-with-anthropic-enterprise-intelligence-has-liftoff"
     }
    ],
-   "current_read": "Coatue's 2026 posts center on AI: a Series H investment in Anthropic in February and a partnership with customer-service AI company Decagon in January. It lists offices in New York, Menlo Park, San Francisco, Hong Kong and London and runs venture, growth, tactical, public and CTEK strategies.",
+   "current_read": "Coatue's 2026 posts center on AI: a Series G investment in Anthropic in February and a partnership with customer-service AI company Decagon in January. It lists offices in New York, Menlo Park, San Francisco, Hong Kong and London and runs venture, growth, tactical, public and CTEK strategies.",
    "current_read_sources": [
     "https://www.coatue.com/",
     "https://www.coatue.com/blog/press/our-partnership-with-anthropic-enterprise-intelligence-has-liftoff",
@@ -7791,7 +7791,13 @@
    ],
    "stages": [],
    "check_size": "",
-   "latest_fund": null,
+   "latest_fund": {
+    "name": "Fund V",
+    "size": "150000000",
+    "currency": "USD",
+    "announced": "2024-03-04",
+    "source_url": "https://fortune.com/2024/03/04/commerce-ventures-fundraising-venture-capital-svb-regional-bank-crisis-intuit/"
+   },
    "portfolio_notable": [
     "Bill",
     "Marqeta",
@@ -10550,7 +10556,7 @@
     },
     {
      "year": 2025,
-     "event": "Announced Emergence VII, a $1 billion fund, as the firm marked 20 years.",
+     "event": "Announced Emergence VII, a $1 billion fund.",
      "source_url": "https://www.emcap.com/thoughts/announcing-emergence-vii-a-1-billion-commitment-to-building-iconic-b2b-companies"
     }
    ],
@@ -11057,7 +11063,7 @@
    "history": [
     {
      "year": 2006,
-     "event": "Its first fund, $4 million, made it the first investor in Y Combinator.",
+     "event": "Its first fund was $4 million.",
      "source_url": "https://www.felicis.com/about"
     },
     {
@@ -11198,7 +11204,7 @@
    "history": [
     {
      "year": 2014,
-     "event": "Founded in New York to invest in female-founded companies.",
+     "event": "Founded to invest in female-founded companies.",
      "source_url": "https://www.femalefoundersfund.com/"
     },
     {
@@ -11218,11 +11224,11 @@
     },
     {
      "year": 2026,
-     "event": "Set aside 10% to 20% of its fourth fund for AI deals without its usual ownership target.",
+     "event": "Reported to be putting 10% to 20% of its fourth fund into AI deals without its usual ownership target.",
      "source_url": "https://fortune.com/2026/10/07/female-founders-fund-ai-complete-list-fidji-simo-mira-murati/"
     }
    ],
-   "current_read": "Female Founders Fund invests from its fourth fund, $29 million, announced in December 2025. In October 2026 it said 10% to 20% of that fund goes to AI companies without its usual ownership target. Its portfolio still leans to consumer brands, media and vertical software.",
+   "current_read": "Female Founders Fund invests from its fourth fund, $29 million, announced in December 2025. In October 2026 Fortune reported that 10% to 20% of that fund is going to AI companies without its usual ownership target. Its portfolio still leans to consumer brands, media and vertical software.",
    "current_read_sources": [
     "https://fortune.com/2025/12/01/female-founders-fund-fourth-fund-emerging-managers-milestone/",
     "https://fortune.com/2026/10/07/female-founders-fund-ai-complete-list-fidji-simo-mira-murati/",
@@ -11753,7 +11759,13 @@
     "growth"
    ],
    "check_size": "",
-   "latest_fund": null,
+   "latest_fund": {
+    "name": "Three funds, combined",
+    "size": "400000000",
+    "currency": "USD",
+    "announced": "2021-11",
+    "source_url": "https://www.businesswire.com/news/home/20211108005576/en"
+   },
    "portfolio_notable": [],
    "portfolio_url": "https://www.fin.capital/portfolio",
    "recent_investments": [
@@ -12375,7 +12387,13 @@
    ],
    "stages": [],
    "check_size": "",
-   "latest_fund": null,
+   "latest_fund": {
+    "name": "New capital",
+    "size": "350000000",
+    "currency": "USD",
+    "announced": "2023",
+    "source_url": "https://techcrunch.com/2023/10/25/flourish-ventures-a-fintech-venture-fund-with-a-purpose-secures-350m-in-new-capital"
+   },
    "portfolio_notable": [
     "Mapan",
     "Apollo Agriculture",
@@ -12704,7 +12722,7 @@
      "source_url": "https://blockworks.com/news/vc-firm-foresight-ventures-to-plow-up-to-200m-in-web3-startups-over-3-years"
     }
    ],
-   "current_read": "",
+   "current_read": "Foresight Ventures doesn't publish its stage or fund size. It invests in web3 and blockchain infrastructure, favoring layer-1 and layer-2 networks, and publishes research on AI and crypto.",
    "current_read_sources": [],
    "portfolio_by_market": {
     "ai": [],
@@ -13894,7 +13912,11 @@
     "Hippocratic AI",
     "Commure",
     "Aidoc",
-    "Anthropic"
+    "Anthropic",
+    "Stripe",
+    "Ramp",
+    "Airbnb",
+    "Canva"
    ],
    "portfolio_url": "https://www.generalcatalyst.com/portfolio",
    "recent_investments": [],
@@ -13958,12 +13980,12 @@
      "source_url": "https://techcrunch.com/2024/10/24/general-catalyst-raises-8b-in-fresh-funds-to-back-startups-globally"
     },
     {
-     "year": 2024,
-     "event": "HATCo closed its acquisition of Summa Health.",
+     "year": 2025,
+     "event": "HATCo closed its acquisition of Summa Health in October.",
      "source_url": "https://www.fiercehealthcare.com/providers/general-catalysts-hatco-closes-500m-acquisition-summa-health"
     }
    ],
-   "current_read": "General Catalyst last announced new funds in October 2024, $8 billion. It calls itself an investment and transformation company focused on applied AI and resilience. Beyond venture funds, it owns a health system, Summa Health, through HATCo.",
+   "current_read": "General Catalyst last announced new funds in October 2024, $8 billion. In March 2026 it was reported to be in early talks to raise about $10 billion more, and lowob found no announced close. It calls itself an investment and transformation company focused on applied AI and resilience. Beyond venture funds, it owns a health system, Summa Health, through HATCo.",
    "current_read_sources": [
     "https://techcrunch.com/2024/10/24/general-catalyst-raises-8b-in-fresh-funds-to-back-startups-globally",
     "https://www.generalcatalyst.com/team",
@@ -15733,11 +15755,11 @@
    "stages": [],
    "check_size": "",
    "latest_fund": {
-    "name": "Bitcoin Hashrate Fund",
-    "size": "",
-    "currency": "",
-    "announced": "2026-10-23",
-    "source_url": "https://hashkey.capital/"
+    "name": "HashKey Fintech Multi-Strategy Fund IV (first close)",
+    "size": "250000000",
+    "currency": "USD",
+    "announced": "2025-12",
+    "source_url": "https://hashkey.capital/news/details42_477.html"
    },
    "portfolio_notable": [
     "Berachain",
@@ -18986,7 +19008,7 @@
      "source_url": "https://2025-year-in-review.lcatterton.com/"
     }
    ],
-   "current_read": "L Catterton finished a fundraising cycle of about $11 billion in May 2025, its largest funds to date in buyout, growth and Europe. It says it made 27 new investments in 2025 across nine fund platforms. It is a growth and buyout investor, so it appears on the hub for consumer founders at later stages.",
+   "current_read": "L Catterton finished a fundraising cycle of about $11 billion in May 2025, its largest funds to date in buyout, growth and Europe. It says it made 27 new investments in 2025 across nine fund platforms. It is a growth and buyout investor, so it suits consumer founders at later stages.",
    "current_read_sources": [
     "https://www.prnewswire.com/news-releases/l-catterton-raises-11-billion-for-global-consumer-investments-302466493.html",
     "https://2025-year-in-review.lcatterton.com/"
@@ -19180,7 +19202,7 @@
     },
     {
      "year": 2026,
-     "event": "Closed Lakestar Resilience I at $300 million, a fund for European defence and dual-use technology.",
+     "event": "Closed Lakestar Resilience I at $300 million, a fund for European defense and dual-use technology.",
      "source_url": "https://www.lakestar.com/resiliencepress"
     }
    ],
@@ -19580,7 +19602,7 @@
      "source_url": "https://www.businesswire.com/news/home/20250408846322/en/Lerer-Hippeau-Closes-%2524200M-for-Ninth-Seed-Fund"
     }
    ],
-   "current_read": "Lerer Hippeau invests from LH Fund IX, a $200 million seed fund closed in April 2025. The 2026 portfolio news on its site leans toward AI and software, including Series A rounds for P-1 AI, Board and Texture. Consumer exits continue, such as the sale of Ollie to Agrolimen in February 2026.",
+   "current_read": "Lerer Hippeau invests from LH Fund IX, a $200 million seed fund closed in April 2025. The 2026 portfolio news on its site leans toward AI and software, including Series A rounds for P-1 AI and Texture. Consumer exits continue, such as the sale of Ollie to Agrolimen in February 2026.",
    "current_read_sources": [
     "https://www.lererhippeau.com/",
     "https://www.businesswire.com/news/home/20250408846322/en/Lerer-Hippeau-Closes-%2524200M-for-Ninth-Seed-Fund",
@@ -20636,13 +20658,8 @@
    ],
    "history": [
     {
-     "year": 2015,
-     "event": "Raised a first fund of $92 million.",
-     "source_url": "https://businesswire.com/news/home/20220303005263/en/M13-Announces-400-Million-Consumer-Technology-Fund"
-    },
-    {
      "year": 2016,
-     "event": "Carter and Courtney Reum founded M13.",
+     "event": "Carter and Courtney Reum founded M13, whose first fund was $92 million.",
      "source_url": "https://businesswire.com/news/home/20220303005263/en/M13-Announces-400-Million-Consumer-Technology-Fund"
     },
     {
@@ -20656,7 +20673,7 @@
      "source_url": "https://businesswire.com/news/home/20220303005263/en/M13-Announces-400-Million-Consumer-Technology-Fund"
     }
    ],
-   "current_read": "M13's recent investments lean toward AI applications, such as Emanate, Nominal, Roger Health and Mosaic. Consumer fintech such as Accountable sits alongside them. Its homepage now names consumer, fintech and govtech as sectors and adds a San Francisco office to Los Angeles and New York. The latest published fund is the $400 million Fund III from March 2022.",
+   "current_read": "M13's recent investments lean toward AI applications, such as Emanate, Nominal, Roger Healthcare and Mosaic. Consumer fintech such as Accountable sits alongside them. Its homepage now names consumer, fintech and govtech as sectors and adds a San Francisco office to Los Angeles and New York. The latest published fund is the $400 million Fund III from March 2022.",
    "current_read_sources": [
     "https://www.m13.co/",
     "https://www.m13.co/portfolio"
@@ -20665,7 +20682,7 @@
     "ai": [
      "Nominal",
      "Emanate",
-     "Roger Health",
+     "Roger Healthcare",
      "Mosaic",
      "Anything"
     ],
@@ -22186,16 +22203,16 @@
     },
     {
      "year": 2022,
-     "event": "Announced Venture Fund III, its largest venture fund to that point, in July.",
+     "event": "Raised Venture Fund III in January; TechCrunch reported it in July as the firm's largest venture fund to that point.",
      "source_url": "https://techcrunch.com/2022/07/12/crypto-focused-multicoin-capital-launches-430m-venture-fund"
     },
     {
      "year": 2026,
-     "event": "Announced Mason Nystrom as Investment Partner in October.",
+     "event": "Co-founder Kyle Samani stepped down as managing partner in February. Mason Nystrom was announced as Investment Partner in October.",
      "source_url": "https://multicoin.capital/"
     }
    ],
-   "current_read": "Multicoin's 2026 deals include a $5 million investment in Proto in December. It also led a $4 million seed round in Birch Hill in October. Mason Nystrom joined as an Investment Partner in October. The firm held its ninth annual summit in 2026.",
+   "current_read": "Multicoin's 2026 deals include two seed rounds it led, $4 million for Birch Hill in October and $5 million for Proto in December. Mason Nystrom joined as an Investment Partner in October. The firm held its ninth annual summit in 2026.",
    "current_read_sources": [
     "https://multicoin.capital/"
    ],
@@ -23363,7 +23380,7 @@
     "Asseta",
     "Bayesline",
     "Blaise",
-    "Grand Charter Building"
+    "Grand Charter"
    ],
    "portfolio_url": "https://www.nyca.com/companies",
    "recent_investments": [
@@ -23448,7 +23465,7 @@
      "Asseta",
      "Bayesline",
      "Blaise",
-     "Grand Charter Building"
+     "Grand Charter"
     ],
     "media-commerce-consumer": []
    },
@@ -26716,7 +26733,7 @@
      "source_url": "https://www.businesswire.com/news/home/20230523005747/en"
     }
    ],
-   "current_read": "QED's latest funds are QED Fund VIII, US$650 million, and Growth II, US$275 million, announced in May 2023. Its team page lists regional heads for the U.S., U.K. and Europe, Africa and the Middle East, and Asia-Pacific. The sources checked show no dated 2026 deals.",
+   "current_read": "QED's latest funds are QED Fund VIII, US$650 million, and Growth II, US$275 million, announced in May 2023. Its team page lists regional heads for the U.S., U.K. and Europe, Africa and the Middle East, and Asia-Pacific. In November 2026 it co-led Model ML's US$250 million Series B and Collective's US$100 million Series B.",
    "current_read_sources": [
     "https://www.businesswire.com/news/home/20230523005747/en",
     "https://www.qedinvestors.com/team"
@@ -26881,7 +26898,7 @@
      "source_url": "https://www.lw.com/en/news/2026/02/latham-watkins-advises-on-avenias-series-a"
     }
    ],
-   "current_read": "Quona's latest published fund is the $332 million Fund III from 2022. Its site now names stablecoins and payments among its focus areas, and it led Avenia's Series A in February 2026. It reports more than 70 active portfolio companies across its three regions.",
+   "current_read": "Quona's latest published fund is the $332 million Fund III from 2022. Its site now names stablecoins and payments among its focus areas, and it led Avenia's Series A in February 2026. It reports more than 70 active portfolio companies.",
    "current_read_sources": [
     "https://quona.com/",
     "https://quona.com/our-story/",
@@ -27743,11 +27760,11 @@
    "stages": [],
    "check_size": "",
    "latest_fund": {
-    "name": "Ribbit Capital X",
-    "size": "800000000",
+    "name": "Raise shown in a May 2026 filing",
+    "size": "562000000",
     "currency": "USD",
-    "announced": "",
-    "source_url": "https://techcrunch.com/2025/03/19/in-another-good-sign-for-fintech-ribbit-capital-is-raising-a-new-500m-fund"
+    "announced": "2026-05",
+    "source_url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
    },
    "portfolio_notable": [
     "Affirm",
@@ -27792,10 +27809,16 @@
      "year": 2025,
      "event": "TechCrunch reported an SEC filing showing a US$500 million raise.",
      "source_url": "https://techcrunch.com/2025/03/19/in-another-good-sign-for-fintech-ribbit-capital-is-raising-a-new-500m-fund"
+    },
+    {
+     "year": 2026,
+     "event": "A May filing showed about US$562 million raised, and in December Ribbit filed for three new funds of US$500 million each, per TechCrunch.",
+     "source_url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
     }
    ],
-   "current_read": "Ribbit's latest vehicle appears to be Ribbit Capital Y, reported in March 2025 as a US$500 million raise. Its team page lists 33 people, and its portfolio spans fintech, AI and crypto companies. It led a US$23.6 million round for Crossmint in 2025.",
+   "current_read": "In December 2026 Ribbit filed for three new funds of US$500 million each, and a May 2026 filing showed about US$562 million raised, per TechCrunch. Its team page lists 33 people, and its portfolio spans fintech, AI and crypto companies. It led a US$23.6 million round for Crossmint in 2025.",
    "current_read_sources": [
+    "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
     "https://techcrunch.com/2025/03/19/in-another-good-sign-for-fintech-ribbit-capital-is-raising-a-new-500m-fund",
     "https://ribbitcap.com/team",
     "https://www.theblock.co/post/346863/ribbit-capital-leads-23-6-million-funding-round-for-enterprise-blockchain-platform-crossmint"
@@ -27817,6 +27840,7 @@
     "media-commerce-consumer": []
    },
    "sources": [
+    "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
     "https://ribbitcap.com/",
     "https://ribbitcap.com/rebels",
     "https://techcrunch.com/2025/03/19/in-another-good-sign-for-fintech-ribbit-capital-is-raising-a-new-500m-fund",
@@ -27824,7 +27848,7 @@
     "https://www.theblock.co/post/346863/ribbit-capital-leads-23-6-million-funding-round-for-enterprise-blockchain-platform-crossmint",
     "https://ribbitcap.com/team"
    ],
-   "checked": "2026-12-15",
+   "checked": "2026-12-23",
    "confidence": "partial",
    "lowob_url": "https://lowob.com/research/investors/ribbit-capital/",
    "sponsored": false
@@ -28118,7 +28142,8 @@
    "stages": [
     "seed",
     "series-a",
-    "series-b"
+    "series-b",
+    "series-c"
    ],
    "check_size": "",
    "latest_fund": {
@@ -28798,7 +28823,7 @@
      "source_url": "https://www.businesswire.com/news/home/20230531005079/en/Selva-Ventures-Closes-34-Million-Second-Fund-to-Support-Emerging-Health-Wellness-Consumer-Brands"
     }
    ],
-   "current_read": "Selva Ventures' latest published fund is its $34 million second fund from May 2023, for seed and Series A wellness and beauty brands. It reported about $50 million under management at that time. No 2025 or 2026 fund or deals were verified for this record.",
+   "current_read": "Selva Ventures' latest published fund is its $34 million second fund from May 2023, for seed and Series A wellness and beauty brands. It reported about $50 million under management at that time. No 2025 or 2026 fund or deals turned up.",
    "current_read_sources": [
     "https://www.businesswire.com/news/home/20230531005079/en/Selva-Ventures-Closes-34-Million-Second-Fund-to-Support-Emerging-Health-Wellness-Consumer-Brands"
    ],
@@ -29106,7 +29131,7 @@
      "source_url": "https://www.signalfire.com/"
     }
    ],
-   "current_read": "SignalFire's last raise was over $1 billion in April 2025, for applied AI from pre-seed to Series B. Its late 2026 deals include Warp Sciences in October and Roger Healthcare's $30M Series A in December. It keeps building Beacon AI as its main pitch to founders.",
+   "current_read": "SignalFire's last raise was over $1 billion in April 2025, for applied AI from pre-seed to Series B. Its late 2026 deals include Warp Sciences in October and Roger Healthcare's $24.5M Series A, led by M13, in December. It keeps building Beacon AI as its main pitch to founders.",
    "current_read_sources": [
     "https://www.signalfire.com/blog/signalfire-raises-one-billion-in-new-capital",
     "https://www.signalfire.com/",
@@ -33275,7 +33300,7 @@
      "source_url": "https://www.letsmoney.com.br/noticias/valor-capital-dfc-veiculo-400-milhoes-america-latina/"
     }
    ],
-   "current_read": "In December 2026 the DFC approved an up to $400 million vehicle managed by Valor. It targets expansion-stage AI, fintech and digital infrastructure companies in Latin America. Valor's site now features AI companies such as ElevenLabs and Perplexity alongside Latin American holdings like CloudWalk. It lists offices in New York, Silicon Valley, São Paulo, Mexico City and Washington, D.C.",
+   "current_read": "In December 2026 the US International Development Finance Corporation (DFC) approved an up to $400 million vehicle managed by Valor. It targets expansion-stage AI, fintech and digital infrastructure companies in Latin America. Valor's site now features AI companies such as ElevenLabs and Perplexity alongside Latin American holdings like CloudWalk. It lists offices in New York, Silicon Valley, São Paulo, Mexico City and Washington, D.C.",
    "current_read_sources": [
     "https://www.letsmoney.com.br/noticias/valor-capital-dfc-veiculo-400-milhoes-america-latina/",
     "https://www.valorcapitalgroup.com/"
@@ -33792,7 +33817,7 @@
      "source_url": "https://via.ritzau.dk/pressemeddelelse/15162650/visa-circle-and-haun-ventures-back-velocity-in-series-a-extension-bringing-total-series-a-funding-to-dollar48-million?publisherId=90456"
     }
    ],
-   "current_read": "Its dated 2026 deal is in stablecoins: Velocity's $10 million Series A extension in September 2026, alongside Circle and Haun Ventures. That follows its 2025 strategic investment in BVNK. Its last announced dedicated pool is the $100 million generative AI program from October 2023.",
+   "current_read": "The one 2026 deal with a date is in stablecoins: Velocity's $10 million Series A extension in September 2026, alongside Circle and Haun Ventures. That follows its 2025 strategic investment in BVNK. Its last announced dedicated pool is the $100 million generative AI program from October 2023.",
    "current_read_sources": [
     "https://via.ritzau.dk/pressemeddelelse/15162650/visa-circle-and-haun-ventures-back-velocity-in-series-a-extension-bringing-total-series-a-funding-to-dollar48-million?publisherId=90456",
     "https://www.bvnk.com/blog/visa-invests-in-bvnk",
@@ -34775,7 +34800,7 @@
      "source_url": "https://www.ycombinator.com/blog/ycs-500-000-standard-deal"
     }
    ],
-   "current_read": "In 2026 Y Combinator runs four three-month batches a year, in winter, spring, summer and fall. Each company gets $500,000 under the standard deal. The firm says its alumni community has more than 6,000 members.",
+   "current_read": "In 2026 Y Combinator runs four three-month batches a year, in winter, spring, summer and fall. Each company gets $500,000 under the standard deal. The firm says founders can call on more than 6,000 domain experts.",
    "current_read_sources": [
     "https://www.ycombinator.com/about",
     "https://www.ycombinator.com/blog/ycs-500-000-standard-deal"

@@ -4,31 +4,27 @@ Source: https://lowob.com/research/enterprise-brain-rfp-guide/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-12-23
 Function: Strategy
 
 > Summary: Most context-layer RFPs ask about features. Ask about permissions, provenance and conflicting sources instead. 30 questions and a scoring rubric.
 
-<section id="answer">
+**An RFP for an enterprise brain or context layer should test five things: permissions, provenance, conflicting sources, integration with your systems of record, and total cost.** Whether the answers are traceable and safe matters more than the feature list.
 
-**An RFP for an enterprise brain or context layer should test five things: permissions, provenance, conflicting sources, integration with your systems of record, and total cost.** Feature lists matter less than whether the answers are traceable and safe.
-
-</section>
-
-**IN SHORT:** RFPs for context layers, enterprise search and company brains are getting more common. Most ask what the product does. The better question is what happens when it's wrong: who could see what, where an answer came from, and what wins when two sources disagree.
+**IN SHORT:** RFPs for context layers, enterprise search and company brains often ask what the product does. It's better to ask what happens when it's wrong, which comes down to who could see what, where an answer came from, and what wins when two sources disagree.
 
 ## Key facts
 
-| | |
-|---|---|
+|  |  |
+| --- | --- |
 | Areas to test | Permissions, provenance, conflicts, integration, cost |
 | Questions below | 30 |
 | Pilot before platform | One workflow, real users, 6 to 8 weeks |
 | Scoring | Weighted rubric, permissions and provenance highest |
 
-![Key numbers: Permissions, provenance, conflicts, integration, cost; 30; One workflow, real users, 6 to 8 weeks; Weighted rubric, permissions and provenance highest](https://lowob.com/assets/research/visuals/enterprise-brain-rfp-guide-at-a-glance.svg)
+![Key facts: five areas to test (permissions, provenance, conflicts, integration, cost), 30 questions, a pilot on one workflow with real users for 6 to 8 weeks, and a weighted rubric with permissions and provenance highest](https://lowob.com/assets/research/visuals/enterprise-brain-rfp-guide-at-a-glance.svg)
 
-*Chart: **lowob** RESEARCH. Source: the key facts in this piece.* [Link to this chart](#figure-1)
+*Chart:* ***lowob*** *RESEARCH. Source: the key facts in this piece.*
 
 ## RFP structure
 
@@ -89,22 +85,30 @@ Function: Strategy
 ## Scoring rubric
 
 | Area | Weight | Pass bar |
-|---|---|---|
+| --- | --- | --- |
 | Permissions | 30% | Demonstrated on your test cases |
 | Provenance | 25% | Every answer cites passage and version |
 | Conflicts and quality | 20% | Source precedence configurable; eval on your data |
 | Integration | 15% | Your top 3 systems native; MCP access |
 | Cost and operation | 10% | Three-year cost within budget at 2x volume |
 
+Here's how the weights play out on two made-up vendors, each scored from 0 to 10 in every area.
+
+**Vendor A** has the better connectors and price: 5 on permissions, 5 on provenance, 7 on conflicts, 10 on integration and 10 on cost. A straight average gives it 7.4, but the weighted score is 6.7.
+
+**Vendor B** is stronger on control: 9 on permissions, 8 on provenance, 7 on conflicts, 5 on integration and 5 on cost. Its straight average is only 6.8, and the weighted score is 7.4.
+
+So the weights flip the result. Treat the permissions pass bar as a gate as well, and leave out any vendor that can't demonstrate it on your test cases, whatever it scores elsewhere. If your first workflow only uses documents everyone in the company can already see, permissions matter less, and it's fair to move some of that weight to integration before you publish the rubric.
+
 ## Common questions
 
 ### What's an enterprise brain?
 
-A permission-aware layer of company knowledge, decisions and context that people and AI agents draw on. It's built from records you already have. Nobody needs to buy a separate mind.
+It's a loop of store, wiring, decision record, reasoning and learning that people and AI agents draw on. A lot of it comes from records you already have, and the decision record is the part you write yourself.
 
 ### Should we start with a platform or a pilot?
 
-A pilot on one workflow with real users. An RFP for a whole-company platform before a pilot usually buys features nobody uses.
+Start with a pilot on one workflow with real users. If you send out an RFP for a whole-company platform before you've run one, there's a good chance you'll end up buying features nobody uses.
 
 ### Who should be on the evaluation team?
 
@@ -112,31 +116,51 @@ The workflow owner, security, data, a frontline user and someone who can judge c
 
 ### What's the biggest red flag in a response?
 
-Vague answers on permissions. If a vendor can't show how a user who can't see a document also can't see an answer built from it, stop there.
+Vague answers on permissions. If a vendor can't show you how a user who isn't allowed to see a document also can't see an answer built from it, stop there.
 
 In this series · Enterprise brain
 
-- [What Is an Enterprise Brain?](https://lowob.com/research/company-brain/01-what-a-company-brain-is/) Definition hub
-- [The Enterprise Brain Is a Record](https://lowob.com/research/company-brain/13-capturing-reasoning/) Argument: record, not mind
+- [What Is a Company Brain?](https://lowob.com/research/company-brain/01-what-a-company-brain-is/) Definition hub
+- [How Do You Record Why?](https://lowob.com/research/company-brain/13-capturing-reasoning/) Decision log template
 - [Enterprise Brain vs Knowledge Base: What Is the Difference?](https://lowob.com/research/enterprise-brain-vs-knowledge-base/) Comparison
 - [The RFP Nobody Can Answer Yet](https://lowob.com/research/the-rfp-nobody-can-answer-yet/) Analysis of current RFPs
-- [Why the Brain Starts at the Commercial Line](https://lowob.com/research/company-brain/16-relationship-intelligence/) Where to start
+- [Relationship Intelligence: When to Reach Out](https://lowob.com/research/company-brain/16-relationship-intelligence/) First thing to build
 
 ## Next move
 
-Before you send an RFP, write five questions only your company's records can answer, and the right answers. Make every vendor's pilot answer them. For the wider argument, read [the enterprise brain is a record, not a mind](https://lowob.com/research/company-brain/13-capturing-reasoning/).
+Before you send an RFP, write down five questions that only your company's records can answer, along with the right answers, and make every vendor's pilot answer them. If the reasons behind your decisions aren't written down anywhere yet, start with [the decision log template](https://lowob.com/research/company-brain/13-capturing-reasoning/).
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article) Starts with a free one-hour consultation. [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
-- [lowob: The enterprise brain is a record, not a mind](https://lowob.com/research/company-brain/13-capturing-reasoning/)
-- [lowob: The RFP nobody can answer yet](https://lowob.com/research/the-rfp-nobody-can-answer-yet/)
+- [**lowob**: How do you record why a decision was made?](https://lowob.com/research/company-brain/13-capturing-reasoning/)
+- [**lowob**: The RFP nobody can answer yet](https://lowob.com/research/the-rfp-nobody-can-answer-yet/)
 
-*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
+The 30 questions, the weights, the pass bars and the 6 to 8 week pilot are **lowob**'s own working method. They aren't taken from an outside standard, so adjust them to your workflow. Last checked November 28, 2026. Written by **lowob** RESEARCH.
+
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** RESEARCH (2026). How to Write an RFP for an Enterprise Brain or Context Layer. **lowob**. Published November 29, 2026, updated December 23, 2026. [https://lowob.com/research/enterprise-brain-rfp-guide/](https://lowob.com/research/enterprise-brain-rfp-guide/)
+
+BibTeX
+
+```
+@online{lowob2026enterprisebrainrfpguide,
+  author  = {{lowob RESEARCH}},
+  title   = {How to Write an RFP for an Enterprise Brain or Context Layer},
+  organization = {lowob},
+  date    = {2026-11-29},
+  urldate = {2026-11-29},
+  url     = {https://lowob.com/research/enterprise-brain-rfp-guide/}
+}
+```
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
 
 ## Changelog
 
+- December 23, 2026: Said that the questions and weights are lowob's own method, and added a worked scoring example.
 - Nov 29, 2026: First published.

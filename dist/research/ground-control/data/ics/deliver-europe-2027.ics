@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:DELIVER Europe 2027
 BEGIN:VEVENT
 UID:deliver-europe-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270604
 SUMMARY:DELIVER Europe 2027
 LOCATION:TAETS Event Park\, Amsterdam\, Netherlands
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://deli
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://deli
  ver.events/europe/\nDetails: https://lowob.com/research/ground-control/eve
  nts/deliver-europe-2027/
 URL:https://lowob.com/research/ground-control/events/deliver-europe-2027/

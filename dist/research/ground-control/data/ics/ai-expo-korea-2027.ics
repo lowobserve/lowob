@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AI EXPO KOREA 2027
+BEGIN:VEVENT
+UID:ai-expo-korea-2027@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270417
+SUMMARY:AI EXPO KOREA 2027
+LOCATION:COEX Hall A\, Seoul\, South Korea
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: http://www.a
+ iexpo.co.kr/\nDetails: https://lowob.com/research/ground-control/events/ai
+ -expo-korea-2027/
+URL:https://lowob.com/research/ground-control/events/ai-expo-korea-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

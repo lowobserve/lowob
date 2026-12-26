@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-03-01-vldb-2027-last-round-papers-due@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:VLDB 2027: last research round papers due
+URL:https://lowob.com/research/ground-control/deadlines/#2027-03-01-vldb-20
+ 27-last-round-papers-due
+DESCRIPTION:Papers for the last research round listed are due March 1\, 202
+ 7 at 5 pm Pacific. Decisions come out April 15.
+END:VEVENT
+END:VCALENDAR

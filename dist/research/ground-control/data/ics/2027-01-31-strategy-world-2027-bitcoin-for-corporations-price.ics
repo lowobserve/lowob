@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-31-strategy-world-2027-bitcoin-for-corporations-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Strategy World 2027 (with Bitcoin for Corporations 2027): Bitcoin f
+ or Corporations price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-31-strateg
+ y-world-2027-bitcoin-for-corporations-price
+DESCRIPTION:Bitcoin for Corporations registration is USD 995 until January 
+ 31\, 2027 and includes full Strategy World access.
+END:VEVENT
+END:VCALENDAR

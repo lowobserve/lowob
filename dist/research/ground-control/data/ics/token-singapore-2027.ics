@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:TOKEN2049 Singapore 2027
 BEGIN:VEVENT
 UID:token-singapore-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271008
 SUMMARY:TOKEN2049 Singapore 2027
-LOCATION:Marina Bay Sands\, Singapore\, Singapore
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://toke
+LOCATION:Marina Bay Sands\, Singapore
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://toke
  n2049.com/singapore/faqs\nDetails: https://lowob.com/research/ground-contr
  ol/events/token-singapore-2027/
 URL:https://lowob.com/research/ground-control/events/token-singapore-2027/

@@ -19,12 +19,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:world-economic-forum-annual-meeting-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270123
 SUMMARY:World Economic Forum Annual Meeting 2027
 LOCATION:Davos-Klosters\, Switzerland
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  weforum.org/stories/economic-growth/davos-2027-five-questions-shaping-annu
  al-meeting\nDetails: https://lowob.com/research/ground-control/events/worl
  d-economic-forum-annual-meeting-2027/
@@ -79,12 +79,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:world-governments-summit-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270204
 SUMMARY:World Governments Summit 2027
 LOCATION:Dubai\, United Arab Emirates
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  worldgovernmentssummit.org/\nDetails: https://lowob.com/research/ground-co
  ntrol/events/world-governments-summit-2027/
 URL:https://lowob.com/research/ground-control/events/world-governments-summ
@@ -107,12 +107,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:state-of-the-net-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:State of the Net 2027
-LOCATION:Washington\, DC\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+LOCATION:Convene\, 14th Street NW\, Washington\, DC\, United States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  stateofthenet.org/\nDetails: https://lowob.com/research/ground-control/eve
  nts/state-of-the-net-2027/
 URL:https://lowob.com/research/ground-control/events/state-of-the-net-2027/
@@ -147,12 +147,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:legalweek-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270304
 SUMMARY:Legalweek 2027
 LOCATION:North Javits Center\, New York\, NY\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  event.law.com/legalweek\nDetails: https://lowob.com/research/ground-contro
  l/events/legalweek-2027/
 URL:https://lowob.com/research/ground-control/events/legalweek-2027/
@@ -300,12 +300,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:qatar-economic-forum-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270430
 SUMMARY:Qatar Economic Forum 2027
 LOCATION:Doha\, Qatar
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  qatareconomicforum.com/\nDetails: https://lowob.com/research/ground-contro
  l/events/qatar-economic-forum-2027/
 URL:https://lowob.com/research/ground-control/events/qatar-economic-forum-2
@@ -328,12 +328,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:africa-ceo-forum-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270505
 SUMMARY:Africa CEO Forum 2027
 LOCATION:Abidjan\, Côte d'Ivoire
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  theafricaceoforum.com/\nDetails: https://lowob.com/research/ground-control
  /events/africa-ceo-forum-2027/
 URL:https://lowob.com/research/ground-control/events/africa-ceo-forum-2027/
@@ -342,12 +342,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:compliance-week-national-conference-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270506
 SUMMARY:Compliance Week National Conference 2027
 LOCATION:The Mayflower Hotel\, Washington\, DC\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  complianceweek.com/events\nDetails: https://lowob.com/research/ground-cont
  rol/events/compliance-week-national-conference-2027/
 URL:https://lowob.com/research/ground-control/events/compliance-week-nation
@@ -506,12 +506,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:m360-latam-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270528
 SUMMARY:GSMA M360 LATAM 2027
 LOCATION:Mexico City\, Mexico
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  m360series.com/\nDetails: https://lowob.com/research/ground-control/events
  /m360-latam-2027/
 URL:https://lowob.com/research/ground-control/events/m360-latam-2027/
@@ -614,13 +614,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mwc-shanghai-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270626
 SUMMARY:MWC Shanghai 2027
-LOCATION:Shanghai National Exhibition and Convention Center (SNIEC)\, Shang
- hai\, China
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
+LOCATION:Shanghai New International Expo Centre (SNIEC)\, 2345 Longyang Roa
+ d\, Pudong\, Shanghai\, China
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  mwcshanghai.com/\nDetails: https://lowob.com/research/ground-control/event
  s/mwc-shanghai-2027/
 URL:https://lowob.com/research/ground-control/events/mwc-shanghai-2027/
@@ -655,12 +655,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:m360-asean-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20270910
 SUMMARY:GSMA M360 ASEAN 2027
 LOCATION:Kuala Lumpur\, Malaysia
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  m360series.com/\nDetails: https://lowob.com/research/ground-control/events
  /m360-asean-2027/
 URL:https://lowob.com/research/ground-control/events/m360-asean-2027/
@@ -695,16 +695,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nordic-business-forum-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270924
 SUMMARY:Nordic Business Forum 2027
 LOCATION:Helsinki\, Finland
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .nbforum.com/nbf2027/\nDetails: https://lowob.com/research/ground-control/
- events/nordic-business-forum-2027/
-URL:https://lowob.com/research/ground-control/events/nordic-business-forum
- -2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ nbforum.com/nbf2027/\nDetails: https://lowob.com/research/ground-control/e
+ vents/nordic-business-forum-2027/
+URL:https://lowob.com/research/ground-control/events/nordic-business-forum-
+ 2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -736,13 +736,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:futurecom-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271005
 DTEND;VALUE=DATE:20271008
 SUMMARY:Futurecom 2027
 LOCATION:São Paulo Expo\, Rodovia dos Imigrantes\, km 1.5\, São Paulo\, B
  razil
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  futurecom.com.br/\nDetails: https://lowob.com/research/ground-control/even
  ts/futurecom-2027/
 URL:https://lowob.com/research/ground-control/events/futurecom-2027/
@@ -830,16 +830,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:world-business-forum-new-york-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271119
 SUMMARY:World Business Forum New York 2027
 LOCATION:Javits Center\, New York\, NY\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://wob
- i.us/wbf-nyc/\nDetails: https://lowob.com/research/ground-control/events/w
- orld-business-forum-new-york-2027/
-URL:https://lowob.com/research/ground-control/events/world-business-forum-
- new-york-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://wobi
+ .us/wbf-nyc/\nDetails: https://lowob.com/research/ground-control/events/wo
+ rld-business-forum-new-york-2027/
+URL:https://lowob.com/research/ground-control/events/world-business-forum-n
+ ew-york-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

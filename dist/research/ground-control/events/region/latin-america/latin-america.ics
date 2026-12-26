@@ -19,12 +19,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:plan-b-forum-el-salvador-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270131
 SUMMARY:Plan B Forum El Salvador 2027
 LOCATION:Museo Marte\, San Salvador\, El Salvador
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  tickettailor.com/events/planbelsalvador/2043475\nDetails: https://lowob.co
  m/research/ground-control/events/plan-b-forum-el-salvador-2027/
 URL:https://lowob.com/research/ground-control/events/plan-b-forum-el-salvad
@@ -47,12 +47,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:financial-cryptography-and-data-security-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270213
 SUMMARY:Financial Cryptography and Data Security 2027 (FC'27)
 LOCATION:Accra Beach Hotel & Spa\, Christ Church (Barbados)\, Barbados
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://fc27
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://fc27
  .ifca.ai/\nDetails: https://lowob.com/research/ground-control/events/finan
  cial-cryptography-and-data-security-2027/
 URL:https://lowob.com/research/ground-control/events/financial-cryptography
@@ -62,46 +62,47 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fintech-mexico-festival-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Fintech México Festival 2027
-LOCATION:Papalote Museo del Niño\, Av. Constituyentes 268\, Bosque de Cha
- pultepec\, Mexico City\, Mexico
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://fin
- techmexicofestival.com/\nDetails: https://lowob.com/research/ground-contro
- l/events/fintech-mexico-festival-2027/
-URL:https://lowob.com/research/ground-control/events/fintech-mexico-festiv
- al-2027/
+LOCATION:Papalote Museo del Niño\, Av. Constituyentes 268\, Bosque de Chap
+ ultepec\, Mexico City\, Mexico
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://fint
+ echmexicofestival.com/\nDetails: https://lowob.com/research/ground-control
+ /events/fintech-mexico-festival-2027/
+URL:https://lowob.com/research/ground-control/events/fintech-mexico-festiva
+ l-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:merge-buenos-aires-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270311
 SUMMARY:MERGE Buenos Aires 2027
-LOCATION:Palacio Libertad\, Buenos Aires\, Argentina
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .mmerge.io/\nDetails: https://lowob.com/research/ground-control/events/mer
- ge-buenos-aires-2027/
-URL:https://lowob.com/research/ground-control/events/merge-buenos-aires-20
- 27/
+LOCATION:Palacio Libertad (main event) and Palacio Paz (Institutional Summi
+ t)\, Buenos Aires\, Argentina
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ mmerge.io/\nDetails: https://lowob.com/research/ground-control/events/merg
+ e-buenos-aires-2027/
+URL:https://lowob.com/research/ground-control/events/merge-buenos-aires-202
+ 7/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gitex-ai-latam-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270318
 SUMMARY:GITEX AI LATAM 2027
 LOCATION:Distrito Anhembi\, São Paulo\, Brazil
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .gitex.com/media/gitex-expands-to-latin-america-propelling-us950-billion-d
- igital-future\nDetails: https://lowob.com/research/ground-control/events/g
- itex-ai-latam-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ gitex.com/media/gitex-expands-to-latin-america-propelling-us950-billion-di
+ gital-future\nDetails: https://lowob.com/research/ground-control/events/gi
+ tex-ai-latam-2027/
 URL:https://lowob.com/research/ground-control/events/gitex-ai-latam-2027/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -121,12 +122,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ecommerce-day-tour-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:eCommerce Day Tour 2027
-LOCATION:Madrid (opening stop)\, then 10 Latin American countries
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+LOCATION:Estadio Riyadh Air Metropolitano\, Madrid\, Spain (opening stop)
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  ecommerceday.org\nDetails: https://lowob.com/research/ground-control/event
  s/ecommerce-day-tour-2027/
 URL:https://lowob.com/research/ground-control/events/ecommerce-day-tour-202
@@ -136,14 +137,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wan-ifra-media-growth-summit-latam-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270409
 SUMMARY:WAN-IFRA Media Growth Summit LATAM 2027
 LOCATION:Bogotá\, Colombia
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://wan-
- ifra.org/event_categories/conferences/\nDetails: https://lowob.com/researc
- h/ground-control/events/wan-ifra-media-growth-summit-latam-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://wan-
+ ifra.org/events/media-growth-summit-latam-english-website/\nDetails: https
+ ://lowob.com/research/ground-control/events/wan-ifra-media-growth-summit-l
+ atam-2027/
 URL:https://lowob.com/research/ground-control/events/wan-ifra-media-growth-
  summit-latam-2027/
 STATUS:CONFIRMED
@@ -151,12 +153,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rio2c-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270418
 SUMMARY:Rio2C 2027
 LOCATION:Cidade das Artes\, Rio de Janeiro\, Brazil
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  rio2c.com/\nDetails: https://lowob.com/research/ground-control/events/rio2
  c-2027/
 URL:https://lowob.com/research/ground-control/events/rio2c-2027/
@@ -165,14 +167,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:south-summit-brazil-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270417
 SUMMARY:South Summit Brazil 2027
-LOCATION:Porto Alegre\, Brazil
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- southsummit.io/\nDetails: https://lowob.com/research/ground-control/events
- /south-summit-brazil-2027/
+LOCATION:Cais Mauá\, Av. Mauá 1050\, Centro Histórico\, Porto Alegre\, B
+ razil
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ southsummit.io/e/brazil-2027\nDetails: https://lowob.com/research/ground-c
+ ontrol/events/south-summit-brazil-2027/
 URL:https://lowob.com/research/ground-control/events/south-summit-brazil-20
  27/
 STATUS:CONFIRMED
@@ -180,27 +183,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:talent-land-mexico-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270430
 SUMMARY:Talent Land México 2027
 LOCATION:Expo Santa Fe\, Mexico City\, Mexico
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .talent-land.mx/\nDetails: https://lowob.com/research/ground-control/event
- s/talent-land-mexico-2027/
-URL:https://lowob.com/research/ground-control/events/talent-land-mexico-20
- 27/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ talent-land.mx/\nDetails: https://lowob.com/research/ground-control/events
+ /talent-land-mexico-2027/
+URL:https://lowob.com/research/ground-control/events/talent-land-mexico-202
+ 7/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gramado-summit-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270508
 SUMMARY:Gramado Summit 2027
 LOCATION:Serra Park\, Gramado\, Rio Grande do Sul\, Brazil
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://gram
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://gram
  adosummit.com/\nDetails: https://lowob.com/research/ground-control/events/
  gramado-summit-2027/
 URL:https://lowob.com/research/ground-control/events/gramado-summit-2027/
@@ -209,28 +212,28 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mma-impact-brasil-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270515
 SUMMARY:MMA IMPACT Brasil 2027
-LOCATION:Brazil
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://mma
- global.com/events\nDetails: https://lowob.com/research/ground-control/even
- ts/mma-impact-brasil-2027/
-URL:https://lowob.com/research/ground-control/events/mma-impact-brasil-202
- 7/
+LOCATION:Transamérica Expo Center\, São Paulo\, Brazil
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://mmag
+ lobal.com/impactbrasil2027\nDetails: https://lowob.com/research/ground-con
+ trol/events/mma-impact-brasil-2027/
+URL:https://lowob.com/research/ground-control/events/mma-impact-brasil-2027
+ /
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:apas-show-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270521
 SUMMARY:APAS Show 2027
 LOCATION:Expo Center Norte\, Rua José Bernardo Pinto\, 333\, Vila Guilherm
  e\, São Paulo\, Brazil
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://apas
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://apas
  show.com/\nDetails: https://lowob.com/research/ground-control/events/apas-
  show-2027/
 URL:https://lowob.com/research/ground-control/events/apas-show-2027/
@@ -266,12 +269,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:m360-latam-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270528
 SUMMARY:GSMA M360 LATAM 2027
 LOCATION:Mexico City\, Mexico
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  m360series.com/\nDetails: https://lowob.com/research/ground-control/events
  /m360-latam-2027/
 URL:https://lowob.com/research/ground-control/events/m360-latam-2027/
@@ -280,26 +283,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vtex-day-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270604
 SUMMARY:VTEX DAY 2027
 LOCATION:São Paulo\, Brazil
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .vtex.com/pt-br/vtexday\nDetails: https://lowob.com/research/ground-contro
- l/events/vtex-day-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ vtex.com/pt-br/vtexday\nDetails: https://lowob.com/research/ground-control
+ /events/vtex-day-2027/
 URL:https://lowob.com/research/ground-control/events/vtex-day-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:web-summit-rio-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270618
 SUMMARY:Web Summit Rio 2027
 LOCATION:Riocentro\, Rio de Janeiro\, Brazil
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://rio.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://rio.
  websummit.com/\nDetails: https://lowob.com/research/ground-control/events/
  web-summit-rio-2027/
 URL:https://lowob.com/research/ground-control/events/web-summit-rio-2027/
@@ -308,56 +311,57 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:forum-e-commerce-brasil-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270727
 DTEND;VALUE=DATE:20270730
 SUMMARY:Fórum E-Commerce Brasil 2027
-LOCATION:Brazil
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .ecommercebrasil.com.br/\nDetails: https://lowob.com/research/ground-contr
- ol/events/forum-e-commerce-brasil-2027/
-URL:https://lowob.com/research/ground-control/events/forum-e-commerce-bras
- il-2027/
+LOCATION:Distrito Anhembi\, São Paulo\, Brazil
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://even
+ tos.ecommercebrasil.com.br/forum\nDetails: https://lowob.com/research/grou
+ nd-control/events/forum-e-commerce-brasil-2027/
+URL:https://lowob.com/research/ground-control/events/forum-e-commerce-brasi
+ l-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:icml-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270807
 SUMMARY:ICML 2027 (International Conference on Machine Learning)
 LOCATION:Riocentro\, Rio de Janeiro\, Brazil
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://icml
- .cc/\nDetails: https://lowob.com/research/ground-control/events/icml-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://icml
+ .cc/Conferences/2027\nDetails: https://lowob.com/research/ground-control/e
+ vents/icml-2027/
 URL:https://lowob.com/research/ground-control/events/icml-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gartner-cybersecurity-and-risk-management-summit-brazil-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270803
 DTEND;VALUE=DATE:20270805
 SUMMARY:Gartner Cybersecurity & Risk Management Summit 2027 (Brazil)
-LOCATION:São Paulo\, Brazil
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .gartner.com/en/conferences/hub/cybersecurity-conferences\nDetails: https:
- //lowob.com/research/ground-control/events/gartner-cybersecurity-and-risk-
- management-summit-brazil-2027/
-URL:https://lowob.com/research/ground-control/events/gartner-cybersecurity
- -and-risk-management-summit-brazil-2027/
+LOCATION:Sheraton São Paulo WTC Hotel\, São Paulo\, Brazil
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ gartner.com/en/conferences/la/security-risk-management-brazil\nDetails: ht
+ tps://lowob.com/research/ground-control/events/gartner-cybersecurity-and-r
+ isk-management-summit-brazil-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-cybersecurity-
+ and-risk-management-summit-brazil-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:febraban-tech-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270824
 DTEND;VALUE=DATE:20270827
 SUMMARY:Febraban Tech 2027
-LOCATION:São Paulo\, Brazil
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://febr
+LOCATION:Distrito Anhembi\, São Paulo\, Brazil
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://febr
  abantech.febraban.org.br/\nDetails: https://lowob.com/research/ground-cont
  rol/events/febraban-tech-2027/
 URL:https://lowob.com/research/ground-control/events/febraban-tech-2027/
@@ -379,12 +383,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mind-the-sec-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270917
 SUMMARY:Mind The Sec 2027 (a Black Hat event)
 LOCATION:Transamerica Expo Center\, São Paulo\, Brazil
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  mindthesec.com.br/\nDetails: https://lowob.com/research/ground-control/eve
  nts/mind-the-sec-2027/
 URL:https://lowob.com/research/ground-control/events/mind-the-sec-2027/
@@ -393,12 +397,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gartner-it-symposium-xpo-brazil-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270924
 SUMMARY:Gartner IT Symposium/Xpo 2027 (Brazil)
 LOCATION:Sheraton São Paulo WTC Hotel\, São Paulo\, Brazil
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  gartner.com/en/conferences/la/symposium-brazil\nDetails: https://lowob.com
  /research/ground-control/events/gartner-it-symposium-xpo-brazil-2027/
 URL:https://lowob.com/research/ground-control/events/gartner-it-symposium-x
@@ -408,13 +412,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:futurecom-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271005
 DTEND;VALUE=DATE:20271008
 SUMMARY:Futurecom 2027
 LOCATION:São Paulo Expo\, Rodovia dos Imigrantes\, km 1.5\, São Paulo\, B
  razil
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  futurecom.com.br/\nDetails: https://lowob.com/research/ground-control/even
  ts/futurecom-2027/
 URL:https://lowob.com/research/ground-control/events/futurecom-2027/

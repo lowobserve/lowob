@@ -6,17 +6,17 @@ METHOD:PUBLISH
 X-WR-CALNAME:Digiday Media Buying Summit (March 2027)
 BEGIN:VEVENT
 UID:digiday-media-buying-summit-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270304
 SUMMARY:Digiday Media Buying Summit (March 2027)
-LOCATION:Wild Dunes Resort\, Isle of Palms (Charleston area)\, SC\, United
-  States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://dig
- iday.com/events/digiday-media-buying-summit-mar-2027/\nDetails: https://lo
- wob.com/research/ground-control/events/digiday-media-buying-summit-2027/
-URL:https://lowob.com/research/ground-control/events/digiday-media-buying-
- summit-2027/
+LOCATION:Wild Dunes Resort\, Isle of Palms (Charleston area)\, SC\, United 
+ States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://digi
+ day.com/events/digiday-media-buying-summit-mar-2027/\nDetails: https://low
+ ob.com/research/ground-control/events/digiday-media-buying-summit-2027/
+URL:https://lowob.com/research/ground-control/events/digiday-media-buying-s
+ ummit-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

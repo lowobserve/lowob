@@ -1,30 +1,31 @@
 # Meta launches Muse in India as rival assistants lose WhatsApp access
 
 Source: https://lowob.com/news/meta-muse-india-whatsapp-rival-ai-assistants/
-Publisher: lowob (https://lowob.com)
-Published: 2026-12-20 · Updated: 2026-12-20
+Publisher: lowob (https://lowob.com/)
+Published: 2026-12-20
+Updated: 2026-12-23
 
-> Summary: Meta launched its Muse AI agent in India on iOS on December 16, with 17 brand connectors. Two days earlier, the rival assistant Instinct stopped working on WhatsApp in India.
+> Summary: Meta launched its Muse AI agent in India on December 16, 2026 with 17 brand connectors, two days after rival Instinct stopped working on WhatsApp there.
 
-**IN SHORT:** Meta brought Muse, its AI agent, to India on December 16, with 17 brands such as Zomato, Swiggy and MakeMyTrip. Two days earlier, a rival assistant stopped working on WhatsApp in India. The UK has already ordered Meta to keep WhatsApp open to rival AI agents. India has not done so. Reports that India's IT ministry will summon Meta are not confirmed. For brands, the question is where your customers' AI agent will live.
+**IN SHORT:** Meta brought Muse, its AI agent, to India on December 16, with 17 brands such as Zomato, Swiggy and MakeMyTrip, two days after a rival assistant stopped working on WhatsApp there. The UK has already ordered Meta to keep WhatsApp open to rival AI agents. India has not done so, but its IT minister said on December 18 that the government will call Meta in to discuss the policy. For brands, the question is where your customers' AI agent will live.
 
 ## What happened
 
-Meta's India post is dated December 15 and went live on December 16. Muse is on iOS in India, and Meta says Android is coming soon. About 17 brand connectors are live, including Zomato, Swiggy, Blinkit, BigBasket, MakeMyTrip, BookMyShow, Urban Company, Practo and cult.fit. Shop by Razorpay is listed as coming soon. Meta says Muse shows what it is about to do and waits for approval before it buys or books anything. It is free for most uses, with paid plans for heavier use. The India post does not mention WhatsApp.
+Meta's India post is dated December 15 and went live on December 16. Muse is on iOS in India, and Meta says Android is coming soon. It launched with 17 brand connectors, including Zomato, Swiggy, Blinkit, BigBasket, MakeMyTrip, BookMyShow, Urban Company, Practo and cult.fit. Shop by Razorpay is listed as coming soon. Meta says Muse shows what it is about to do and waits for approval before it buys or books anything. It is free for most uses, with paid plans for heavier use. The India post does not mention WhatsApp.
 
 On December 14, Instinct, a personal AI assistant that people message like a WhatsApp contact, stopped replying on WhatsApp in India, the US and most other countries, Gizbot reports. It still works in Europe, Brazil and Turkey, where regulators stepped in. Meta first announced in October 2025 that general-purpose AI assistants may not use the WhatsApp Business API. The API is the tool businesses use to run chat services on WhatsApp.
 
-In the UK, the Competition and Markets Authority (CMA) imposed interim measures on December 14. They require Meta to let other AI agents operate on WhatsApp on the same terms as before the CMA's investigation began on December 9.
+In the UK, the Competition and Markets Authority (CMA) imposed interim measures on December 14. They require Meta to let other AI agents operate on WhatsApp on the same terms as before the CMA's investigation began on December 9. Meta had five working days to change its WhatsApp Business terms, which **lowob** counts as December 21, and the order lasts three years unless the CMA changes or withdraws it.
 
-**lowob** has seen reports that India's Ministry of Electronics and IT (MeitY) will summon Meta over the WhatsApp ban. They could not be confirmed on any government source or major outlet that could be loaded. Treat them as unconfirmed.
+In India, IT minister Ashwini Vaishnaw said on December 18 that the government will call Meta to discuss why it adopted a restrictive policy, [Deccan Chronicle reports](https://www.deccanchronicle.com/amp/nation/current-affairs/govt-to-summon-meta-over-whatsapps-ai-agent-ban-amid-muse-launch-vaishnaw-2015174). The report gives no meeting date, and it isn't an order, so rival assistants are still off WhatsApp there.
 
 ## Why it matters
 
-India, one of WhatsApp's largest markets, is now a test case. Meta's own agent is live there, and rival agents are cut off from the main messaging app. Where regulators have acted, rival agents still work. Where they have not, they don't.
+India, one of WhatsApp's largest markets, is now a test case, with Meta's own agent live there and rival agents cut off from the main messaging app. Rival agents still work where regulators have acted, and they don't where regulators haven't.
 
-For brands, this is about distribution. The agent your customer uses decides which brand connectors it calls. Today in India, that favors Meta's partners.
+If you're a brand, this is about distribution. The agent your customer uses decides which brand connectors it calls. Today in India, that favors Meta's partners.
 
-## What **lowob** would do
+## What lowob would do
 
 1. **If you sell in India, ask whether you can become a Muse connector,** and what data you would share in return.
 2. **Don't build your only agent channel on WhatsApp's Business API.** Keep your own app, web and SMS routes.
@@ -41,5 +42,6 @@ The new facts are the timing and the market split: Instinct went dark in India o
 - [PPC Land: Meta's Muse reaches India with 17 brands](https://ppc.land/metas-muse-reaches-india-with-17-brands-from-zomato-to-makemytrip/)
 - [Gizbot: Meta blocks Instinct AI assistant on WhatsApp in India](https://www.gizbot.com/apps/meta-blocks-instinct-ai-assistant-whatsapp-india-130309.html)
 - [UK CMA: CMA orders Meta to allow rival AI agents access to WhatsApp](https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp)
+- [Deccan Chronicle: government to summon Meta over WhatsApp's AI agent ban](https://www.deccanchronicle.com/amp/nation/current-affairs/govt-to-summon-meta-over-whatsapps-ai-agent-ban-amid-muse-launch-vaishnaw-2015174)
 
-*Checked December 20, 2026. By the **lowob** NEWSDESK.*
+*Checked December 20, 2026. By* ***lowob*** *NEWSDESK.*

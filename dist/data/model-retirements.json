@@ -2,7 +2,7 @@
  "name": "AI model retirement calendar",
  "publisher": "lowob",
  "url": "https://lowob.com/research/ai-model-retirement-calendar/",
- "last_checked": "2026-12-13",
+ "last_checked": "2026-12-23",
  "records": [
   {
    "id": "anthropic-claude-sonnet-4-5-2026-11-30",
@@ -10,9 +10,9 @@
    "model_id": "claude-sonnet-4-5",
    "deprecated": null,
    "retires": "2026-11-30",
-   "replacement": "Claude Sonnet 5.5",
+   "replacement": "Claude Sonnet 5.6",
    "source_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-23"
   },
   {
    "id": "openai-agent-builder-2026-11-30",
@@ -20,9 +20,9 @@
    "model_id": "Agent Builder; reusable prompts (/v1/prompts); hosted Evals",
    "deprecated": null,
    "retires": "2026-11-30",
-   "replacement": "Promptfoo suggested for evals",
+   "replacement": "Agents SDK or Workspace Agents; prompts in code; Promptfoo for evals",
    "source_url": "https://developers.openai.com/api/docs/deprecations",
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-23"
   },
   {
    "id": "openai-image-models-2026-12-01",
@@ -32,7 +32,7 @@
    "retires": "2026-12-01",
    "replacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare",
    "source_url": "https://developers.openai.com/api/docs/deprecations",
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-23"
   },
   {
    "id": "openai-gpt-5-family-o3-2026-12-11",
@@ -42,7 +42,7 @@
    "retires": "2026-12-11",
    "replacement": "GPT-6.2 Sol, GPT-6.1 Terra, GPT-6 Luna",
    "source_url": "https://developers.openai.com/api/docs/deprecations",
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-23"
   },
   {
    "id": "openai-self-serve-fine-tuning-api-2026-12-15",
@@ -52,7 +52,17 @@
    "retires": "2026-12-15",
    "replacement": null,
    "source_url": "https://developers.openai.com/api/docs/deprecations",
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-23"
+  },
+  {
+   "id": "google-gemini-4-argon-2026-12-15",
+   "vendor": "Google",
+   "model_id": "Gemini 4 Argon (requests now route to Gemini 4 Carbon at $4 / $20; this covers the Gemini API, and Google's enterprise agent platform still lists Argon until October 13, 2027)",
+   "deprecated": null,
+   "retires": "2026-12-15",
+   "replacement": "Gemini 4 Carbon",
+   "source_url": "https://forest.watch.impress.co.jp/docs/news/2161875.html",
+   "last_checked": "2026-12-23"
   },
   {
    "id": "inception-mercury-api-2026-12-28",
@@ -62,7 +72,17 @@
    "retires": "2026-12-28",
    "replacement": null,
    "source_url": "https://docs.inceptionlabs.ai/support/wind-down",
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-23"
+  },
+  {
+   "id": "mistral-codestral-25-08-2026-12-31",
+   "vendor": "Mistral",
+   "model_id": "Codestral 25.08",
+   "deprecated": "2026-11-30",
+   "retires": "2026-12-31",
+   "replacement": null,
+   "source_url": "https://docs.mistral.ai/getting-started/models/models_overview/",
+   "last_checked": "2026-12-20"
   },
   {
    "id": "openai-tts-1-tts-1-hd-gpt-4o-mini-tts-2027-01-06",
@@ -70,9 +90,9 @@
    "model_id": "tts-1, tts-1-hd, gpt-4o-mini-tts",
    "deprecated": null,
    "retires": "2027-01-06",
-   "replacement": "gpt-realtime-2.1-mini",
+   "replacement": "gpt-realtime-2.1-mini (Realtime API only, not /v1/audio/speech)",
    "source_url": "https://developers.openai.com/api/docs/deprecations",
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-23"
   },
   {
    "id": "openai-gpt-5-2-gpt-5-4-and-gpt-5-4-mini-with-eu-2027-01-11",
@@ -82,17 +102,17 @@
    "retires": "2027-01-11",
    "replacement": "Standard tier, or the GPT-6.2 model family",
    "source_url": "https://developers.openai.com/api/docs/deprecations",
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-23"
   },
   {
    "id": "openai-dated-gpt-4o-gpt-4-1-2027-01-14",
    "vendor": "OpenAI",
-   "model_id": "Dated GPT-4o and GPT-4.1 versions",
+   "model_id": "gpt-4o, gpt-4o-mini, gpt-4.1 and gpt-4.1-mini text models, including dated versions",
    "deprecated": null,
    "retires": "2027-01-14",
-   "replacement": "gpt-6-luna",
+   "replacement": "GPT-6 Luna",
    "source_url": "https://developers.openai.com/api/docs/deprecations",
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-23"
   },
   {
    "id": "openai-gpt-realtime-gpt-realtime-mini-gpt-audio-2027-01-20",
@@ -100,9 +120,9 @@
    "model_id": "gpt-realtime, gpt-realtime-mini, gpt-audio, gpt-audio-mini; gpt-4o realtime and audio versions; gpt-4o-mini-transcribe-2025-03-20",
    "deprecated": null,
    "retires": "2027-01-20",
-   "replacement": "gpt-realtime-2.1, gpt-realtime-2.1-mini, gpt-audio-1.5, gpt-4o-mini-transcribe-2025-12-15",
+   "replacement": "gpt-realtime-2.1, gpt-realtime-2.1-mini, gpt-audio-1.5, gpt-4o-mini-transcribe-2025-12-15 (which itself retires February 26, 2027)",
    "source_url": "https://developers.openai.com/api/docs/deprecations",
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-23"
   },
   {
    "id": "anthropic-claude-opus-4-5-2027-01-22",
@@ -110,9 +130,9 @@
    "model_id": "Claude Opus 4.5",
    "deprecated": "2026-11-23",
    "retires": "2027-01-22",
-   "replacement": "Claude Opus 5.5",
+   "replacement": "Claude Opus 5.6 (or 5.5)",
    "source_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-23"
   },
   {
    "id": "openai-gpt-5-5-cyber-preview-2027-02-01",
@@ -122,7 +142,7 @@
    "retires": "2027-02-01",
    "replacement": "Most capable cyber model available to you",
    "source_url": "https://developers.openai.com/api/docs/deprecations",
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-23"
   },
   {
    "id": "openai-gpt-image-2-gpt-image-2-2026-04-21-2027-02-10",
@@ -132,17 +152,17 @@
    "retires": "2027-02-10",
    "replacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare",
    "source_url": "https://developers.openai.com/api/docs/deprecations",
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-23"
   },
   {
    "id": "openai-whisper-1-gpt-4o-transcribe-gpt-4o-mini-2027-02-26",
    "vendor": "OpenAI",
-   "model_id": "whisper-1, gpt-4o-transcribe, gpt-4o-mini-transcribe, gpt-4o-transcribe-diarize; /v1/audio/translations",
+   "model_id": "whisper-1, gpt-4o-transcribe, gpt-4o-mini-transcribe (including the 2025-12-15 version), gpt-4o-transcribe-diarize; /v1/audio/translations",
    "deprecated": null,
    "retires": "2027-02-26",
    "replacement": "gpt-live-transcribe or gpt-transcribe; /v1/realtime/translations",
    "source_url": "https://developers.openai.com/api/docs/deprecations",
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-23"
   },
   {
    "id": "google-gemini-2-5-flash-image-2027-03-15",
@@ -162,7 +182,17 @@
    "retires": "2027-04-01",
    "replacement": "gpt-6.2-sol (gpt-5.1, gpt-5.3-codex); gpt-6-luna (gpt-5.4-nano)",
    "source_url": "https://developers.openai.com/api/docs/deprecations",
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-23"
+  },
+  {
+   "id": "mistral-medium-3-5-26-04-2027-04-30",
+   "vendor": "Mistral",
+   "model_id": "Mistral Medium 3.5 (26.04)",
+   "deprecated": "2026-10-31",
+   "retires": "2027-04-30",
+   "replacement": "Mistral Large 4",
+   "source_url": "https://docs.mistral.ai/getting-started/models/models_overview/",
+   "last_checked": "2026-12-20"
   },
   {
    "id": "google-gemini-3-1-flash-lite-2027-05-07",
@@ -182,7 +212,7 @@
    "retires": "2027-06-01",
    "replacement": "gpt-realtime-2.1, gpt-live-1.1",
    "source_url": "https://developers.openai.com/api/docs/deprecations",
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-23"
   },
   {
    "id": "google-gemini-embedding-001-2028-05-14",

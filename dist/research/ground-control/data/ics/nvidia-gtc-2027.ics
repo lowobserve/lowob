@@ -6,15 +6,14 @@ METHOD:PUBLISH
 X-WR-CALNAME:NVIDIA GTC 2027
 BEGIN:VEVENT
 UID:nvidia-gtc-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270319
 SUMMARY:NVIDIA GTC 2027
-LOCATION:San Jose McEnery Convention Center\, San Jose\, CA\, United State
- s
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .nvidia.com/gtc/\nDetails: https://lowob.com/research/ground-control/event
- s/nvidia-gtc-2027/
+LOCATION:San Jose McEnery Convention Center\, San Jose\, CA\, United States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ nvidia.com/gtc/\nDetails: https://lowob.com/research/ground-control/events
+ /nvidia-gtc-2027/
 URL:https://lowob.com/research/ground-control/events/nvidia-gtc-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

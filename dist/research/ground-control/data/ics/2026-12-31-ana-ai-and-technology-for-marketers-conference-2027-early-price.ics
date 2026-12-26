@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-31-ana-ai-and-technology-for-marketers-conference-2027-early-pr
+ ice@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:ANA AI and Technology for Marketers Conference 2027: early price en
+ ds
+URL:https://lowob.com/research/ground-control/deadlines/#2026-12-31-ana-ai-
+ and-technology-for-marketers-conference-2027-early-price
+DESCRIPTION:In person through December 31\, 2026: client-side members USD 0
+ \, Platinum USD 1\,299\, Gold USD 1\,499\, Silver USD 1\,599\, nonmembers 
+ USD 1\,999. Virtual runs USD 0 to USD 1\,799.
+END:VEVENT
+END:VCALENDAR

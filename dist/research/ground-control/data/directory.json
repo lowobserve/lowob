@@ -1,6 +1,6 @@
 {
  "schema_version": "2.0",
- "built": "2026-12-20",
+ "built": "2026-12-24",
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Source: groundcontrol by lowob",
  "documentation": "https://lowob.com/research/ground-control/data/",
@@ -386,8 +386,8 @@
    ],
    "sponsored": false,
    "tracked": [
-    "Arbitrum Security Program, applications expected to open",
-    "Arbitrum Audit Program"
+    "Arbitrum Security Program, applications opened",
+    "Arbitrum Security Program"
    ]
   },
   {
@@ -834,7 +834,7 @@
    "markets": [
     "ai"
    ],
-   "description": "CVPR is the annual IEEE/CVF Conference on Computer Vision and Pattern Recognition; CVPR 2027 runs June 20 to 24, 2027.",
+   "description": "CVPR is the annual IEEE/CVF Conference on Computer Vision and Pattern Recognition; CVPR 2027 runs June 20 to 24, 2027 in Seattle.",
    "url": "https://cvpr.thecvf.com/",
    "owner": "",
    "status": "active",
@@ -1366,7 +1366,7 @@
    "sponsored": false,
    "tracked": [
     "Filecoin Kernel FY27, intake closes",
-    "Filecoin Open Grants"
+    "Filecoin grants through ProPGF"
    ]
   },
   {
@@ -1884,7 +1884,7 @@
    "markets": [
     "ai"
    ],
-   "description": "ICLR is the International Conference on Learning Representations, an annual machine learning research conference; ICLR 2027 runs April 26 to 30, 2027, location not announced.",
+   "description": "ICLR is the International Conference on Learning Representations, an annual machine learning research conference; ICLR 2027 runs April 26 to 30, 2027 at the Moscone Center in San Francisco.",
    "url": "https://iclr.cc/",
    "owner": "",
    "status": "active",
@@ -2517,7 +2517,7 @@
     "Accelerator"
    ],
    "categories": [
-    "Always-open program"
+    "Applications closed"
    ],
    "markets": [
     "web3"
@@ -6720,7 +6720,7 @@
    "owner": "United States Department of Energy",
    "status": "active",
    "source_url": "https://www.energy.gov/technologycommercialization/doe-small-business-innovation-research-sbir-and-small-business",
-   "checked": "2026-12-14",
+   "checked": "",
    "research": [],
    "sponsored": false
   },
@@ -6739,7 +6739,7 @@
    "owner": "Administration for Community Living",
    "status": "active",
    "source_url": "https://simpler.grants.gov/opportunity/474541a4-7569-4d5f-9ca2-b7ecd7aaf9d6",
-   "checked": "2026-12-14",
+   "checked": "",
    "research": [],
    "sponsored": false
   },
@@ -6781,7 +6781,7 @@
    "owner": "",
    "status": "active",
    "source_url": "https://aigrant.com/",
-   "checked": "2026-12-14",
+   "checked": "",
    "research": [],
    "sponsored": false
   },
@@ -6802,7 +6802,7 @@
    "owner": "Fetch.ai",
    "status": "active",
    "source_url": "https://innovationlab.fetch.ai/startup-accelerator",
-   "checked": "2026-12-14",
+   "checked": "",
    "research": [],
    "sponsored": false
   },
@@ -6823,7 +6823,7 @@
    "owner": "",
    "status": "active",
    "source_url": "https://genaifund.ai/fintech-ai-innovation-grants/",
-   "checked": "2026-12-14",
+   "checked": "",
    "research": [],
    "sponsored": false
   },
@@ -6844,7 +6844,7 @@
    "owner": "National Institute of Standards and Technology",
    "status": "active",
    "source_url": "https://www.nist.gov/news-events/news/2026/02/nist-allocates-over-3-million-small-businesses-advancing-ai-biotechnology",
-   "checked": "2026-12-14",
+   "checked": "",
    "research": [],
    "sponsored": false
   },
@@ -6865,7 +6865,7 @@
    "owner": "",
    "status": "active",
    "source_url": "https://www.fintechinnovationlab.com/",
-   "checked": "2026-12-14",
+   "checked": "",
    "research": [],
    "sponsored": false
   },
@@ -6886,7 +6886,7 @@
    "owner": "Maryland Department of Labor, Office of Financial Regulation",
    "status": "active",
    "source_url": "https://labor.maryland.gov/finance/mciv/",
-   "checked": "2026-12-14",
+   "checked": "",
    "research": [],
    "sponsored": false
   },
@@ -6907,7 +6907,7 @@
    "owner": "",
    "status": "active",
    "source_url": "https://www.launchkc.org/",
-   "checked": "2026-12-14",
+   "checked": "",
    "research": [],
    "sponsored": false
   },
@@ -6928,7 +6928,7 @@
    "owner": "Empire State Development",
    "status": "active",
    "source_url": "https://esd.ny.gov/accelerators-competitions",
-   "checked": "2026-12-10",
+   "checked": "",
    "research": [],
    "sponsored": false
   },
@@ -6949,7 +6949,7 @@
    "owner": "Launch Tennessee",
    "status": "active",
    "source_url": "https://launchtn.org/pitch-competition-tennessee/",
-   "checked": "2026-12-14",
+   "checked": "",
    "research": [],
    "sponsored": false
   },
@@ -6960,7 +6960,7 @@
     "Public funding listing"
    ],
    "categories": [
-    "Public listing, not yet checked"
+    "Public listing"
    ],
    "markets": [],
    "description": "The Solo Founders Program is a three-month, in-person San Francisco program that invests $100,000 in full-time solo founders building technology companies.",
@@ -6991,7 +6991,7 @@
    "owner": "",
    "status": "active",
    "source_url": "https://www.foundersboost.com/",
-   "checked": "2026-12-14",
+   "checked": "",
    "research": [],
    "sponsored": false
   },
@@ -7012,7 +7012,7 @@
    "owner": "Innovation Works",
    "status": "active",
    "source_url": "https://www.innovationworks.org/founders/alphalab/",
-   "checked": "2026-12-14",
+   "checked": "",
    "research": [],
    "sponsored": false
   },
@@ -7033,7 +7033,7 @@
    "owner": "",
    "status": "active",
    "source_url": "https://launchaccelerator.co/",
-   "checked": "2026-12-14",
+   "checked": "",
    "research": [],
    "sponsored": false
   },
@@ -7044,7 +7044,7 @@
     "Public funding listing"
    ],
    "categories": [
-    "Public listing, not yet checked"
+    "Public listing"
    ],
    "markets": [
     "fintech"
@@ -7077,7 +7077,7 @@
    "owner": "Kentucky Cabinet for Economic Development",
    "status": "active",
    "source_url": "https://soar-ky.org/unlock-funding-and-resources-for-your-startup-the-sbir-sttr-program-and-kentuckys-matching-funds/",
-   "checked": "2026-12-14",
+   "checked": "",
    "research": [],
    "sponsored": false
   },
@@ -7088,7 +7088,7 @@
     "Public funding listing"
    ],
    "categories": [
-    "Public listing, not yet checked"
+    "Public listing"
    ],
    "markets": [
     "ai"

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-31-proof-of-talk-paris-2027-proof-of-pitch-early-price@lowob.co
+ m
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Proof of Talk Paris 2027: early price for pitch applicants ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-31-proof-o
+ f-talk-paris-2027-proof-of-pitch-early-price
+DESCRIPTION:Early-bird pass prices for Proof of Pitch applicants end Januar
+ y 31\, 2027. The pitch applications stay open to April 30.
+END:VEVENT
+END:VCALENDAR

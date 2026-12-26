@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:VLDB 2027
 BEGIN:VEVENT
 UID:vldb-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270823
 DTEND;VALUE=DATE:20270828
 SUMMARY:VLDB 2027
 LOCATION:InterContinental Athenaeum Athens\, Athens\, Greece
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://vldb
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://vldb
  .org/2027/\nDetails: https://lowob.com/research/ground-control/events/vldb
  -2027/
 URL:https://lowob.com/research/ground-control/events/vldb-2027/
